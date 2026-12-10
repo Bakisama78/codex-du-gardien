@@ -81,12 +81,31 @@ function trials(now: Date) {
   return { active: false, next };
 }
 
-const UNCERTAIN_PORTAL =
-  "Le Portail n'existe plus en tant que tel depuis le Monument des Triomphes : ses opérations sont dans le Directeur. Bungie n'indique plus de source pour ce set.";
+/**
+ * Anciens sets du Portail et des activités Pinnacle : où ils tombent encore, d'après les tables de récompenses
+ * des activités et des vendeurs dans les données du jeu (manifest du 10 décembre 2026) et le stock public de Xûr.
+ */
+const GAME_DATA_NOTE = "D'après les récompenses indiquées par le jeu au 10 décembre 2026 ; pièces au hasard, sans garantie de taux.";
+const FORMER_PORTAL: Record<string, { where: string; note?: string }> = {
+  techsec: { where: "Opérations de l'Avant-garde et opérations en solo (Directeur), assauts ; aussi dans les récompenses d'armes hebdomadaires de Zavala." },
+  'smoke-jumper': { where: 'Opérations en solo et missions du Directeur.' },
+  ferropotent: { where: 'Missions et opérations en solo du Directeur.', note: 'Était aussi une récompense du pass « Hors-la-loi », désormais archivé.' },
+  luminopotent: { where: "Missions, opérations en solo et opérations de l'Avant-garde ; aussi dans les récompenses d'armes hebdomadaires de Zavala." },
+  'disaster-corps': { where: "L'Épreuve (JcJ) : Rixe rouge, Contrôle de zone…" },
+  'last-discipline': { where: "L'Épreuve (JcJ) et Jugement d'Osiris ; aussi dans les récompenses d'armes hebdomadaires de Zavala." },
+  'triumphal-anthem': { where: "L'Épreuve (JcJ), dont Compétitif ; aussi Jugement d'Osiris, Bannière de Fer et récompenses hebdomadaires de Zavala." },
+  'wild-anthem': { where: "L'Épreuve (JcJ) : Domination…", note: 'Était aussi une récompense du pass « Hors-la-loi », désormais archivé.' },
+  bushido: { where: "Xûr (Tour) : « Offres d'équipement étrange » ; aussi missions exotiques (Présage, Héliostat).", note: 'Le stock de Xûr change chaque semaine ; en vente le 10 décembre 2026.' },
+  swordmaster: { where: "Xûr (Tour) : « Offres d'équipement étrange ».", note: 'Seule source trouvée ; le stock de Xûr change chaque semaine (en vente le 10 décembre 2026).' },
+  eutechnology: { where: 'Missions exotiques, Nuit noire, assauts et arène saisonnière.' },
+};
 
 /** Disponibilité d'un set à la date donnée (par défaut : maintenant). */
 export function availabilityOf(set: ArmorSet, now = new Date()): Availability {
   const ok = (where: string, note?: string): Availability => ({ status: 'disponible', short: 'Disponible', where, note, now: true });
+
+  const portal = FORMER_PORTAL[set.slug];
+  if (portal) return ok(portal.where, [portal.note, GAME_DATA_NOTE].filter(Boolean).join(' '));
 
   switch (set.slug) {
     case 'lustrous':
@@ -107,8 +126,6 @@ export function availabilityOf(set: ArmorSet, now = new Date()): Availability {
         where: "Le Panthéon était une activité limitée dans le temps ; il n'est plus jouable.",
         note: 'Pourrait revenir avec le retour du contenu retiré annoncé par Bungie (aucune date).',
       };
-    case 'wild-anthem':
-      return { status: 'incertain', short: 'À vérifier en jeu', now: false, where: 'Source inconnue dans les données du jeu.' };
     case 'circuit':
       return ok('Ligue de course de Passereaux, désormais permanente.', "Cosmétiques associés chez le vendeur « Dévotion » du Monument des Triomphes.");
     case 'cyberserpent-null':
@@ -147,7 +164,7 @@ export function availabilityOf(set: ArmorSet, now = new Date()): Availability {
     case 'planete':
       return ok(set.destination ? `Activités de la destination (${set.destination}).` : `${set.activite}.`);
     case 'portail':
-      return { status: 'incertain', short: 'À vérifier en jeu', now: false, where: `Opérations du Directeur (ancien ${set.activite}).`, note: UNCERTAIN_PORTAL };
+      return { status: 'incertain', short: 'À vérifier en jeu', now: false, where: `Opérations du Directeur (ancien ${set.activite}).` };
     default:
       return { status: 'incertain', short: 'À vérifier en jeu', now: false, where: set.activite };
   }
