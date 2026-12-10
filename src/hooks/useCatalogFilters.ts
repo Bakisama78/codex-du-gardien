@@ -1,6 +1,7 @@
 import { useCallback, useMemo } from 'react';
 import { useSearchParams } from 'react-router';
 import { isClassKey, type ClassKey, type FamilyKey } from '../lib/data';
+import { useGuardian } from './useStore';
 
 export type SortKey = 'az' | 'famille' | 'meta';
 export type ViewKey = 'cartes' | 'tableau';
@@ -21,6 +22,7 @@ export interface Filters {
 /** Filtres du catalogue, synchronisés dans l'URL (partageables, compatibles bouton retour). */
 export function useCatalogFilters() {
   const [params, setParams] = useSearchParams();
+  const { defaultClass } = useGuardian();
 
   const filters: Filters = useMemo(() => {
     const tri = params.get('tri');
@@ -33,10 +35,10 @@ export function useCatalogFilters() {
       meta: params.get('meta') === '1',
       fav: params.get('favoris') === '1',
       tri: tri === 'famille' || tri === 'meta' ? tri : 'az',
-      classe: isClassKey(classe) ? classe : 'titan',
+      classe: isClassKey(classe) ? classe : defaultClass,
       vue: params.get('vue') === 'tableau' ? 'tableau' : 'cartes',
     };
-  }, [params]);
+  }, [params, defaultClass]);
 
   const update = useCallback(
     (patch: Partial<Filters>, opts: { replace?: boolean } = {}) => {
@@ -51,11 +53,11 @@ export function useCatalogFilters() {
       if ('meta' in patch) set('meta', patch.meta ? '1' : null);
       if ('fav' in patch) set('favoris', patch.fav ? '1' : null);
       if (patch.tri) set('tri', patch.tri === 'az' ? null : patch.tri);
-      if (patch.classe) set('classe', patch.classe === 'titan' ? null : patch.classe);
+      if (patch.classe) set('classe', patch.classe === defaultClass ? null : patch.classe);
       if (patch.vue) set('vue', patch.vue === 'cartes' ? null : patch.vue);
       setParams(next, { replace: opts.replace });
     },
-    [setParams],
+    [setParams, defaultClass],
   );
 
   const reset = useCallback(() => {

@@ -1,0 +1,1966 @@
+{
+ "sets": {
+  "great-hunt": {
+   "nom": "Chasse ultime",
+   "bonus2": "Barrière des Corrompus",
+   "bonus4": "Armement des Corrompus",
+   "sourceFr": "Raid « Dernier vœu »",
+   "activite": "Dernier vœu",
+   "destination": "La Cité des rêves",
+   "lieu": "La Cité des rêves",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/dernier-voeu.jpg"
+  },
+  "kentarch-3": {
+   "nom": "3 Kentarques",
+   "bonus2": "Administration réseau",
+   "bonus4": "Téléversement réseau",
+   "sourceFr": "Raid « Jardin du Salut »",
+   "activite": "Jardin du Salut",
+   "destination": "La Lune",
+   "lieu": "La Lune",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/jardin-du-salut.jpg"
+  },
+  "legacys-oath": {
+   "nom": "Serment de l'héritage",
+   "bonus2": "Servomoteurs augmentés",
+   "bonus4": "Jugement divin",
+   "sourceFr": "Raid « Crypte de la pierre »",
+   "activite": "Crypte de la pierre",
+   "destination": "Europe",
+   "lieu": "Chaos de Rathmore, Europe",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/crypte-de-la-pierre.jpg"
+  },
+  "atheons-memory": {
+   "nom": "Souvenir d'Athéon",
+   "bonus2": "Brèche radiolaire",
+   "bonus4": "Puissance collective",
+   "sourceFr": "Raid « Le Caveau de verre »",
+   "activite": "Le Caveau de verre",
+   "destination": "Vénus",
+   "lieu": "Vénus",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/le-caveau-de-verre.jpg"
+  },
+  "resonant-fury": {
+   "nom": "Fureur résonnante",
+   "bonus2": "Placage résonnant",
+   "bonus4": "Siphon tactile",
+   "sourceFr": "Raid « Serment du disciple »",
+   "activite": "Serment du disciple",
+   "destination": "Monde du trône de Savathûn",
+   "lieu": "Cour de Savathûn, monde du trône",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/serment-du-disciple.jpg"
+  },
+  "oryxs-memory": {
+   "nom": "Souvenir d'Oryx",
+   "bonus2": "Le Fer aiguise le Fer",
+   "bonus4": "Fuite ascendante",
+   "sourceFr": "Raid « La Chute du roi »",
+   "activite": "La Chute du roi",
+   "destination": "Le Cuirassé, Anneaux de Saturne",
+   "lieu": "Le Cuirassé",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/la-chute-du-roi.jpg"
+  },
+  "nezarecs-nightmare": {
+   "nom": "Cauchemar de Nezarec",
+   "bonus2": "Mauvais rêves",
+   "bonus4": "Dévoreur de rêve",
+   "sourceFr": "Raid « Origine des Cauchemars »",
+   "activite": "Origine des Cauchemars",
+   "destination": "Néomuna",
+   "lieu": "Essence",
+   "origineDestination": "correction",
+   "correction": "Le manifest indique le lieu « Essence » ; le raid se lance depuis Neptune (Néomuna).",
+   "imageActivite": "/images/activites/origine-des-cauchemars.jpg"
+  },
+  "crotas-memory": {
+   "nom": "Souvenir de Cropta",
+   "bonus2": "Poing maudit",
+   "bonus4": "Puissance du fils",
+   "sourceFr": "Raid « La Chute de Cropta »",
+   "activite": "La Chute de Cropta",
+   "destination": "La Lune",
+   "lieu": "La Lune",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/la-chute-de-cropta.jpg"
+  },
+  "promised": {
+   "nom": "Promesse",
+   "bonus2": "Résonance stable",
+   "bonus4": "Redirection de résonance",
+   "sourceFr": "Raid Orée du Salut",
+   "activite": "Orée du Salut",
+   "destination": "Le Cœur pâle",
+   "lieu": "Le Voyageur",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/oree-du-salut.jpg"
+  },
+  "collective-psyche": {
+   "nom": "Psyché collective",
+   "bonus2": "Accrétion",
+   "bonus4": "Effet Doppler",
+   "sourceFr": "Raid « Le Désert perpétuel »",
+   "activite": "Le Désert perpétuel",
+   "destination": "Kepler",
+   "lieu": "Nuage d'Oort",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/le-desert-perpetuel.jpg"
+  },
+  "wayward-psyche": {
+   "nom": "Psyché rétive",
+   "bonus2": "Relativité spéciale",
+   "bonus4": "Mouvement superluminique",
+   "sourceFr": "Raid épique « Le Désert perpétuel »",
+   "activite": "Le Désert perpétuel",
+   "destination": "Kepler",
+   "lieu": "Nuage d'Oort",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/le-desert-perpetuel.jpg"
+  },
+  "pantheos-resplendent": {
+   "nom": "Panthéon resplendissant",
+   "bonus2": "Préparation adéquate",
+   "bonus4": "Au bout du compte",
+   "sourceFr": "Panthéon",
+   "activite": "Panthéon",
+   "destination": null,
+   "lieu": "Activité saisonnière",
+   "origineDestination": "correction",
+   "correction": "Le manifest le classe en « Activité saisonnière », sans planète.",
+   "imageActivite": "/images/activites/pantheon.jpg"
+  },
+  "yearning-echo": {
+   "nom": "Écho d'envie",
+   "bonus2": "Cupidité indicible",
+   "bonus4": "Coffres débordants",
+   "sourceFr": "Donjon « Étreinte de l'avarice »",
+   "activite": "Étreinte de l'avarice",
+   "destination": "Le Cosmodrome",
+   "lieu": "Terre",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/etreinte-de-lavarice.jpg"
+  },
+  "deep-explorer": {
+   "nom": "Exploration profonde",
+   "bonus2": "Amertume innée",
+   "bonus4": "Aigre-doux",
+   "sourceFr": "Donjon « Dualité »",
+   "activite": "Dualité",
+   "destination": "La Lune",
+   "lieu": "Épave du Léviathan",
+   "origineDestination": "correction",
+   "correction": "Le manifest indique « Épave du Léviathan », accessible depuis la Lune.",
+   "imageActivite": "/images/activites/dualite.jpg"
+  },
+  "tm-custom": {
+   "nom": "Personnalisation TM",
+   "bonus2": "Diplomatie martienne classique",
+   "bonus4": "Moment de vérité",
+   "sourceFr": "Donjon « Flèche de la vigie »",
+   "activite": "Flèche de la vigie",
+   "destination": "Mars",
+   "lieu": "Mars",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/fleche-de-la-vigie.jpg"
+  },
+  "taken-king": {
+   "nom": "Roi des Corrompus",
+   "bonus2": "La Cérémonie",
+   "bonus4": "Essaim lumineux",
+   "sourceFr": "Donjon « Fantômes des Profondeurs »",
+   "activite": "Fantômes des Profondeurs",
+   "destination": "Titan",
+   "lieu": "Titan, lune de Saturne",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/fantomes-des-profondeurs.jpg"
+  },
+  "dark-age": {
+   "nom": "L'Âge noir",
+   "bonus2": "Prise d'initiative",
+   "bonus4": "Initiative guérisseuse",
+   "sourceFr": "Donjon « Ruine de la Guerrière »",
+   "activite": "Ruine de la Guerrière",
+   "destination": "Zone morte européenne",
+   "lieu": "Terre",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/ruine-de-la-guerriere.jpg"
+  },
+  "coda": {
+   "nom": "CODA",
+   "bonus2": "Entre les pôles",
+   "bonus4": "Si mince",
+   "sourceFr": "Donjon « Prophétie »",
+   "activite": "Prophétie",
+   "destination": "Royaume des IX",
+   "lieu": "Terre",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/prophetie.jpg"
+  },
+  "techeuns-regalia": {
+   "nom": "Apparat de Tékienne",
+   "bonus2": "Ruée de feuilles de Reine",
+   "bonus4": "Puissance de la vérité",
+   "sourceFr": "Donjon « Le Trône brisé »",
+   "activite": "Le Trône brisé",
+   "destination": "La Cité des rêves",
+   "lieu": "La Cité des rêves",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/le-trone-brise.jpg"
+  },
+  "apostates-blade": {
+   "nom": "Lame de l'Apostate",
+   "bonus2": "Seuil de régénération",
+   "bonus4": "Conduction de mêlée",
+   "sourceFr": "Donjon « Fosse de l'hérésie »",
+   "activite": "Fosse de l'hérésie",
+   "destination": "La Lune",
+   "lieu": "La Lune",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/fosse-de-lheresie.jpg"
+  },
+  "spacewalk": {
+   "nom": "Sortie spatiale",
+   "bonus2": "Armements augmentés",
+   "bonus4": "Explosifs augmentés",
+   "sourceFr": "Hôte Vesper",
+   "activite": "Hôte Vesper",
+   "destination": "Europe",
+   "lieu": "Chaos de Rathmore, Europe",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/hote-vesper.jpg"
+  },
+  "flain": {
+   "nom": "Écorchés",
+   "bonus2": "Suturation de tendons",
+   "bonus4": "Tissés ensemble",
+   "sourceFr": "Dogme fragmenté",
+   "activite": "Dogme fragmenté",
+   "destination": "Monde du trône de Savathûn",
+   "lieu": "Cour de Savathûn, monde du trône",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/dogme-fragmente.jpg"
+  },
+  "sage-protector": {
+   "nom": "Sage protecteur",
+   "bonus2": "Méditation du combat",
+   "bonus4": "Lame concentrée",
+   "sourceFr": "Équilibre",
+   "activite": "Équilibre",
+   "destination": "Vénus",
+   "lieu": "Vénus",
+   "origineDestination": "manifest",
+   "correction": null,
+   "imageActivite": "/images/activites/equilibre.jpg"
+  },
+  "seventh-seraph": {
+   "nom": "Septième Séraphin",
+   "bonus2": "Courroux de Raspoutine",
+   "bonus4": "Représailles de Raspoutine",
+   "sourceFr": null,
+   "activite": "Pass saisonnier",
+   "destination": "Le Cosmodrome",
+   "lieu": null,
+   "origineDestination": "json",
+   "correction": null,
+   "imageActivite": null
+  },
+  "wildwood": {
+   "nom": "Bois sauvage",
+   "bonus2": "Tour de garde",
+   "bonus4": "Expertise de terrain",
+   "sourceFr": null,
+   "activite": "Activités de la destination",
+   "destination": "Zone morte européenne",
+   "lieu": null,
+   "origineDestination": "json",
+   "correction": null,
+   "imageActivite": null
+  },
+  "exodus-down": {
+   "nom": "Exode abattu",
+   "bonus2": "Électroaimant d'urgence",
+   "bonus4": "Charge reconvertie",
+   "sourceFr": null,
+   "activite": "Activités de la destination",
+   "destination": "Nessos",
+   "lieu": null,
+   "origineDestination": "json",
+   "correction": null,
+   "imageActivite": null
+  },
+  "dreambane": {
+   "nom": "Fléau des rêves",
+   "bonus2": "Puissance cauchemardesque",
+   "bonus4": "Résistance cauchemardesque",
+   "sourceFr": null,
+   "activite": "Activités de la destination",
+   "destination": "La Lune",
+   "lieu": null,
+   "origineDestination": "json",
+   "correction": null,
+   "imageActivite": null
+  },
+  "crystocrene": {
+   "nom": "Cristocrène",
+   "bonus2": "Ravitaillement",
+   "bonus4": "Hors de la tempête",
+   "sourceFr": null,
+   "activite": "Activités de la destination",
+   "destination": "Europe",
+   "lieu": null,
+   "origineDestination": "json",
+   "correction": null,
+   "imageActivite": null
+  },
+  "reverie-dawn": {
+   "nom": "Rêverie naissante",
+   "bonus2": "Un vœu de protection",
+   "bonus4": "Un vœu exaucé",
+   "sourceFr": null,
+   "activite": "Activités de la destination",
+   "destination": "La Cité des rêves",
+   "lieu": null,
+   "origineDestination": "json",
+   "correction": null,
+   "imageActivite": null
+  },
+  "veritas": {
+   "nom": "Veritas",
+   "bonus2": "Transmutation lumineuse",
+   "bonus4": "Tributs lumineux",
+   "sourceFr": null,
+   "activite": "Activités de la destination",
+   "destination": "Monde du trône de Savathûn",
+   "lieu": null,
+   "origineDestination": "json",
+   "correction": null,
+   "imageActivite": null
+  },
+  "thunderhead": {
+   "nom": "Orage grondant",
+   "bonus2": "Permis de vibrer",
+   "bonus4": "Tissage mortel",
+   "sourceFr": null,
+   "activite": "Activités de la destination",
+   "destination": "Néomuna",
+   "lieu": null,
+   "origineDestination": "json",
+   "correction": null,
+   "imageActivite": null
+  },
+  "first-ascent": {
+   "nom": "Première ascension",
+   "bonus2": "Cumulez-les",
+   "bonus4": "Brûlez-les",
+   "sourceFr": null,
+   "activite": "Activités de la destination",
+   "destination": "Le Cœur pâle",
+   "lieu": null,
+   "origineDestination": "json",
+   "correction": null,
+   "imageActivite": null
+  },
+  "aion-renewal": {
+   "nom": "Renouvellement d'AÏON",
+   "bonus2": "Convertisseur de force",
+   "bonus4": "Amplificateur réactif",
+   "sourceFr": "Exploration de Kepler",
+   "activite": "Exploration de Kepler",
+   "destination": "Kepler",
+   "lieu": null,
+   "origineDestination": "json",
+   "correction": null,
+   "imageActivite": null
+  },
+  "aion-adapter": {
+   "nom": "Adaptateur d'AÏON",
+   "bonus2": "Absorption de force",
+   "bonus4": "Choc réactif",
+   "sourceFr": "Exploration de Kepler",
+   "activite": "Exploration de Kepler",
+   "destination": "Kepler",
+   "lieu": null,
+   "origineDestination": "json",
+   "correction": null,
+   "imageActivite": null
+  },
+  "shrewd-survivor": {
+   "nom": "Survivant ingénieux",
+   "bonus2": "Chauds les réflexes",
+   "bonus4": "Chaleur mortelle",
+   "sourceFr": "Rebelles",
+   "activite": "Rebelles",
+   "destination": null,
+   "lieu": "Terre",
+   "origineDestination": "correction",
+   "correction": "Le manifest indique seulement « Terre » ; la JSON parle de Lawless Frontier.",
+   "imageActivite": "/images/activites/rebelles.jpg"
+  },
+  "thriving-survivor": {
+   "nom": "Survivant prospère",
+   "bonus2": "Première partie",
+   "bonus4": "Service de nettoyage",
+   "sourceFr": "Rebelles",
+   "activite": "Rebelles",
+   "destination": null,
+   "lieu": "Terre",
+   "origineDestination": "correction",
+   "correction": "Le manifest indique seulement « Terre » ; la JSON parle de Lawless Frontier.",
+   "imageActivite": "/images/activites/rebelles.jpg"
+  },
+  "lustrous": {
+   "nom": "Chatoyant",
+   "bonus2": "Photogalvanisation",
+   "bonus4": "Cautérisation",
+   "sourceFr": "Solstice",
+   "activite": "Solstice",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "techsec": {
+   "nom": "Sécurité technique",
+   "bonus2": "Destructeur",
+   "bonus4": "Munitions percutantes",
+   "sourceFr": null,
+   "activite": "Portail",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "smoke-jumper": {
+   "nom": "Pompier parachutiste",
+   "bonus2": "Lutter ensemble, mourir ensemble",
+   "bonus4": "Trop vieux pour tout ça",
+   "sourceFr": null,
+   "activite": "Portail",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "ferropotent": {
+   "nom": "Ferropuissance",
+   "bonus2": "Réparation rapide",
+   "bonus4": "À partir de rien",
+   "sourceFr": null,
+   "activite": "Portail · Ops solo, escouade, alertes",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "luminopotent": {
+   "nom": "Potentiel lumineux",
+   "bonus2": "Surcadençage ionique",
+   "bonus4": "Choc et élimination",
+   "sourceFr": null,
+   "activite": "Portail",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "disaster-corps": {
+   "nom": "Corps anti-désastres",
+   "bonus2": "Plaidoyers entendus",
+   "bonus4": "Devoir magnifique",
+   "sourceFr": null,
+   "activite": "Portail",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "last-discipline": {
+   "nom": "Dernière discipline",
+   "bonus2": "Vitesse terminale",
+   "bonus4": "Ravitailleur de puissance",
+   "sourceFr": null,
+   "activite": "Portail",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "triumphal-anthem": {
+   "nom": "Hymne triomphal",
+   "bonus2": "Glissade de butin",
+   "bonus4": "Tir de glissade",
+   "sourceFr": null,
+   "activite": "Portail",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "wild-anthem": {
+   "nom": "Hymne sauvage",
+   "bonus2": "Fanfare",
+   "bonus4": "Harmonie de Suros",
+   "sourceFr": null,
+   "activite": "Source à vérifier en jeu",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "bushido": {
+   "nom": "Bushido",
+   "bonus2": "Iaido",
+   "bonus4": "Concentration infaillible",
+   "sourceFr": null,
+   "activite": "Activités Pinnacle",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "swordmaster": {
+   "nom": "Maître d'armes",
+   "bonus2": "Balestra",
+   "bonus4": "Stesso tempo",
+   "sourceFr": null,
+   "activite": "Activités Pinnacle · Avant-garde",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "eutechnology": {
+   "nom": "Eutechnologie",
+   "bonus2": "Don des lignes cosmiques",
+   "bonus4": "Vision de la Tékienne",
+   "sourceFr": null,
+   "activite": "Activités Pinnacle",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "per-audacia": {
+   "nom": "Per Audacia",
+   "bonus2": "Chaîne principale",
+   "bonus4": "Transport sublime",
+   "sourceFr": "Parties de Gloire de l'Épreuve",
+   "activite": "Parties de Gloire de l'Épreuve",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "iron-panoply": {
+   "nom": "Panoplie en fer",
+   "bonus2": "Garde vigilante",
+   "bonus4": "Conviction de fer",
+   "sourceFr": "Bannière de Fer",
+   "activite": "Bannière de Fer",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "iron-battalion": {
+   "nom": "Bataillon de Fer",
+   "bonus2": "Affûtage principal",
+   "bonus4": "Supercyclique",
+   "sourceFr": "Bannière de Fer",
+   "activite": "Bannière de Fer",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "twofold-crown": {
+   "nom": "Double couronne",
+   "bonus2": "Houlette et fléau",
+   "bonus4": "Don de vision",
+   "sourceFr": "Défis du Jugement d'Osiris",
+   "activite": "Défis du Jugement d'Osiris",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "new-demotic": {
+   "nom": "Démotique nouveau",
+   "bonus2": "Paroli",
+   "bonus4": "Martingale",
+   "sourceFr": "Défis du Jugement d'Osiris",
+   "activite": "Défis du Jugement d'Osiris",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "cruel-electrum": {
+   "nom": "Électrum cruel",
+   "bonus2": "Survivant principal",
+   "bonus4": "Fantôme principal",
+   "sourceFr": "Défis du Jugement d'Osiris",
+   "activite": "Défis du Jugement d'Osiris",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "cyberserpent-null": {
+   "nom": "Cyberserpent du Néant",
+   "bonus2": "Ruée surrénale",
+   "bonus4": "Munitions abondantes",
+   "sourceFr": "Terminer des parties du Gambit et obtenir des colis de réputation du Vagabond",
+   "activite": "Gambit · rang du Vagabond",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  },
+  "circuit": {
+   "nom": "Circuit",
+   "bonus2": "Relance machine",
+   "bonus4": "Drift diélectrique",
+   "sourceFr": "Ligue de course de Passereaux",
+   "activite": "Ligue de course de Passereaux",
+   "destination": null,
+   "lieu": null,
+   "origineDestination": "aucune",
+   "correction": null,
+   "imageActivite": null
+  }
+ },
+ "pieces": {
+  "great-hunt": {
+   "titan": {
+    "casque": "Heaume de la Chasse ultime",
+    "gants": "Gantelets de la Chasse ultime",
+    "torse": "Plate de la Chasse ultime",
+    "jambes": "Grèves de la Chasse ultime",
+    "objet-de-classe": "Fanion de la Chasse ultime"
+   },
+   "chasseur": {
+    "casque": "Masque de la Chasse ultime",
+    "gants": "Poings de la Chasse ultime",
+    "torse": "Veste de la Chasse ultime",
+    "jambes": "Foulées de la Chasse ultime",
+    "objet-de-classe": "Cape de la Chasse ultime"
+   },
+   "arcaniste": {
+    "casque": "Coiffe de la Chasse ultime",
+    "gants": "Gants de la Chasse ultime",
+    "torse": "Robe de la Chasse ultime",
+    "jambes": "Bottes de la Chasse ultime",
+    "objet-de-classe": "Brassard de la Chasse ultime"
+   }
+  },
+  "kentarch-3": {
+   "titan": {
+    "casque": "Heaume de la vertu",
+    "gants": "Gantelets de l'exaltation",
+    "torse": "Plate de la transcendance",
+    "jambes": "Grèves de l'ascendant",
+    "objet-de-classe": "Fanion de la tentation"
+   },
+   "chasseur": {
+    "casque": "Capuche de la vertu",
+    "gants": "Poings de l'exaltation",
+    "torse": "Veste de la transcendance",
+    "jambes": "Foulées de l'ascendant",
+    "objet-de-classe": "Cape de la tentation"
+   },
+   "arcaniste": {
+    "casque": "Masque de la vertu",
+    "gants": "Gants de l'exaltation",
+    "torse": "Robe de la transcendance",
+    "jambes": "Bottes de l'ascendant",
+    "objet-de-classe": "Brassard de la tentation"
+   }
+  },
+  "legacys-oath": {
+   "titan": {
+    "casque": "Heaume du serment de l'héritage",
+    "gants": "Gantelets du serment de l'héritage",
+    "torse": "Plate du serment de l'héritage",
+    "jambes": "Grèves du serment de l'héritage",
+    "objet-de-classe": "Fanion du serment de l'héritage"
+   },
+   "chasseur": {
+    "casque": "Masque du serment de l'héritage",
+    "gants": "Poings du serment de l'héritage",
+    "torse": "Veste du serment de l'héritage",
+    "jambes": "Foulées du serment de l'héritage",
+    "objet-de-classe": "Cape du serment de l'héritage"
+   },
+   "arcaniste": {
+    "casque": "Capuche du serment de l'héritage",
+    "gants": "Gants du serment de l'héritage",
+    "torse": "Robe du serment de l'héritage",
+    "jambes": "Bottes du serment de l'héritage",
+    "objet-de-classe": "Brassard du serment de l'héritage"
+   }
+  },
+  "atheons-memory": {
+   "titan": {
+    "casque": "Masque protecteur de Kabr",
+    "gants": "Gants flamboyants de Kabr",
+    "torse": "Colère de Kabr",
+    "jambes": "Jambières hardies de Kabr",
+    "objet-de-classe": "Lumière du Grand prisme"
+   },
+   "chasseur": {
+    "casque": "Masque du grand zélé",
+    "gants": "Gants du grand zélé",
+    "torse": "Cuirasse du grand zélé",
+    "jambes": "Foulées du grand zélé",
+    "objet-de-classe": "Pèlerine de la chambre effondrée"
+   },
+   "arcaniste": {
+    "casque": "Casque des Seigneurs de Heze",
+    "gants": "Gants des Seigneurs de Heze",
+    "torse": "Cuirasse des Seigneurs de Heze",
+    "jambes": "Foulées des Seigneurs de Heze",
+    "objet-de-classe": "Fragment du Premier"
+   }
+  },
+  "resonant-fury": {
+   "titan": {
+    "casque": "Heaume de fureur résonnante",
+    "gants": "Gantelets de fureur résonnante",
+    "torse": "Plate de fureur résonnante",
+    "jambes": "Grèves de fureur résonnante",
+    "objet-de-classe": "Fanion de fureur résonnante"
+   },
+   "chasseur": {
+    "casque": "Masque de fureur résonnante",
+    "gants": "Poings de fureur résonnante",
+    "torse": "Veste de fureur résonnante",
+    "jambes": "Foulées de fureur résonnante",
+    "objet-de-classe": "Cape de fureur résonnante"
+   },
+   "arcaniste": {
+    "casque": "Capuche de fureur résonnante",
+    "gants": "Gants de fureur résonnante",
+    "torse": "Robe de fureur résonnante",
+    "jambes": "Bottes de fureur résonnante",
+    "objet-de-classe": "Brassard de fureur résonnante"
+   }
+  },
+  "oryxs-memory": {
+   "titan": {
+    "casque": "Couronne de l'idole de guerre",
+    "gants": "Poing de l'idole de guerre",
+    "torse": "Cuirasse de l'idole de guerre",
+    "jambes": "Bottes de l'idole de guerre",
+    "objet-de-classe": "Fanion de l'idole de guerre"
+   },
+   "chasseur": {
+    "casque": "Masque de la sombre fosse",
+    "gants": "Poings de la sombre fosse",
+    "torse": "Chiton de la sombre fosse",
+    "jambes": "Semelles de la sombre fosse",
+    "objet-de-classe": "Manteau de la sombre fosse"
+   },
+   "arcaniste": {
+    "casque": "Gueule des Ur",
+    "gants": "Poigne des Eir",
+    "torse": "Abîme des Yul",
+    "jambes": "Sente des Xol",
+    "objet-de-classe": "Fanion du dit des vers"
+   }
+  },
+  "nezarecs-nightmare": {
+   "titan": {
+    "casque": "Heaume d'agonie",
+    "gants": "Gantelets d'agonie",
+    "torse": "Plate d'agonie",
+    "jambes": "Grèves d'agonie",
+    "objet-de-classe": "Fanion d'agonie"
+   },
+   "chasseur": {
+    "casque": "Masque d'appréhension",
+    "gants": "Poings d'appréhension",
+    "torse": "Veste d'appréhension",
+    "jambes": "Bottes d'appréhension",
+    "objet-de-classe": "Cape d'appréhension"
+   },
+   "arcaniste": {
+    "casque": "Masque d'exécration",
+    "gants": "Poignes d'exécration",
+    "torse": "Robe d'exécration",
+    "jambes": "Bottes d'exécration",
+    "objet-de-classe": "Brassard d'exécration"
+   }
+  },
+  "crotas-memory": {
+   "titan": {
+    "casque": "Casque du Briseur de volonté",
+    "gants": "Poings du Briseur de volonté",
+    "torse": "Détermination du Briseur de volonté",
+    "jambes": "Jambières du Briseur de volonté",
+    "objet-de-classe": "Fanion des Fosses"
+   },
+   "chasseur": {
+    "casque": "Casque réfractaire",
+    "gants": "Gantelets entêtés",
+    "torse": "Harnais impitoyable",
+    "jambes": "Randonneuses infatigables",
+    "objet-de-classe": "Suaire de mouches"
+   },
+   "arcaniste": {
+    "casque": "Regard de la Sirène de la Mort",
+    "gants": "Gantelets de la Sirène de la Mort",
+    "torse": "Manteau de la Sirène de la Mort",
+    "jambes": "Messagers de la Sirène de la Mort",
+    "objet-de-classe": "Bandeau d'ossement"
+   }
+  },
+  "promised": {
+   "titan": {
+    "casque": "Heaume de la Réunion promise",
+    "gants": "Gantelets de la Réunion promise",
+    "torse": "Plate de la Réunion promise",
+    "jambes": "Grèves de la Réunion promise",
+    "objet-de-classe": "Fanion de la Réunion promise"
+   },
+   "chasseur": {
+    "casque": "Masque du Règne promis",
+    "gants": "Poings du Règne promis",
+    "torse": "Veste du Règne promis",
+    "jambes": "Foulées du Règne promis",
+    "objet-de-classe": "Cape du Règne promis"
+   },
+   "arcaniste": {
+    "casque": "Coiffe de la Victoire promise",
+    "gants": "Poignes de la Victoire promise",
+    "torse": "Robe de la Victoire promise",
+    "jambes": "Bottes de la Victoire promise",
+    "objet-de-classe": "Brassard de la Victoire promise"
+   }
+  },
+  "collective-psyche": {
+   "titan": {
+    "casque": "Heaume de psyché collective",
+    "gants": "Gantelets de psyché collective",
+    "torse": "Plate de psyché collective",
+    "jambes": "Grèves de psyché collective",
+    "objet-de-classe": "Fanion de psyché collective"
+   },
+   "chasseur": {
+    "casque": "Casque de psyché collective",
+    "gants": "Manches de psyché collective",
+    "torse": "Cuirasse de psyché collective",
+    "jambes": "Foulées de psyché collective",
+    "objet-de-classe": "Cape de psyché collective"
+   },
+   "arcaniste": {
+    "casque": "Cagoule de psyché collective",
+    "gants": "Gants de psyché collective",
+    "torse": "Robe de psyché collective",
+    "jambes": "Bottes de psyché collective",
+    "objet-de-classe": "Brassard de psyché collective"
+   }
+  },
+  "wayward-psyche": {
+   "titan": {
+    "casque": "Heaume de psyché rétive",
+    "gants": "Gantelets de psyché rétive",
+    "torse": "Plate de psyché rétive",
+    "jambes": "Grèves de psyché rétive",
+    "objet-de-classe": "Fanion de psyché rétive"
+   },
+   "chasseur": {
+    "casque": "Casque de psyché rétive",
+    "gants": "Manches de psyché rétive",
+    "torse": "Cuirasse de psyché rétive",
+    "jambes": "Foulées de psyché rétive",
+    "objet-de-classe": "Cape de psyché rétive"
+   },
+   "arcaniste": {
+    "casque": "Cagoule de psyché rétive",
+    "gants": "Gants de psyché rétive",
+    "torse": "Robe de psyché rétive",
+    "jambes": "Bottes de psyché rétive",
+    "objet-de-classe": "Brassard de psyché rétive"
+   }
+  },
+  "pantheos-resplendent": {
+   "titan": {
+    "casque": "Heaume du Panthéon resplendissant",
+    "gants": "Gantelets du Panthéon resplendissant",
+    "torse": "Plate du Panthéon resplendissant",
+    "jambes": "Grèves du Panthéon resplendissant",
+    "objet-de-classe": "Fanion du Panthéon resplendissant"
+   },
+   "chasseur": {
+    "casque": "Masque du Panthéon resplendissant",
+    "gants": "Poings du Panthéon resplendissant",
+    "torse": "Veste du Panthéon resplendissant",
+    "jambes": "Foulées du Panthéon resplendissant",
+    "objet-de-classe": "Cape du Panthéon resplendissant"
+   },
+   "arcaniste": {
+    "casque": "Coiffe du Panthéon resplendissant",
+    "gants": "Gants du Panthéon resplendissant",
+    "torse": "Robe du Panthéon resplendissant",
+    "jambes": "Bottes du Panthéon resplendissant",
+    "objet-de-classe": "Brassard du Panthéon resplendissant"
+   }
+  },
+  "yearning-echo": {
+   "titan": {
+    "casque": "Heaume de l'écho descendant",
+    "gants": "Gantelets de l'écho descendant",
+    "torse": "Cage de l'écho descendant",
+    "jambes": "Grèves de l'écho descendant",
+    "objet-de-classe": "Fanion de l'écho descendant"
+   },
+   "chasseur": {
+    "casque": "Masque de l'écho sinueux",
+    "gants": "Poings de l'écho sinueux",
+    "torse": "Veste de l'écho sinueux",
+    "jambes": "Foulées de l'écho sinueux",
+    "objet-de-classe": "Cape de l'écho sinueux"
+   },
+   "arcaniste": {
+    "casque": "Cagoule de l'écho corrupteur",
+    "gants": "Gants de l'écho corrupteur",
+    "torse": "Robe de l'écho corrupteur",
+    "jambes": "Bottes de l'écho corrupteur",
+    "objet-de-classe": "Brassard de l'écho corrupteur"
+   }
+  },
+  "deep-explorer": {
+   "titan": {
+    "casque": "Casque d'exploration profonde",
+    "gants": "Gantelets d'exploration profonde",
+    "torse": "Plate d'exploration profonde",
+    "jambes": "Grèves d'exploration profonde",
+    "objet-de-classe": "Fanion d'exploration profonde"
+   },
+   "chasseur": {
+    "casque": "Masque d'exploration profonde",
+    "gants": "Poings d'exploration profonde",
+    "torse": "Veste d'exploration profonde",
+    "jambes": "Foulées d'exploration profonde",
+    "objet-de-classe": "Cape d'exploration profonde"
+   },
+   "arcaniste": {
+    "casque": "Coiffe d'exploration profonde",
+    "gants": "Gants d'exploration profonde",
+    "torse": "Cuirasse d'exploration profonde",
+    "jambes": "Bottes d'exploration profonde",
+    "objet-de-classe": "Brassard d'exploration profonde"
+   }
+  },
+  "tm-custom": {
+   "titan": {
+    "casque": "Cagoule personnalisée TM-Cogburn",
+    "gants": "Gantelets personnalisés TM-Cogburn",
+    "torse": "Plate personnalisée TM-Cogburn",
+    "jambes": "Protège-jambes personnalisés TM-Cogburn",
+    "objet-de-classe": "Fanion personnalisé TM-Cogburn"
+   },
+   "chasseur": {
+    "casque": "Coiffe personnalisée TM-Earp",
+    "gants": "Poings personnalisés TM-Earp",
+    "torse": "Veste personnalisée TM-Earp",
+    "jambes": "Cuissardes personnalisées TM-Earp",
+    "objet-de-classe": "Cape-Stetson personnalisée TM-Earp"
+   },
+   "arcaniste": {
+    "casque": "Chapeau personnalisé TM-Moss",
+    "gants": "Gants personnalisés TM-Moss",
+    "torse": "Cache-poussière personnalisé TM-Moss",
+    "jambes": "Pantalon personnalisé TM-Moss",
+    "objet-de-classe": "Brassard personnalisé TM-Moss"
+   }
+  },
+  "taken-king": {
+   "titan": {
+    "casque": "Heaume du Roi des Corrompus",
+    "gants": "Gantelets du Roi des Corrompus",
+    "torse": "Plate du Roi des Corrompus",
+    "jambes": "Grèves du Roi des Corrompus",
+    "objet-de-classe": "Fanion du Roi des Corrompus"
+   },
+   "chasseur": {
+    "casque": "Masque du Roi des Corrompus",
+    "gants": "Poings du Roi des Corrompus",
+    "torse": "Veste du Roi des Corrompus",
+    "jambes": "Foulées du Roi des Corrompus",
+    "objet-de-classe": "Cape du Roi des Corrompus"
+   },
+   "arcaniste": {
+    "casque": "Coiffe du Roi des Corrompus",
+    "gants": "Gants du Roi des Corrompus",
+    "torse": "Cuirasse du Roi des Corrompus",
+    "jambes": "Bottes du Roi des Corrompus",
+    "objet-de-classe": "Brassard du Roi des Corrompus"
+   }
+  },
+  "dark-age": {
+   "titan": {
+    "casque": "Heaume de l'Âge noir",
+    "gants": "Gantelets de l'Âge noir",
+    "torse": "Torse de l'Âge noir",
+    "jambes": "Solerets de l'Âge noir",
+    "objet-de-classe": "Fanion de l'Âge noir"
+   },
+   "chasseur": {
+    "casque": "Masque de l'Âge noir",
+    "gants": "Poings de l'Âge noir",
+    "torse": "Harnais de l'Âge noir",
+    "jambes": "Foulées de l'Âge noir",
+    "objet-de-classe": "Cape de l'Âge noir"
+   },
+   "arcaniste": {
+    "casque": "Visière de l'Âge noir",
+    "gants": "Gants de l'Âge noir",
+    "torse": "Pardessus de l'Âge noir",
+    "jambes": "Jambières de l'Âge noir",
+    "objet-de-classe": "Brassard de l'Âge noir"
+   }
+  },
+  "coda": {
+   "titan": {
+    "casque": "Heaume d'écrasement (CODA)",
+    "gants": "Garde d'écrasement (CODA)",
+    "torse": "Plate d'écrasement (CODA)",
+    "jambes": "Grèves d'écrasement (CODA)",
+    "objet-de-classe": "Fanion du Jugement (CODA)"
+   },
+   "chasseur": {
+    "casque": "Capuche gracieuse (CODA)",
+    "gants": "Poings gracieux (CODA)",
+    "torse": "Veste gracieuse (CODA)",
+    "jambes": "Bottes gracieuses (CODA)",
+    "objet-de-classe": "Cape du Jugement (CODA)"
+   },
+   "arcaniste": {
+    "casque": "Capuche de canalisation (CODA)",
+    "gants": "Poignes de canalisation (CODA)",
+    "torse": "Robe de canalisation (CODA)",
+    "jambes": "Foulées de canalisation (CODA)",
+    "objet-de-classe": "Brassard du jugement (CODA)"
+   }
+  },
+  "techeuns-regalia": {
+   "titan": {
+    "casque": "Casque d'apparat de Tékienne",
+    "gants": "Gantelets d'apparat de Tékienne",
+    "torse": "Plate d'apparat de Tékienne",
+    "jambes": "Grèves d'apparat de Tékienne",
+    "objet-de-classe": "Fanion d'apparat de Tékienne"
+   },
+   "chasseur": {
+    "casque": "Masque d'apparat de Tékienne",
+    "gants": "Poings d'apparat de Tékienne",
+    "torse": "Veste d'apparat de Tékienne",
+    "jambes": "Foulées d'apparat de Tékienne",
+    "objet-de-classe": "Cape d'apparat de Tékienne"
+   },
+   "arcaniste": {
+    "casque": "Coiffe d'apparat de Tékienne",
+    "gants": "Gants d'apparat de Tékienne",
+    "torse": "Robe d'apparat de Tékienne",
+    "jambes": "Bottes d'apparat de Tékienne",
+    "objet-de-classe": "Brassard d'apparat de Tékienne"
+   }
+  },
+  "apostates-blade": {
+   "titan": {
+    "casque": "Heaume de la lame de l'Apostate",
+    "gants": "Gantelets de la lame de l'Apostate",
+    "torse": "Plate de la lame de l'Apostate",
+    "jambes": "Grèves de la lame de l'Apostate",
+    "objet-de-classe": "Fanion de la lame de l'Apostate"
+   },
+   "chasseur": {
+    "casque": "Masque de la lame de l'Apostate",
+    "gants": "Poings de la lame de l'Apostate",
+    "torse": "Veste de la lame de l'Apostate",
+    "jambes": "Foulées de la lame de l'Apostate",
+    "objet-de-classe": "Cape de la lame de l'Apostate"
+   },
+   "arcaniste": {
+    "casque": "Coiffe de la lame de l'Apostate",
+    "gants": "Gants de la lame de l'Apostate",
+    "torse": "Robe de la lame de l'Apostate",
+    "jambes": "Bottes de la lame de l'Apostate",
+    "objet-de-classe": "Brassard de la lame de l'Apostate"
+   }
+  },
+  "spacewalk": {
+   "titan": {
+    "casque": "Heaume de sortie spatiale",
+    "gants": "Gantelets de sortie spatiale",
+    "torse": "Plate de sortie spatiale",
+    "jambes": "Grèves de sortie spatiale",
+    "objet-de-classe": "Fanion de sortie spatiale"
+   },
+   "chasseur": {
+    "casque": "Capuche de sortie spatiale",
+    "gants": "Poings de sortie spatiale",
+    "torse": "Veste de sortie spatiale",
+    "jambes": "Foulées de sortie spatiale",
+    "objet-de-classe": "Cape de sortie spatiale"
+   },
+   "arcaniste": {
+    "casque": "Cagoule de sortie spatiale",
+    "gants": "Gants de sortie spatiale",
+    "torse": "Robe de sortie spatiale",
+    "jambes": "Bottes de sortie spatiale",
+    "objet-de-classe": "Brassard de sortie spatiale"
+   }
+  },
+  "flain": {
+   "titan": {
+    "casque": "Crâne des Écorchés",
+    "gants": "Poings des Écorchés",
+    "torse": "Carapace des Écorchés",
+    "jambes": "Griffes des Écorchés",
+    "objet-de-classe": "Fanion du Préposé"
+   },
+   "chasseur": {
+    "casque": "Masque des Écorchés",
+    "gants": "Poings des Écorchés",
+    "torse": "Écailles des Écorchés",
+    "jambes": "Crochets des Écorchés",
+    "objet-de-classe": "Cape de Carapace"
+   },
+   "arcaniste": {
+    "casque": "Visage des Écorchés",
+    "gants": "Portée des Écorchés",
+    "torse": "Parure des Écorchés",
+    "jambes": "Serres des Écorchés",
+    "objet-de-classe": "Brassard du Fileur"
+   }
+  },
+  "sage-protector": {
+   "titan": {
+    "casque": "Heaume de sage protecteur",
+    "gants": "Gantelets de sage protecteur",
+    "torse": "Plate de sage protecteur",
+    "jambes": "Grèves de sage protecteur",
+    "objet-de-classe": "Fanion de sage protecteur"
+   },
+   "chasseur": {
+    "casque": "Capuche de sage protecteur",
+    "gants": "Poings de sage protecteur",
+    "torse": "Veste de sage protecteur",
+    "jambes": "Foulées de sage protecteur",
+    "objet-de-classe": "Cape de sage protecteur"
+   },
+   "arcaniste": {
+    "casque": "Cagoule de sage protecteur",
+    "gants": "Gants de sage protecteur",
+    "torse": "Robe de sage protecteur",
+    "jambes": "Bottes de sage protecteur",
+    "objet-de-classe": "Brassard de sage protecteur"
+   }
+  },
+  "seventh-seraph": {
+   "titan": {
+    "casque": "Casque de septième Séraphin",
+    "gants": "Gantelets de septième Séraphin",
+    "torse": "Plate de septième Séraphin",
+    "jambes": "Grèves de septième Séraphin",
+    "objet-de-classe": "Fanion de septième Séraphin"
+   },
+   "chasseur": {
+    "casque": "Capuche de septième Séraphin",
+    "gants": "Poings de septième Séraphin",
+    "torse": "Veste de septième Séraphin",
+    "jambes": "Foulées de septième Séraphin",
+    "objet-de-classe": "Cape de septième Séraphin"
+   },
+   "arcaniste": {
+    "casque": "Coiffe de septième Séraphin",
+    "gants": "Gants de septième Séraphin",
+    "torse": "Robe de septième Séraphin",
+    "jambes": "Bottes de septième Séraphin",
+    "objet-de-classe": "Brassard de septième Séraphin"
+   }
+  },
+  "wildwood": {
+   "titan": {
+    "casque": "Heaume du bois sauvage",
+    "gants": "Gantelets du bois sauvage",
+    "torse": "Plate du bois sauvage",
+    "jambes": "Grèves du bois sauvage",
+    "objet-de-classe": "Fanion du bois sauvage"
+   },
+   "chasseur": {
+    "casque": "Masque du bois sauvage",
+    "gants": "Poings du bois sauvage",
+    "torse": "Veste du bois sauvage",
+    "jambes": "Foulées du bois sauvage",
+    "objet-de-classe": "Cape du bois sauvage"
+   },
+   "arcaniste": {
+    "casque": "Cagoule du bois sauvage",
+    "gants": "Gants du bois sauvage",
+    "torse": "Robe du bois sauvage",
+    "jambes": "Bottes du bois sauvage",
+    "objet-de-classe": "Brassard du bois sauvage"
+   }
+  },
+  "exodus-down": {
+   "titan": {
+    "casque": "Heaume de l'Exode abattu",
+    "gants": "Gantelets de l'Exode abattu",
+    "torse": "Plate de l'Exode abattu",
+    "jambes": "Grèves de l'Exode abattu",
+    "objet-de-classe": "Fanion de l'Exode abattu"
+   },
+   "chasseur": {
+    "casque": "Masque de l'Exode abattu",
+    "gants": "Poings de l'Exode abattu",
+    "torse": "Veste de l'Exode abattu",
+    "jambes": "Foulées de l'Exode abattu",
+    "objet-de-classe": "Cape de l'Exode abattu"
+   },
+   "arcaniste": {
+    "casque": "Coiffe de l'Exode abattu",
+    "gants": "Gants de l'Exode abattu",
+    "torse": "Robe de l'Exode abattu",
+    "jambes": "Bottes de l'Exode abattu",
+    "objet-de-classe": "Brassard de l'Exode abattu"
+   }
+  },
+  "dreambane": {
+   "titan": {
+    "casque": "Heaume du Fléau des rêves",
+    "gants": "Gantelets du Fléau des rêves",
+    "torse": "Plate du Fléau des rêves",
+    "jambes": "Grèves du Fléau des rêves",
+    "objet-de-classe": "Fanion du Fléau des rêves"
+   },
+   "chasseur": {
+    "casque": "Capuche du Fléau des rêves",
+    "gants": "Poings du Fléau des rêves",
+    "torse": "Veste du Fléau des rêves",
+    "jambes": "Foulées du Fléau des rêves",
+    "objet-de-classe": "Cape du Fléau des rêves"
+   },
+   "arcaniste": {
+    "casque": "Coiffe du Fléau des rêves",
+    "gants": "Gants du Fléau des rêves",
+    "torse": "Robe du Fléau des rêves",
+    "jambes": "Bottes du Fléau des rêves",
+    "objet-de-classe": "Brassard du Fléau des rêves"
+   }
+  },
+  "crystocrene": {
+   "titan": {
+    "casque": "Heaume de cristocrène",
+    "gants": "Gantelets de cristocrène",
+    "torse": "Plate de cristocrène",
+    "jambes": "Grèves de cristocrène",
+    "objet-de-classe": "Fanion de cristocrène"
+   },
+   "chasseur": {
+    "casque": "Capuche de cristocrène",
+    "gants": "Poings de cristocrène",
+    "torse": "Veste de cristocrène",
+    "jambes": "Foulées de cristocrène",
+    "objet-de-classe": "Cape de cristocrène"
+   },
+   "arcaniste": {
+    "casque": "Coiffe de cristocrène",
+    "gants": "Gants de cristocrène",
+    "torse": "Robe de cristocrène",
+    "jambes": "Bottes de cristocrène",
+    "objet-de-classe": "Brassard de cristocrène"
+   }
+  },
+  "reverie-dawn": {
+   "titan": {
+    "casque": "Heaume de la rêverie naissante",
+    "gants": "Gantelets de la rêverie naissante",
+    "torse": "Plate de la rêverie naissante",
+    "jambes": "Grèves de la rêverie naissante",
+    "objet-de-classe": "Fanion de la rêverie naissante"
+   },
+   "chasseur": {
+    "casque": "Casque de la rêverie naissante",
+    "gants": "Poings de la rêverie naissante",
+    "torse": "Haubert de la rêverie naissante",
+    "jambes": "Foulées de la rêverie naissante",
+    "objet-de-classe": "Cape de la rêverie naissante"
+   },
+   "arcaniste": {
+    "casque": "Coiffe de la rêverie naissante",
+    "gants": "Gants de la rêverie naissante",
+    "torse": "Tunique de la rêverie naissante",
+    "jambes": "Bottes de la rêverie naissante",
+    "objet-de-classe": "Brassard de la rêverie naissante"
+   }
+  },
+  "veritas": {
+   "titan": {
+    "casque": "Heaume Veritas",
+    "gants": "Gantelets Veritas",
+    "torse": "Plate Veritas",
+    "jambes": "Grèves Veritas",
+    "objet-de-classe": "Fanion Veritas"
+   },
+   "chasseur": {
+    "casque": "Capuche Veritas",
+    "gants": "Poings Veritas",
+    "torse": "Veste Veritas",
+    "jambes": "Foulées Veritas",
+    "objet-de-classe": "Cape Veritas"
+   },
+   "arcaniste": {
+    "casque": "Coiffe Veritas",
+    "gants": "Gants Veritas",
+    "torse": "Robe Veritas",
+    "jambes": "Bottes Veritas",
+    "objet-de-classe": "Brassard Veritas"
+   }
+  },
+  "thunderhead": {
+   "titan": {
+    "casque": "Heaume de l'orage grondant",
+    "gants": "Gantelets de l'orage grondant",
+    "torse": "Plate de l'orage grondant",
+    "jambes": "Grèves de l'orage grondant",
+    "objet-de-classe": "Fanion de l'orage grondant"
+   },
+   "chasseur": {
+    "casque": "Masque de l'orage grondant",
+    "gants": "Poings de l'orage grondant",
+    "torse": "Veste de l'orage grondant",
+    "jambes": "Foulées de l'orage grondant",
+    "objet-de-classe": "Cape de l'orage grondant"
+   },
+   "arcaniste": {
+    "casque": "Cagoule de l'orage grondant",
+    "gants": "Gants de l'orage grondant",
+    "torse": "Robe de l'orage grondant",
+    "jambes": "Bottes de l'orage grondant",
+    "objet-de-classe": "Brassard de l'orage grondant"
+   }
+  },
+  "first-ascent": {
+   "titan": {
+    "casque": "Heaume de la Première ascension",
+    "gants": "Gantelets de la Première ascension",
+    "torse": "Plate de la Première ascension",
+    "jambes": "Gants de la Première ascension",
+    "objet-de-classe": "Fanion de la Première ascension"
+   },
+   "chasseur": {
+    "casque": "Casque de la Première ascension",
+    "gants": "Poings de la Première ascension",
+    "torse": "Veste de la Première ascension",
+    "jambes": "Foulées de la Première ascension",
+    "objet-de-classe": "Cape de la Première ascension"
+   },
+   "arcaniste": {
+    "casque": "Coiffe de la Première ascension",
+    "gants": "Gants de la Première ascension",
+    "torse": "Robe de la Première ascension",
+    "jambes": "Bottes de la Première ascension",
+    "objet-de-classe": "Brassard de la Première ascension"
+   }
+  },
+  "aion-renewal": {
+   "titan": {
+    "casque": "Heaume du renouvellement d'AÏON",
+    "gants": "Gantelets du renouvellement d'AÏON",
+    "torse": "Plate du renouvellement d'AÏON",
+    "jambes": "Grèves du renouvellement d'AÏON",
+    "objet-de-classe": "Fanion du renouvellement d'AÏON"
+   },
+   "chasseur": {
+    "casque": "Masque du renouvellement d'AÏON",
+    "gants": "Poings du renouvellement d'AÏON",
+    "torse": "Veste du renouvellement d'AÏON",
+    "jambes": "Foulées du renouvellement d'AÏON",
+    "objet-de-classe": "Cape du renouvellement d'AÏON"
+   },
+   "arcaniste": {
+    "casque": "Coiffe du renouvellement d'AÏON",
+    "gants": "Gants du renouvellement d'AÏON",
+    "torse": "Robe du renouvellement d'AÏON",
+    "jambes": "Bottes du renouvellement d'AÏON",
+    "objet-de-classe": "Brassard du renouvellement d'AÏON"
+   }
+  },
+  "aion-adapter": {
+   "titan": {
+    "casque": "Heaume de l'adaptateur d'AÏON",
+    "gants": "Gantelets de l'adaptateur d'AÏON",
+    "torse": "Plate de l'adaptateur d'AÏON",
+    "jambes": "Grèves de l'adaptateur d'AÏON",
+    "objet-de-classe": "Fanion de l'adaptateur d'AÏON"
+   },
+   "chasseur": {
+    "casque": "Masque de l'adaptateur d'AÏON",
+    "gants": "Poings de l'adaptateur d'AÏON",
+    "torse": "Veste de l'adaptateur d'AÏON",
+    "jambes": "Poings de l'adaptateur d'AÏON",
+    "objet-de-classe": "Cape de l'adaptateur d'AÏON"
+   },
+   "arcaniste": {
+    "casque": "Coiffe de l'adaptateur d'AÏON",
+    "gants": "Gants de l'adaptateur d'AÏON",
+    "torse": "Robe de l'adaptateur d'AÏON",
+    "jambes": "Bottes de l'adaptateur d'AÏON",
+    "objet-de-classe": "Brassard de l'adaptateur d'AÏON"
+   }
+  },
+  "shrewd-survivor": {
+   "titan": {
+    "casque": "Heaume de survivant ingénieux",
+    "gants": "Gantelets de survivant ingénieux",
+    "torse": "Plate de survivant ingénieux",
+    "jambes": "Grèves de survivant ingénieux",
+    "objet-de-classe": "Fanion de survivant ingénieux"
+   },
+   "chasseur": {
+    "casque": "Capuche de survivant ingénieux",
+    "gants": "Poings de survivant ingénieux",
+    "torse": "Veste de survivant ingénieux",
+    "jambes": "Foulées de survivant ingénieux",
+    "objet-de-classe": "Cape de survivant ingénieux"
+   },
+   "arcaniste": {
+    "casque": "Cagoule de survivant ingénieux",
+    "gants": "Gants de survivant ingénieux",
+    "torse": "Robe de survivant ingénieux",
+    "jambes": "Bottes de survivant ingénieux",
+    "objet-de-classe": "Brassard de survivant ingénieux"
+   }
+  },
+  "thriving-survivor": {
+   "titan": {
+    "casque": "Heaume de survivant prospère",
+    "gants": "Gantelets de survivant prospère",
+    "torse": "Plate de survivant prospère",
+    "jambes": "Grèves de survivant prospère",
+    "objet-de-classe": "Fanion de survivant prospère"
+   },
+   "chasseur": {
+    "casque": "Capuche de survivant prospère",
+    "gants": "Poings de survivant prospère",
+    "torse": "Veste de survivant prospère",
+    "jambes": "Foulées de survivant prospère",
+    "objet-de-classe": "Cape de survivant prospère"
+   },
+   "arcaniste": {
+    "casque": "Cagoule de survivant prospère",
+    "gants": "Gants de survivant prospère",
+    "torse": "Robe de survivant prospère",
+    "jambes": "Bottes de survivant prospère",
+    "objet-de-classe": "Brassard de survivant prospère"
+   }
+  },
+  "lustrous": {
+   "titan": {
+    "casque": "Heaume chatoyant",
+    "gants": "Gantelets chatoyants",
+    "torse": "Plate chatoyante",
+    "jambes": "Grèves chatoyantes",
+    "objet-de-classe": "Fanion chatoyant"
+   },
+   "chasseur": {
+    "casque": "Casque chatoyant",
+    "gants": "Poings chatoyants",
+    "torse": "Veste chatoyante",
+    "jambes": "Foulées chatoyantes",
+    "objet-de-classe": "Cape chatoyante"
+   },
+   "arcaniste": {
+    "casque": "Cagoule chatoyante",
+    "gants": "Manches chatoyantes",
+    "torse": "Robe chatoyante",
+    "jambes": "Bottes chatoyantes",
+    "objet-de-classe": "Brassard chatoyant"
+   }
+  },
+  "techsec": {
+   "titan": {
+    "casque": "Heaume de sécurité technique",
+    "gants": "Gantelets de sécurité technique",
+    "torse": "Plate de sécurité technique",
+    "jambes": "Bottes de sécurité technique",
+    "objet-de-classe": "Fanion de sécurité technique"
+   },
+   "chasseur": {
+    "casque": "Masque de sécurité technique",
+    "gants": "Poings de sécurité technique",
+    "torse": "Veste de sécurité technique",
+    "jambes": "Foulées de sécurité technique",
+    "objet-de-classe": "Cape de sécurité technique"
+   },
+   "arcaniste": {
+    "casque": "Coiffe de sécurité technique",
+    "gants": "Gants de sécurité technique",
+    "torse": "Cuirasse de sécurité technique",
+    "jambes": "Bottes de sécurité technique",
+    "objet-de-classe": "Brassard de sécurité technique"
+   }
+  },
+  "smoke-jumper": {
+   "titan": {
+    "casque": "Heaume de pompier parachutiste",
+    "gants": "Gantelets de pompier parachutiste",
+    "torse": "Plate de pompier parachutiste",
+    "jambes": "Bottes de pompier parachutiste",
+    "objet-de-classe": "Fanion de pompier parachutiste"
+   },
+   "chasseur": {
+    "casque": "Masque de pompier parachutiste",
+    "gants": "Poings de pompier parachutiste",
+    "torse": "Veste de pompier parachutiste",
+    "jambes": "Foulées de pompier parachutiste",
+    "objet-de-classe": "Cape de pompier parachutiste"
+   },
+   "arcaniste": {
+    "casque": "Coiffe de pompier parachutiste",
+    "gants": "Gants de pompier parachutiste",
+    "torse": "Cuirasse de pompier parachutiste",
+    "jambes": "Bottes de pompier parachutiste",
+    "objet-de-classe": "Brassard de pompier parachutiste"
+   }
+  },
+  "ferropotent": {
+   "titan": {
+    "casque": "Tête de ferropuissance",
+    "gants": "Gantelets de ferropuissance",
+    "torse": "Plate de ferropuissance",
+    "jambes": "Grèves de ferropuissance",
+    "objet-de-classe": "Fanion de ferropuissance"
+   },
+   "chasseur": {
+    "casque": "Masque de ferropuissance",
+    "gants": "Poings de ferropuissance",
+    "torse": "Cuirasse de ferropuissance",
+    "jambes": "Foulées de ferropuissance",
+    "objet-de-classe": "Cape de ferropuissance"
+   },
+   "arcaniste": {
+    "casque": "Cagoule de ferropuissance",
+    "gants": "Gants de ferropuissance",
+    "torse": "Robe de ferropuissance",
+    "jambes": "Bottes de ferropuissance",
+    "objet-de-classe": "Brassard de ferropuissance"
+   }
+  },
+  "luminopotent": {
+   "titan": {
+    "casque": "Heaume de potentiel lumineux",
+    "gants": "Gantelets de potentiel lumineux",
+    "torse": "Plate de potentiel lumineux",
+    "jambes": "Grèves de potentiel lumineux",
+    "objet-de-classe": "Fanion de potentiel lumineux"
+   },
+   "chasseur": {
+    "casque": "Masque de potentiel lumineux",
+    "gants": "Poings de potentiel lumineux",
+    "torse": "Cuirasse de potentiel lumineux",
+    "jambes": "Foulées de potentiel lumineux",
+    "objet-de-classe": "Cape de potentiel lumineux"
+   },
+   "arcaniste": {
+    "casque": "Cagoule de potentiel lumineux",
+    "gants": "Gants de potentiel lumineux",
+    "torse": "Robe de potentiel lumineux",
+    "jambes": "Bottes de potentiel lumineux",
+    "objet-de-classe": "Brassard de potentiel lumineux"
+   }
+  },
+  "disaster-corps": {
+   "titan": {
+    "casque": "Heaume du corps anti-désastres",
+    "gants": "Gantelets du corps anti-désastres",
+    "torse": "Plate du corps anti-désastres",
+    "jambes": "Grèves du corps anti-désastres",
+    "objet-de-classe": "Fanion du corps anti-désastres"
+   },
+   "chasseur": {
+    "casque": "Masque du corps anti-désastres",
+    "gants": "Poings du corps anti-désastres",
+    "torse": "Veste du corps anti-désastres",
+    "jambes": "Foulées du corps anti-désastres",
+    "objet-de-classe": "Cape du corps anti-désastres"
+   },
+   "arcaniste": {
+    "casque": "Coiffe du corps anti-désastres",
+    "gants": "Gants du corps anti-désastres",
+    "torse": "Cuirasse du corps anti-désastres",
+    "jambes": "Bottes du corps anti-désastres",
+    "objet-de-classe": "Brassard du corps anti-désastres"
+   }
+  },
+  "last-discipline": {
+   "titan": {
+    "casque": "Heaume de la dernière discipline",
+    "gants": "Gantelets de la dernière discipline",
+    "torse": "Plate de la dernière discipline",
+    "jambes": "Grèves de la dernière discipline",
+    "objet-de-classe": "Fanion de la dernière discipline"
+   },
+   "chasseur": {
+    "casque": "Masque de la dernière discipline",
+    "gants": "Poings de la dernière discipline",
+    "torse": "Veste de la dernière discipline",
+    "jambes": "Poings de la dernière discipline",
+    "objet-de-classe": "Cape de la dernière discipline"
+   },
+   "arcaniste": {
+    "casque": "Coiffe de la dernière discipline",
+    "gants": "Gants de la dernière discipline",
+    "torse": "Cuirasse de la dernière discipline",
+    "jambes": "Bottes de la dernière discipline",
+    "objet-de-classe": "Brassard de la dernière discipline"
+   }
+  },
+  "triumphal-anthem": {
+   "titan": {
+    "casque": "Heaume de l'hymne triomphal",
+    "gants": "Gantelets de l'hymne triomphal",
+    "torse": "Plate de l'hymne triomphal",
+    "jambes": "Grèves de l'hymne triomphal",
+    "objet-de-classe": "Fanion de l'hymne triomphal"
+   },
+   "chasseur": {
+    "casque": "Masque de l'hymne triomphal",
+    "gants": "Poings de l'hymne triomphal",
+    "torse": "Veste de l'hymne triomphal",
+    "jambes": "Foulées de l'hymne triomphal",
+    "objet-de-classe": "Cape de l'hymne triomphal"
+   },
+   "arcaniste": {
+    "casque": "Cagoule de l'hymne triomphal",
+    "gants": "Gants de l'hymne triomphal",
+    "torse": "Robe de l'hymne triomphal",
+    "jambes": "Bottes de l'hymne triomphal",
+    "objet-de-classe": "Brassard de l'hymne triomphal"
+   }
+  },
+  "wild-anthem": {
+   "titan": {
+    "casque": "Heaume de l'hymne sauvage",
+    "gants": "Gantelets de l'hymne sauvage",
+    "torse": "Plate de l'hymne sauvage",
+    "jambes": "Grèves de l'hymne sauvage",
+    "objet-de-classe": "Fanion de l'hymne sauvage"
+   },
+   "chasseur": {
+    "casque": "Masque de l'hymne sauvage",
+    "gants": "Poings de l'hymne sauvage",
+    "torse": "Veste de l'hymne sauvage",
+    "jambes": "Foulées de l'hymne sauvage",
+    "objet-de-classe": "Cape de l'hymne sauvage"
+   },
+   "arcaniste": {
+    "casque": "Cagoule de l'hymne sauvage",
+    "gants": "Gants de l'hymne sauvage",
+    "torse": "Robe de l'hymne sauvage",
+    "jambes": "Bottes de l'hymne sauvage",
+    "objet-de-classe": "Brassard de l'hymne sauvage"
+   }
+  },
+  "bushido": {
+   "titan": {
+    "casque": "Heaume du bushido",
+    "gants": "Gantelets du bushido",
+    "torse": "Plate du bushido",
+    "jambes": "Grèves du bushido",
+    "objet-de-classe": "Fanion du bushido"
+   },
+   "chasseur": {
+    "casque": "Capuche du bushido",
+    "gants": "Poings du bushido",
+    "torse": "Veste du bushido",
+    "jambes": "Foulées du bushido",
+    "objet-de-classe": "Cape du bushido"
+   },
+   "arcaniste": {
+    "casque": "Capuche du bushido",
+    "gants": "Gants du bushido",
+    "torse": "Robe du bushido",
+    "jambes": "Bottes du bushido",
+    "objet-de-classe": "Brassard du bushido"
+   }
+  },
+  "swordmaster": {
+   "titan": {
+    "casque": "Heaume du maître d'armes",
+    "gants": "Gantelets du maître d'armes",
+    "torse": "Plate du maître d'armes",
+    "jambes": "Grèves du maître d'armes",
+    "objet-de-classe": "Fanion du maître d'armes"
+   },
+   "chasseur": {
+    "casque": "Masque du maître d'armes",
+    "gants": "Poings du maître d'armes",
+    "torse": "Veste du maître d'armes",
+    "jambes": "Foulées du maître d'armes",
+    "objet-de-classe": "Cape du maître d'armes"
+   },
+   "arcaniste": {
+    "casque": "Cagoule du maître d'armes",
+    "gants": "Gants du maître d'armes",
+    "torse": "Robe du maître d'armes",
+    "jambes": "Bottes du maître d'armes",
+    "objet-de-classe": "Brassard du maître d'armes"
+   }
+  },
+  "eutechnology": {
+   "titan": {
+    "casque": "Heaume d'eutechnologie",
+    "gants": "Gantelets d'eutechnologie",
+    "torse": "Plate d'eutechnologie",
+    "jambes": "Grèves d'eutechnologie",
+    "objet-de-classe": "Fanion d'eutechnologie"
+   },
+   "chasseur": {
+    "casque": "Capuche d'eutechnologie",
+    "gants": "Manches d'eutechnologie",
+    "torse": "Veste d'eutechnologie",
+    "jambes": "Foulées d'eutechnologie",
+    "objet-de-classe": "Cape d'eutechnologie"
+   },
+   "arcaniste": {
+    "casque": "Cagoule d'eutechnologie",
+    "gants": "Gants d'eutechnologie",
+    "torse": "Robe d'eutechnologie",
+    "jambes": "Bottes d'eutechnologie",
+    "objet-de-classe": "Brassard d'eutechnologie"
+   }
+  },
+  "per-audacia": {
+   "titan": {
+    "casque": "Heaume Per Audacia",
+    "gants": "Gantelets Per Audacia",
+    "torse": "Plate Per Audacia",
+    "jambes": "Grèves Per Audacia",
+    "objet-de-classe": "Fanion Per Audacia"
+   },
+   "chasseur": {
+    "casque": "Casque Per Audacia",
+    "gants": "Poings Per Audacia",
+    "torse": "Cuirasse Per Audacia",
+    "jambes": "Foulées Per Audacia",
+    "objet-de-classe": "Cape Per Audacia"
+   },
+   "arcaniste": {
+    "casque": "Cagoule Per Audacia",
+    "gants": "Gants Per Audacia",
+    "torse": "Robe Per Audacia",
+    "jambes": "Bottes Per Audacia",
+    "objet-de-classe": "Brassard Per Audacia"
+   }
+  },
+  "iron-panoply": {
+   "titan": {
+    "casque": "Heaume de panoplie en fer",
+    "gants": "Gantelets de panoplie en fer",
+    "torse": "Plate de panoplie en fer",
+    "jambes": "Grèves de panoplie en fer",
+    "objet-de-classe": "Fanion de panoplie en fer"
+   },
+   "chasseur": {
+    "casque": "Masque de panoplie en fer",
+    "gants": "Poings de panoplie en fer",
+    "torse": "Veste de panoplie en fer",
+    "jambes": "Foulées de panoplie en fer",
+    "objet-de-classe": "Cape de panoplie en fer"
+   },
+   "arcaniste": {
+    "casque": "Coiffe de panoplie en fer",
+    "gants": "Gants de panoplie en fer",
+    "torse": "Cuirasse de panoplie en fer",
+    "jambes": "Bottes de panoplie en fer",
+    "objet-de-classe": "Brassard de panoplie en fer"
+   }
+  },
+  "iron-battalion": {
+   "titan": {
+    "casque": "Heaume du Bataillon de Fer",
+    "gants": "Gantelets du Bataillon de Fer",
+    "torse": "Plate du Bataillon de Fer",
+    "jambes": "Grèves du Bataillon de Fer",
+    "objet-de-classe": "Marque du Bataillon de Fer"
+   },
+   "chasseur": {
+    "casque": "Capuche du Bataillon de Fer",
+    "gants": "Poings du Bataillon de Fer",
+    "torse": "Veste du Bataillon de Fer",
+    "jambes": "Foulées du Bataillon de Fer",
+    "objet-de-classe": "Cape du Bataillon de Fer"
+   },
+   "arcaniste": {
+    "casque": "Cagoule du Bataillon de Fer",
+    "gants": "Gants du Bataillon de Fer",
+    "torse": "Robe du Bataillon de Fer",
+    "jambes": "Bottes du Bataillon de Fer",
+    "objet-de-classe": "Brassard du Bataillon de Fer"
+   }
+  },
+  "twofold-crown": {
+   "titan": {
+    "casque": "Heaume de la double couronne",
+    "gants": "Gantelets de la double couronne",
+    "torse": "Plate de la double couronne",
+    "jambes": "Grèves de la double couronne",
+    "objet-de-classe": "Fanion de la double couronne"
+   },
+   "chasseur": {
+    "casque": "Masque de la double couronne",
+    "gants": "Poings de la double couronne",
+    "torse": "Veste de la double couronne",
+    "jambes": "Foulées de la double couronne",
+    "objet-de-classe": "Cape de la double couronne"
+   },
+   "arcaniste": {
+    "casque": "Capuche de la double couronne",
+    "gants": "Gants de la double couronne",
+    "torse": "Robe de la double couronne",
+    "jambes": "Bottes de la double couronne",
+    "objet-de-classe": "Brassard de la double couronne"
+   }
+  },
+  "new-demotic": {
+   "titan": {
+    "casque": "Heaume de démotique nouveau",
+    "gants": "Gantelets de démotique nouveau",
+    "torse": "Plate de démotique nouveau",
+    "jambes": "Grèves de démotique nouveau",
+    "objet-de-classe": "Fanion de démotique nouveau"
+   },
+   "chasseur": {
+    "casque": "Masque de démotique nouveau",
+    "gants": "Poings de démotique nouveau",
+    "torse": "Veste de démotique nouveau",
+    "jambes": "Foulées de démotique nouveau",
+    "objet-de-classe": "Cape de démotique nouveau"
+   },
+   "arcaniste": {
+    "casque": "Cagoule de démotique nouveau",
+    "gants": "Gants de démotique nouveau",
+    "torse": "Robe de démotique nouveau",
+    "jambes": "Bottes de démotique nouveau",
+    "objet-de-classe": "Brassard de démotique nouveau"
+   }
+  },
+  "cruel-electrum": {
+   "titan": {
+    "casque": "Heaume de l'électrum cruel",
+    "gants": "Gantelets de l'électrum cruel",
+    "torse": "Plate de l'électrum cruel",
+    "jambes": "Grèves de l'électrum cruel",
+    "objet-de-classe": "Fanion de l'électrum cruel"
+   },
+   "chasseur": {
+    "casque": "Masque de l'électrum cruel",
+    "gants": "Poings de l'électrum cruel",
+    "torse": "Veste de l'électrum cruel",
+    "jambes": "Foulées de l'électrum cruel",
+    "objet-de-classe": "Cape de l'électrum cruel"
+   },
+   "arcaniste": {
+    "casque": "Coiffe de l'électrum cruel",
+    "gants": "Gants de l'électrum cruel",
+    "torse": "Robe de l'électrum cruel",
+    "jambes": "Bottes de l'électrum cruel",
+    "objet-de-classe": "Brassard de l'électrum cruel"
+   }
+  },
+  "cyberserpent-null": {
+   "titan": {
+    "casque": "Heaume de cyberserpent du Néant",
+    "gants": "Gantelets de cyberserpent du Néant",
+    "torse": "Plate de cyberserpent du Néant",
+    "jambes": "Grèves de cyberserpent du Néant",
+    "objet-de-classe": "Fanion de cyberserpent du Néant"
+   },
+   "chasseur": {
+    "casque": "Masque de cyberserpent du Néant",
+    "gants": "Poings de cyberserpent du Néant",
+    "torse": "Veste de cyberserpent du Néant",
+    "jambes": "Foulées de cyberserpent du Néant",
+    "objet-de-classe": "Cape de cyberserpent du Néant"
+   },
+   "arcaniste": {
+    "casque": "Cagoule de cyberserpent du Néant",
+    "gants": "Gants de cyberserpent du Néant",
+    "torse": "Robe de cyberserpent du Néant",
+    "jambes": "Bottes de cyberserpent du Néant",
+    "objet-de-classe": "Brassard de cyberserpent du Néant"
+   }
+  },
+  "circuit": {
+   "titan": {
+    "casque": "Protecteur du circuit",
+    "gants": "Gantelets du circuit",
+    "torse": "Plastron du circuit",
+    "jambes": "Randonneuses de circuit",
+    "objet-de-classe": "Fanion de pilote"
+   },
+   "chasseur": {
+    "casque": "Défenseur du circuit",
+    "gants": "Gantelets du circuit",
+    "torse": "Plastron du circuit",
+    "jambes": "Randonneuses de circuit",
+    "objet-de-classe": "Écharpe de pilote"
+   },
+   "arcaniste": {
+    "casque": "Porteur du circuit",
+    "gants": "Gantelets du circuit",
+    "torse": "Plastron du circuit",
+    "jambes": "Randonneuses de circuit",
+    "objet-de-classe": "Brassard de pilote"
+   }
+  }
+ }
+}

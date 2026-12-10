@@ -10,12 +10,32 @@ export interface Build {
   classe: ClassKey;
   slots: Slots;
   createdAt: string;
+  exotique?: string | null;
+  arme?: string | null;
 }
 
 export const EMPTY_SLOTS: Slots = { casque: null, gants: null, torse: null, jambes: null, 'objet-de-classe': null };
 const NO_FAVS: string[] = [];
 const NO_BUILDS: Build[] = [];
-const DRAFT: { classe: ClassKey; slots: Slots } = { classe: 'titan', slots: EMPTY_SLOTS };
+export interface Draft {
+  classe: ClassKey;
+  slots: Slots;
+  /** Armure exotique choisie (slug), qui occupe son emplacement. */
+  exotique?: string | null;
+  /** Arme exotique autour de laquelle le build a été proposé (slug). */
+  arme?: string | null;
+}
+const DRAFTS: Record<ClassKey, Draft> = {
+  titan: { classe: 'titan', slots: EMPTY_SLOTS },
+  chasseur: { classe: 'chasseur', slots: EMPTY_SLOTS },
+  arcaniste: { classe: 'arcaniste', slots: EMPTY_SLOTS },
+};
+
+/** Classe que joue l'utilisateur (null = toutes). Sert de classe par défaut sur toutes les pages. */
+export function useGuardian() {
+  const [guardian, setGuardian] = useLocalStorage<ClassKey | null>('d2a:gardien', null);
+  return { guardian, setGuardian, defaultClass: (guardian ?? 'titan') as ClassKey };
+}
 
 export function useFavorites() {
   const [favs, setFavs] = useLocalStorage<string[]>('d2a:favoris', NO_FAVS);
@@ -39,5 +59,6 @@ export function useBuilds() {
 }
 
 export function useDraft() {
-  return useLocalStorage('d2a:brouillon', DRAFT);
+  const { defaultClass } = useGuardian();
+  return useLocalStorage<Draft>('d2a:brouillon', DRAFTS[defaultClass]);
 }

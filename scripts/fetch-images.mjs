@@ -6,11 +6,15 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { getApiKey } from './env.mjs';
+import { buildFrenchData } from './french-data.mjs';
+import { buildExotics } from './exotics-data.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CACHE = path.join(ROOT, '.cache', 'manifest');
 const OUT_IMG = path.join(ROOT, 'public', 'images');
 const OUT_JSON = path.join(ROOT, 'src', 'data', 'images.json');
+const OUT_FR = path.join(ROOT, 'src', 'data', 'fr.json');
+const OUT_EXO = path.join(ROOT, 'src', 'data', 'exotiques.json');
 const BASE = 'https://www.bungie.net';
 const PAUSE_MS = 80;
 
@@ -19,7 +23,7 @@ const PIECES = { 26: 'casque', 27: 'gants', 28: 'torse', 29: 'jambes', 30: 'obje
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 export const slugify = (s) =>
-  s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+  s.replace(/œ/g, 'oe').replace(/Œ/g, 'Oe').replace(/æ/g, 'ae').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
     .replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const norm = (s) => slugify(s.replace(/\s+set$/i, '')).replace(/-/g, ' ');
 
@@ -32,8 +36,8 @@ async function getJson(url, headers = {}) {
   }
 }
 
-async function loadTable(paths, version, name) {
-  const dir = path.join(CACHE, version);
+async function loadTable(paths, version, name, locale = 'en') {
+  const dir = locale === 'en' ? path.join(CACHE, version) : path.join(CACHE, version, locale);
   const file = path.join(dir, `${name}.json`);
   if (fs.existsSync(file)) return JSON.parse(fs.readFileSync(file, 'utf8'));
   if (!paths[name]) return null;
@@ -180,6 +184,27 @@ async function main() {
   fs.mkdirSync(path.dirname(OUT_JSON), { recursive: true });
   fs.writeFileSync(OUT_JSON, JSON.stringify(out, null, 1));
 
+  console.log('4. Traductions françaises et destinations…');
+  const frPaths = manifest.jsonWorldComponentContentPaths.fr;
+  const frReport = { corrections: [], horsPlanete: [] };
+  const fr = await buildFrenchData({
+    ROOT, mine, result, slugify, report: frReport, download,
+    loadFr: (name) => loadTable(frPaths, version, name, 'fr'),
+  });
+  fs.writeFileSync(OUT_FR, JSON.stringify(fr, null, 1));
+  const withDest = Object.values(fr.sets).filter((s) => s.destination);
+
+  console.log('5. Armes et armures exotiques…');
+  const exoErrors = [];
+  const exo = await buildExotics({
+    ROOT, slugify, download, report: exoErrors, itemsEn: items,
+    itemsFr: await loadTable(frPaths, version, 'DestinyInventoryItemDefinition', 'fr'),
+    collectibles: await loadTable(frPaths, version, 'DestinyCollectibleDefinition', 'fr'),
+    sandboxPerks: await loadTable(frPaths, version, 'DestinySandboxPerkDefinition', 'fr'),
+    records: await loadTable(frPaths, version, 'DestinyRecordDefinition', 'fr'),
+  });
+  fs.writeFileSync(OUT_EXO, JSON.stringify(exo, null, 1));
+
   console.log('\n===== RAPPORT =====');
   console.log(`Manifest              : ${version}`);
   console.log(`Sets trouvés          : ${report.found.length}/${mine.length}`);
@@ -191,7 +216,16 @@ async function main() {
   list('Pièces/images manquantes', report.missingPieces);
   list('Erreurs de téléchargement', report.downloadErrors);
   list('Sets du manifest non utilisés', unused);
-  console.log(`\nÉcrit : ${path.relative(ROOT, OUT_JSON)}`);
+  console.log(`Noms français        : ${Object.values(fr.sets).filter((s) => s.nom).length}/${mine.length}`);
+  console.log(`Sets avec planète    : ${withDest.length} (${new Set(withDest.map((s) => s.destination)).size} destinations)`);
+  list('Corrections manuelles de destination', frReport.corrections);
+  list('Sets hors planète', frReport.horsPlanete);
+  console.log(`Exotiques            : ${exo.armes.length} armes, ${exo.armures.length} armures`);
+  console.log(`Armes avec source    : ${exo.armes.filter((w) => w.source).length}/${exo.armes.length}`);
+  console.log(`Armes avec catalyseur: ${exo.armes.filter((w) => w.catalyseur).length} (dont ${exo.armes.filter((w) => w.catalyseur?.obtention).length} avec obtention, ${exo.armes.filter((w) => w.catalyseur?.effets.length).length} avec effet)`);
+  list('Armes sans source', exo.armes.filter((w) => !w.source).map((w) => w.nom));
+  list('Erreurs d’images exotiques', exoErrors);
+  console.log(`\nÉcrit : ${path.relative(ROOT, OUT_JSON)}, ${path.relative(ROOT, OUT_FR)}, ${path.relative(ROOT, OUT_EXO)}`);
 }
 
 main().catch((e) => { console.error('Échec :', e.message); process.exit(1); });

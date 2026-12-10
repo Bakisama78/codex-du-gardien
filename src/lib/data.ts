@@ -1,5 +1,6 @@
 import rawSets from '../../d2-sets-armure.json';
 import rawImages from '../data/images.json';
+import rawFr from '../data/fr.json';
 
 export type ClassKey = 'titan' | 'chasseur' | 'arcaniste';
 export type PieceKey = 'casque' | 'gants' | 'torse' | 'jambes' | 'objet-de-classe';
@@ -36,14 +37,43 @@ interface RawSet {
   meta_s_plus: boolean;
 }
 
+/** Données françaises tirées du manifest (noms officiels du jeu) et destination. */
+interface FrSet {
+  nom: string;
+  bonus2: string | null;
+  bonus4: string | null;
+  sourceFr: string | null;
+  activite: string;
+  destination: string | null;
+  lieu: string | null;
+  origineDestination: 'manifest' | 'correction' | 'json' | 'aucune';
+  correction: string | null;
+  imageActivite: string | null;
+}
+type FrIndex = { sets: Record<string, FrSet>; pieces: Record<string, Partial<Record<ClassKey, Partial<Record<PieceKey, string | null>>>>> };
+const fr = rawFr as unknown as FrIndex;
+
 export interface ArmorSet extends RawSet {
   slug: string;
   family: FamilyKey;
   tags: string[];
+  /** Nom français du set (en jeu). `set` garde le nom anglais de la JSON. */
+  nom: string;
+  bonus2Fr: string;
+  bonus4Fr: string;
+  /** Activité qui donne le set, en français (ex. « Dualité »). */
+  activite: string;
+  destination: string | null;
+  lieu: string | null;
+  origineDestination: FrSet['origineDestination'];
+  correction: string | null;
+  imageActivite: string | null;
 }
 
 export interface PieceImages {
+  /** Nom français de la pièce (en jeu), sinon anglais. */
   name: string;
+  nameEn: string;
   hash: number;
   icon: string | null;
   screenshot: string | null;
@@ -51,14 +81,17 @@ export interface PieceImages {
 type ImageIndex = Record<string, { set: string; manifestName: string; classes: Partial<Record<ClassKey, Partial<Record<PieceKey, PieceImages>>>> }>;
 const images = rawImages as unknown as ImageIndex;
 
+/** Les ligatures (œ, æ) ne se décomposent pas en NFD : on les remplace d'abord. */
+const unligature = (s: string) => s.replace(/œ/g, 'oe').replace(/Œ/g, 'Oe').replace(/æ/g, 'ae').replace(/Æ/g, 'Ae');
+
 export function slugify(s: string) {
-  return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+  return unligature(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
     .replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
 /** Normalise un texte pour la recherche : minuscules, sans accents. */
 export function fold(s: string) {
-  return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/['’]/g, ' ');
+  return unligature(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/['’]/g, ' ');
 }
 
 /** Rattache le libellé de famille du JSON à une clé de couleur (par mot-clé, pour rester robuste). */
@@ -76,12 +109,25 @@ function buildTags(build: string) {
   return build.split(/\s*[/&]\s*/).map((t) => t.trim()).filter(Boolean);
 }
 
-export const SETS: ArmorSet[] = (rawSets as RawSet[]).map((s) => ({
-  ...s,
-  slug: slugify(s.set),
-  family: familyKey(s.famille),
-  tags: buildTags(s.build),
-}));
+export const SETS: ArmorSet[] = (rawSets as RawSet[]).map((s) => {
+  const slug = slugify(s.set);
+  const f = fr.sets[slug];
+  return {
+    ...s,
+    slug,
+    family: familyKey(s.famille),
+    tags: buildTags(s.build),
+    nom: f?.nom ?? s.set,
+    bonus2Fr: f?.bonus2 ?? s.bonus2_nom,
+    bonus4Fr: f?.bonus4 ?? s.bonus4_nom,
+    activite: f?.activite ?? s.source,
+    destination: f?.destination ?? null,
+    lieu: f?.lieu ?? null,
+    origineDestination: f?.origineDestination ?? 'aucune',
+    correction: f?.correction ?? null,
+    imageActivite: f?.imageActivite ?? null,
+  };
+});
 
 export const SET_BY_SLUG = new Map(SETS.map((s) => [s.slug, s]));
 
@@ -122,7 +168,10 @@ export const TAGS = (() => {
 })();
 
 export function getPiece(slug: string, cls: ClassKey, piece: PieceKey): PieceImages | undefined {
-  return images[slug]?.classes[cls]?.[piece];
+  const img = images[slug]?.classes[cls]?.[piece];
+  if (!img) return undefined;
+  const nameEn = (img as PieceImages).name;
+  return { ...img, nameEn, name: fr.pieces[slug]?.[cls]?.[piece] ?? nameEn };
 }
 
 export function hasImages(slug: string) {
@@ -131,6 +180,46 @@ export function hasImages(slug: string) {
 }
 
 export const SETS_WITHOUT_IMAGES = SETS.filter((s) => !hasImages(s.slug)).map((s) => s.set);
+
+export const byNom = (a: ArmorSet, b: ArmorSet) => a.nom.localeCompare(b.nom, 'fr');
+
+export interface DestinationGroup {
+  name: string;
+  slug: string;
+  lieu: string | null;
+  image: string | null;
+  activities: { name: string; family: FamilyKey; image: string | null; correction: string | null; sets: ArmorSet[] }[];
+  count: number;
+}
+
+/** Planète -> activité -> sets, puis un groupe « Hors planète » (Portail, PvP, événements). */
+export const DESTINATIONS: { planets: DestinationGroup[]; offPlanet: DestinationGroup } = (() => {
+  const familyRank = (f: FamilyKey) => ['raid', 'donjon', 'planete', 'portail', 'pvp'].indexOf(f);
+  const build = (name: string, list: ArmorSet[]): DestinationGroup => {
+    const acts = new Map<string, DestinationGroup['activities'][number]>();
+    for (const s of list) {
+      const a = acts.get(s.activite) ?? { name: s.activite, family: s.family, image: s.imageActivite, correction: s.correction, sets: [] };
+      a.sets.push(s);
+      a.image ??= s.imageActivite;
+      acts.set(s.activite, a);
+    }
+    const activities = [...acts.values()]
+      .map((a) => ({ ...a, sets: a.sets.sort(byNom) }))
+      .sort((a, b) => familyRank(a.family) - familyRank(b.family) || a.name.localeCompare(b.name, 'fr'));
+    return {
+      name,
+      slug: slugify(name),
+      lieu: list.find((s) => s.lieu && s.lieu !== name)?.lieu ?? null,
+      image: activities.find((a) => a.image)?.image ?? null,
+      activities,
+      count: list.length,
+    };
+  };
+  const byDest = new Map<string, ArmorSet[]>();
+  for (const s of SETS) if (s.destination) byDest.set(s.destination, [...(byDest.get(s.destination) ?? []), s]);
+  const planets = [...byDest.entries()].map(([n, l]) => build(n, l)).sort((a, b) => fold(a.name.replace(/^(la|le|les|l')\s*/i, '')).localeCompare(fold(b.name.replace(/^(la|le|les|l')\s*/i, ''))));
+  return { planets, offPlanet: build('Hors planète', SETS.filter((s) => !s.destination)) };
+})();
 
 /** Pièce mise en avant pour une vignette : le torse, sinon la première disponible. */
 export function coverPiece(slug: string, cls: ClassKey): { piece: PieceKey; img?: PieceImages } {
@@ -141,6 +230,7 @@ export function coverPiece(slug: string, cls: ClassKey): { piece: PieceKey; img?
   return { piece: 'torse' };
 }
 
+/** Texte alternatif « <Set> – <pièce> – <classe> » (nom français du set). */
 export function altText(set: string, piece: PieceKey, cls: ClassKey) {
   return `${set} – ${pieceLabel(piece)} – ${classLabel(cls)}`;
 }

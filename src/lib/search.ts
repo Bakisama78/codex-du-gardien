@@ -18,13 +18,16 @@ const SYNONYMS: Record<string, string[]> = {
   melee: ['melee'],
   solaire: ['solaire'],
   solar: ['solaire'],
-  arc: ['arc'],
-  neant: ['neant'],
-  void: ['neant'],
+  arc: ['arc', 'cryo'],
+  cryo: ['cryo'],
+  neant: ['abyssal', 'neant'],
+  abyssal: ['abyssal', 'abyssaux', 'neant'],
+  void: ['abyssal'],
   stase: ['stase'],
   stasis: ['stase'],
-  filament: ['filament', 'filin'],
-  strand: ['filament'],
+  filament: ['filobscur', 'filament', 'filin'],
+  filobscur: ['filobscur', 'filament', 'filin'],
+  strand: ['filobscur'],
   prismatique: ['prismatique'],
   super: ['super'],
   orbe: ['orbe'],
@@ -49,11 +52,16 @@ const STOP = new Set(['de', 'du', 'des', 'la', 'le', 'les', 'un', 'une', 'et', '
 interface Field { key: keyof ArmorSet; label: string; weight: number }
 const FIELDS: Field[] = [
   { key: 'build', label: 'le build', weight: 5 },
-  { key: 'set', label: 'le nom du set', weight: 3 },
-  { key: 'bonus2_nom', label: 'le bonus 2 pièces', weight: 2.5 },
-  { key: 'bonus4_nom', label: 'le bonus 4 pièces', weight: 2.5 },
+  { key: 'nom', label: 'le nom du set', weight: 3 },
+  { key: 'set', label: 'le nom anglais du set', weight: 2.5 },
+  { key: 'bonus2Fr', label: 'le bonus 2 pièces', weight: 2.5 },
+  { key: 'bonus4Fr', label: 'le bonus 4 pièces', weight: 2.5 },
+  { key: 'bonus2_nom', label: 'le nom anglais du bonus 2 pièces', weight: 2 },
+  { key: 'bonus4_nom', label: 'le nom anglais du bonus 4 pièces', weight: 2 },
   { key: 'bonus4_effet', label: "l'effet 4 pièces", weight: 2 },
   { key: 'bonus2_effet', label: "l'effet 2 pièces", weight: 1.8 },
+  { key: 'activite', label: "l'activité", weight: 2 },
+  { key: 'destination', label: 'la planète', weight: 2 },
   { key: 'source', label: 'la source', weight: 1 },
   { key: 'famille', label: 'la famille', weight: 1 },
 ];
@@ -88,7 +96,7 @@ export function searchByIntent(query: string): Match[] {
     for (const g of groups) {
       let best: { w: number; field: Field; found: string; direct: boolean } | null = null;
       for (const f of FIELDS) {
-        const original = String(set[f.key]);
+        const original = String(set[f.key] ?? '');
         const text = fold(original);
         for (const t of g.terms) {
           const m = new RegExp(`(^|[^a-z])(${t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`).exec(text);

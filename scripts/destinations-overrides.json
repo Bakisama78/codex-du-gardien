@@ -1,0 +1,19 @@
+{
+  "_info": "Corrections manuelles, appliquées seulement quand le manifest ne donne pas une planète jouable. Clé = nom français de l'activité. destination null = hors planète.",
+  "Origine des Cauchemars": {
+    "destination": "Néomuna",
+    "raison": "Le manifest indique le lieu « Essence » ; le raid se lance depuis Neptune (Néomuna)."
+  },
+  "Dualité": {
+    "destination": "La Lune",
+    "raison": "Le manifest indique « Épave du Léviathan », accessible depuis la Lune."
+  },
+  "Panthéon": {
+    "destination": null,
+    "raison": "Le manifest le classe en « Activité saisonnière », sans planète."
+  },
+  "Rebelles": {
+    "destination": null,
+    "raison": "Le manifest indique seulement « Terre » ; la JSON parle de Lawless Frontier."
+  }
+}

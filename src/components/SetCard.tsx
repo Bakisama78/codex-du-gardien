@@ -10,7 +10,7 @@ export function SetCard({ set, cls }: { set: ArmorSet; cls: ClassKey }) {
       <div className="relative">
         <ArmorImage
           src={img?.screenshot}
-          alt={altText(set.set, piece, cls)}
+          alt={altText(set.nom, piece, cls)}
           ratio="aspect-[4/3]"
           imgClassName="transition-transform duration-[250ms] ease-out group-hover:scale-[1.04]"
           fallbackLabel={`${classLabel(cls)} · image indisponible`}
@@ -19,17 +19,25 @@ export function SetCard({ set, cls }: { set: ArmorSet; cls: ClassKey }) {
         <span className="absolute inset-x-0 top-0 h-0.5" style={{ background: FAMILY_COLORS[set.family] }} aria-hidden="true" />
         <div className="absolute top-3 right-3 z-10 flex items-center gap-2">
           {set.meta_s_plus && <MetaBadge />}
-          <FavoriteButton slug={set.slug} name={set.set} />
+          <FavoriteButton slug={set.slug} name={set.nom} />
         </div>
       </div>
       <div className="flex flex-1 flex-col gap-2 p-4 pt-2">
-        <FamilyBadge family={set.family} className="self-start" />
+        <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+          <FamilyBadge family={set.family} />
+          {set.destination && <span className="text-xs text-ink-3">{set.destination}</span>}
+        </div>
+        {/* L'activité qui donne le set est mise en avant ; le nom du set vient en second. */}
         <h3 className="text-xl leading-tight font-bold">
-          <Link to={`/sets/${set.slug}`} className="after:absolute after:inset-0 after:content-[''] focus-visible:outline-none">
-            {set.set}
+          <Link
+            to={`/sets/${set.slug}`}
+            aria-label={`${set.nom} – ${set.activite}`}
+            className="after:absolute after:inset-0 after:content-[''] focus-visible:outline-none"
+          >
+            {set.activite}
           </Link>
         </h3>
-        <p className="text-sm text-ink-3">{set.source}</p>
+        <p className="-mt-1 font-display text-base font-semibold text-ink-2">{set.nom}</p>
         <div className="mt-auto flex flex-wrap gap-1.5 pt-1">
           {set.tags.map((t) => <TagChip key={t} tag={t} />)}
         </div>

@@ -2,6 +2,7 @@ import { useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { altText, classLabel, getPiece, isClassKey, PIECES, SET_BY_SLUG, SETS, type PieceKey } from '../lib/data';
 import { computeBonuses } from '../lib/bonuses';
+import { ARMORS, WEAPON_BY_SLUG } from '../lib/exotics';
 import { useBuilds, useDraft, useFavorites, type Build } from '../hooks/useStore';
 import { PageHeader } from '../components/Layout';
 import { ArmorImage } from '../components/ArmorImage';
@@ -51,7 +52,7 @@ export function MyBuildsPage() {
     }
   };
 
-  const open = (b: Build) => { setDraft({ classe: b.classe, slots: b.slots }); navigate('/builder'); };
+  const open = (b: Build) => { setDraft({ classe: b.classe, slots: b.slots, exotique: b.exotique ?? null, arme: b.arme ?? null }); navigate('/builder'); };
 
   return (
     <div className="mx-auto max-w-[1400px] px-4 py-8 sm:px-6 sm:py-10">
@@ -98,6 +99,8 @@ function BuildRow({ build, onRename, onRemove, onOpen }: { build: Build; onRenam
   const [name, setName] = useState(build.name);
   const [confirm, setConfirm] = useState(false);
   const summary = computeBonuses(build.slots);
+  const exotic = ARMORS.find((a) => a.slug === build.exotique);
+  const weapon = build.arme ? WEAPON_BY_SLUG.get(build.arme) : undefined;
 
   return (
     <li className="panel flex flex-col gap-3 p-4">
@@ -125,17 +128,27 @@ function BuildRow({ build, onRename, onRemove, onOpen }: { build: Build; onRenam
 
       <div className="grid grid-cols-5 gap-2">
         {PIECES.map((p) => {
+          if (exotic?.piece === p.key) {
+            return <ArmorImage key={p.key} src={exotic.icon} alt={`${exotic.nom} – ${p.label} – ${classLabel(build.classe)}`} ratio="aspect-square" className="rounded-md ring-1 ring-gold/60" />;
+          }
           const slug = build.slots[p.key as PieceKey];
           const set = slug ? SET_BY_SLUG.get(slug) : undefined;
           return (
-            <ArmorImage key={p.key} src={set ? getPiece(set.slug, build.classe, p.key)?.icon : null} alt={set ? altText(set.set, p.key, build.classe) : `${p.label} vide`} ratio="aspect-square" className="rounded-md" />
+            <ArmorImage key={p.key} src={set ? getPiece(set.slug, build.classe, p.key)?.icon : null} alt={set ? altText(set.nom, p.key, build.classe) : `${p.label} vide`} ratio="aspect-square" className="rounded-md" />
           );
         })}
       </div>
+      {(exotic || weapon) && (
+        <p className="text-xs text-ink-2">
+          {exotic && <>Exotique : <span className="font-semibold text-gold">{exotic.nom}</span></>}
+          {exotic && weapon && ' · '}
+          {weapon && <>Arme : <span className="font-semibold text-ink">{weapon.nom}</span></>}
+        </p>
+      )}
       <ul className="flex flex-wrap gap-1.5 text-xs">
         {summary.active.map((a) => (
           <li key={a.set.slug} className="rounded-md bg-surface-2 px-2 py-1 text-ink-2">
-            <span className="font-semibold text-ink">{a.set.set}</span> · {a.bonus4 ? `${a.set.bonus2_nom} + ${a.set.bonus4_nom}` : a.set.bonus2_nom}
+            <span className="font-semibold text-ink">{a.set.nom}</span> · {a.bonus4 ? `${a.set.bonus2Fr} + ${a.set.bonus4Fr}` : a.set.bonus2Fr}
           </li>
         ))}
       </ul>

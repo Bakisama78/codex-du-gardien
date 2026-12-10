@@ -1,0 +1,130 @@
+// Armes et armures exotiques (noms et perks en français, nom anglais en rappel), tirées du manifest.
+// Arme : itemType 3, tierType 6 ; perks = plugs « intrinsics » et « frames » de ses sockets.
+// Armure : itemType 2, tierType 6 ; perk = plug « intrinsics » exotique.
+// Source de l'arme : DestinyCollectibleDefinition.sourceString.
+// Catalyseur : objet « Catalyseur de <arme> » (effet = ses perks visibles) et triomphe du même nom
+// (stateInfo.obscuredDescription = où l'obtenir, description = comment le débloquer).
+import path from 'node:path';
+
+const ELEMENTS = { 1: 'Cinétique', 2: 'Cryo-électrique', 3: 'Solaire', 4: 'Abyssal', 6: 'Stase', 7: 'Filobscur' };
+const AMMO = { 1: 'Principale', 2: 'Spéciale', 3: 'Lourde' };
+const CLASSES = { 0: 'titan', 1: 'chasseur', 2: 'arcaniste' };
+const PIECES = { 26: 'casque', 27: 'gants', 28: 'torse', 29: 'jambes', 30: 'objet-de-classe' };
+
+// « [Abyssal]Brèches » : les crochets sont des icônes dans le jeu, on les retire.
+const clean = (s) => (s ?? '').replace(/\[[^\]]{1,30}\]/g, '').replace(/\s+/g, ' ').trim();
+const fold = (s) => s.replace(/œ/g, 'oe').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’]/g, "'");
+/** « Catalyseur du Navigateur » / « Le Navigateur » -> « navigateur ». */
+const coreName = (s) => fold(s).replace(/^catalyseur\s+(de la |de l'|du |des |de |d')?/, '').replace(/^(la |le |les |l')/, '').trim();
+const cleanSource = (s) => { const t = clean(s).replace(/^Source\s*:\s*/i, ''); return t ? t.charAt(0).toUpperCase() + t.slice(1) : null; };
+
+/** Une seule définition par nom : celle des Collections, avec rendu, la plus récente. */
+function dedupe(entries) {
+  const best = new Map();
+  const score = ([, i]) => (i.collectibleHash ? 2e9 : 0) + (i.screenshot ? 1e9 : 0) + (i.index ?? 0);
+  for (const e of entries) {
+    const k = e[1].displayProperties.name;
+    if (!best.has(k) || score(e) > score(best.get(k))) best.set(k, e);
+  }
+  return [...best.values()];
+}
+
+export async function buildExotics({ ROOT, itemsFr, itemsEn, collectibles, sandboxPerks, records, slugify, download, report }) {
+  // Index des catalyseurs (objets) et de leurs triomphes, par nom d'arme.
+  const catalystItems = new Map();
+  for (const i of Object.values(itemsFr)) {
+    const n = i.displayProperties?.name;
+    if (n && /^Catalyseur /.test(n) && /masterwork/.test(i.plug?.plugCategoryIdentifier ?? '')) {
+      const k = coreName(n);
+      const prev = catalystItems.get(k);
+      if (!prev || (i.perks?.length ?? 0) > (prev.perks?.length ?? 0)) catalystItems.set(k, i);
+    }
+  }
+  const catalystRecords = new Map();
+  for (const r of Object.values(records)) {
+    const n = r.displayProperties?.name;
+    if (n && /^Catalyseur /.test(n) && !catalystRecords.has(coreName(n))) catalystRecords.set(coreName(n), r);
+  }
+  const catalystFor = (name) => {
+    const k = coreName(name);
+    // Nom identique (« Catalyseur de Gjallarhorn »), sinon triomphe qui cite l'arme (« Catalyseur des Murmures » -> Murmure du Ver).
+    const rec = catalystRecords.get(k) ?? [...catalystRecords.values()].find((r) => fold(r.displayProperties.description ?? '').includes(fold(name)));
+    const item = catalystItems.get(k) ?? (rec ? catalystItems.get(coreName(rec.displayProperties.name)) : undefined);
+    if (!item && !rec) return null;
+    const effets = (item?.perks ?? [])
+      .map((p) => sandboxPerks[p.perkHash])
+      .filter((p) => p?.isDisplayable && p.displayProperties?.name)
+      .map((p) => ({ nom: clean(p.displayProperties.name), description: clean(p.displayProperties.description) }));
+    const where = rec?.stateInfo?.obscuredDescription;
+    return {
+      nom: clean(item?.displayProperties?.name ?? rec?.displayProperties?.name),
+      effets,
+      obtention: where && fold(where) !== fold(rec?.displayProperties?.name ?? '') ? cleanSource(where) : null,
+      deblocage: clean(rec?.displayProperties?.description) || null,
+    };
+  };
+
+  const all = Object.entries(itemsFr).filter(
+    ([, i]) => i.inventory?.tierType === 6 && (i.itemType === 2 || i.itemType === 3) && i.displayProperties?.name && !i.redacted,
+  );
+  const plugsOf = (i, cats) =>
+    (i.sockets?.socketEntries ?? [])
+      .map((s) => itemsFr[s.singleInitialItemHash])
+      .filter((p) => p?.displayProperties?.name && cats.includes(p.plug?.plugCategoryIdentifier))
+      .map((p) => ({ nom: clean(p.displayProperties.name), description: clean(p.displayProperties.description) }))
+      .filter((p, idx, arr) => p.description && arr.findIndex((q) => q.nom === p.nom) === idx);
+
+  const fetchImages = async (kind, slug, i) => {
+    const out = { icon: null, screenshot: null };
+    for (const [k, src, file] of [
+      ['icon', i.displayProperties.icon, `${slug}-icon.jpg`],
+      ['screenshot', i.screenshot, `${slug}.jpg`],
+    ]) {
+      if (!src) continue;
+      const rel = `/images/exotiques/${kind}/${file}`;
+      const st = await download('https://www.bungie.net' + src, path.join(ROOT, 'public', rel));
+      if (st.startsWith('erreur')) report.push(`${i.displayProperties.name} – ${k} : ${st}`);
+      else out[k] = rel;
+    }
+    return out;
+  };
+
+  const weapons = [];
+  for (const [h, i] of dedupe(all.filter(([, i]) => i.itemType === 3))) {
+    const slug = slugify(i.displayProperties.name);
+    weapons.push({
+      hash: Number(h),
+      slug,
+      nom: i.displayProperties.name,
+      nomEn: itemsEn[h]?.displayProperties?.name ?? null,
+      type: i.itemTypeDisplayName,
+      element: ELEMENTS[i.defaultDamageType] ?? null,
+      munition: AMMO[i.equippingBlock?.ammoType] ?? null,
+      perks: plugsOf(i, ['intrinsics', 'frames']).slice(0, 4),
+      source: cleanSource(collectibles[i.collectibleHash]?.sourceString ?? ''),
+      catalyseur: catalystFor(i.displayProperties.name),
+      description: clean(i.flavorText),
+      ...(await fetchImages('armes', slug, i)),
+    });
+  }
+
+  const armors = [];
+  for (const [h, i] of dedupe(all.filter(([, i]) => i.itemType === 2 && CLASSES[i.classType] && PIECES[i.itemSubType]))) {
+    const slug = slugify(i.displayProperties.name);
+    const perk = plugsOf(i, ['intrinsics'])[0] ?? null;
+    if (!perk) continue;
+    armors.push({
+      hash: Number(h),
+      slug,
+      nom: i.displayProperties.name,
+      nomEn: itemsEn[h]?.displayProperties?.name ?? null,
+      classe: CLASSES[i.classType],
+      piece: PIECES[i.itemSubType],
+      perk,
+      ...(await fetchImages('armures', slug, i)),
+    });
+  }
+
+  const byName = (a, b) => a.nom.localeCompare(b.nom, 'fr');
+  return { armes: weapons.sort(byName), armures: armors.sort(byName) };
+}

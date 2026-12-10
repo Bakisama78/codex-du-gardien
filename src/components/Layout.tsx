@@ -1,9 +1,12 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from 'react-router';
 import { Icon } from './Icon';
+import { GuardianPicker } from './GuardianPicker';
 
 const NAV = [
   { to: '/sets', label: 'Catalogue' },
+  { to: '/destinations', label: 'Destinations' },
+  { to: '/exotiques', label: 'Exotiques' },
   { to: '/envie', label: 'Trouve ton set' },
   { to: '/builder', label: 'Constructeur' },
   { to: '/mes-builds', label: 'Mes builds' },
@@ -39,6 +42,7 @@ export function Layout() {
               ))}
             </ul>
           </nav>
+          <GuardianPicker variant="select" className="hidden xl:flex" />
           <button type="button" className="btn btn-ghost md:hidden" aria-expanded={open} aria-controls="menu-mobile" aria-label="Menu" onClick={() => setOpen((o) => !o)}>
             <Icon name={open ? 'close' : 'menu'} />
           </button>
@@ -54,6 +58,7 @@ export function Layout() {
                 </li>
               ))}
             </ul>
+            <GuardianPicker className="border-t border-line px-5 py-3" />
           </nav>
         )}
       </header>

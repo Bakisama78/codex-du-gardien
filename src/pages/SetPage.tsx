@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router';
-import { FAMILY_COLORS, isClassKey, PIECES, SET_BY_SLUG, similarSets, type ClassKey } from '../lib/data';
-import { useDraft, EMPTY_SLOTS } from '../hooks/useStore';
+import { FAMILY_COLORS, isClassKey, PIECES, SET_BY_SLUG, similarSets, slugify, type ClassKey } from '../lib/data';
+import { useDraft, useGuardian, EMPTY_SLOTS } from '../hooks/useStore';
 import { Gallery } from '../components/Gallery';
 import { BonusBlock } from '../components/BonusBlock';
 import { FamilyBadge, FavoriteButton, MetaBadge, TagChip } from '../components/Badges';
@@ -14,8 +14,9 @@ export function SetPage() {
   const set = SET_BY_SLUG.get(slug);
   const [params, setParams] = useSearchParams();
   const c = params.get('classe');
-  const cls: ClassKey = isClassKey(c) ? c : 'titan';
-  const setCls = (k: ClassKey) => setParams(k === 'titan' ? {} : { classe: k }, { replace: true });
+  const { defaultClass } = useGuardian();
+  const cls: ClassKey = isClassKey(c) ? c : defaultClass;
+  const setCls = (k: ClassKey) => setParams(k === defaultClass ? {} : { classe: k }, { replace: true });
   const [draft, setDraft] = useDraft();
   const [added, setAdded] = useState<string | null>(null);
   const navigate = useNavigate();
@@ -32,8 +33,8 @@ export function SetPage() {
       if (placed >= 4) break;
       if (!slots[p.key]) { slots[p.key] = set.slug; placed++; }
     }
-    setDraft({ classe: cls, slots });
-    setAdded(placed > 0 ? `${placed} pièce${placed > 1 ? 's' : ''} ${set.set} dans le constructeur.` : 'Constructeur déjà complet.');
+    setDraft({ ...draft, classe: cls, slots });
+    setAdded(placed > 0 ? `${placed} pièce${placed > 1 ? 's' : ''} ${set.nom} dans le constructeur.` : 'Constructeur déjà complet.');
   };
 
   return (
@@ -53,9 +54,19 @@ export function SetPage() {
               <FamilyBadge family={set.family} />
               {set.meta_s_plus && <MetaBadge />}
             </div>
-            <h1 className="text-5xl leading-none font-bold sm:text-6xl" style={{ textShadow: `0 0 40px ${FAMILY_COLORS[set.family]}22` }}>{set.set}</h1>
+            <h1 className="text-5xl leading-none font-bold sm:text-6xl" style={{ textShadow: `0 0 40px ${FAMILY_COLORS[set.family]}22` }}>{set.nom}</h1>
+            {set.set !== set.nom && <p className="-mt-1 text-sm text-ink-3" lang="en">Nom anglais : {set.set}</p>}
             <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1.5 text-sm">
-              <dt className="text-ink-3">Source</dt><dd className="text-ink">{set.source}</dd>
+              <dt className="text-ink-3">Activité</dt><dd className="font-semibold text-ink">{set.activite}</dd>
+              <dt className="text-ink-3">Planète</dt>
+              <dd className="text-ink">
+                {set.destination ? (
+                  <Link to={`/destinations#${slugify(set.destination)}`} className="underline-offset-4 hover:text-gold hover:underline">{set.destination}</Link>
+                ) : (
+                  <span className="text-ink-3">Hors planète</span>
+                )}
+                {set.correction && <span className="ml-2 text-xs text-ink-3" title={set.correction}>(à vérifier en jeu)</span>}
+              </dd>
               <dt className="text-ink-3">Build</dt>
               <dd className="flex flex-wrap gap-1.5">
                 {set.tags.map((t) => <Link key={t} to={`/sets?tag=${encodeURIComponent(t)}`} className="hover:opacity-80"><TagChip tag={t} /></Link>)}
@@ -68,7 +79,7 @@ export function SetPage() {
 
           <div className="flex flex-wrap gap-2">
             <button type="button" className="btn btn-primary" onClick={addToBuilder}><Icon name="plus" size={16} /> Ajouter au constructeur</button>
-            <FavoriteButton slug={set.slug} name={set.set} withLabel />
+            <FavoriteButton slug={set.slug} name={set.nom} withLabel />
           </div>
           {added && (
             <p role="status" className="animate-fade-up flex flex-wrap items-center gap-2 text-sm text-ink-2">

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router';
-import { altText, coverPiece, FAMILIES, fold, SETS, type ArmorSet } from '../lib/data';
+import { altText, byNom, coverPiece, FAMILIES, fold, SETS, type ArmorSet } from '../lib/data';
 import { useCatalogFilters, type SortKey } from '../hooks/useCatalogFilters';
 import { useFavorites } from '../hooks/useStore';
 import { FilterBar } from '../components/FilterBar';
@@ -11,7 +11,7 @@ import { ArmorImage } from '../components/ArmorImage';
 import { Icon } from '../components/Icon';
 
 const familyOrder = new Map(FAMILIES.map((f, i) => [f.key, i]));
-const haystack = new Map(SETS.map((s) => [s.slug, fold([s.set, s.famille, s.source, s.build, s.bonus2_nom, s.bonus2_effet, s.bonus4_nom, s.bonus4_effet].join(' '))]));
+const haystack = new Map(SETS.map((s) => [s.slug, fold([s.nom, s.set, s.famille, s.source, s.activite, s.destination ?? '', s.build, s.bonus2Fr, s.bonus2_nom, s.bonus2_effet, s.bonus4Fr, s.bonus4_nom, s.bonus4_effet].join(' '))]));
 
 export function CatalogPage() {
   const { filters, update, reset, activeCount } = useCatalogFilters();
@@ -30,7 +30,8 @@ export function CatalogPage() {
       (!filters.fav || favs.includes(s.slug)) &&
       words.every((w) => haystack.get(s.slug)!.includes(w)),
     );
-    const az = (a: ArmorSet, b: ArmorSet) => a.set.localeCompare(b.set, 'fr');
+    // Les cartes affichent l'activité en titre : le tri A → Z suit ce titre, puis le nom du set.
+    const az = (a: ArmorSet, b: ArmorSet) => a.activite.localeCompare(b.activite, 'fr') || byNom(a, b);
     const sorters: Record<SortKey, (a: ArmorSet, b: ArmorSet) => number> = {
       az,
       famille: (a, b) => familyOrder.get(a.family)! - familyOrder.get(b.family)! || az(a, b),
@@ -56,7 +57,7 @@ export function CatalogPage() {
               type="search"
               value={q}
               onChange={(e) => { setQ(e.target.value); update({ q: e.target.value }, { replace: true }); }}
-              placeholder="Nom, bonus, effet, source…"
+              placeholder="Nom, activité, planète, bonus, effet…"
               className="input pl-10"
               autoComplete="off"
             />
@@ -134,18 +135,18 @@ function SetTable({ sets, cls }: { sets: ArmorSet[]; cls: Parameters<typeof SetC
               <tr key={s.slug} className="border-b border-line/60 align-top transition-colors duration-150 last:border-0 hover:bg-surface-2/60">
                 <td className="px-4 py-3">
                   <div className="flex items-center gap-3">
-                    <ArmorImage src={img?.screenshot} alt={altText(s.set, piece, cls)} ratio="aspect-square" className="w-14 shrink-0 rounded-md" />
+                    <ArmorImage src={img?.screenshot} alt={altText(s.nom, piece, cls)} ratio="aspect-square" className="w-14 shrink-0 rounded-md" />
                     <div>
-                      <Link to={`/sets/${s.slug}`} className="font-display text-base font-bold hover:text-gold">{s.set}</Link>
+                      <Link to={`/sets/${s.slug}`} className="font-display text-base font-bold hover:text-gold">{s.nom}</Link>
                       {s.meta_s_plus && <MetaBadge className="ml-2 align-middle" />}
                     </div>
                   </div>
                 </td>
                 <td className="px-4 py-3"><FamilyBadge family={s.family} /><p className="mt-1 text-ink-3">{s.source}</p></td>
-                <td className="max-w-[240px] px-4 py-3"><p className="font-semibold text-ink">{s.bonus2_nom}</p><p className="text-ink-3">{s.bonus2_effet}</p></td>
-                <td className="max-w-[240px] px-4 py-3"><p className="font-semibold text-ink">{s.bonus4_nom}</p><p className="text-ink-3">{s.bonus4_effet}</p></td>
+                <td className="max-w-[240px] px-4 py-3"><p className="font-semibold text-ink">{s.bonus2Fr}</p><p className="text-ink-3">{s.bonus2_effet}</p></td>
+                <td className="max-w-[240px] px-4 py-3"><p className="font-semibold text-ink">{s.bonus4Fr}</p><p className="text-ink-3">{s.bonus4_effet}</p></td>
                 <td className="px-4 py-3 text-ink-2">{s.build}</td>
-                <td className="px-4 py-3"><FavoriteButton slug={s.slug} name={s.set} /></td>
+                <td className="px-4 py-3"><FavoriteButton slug={s.slug} name={s.nom} /></td>
               </tr>
             );
           })}

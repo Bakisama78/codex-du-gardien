@@ -9,7 +9,8 @@ interface Props {
 }
 
 export function BonusBlock({ set, pieces, active, compact }: Props) {
-  const name = pieces === 2 ? set.bonus2_nom : set.bonus4_nom;
+  const name = pieces === 2 ? set.bonus2Fr : set.bonus4Fr;
+  const nameEn = pieces === 2 ? set.bonus2_nom : set.bonus4_nom;
   const effect = pieces === 2 ? set.bonus2_effet : set.bonus4_effet;
   const color = FAMILY_COLORS[set.family];
   const dim = active === false;
@@ -33,6 +34,7 @@ export function BonusBlock({ set, pieces, active, compact }: Props) {
             {active === false && <span className="ml-2">· inactif</span>}
           </p>
           <h4 className={`truncate font-bold ${compact ? 'text-base' : 'text-xl'}`}>{name}</h4>
+          {nameEn !== name && <p className="truncate text-xs text-ink-3" lang="en">{nameEn}</p>}
         </div>
       </div>
       <p className={`mt-3 leading-relaxed text-ink-2 ${compact ? 'text-sm' : 'text-[15px]'}`}>{effect}</p>

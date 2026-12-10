@@ -25,7 +25,7 @@ export function Gallery({ set, cls, onClassChange }: Props) {
   };
 
   return (
-    <section aria-label={`Galerie ${set.set}`} className="flex flex-col gap-4">
+    <section aria-label={`Galerie ${set.nom}`} className="flex flex-col gap-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <ClassToggle value={cls} onChange={onClassChange} label="Classe affichée dans la galerie" />
         <p className="text-sm text-ink-3" aria-live="polite">
@@ -37,12 +37,12 @@ export function Gallery({ set, cls, onClassChange }: Props) {
         type="button"
         onClick={() => img?.screenshot && setZoom(true)}
         className="group relative block w-full overflow-hidden rounded-xl border border-line text-left"
-        aria-label={`Agrandir : ${altText(set.set, piece, cls)}`}
+        aria-label={`Agrandir : ${altText(set.nom, piece, cls)}`}
         disabled={!img?.screenshot}
       >
         <ArmorImage
           src={img?.screenshot}
-          alt={altText(set.set, piece, cls)}
+          alt={altText(set.nom, piece, cls)}
           ratio="aspect-[16/9]"
           eager
           imgClassName="transition-transform duration-[250ms] group-hover:scale-[1.02]"
@@ -75,7 +75,7 @@ export function Gallery({ set, cls, onClassChange }: Props) {
               }}
               className={`group flex flex-col gap-1.5 rounded-lg border p-1.5 text-left transition-colors duration-150 ${on ? 'border-ink-2/70 bg-surface-2' : 'border-line bg-surface hover:border-ink-3/50'}`}
             >
-              <ArmorImage src={t?.icon} alt={altText(set.set, p.key, cls)} ratio="aspect-square" className="rounded-md" />
+              <ArmorImage src={t?.icon} alt={altText(set.nom, p.key, cls)} ratio="aspect-square" className="rounded-md" />
               <span className={`truncate px-0.5 text-[11px] font-medium sm:text-xs ${on ? 'text-ink' : 'text-ink-3'}`}>{p.label}</span>
             </button>
           );
@@ -84,7 +84,7 @@ export function Gallery({ set, cls, onClassChange }: Props) {
 
       {zoom && (
         <Lightbox
-          title={altText(set.set, piece, cls)}
+          title={altText(set.nom, piece, cls)}
           src={img?.screenshot}
           caption={img?.name}
           onClose={() => setZoom(false)}

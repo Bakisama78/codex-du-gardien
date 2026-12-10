@@ -5,6 +5,7 @@ import { SetCard } from '../components/SetCard';
 import { ClassToggle } from '../components/ClassToggle';
 import { Icon } from '../components/Icon';
 import { ArmorImage } from '../components/ArmorImage';
+import { useGuardian } from '../hooks/useStore';
 
 const META = SETS.filter((s) => s.meta_s_plus);
 const HERO = (() => {
@@ -19,7 +20,9 @@ const HERO = (() => {
 const EXAMPLES = ['survie épée', 'DPS boss', 'grenades Solaire', 'orbes équipe'];
 
 export function HomePage() {
-  const [cls, setCls] = useState<ClassKey>('titan');
+  const { defaultClass } = useGuardian();
+  const [picked, setCls] = useState<ClassKey | null>(null);
+  const cls = picked ?? defaultClass;
   const [q, setQ] = useState('');
   const navigate = useNavigate();
   const go = (text: string) => navigate(`/envie?q=${encodeURIComponent(text)}`);
@@ -65,7 +68,7 @@ export function HomePage() {
           </div>
           {HERO && (
             <Link to={`/sets/${HERO.set.slug}`} className="absolute right-6 bottom-6 hidden text-xs text-ink-3 hover:text-ink sm:block">
-              En fond : {HERO.set.set}
+              En fond : {HERO.set.nom}
             </Link>
           )}
         </div>

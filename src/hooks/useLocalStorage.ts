@@ -5,6 +5,8 @@ const cache = new Map<string, { raw: string | null; value: unknown }>();
 
 function read<T>(key: string, fallback: T): T {
   const raw = localStorage.getItem(key);
+  // Rien d'enregistré : la valeur par défaut peut changer (ex. classe du gardien), on ne la met pas en cache.
+  if (raw === null) return fallback;
   const hit = cache.get(key);
   if (hit && hit.raw === raw) return hit.value as T;
   let value: T = fallback;

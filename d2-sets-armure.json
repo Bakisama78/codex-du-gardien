@@ -171,8 +171,8 @@
     "bonus2_nom": "The Ceremony",
     "bonus2_effet": "Exécuter ou réanimer lance un rituel de la Ruche lucente qui booste ta stat de Super.",
     "bonus4_nom": "Lucent Swarm",
-    "bonus4_effet": "Les orbes prolongent le rituel ; les kills d'aptitude font parfois apparaître des papillons Arc.",
-    "build": "Super / Arc",
+    "bonus4_effet": "Les orbes prolongent le rituel ; les kills d'aptitude font parfois apparaître des papillons cryo-électriques.",
+    "build": "Super / Cryo-électrique",
     "meta_s_plus": false
   },
   {
@@ -238,7 +238,7 @@
     "bonus2_effet": "Subir des dégâts fait parfois apparaître un Filin (Threadling).",
     "bonus4_nom": "Knit Together",
     "bonus4_effet": "Après un bris de bouclier, les coups de tes Filins te soignent.",
-    "build": "Filament / Filins",
+    "build": "Filobscur / Filins",
     "meta_s_plus": false
   },
   {
@@ -325,8 +325,8 @@
     "bonus2_nom": "Lucent Transmutation",
     "bonus2_effet": "Exécutions ou kills de mêlée enchaînés créent un pickup élémentaire de ta sous-classe.",
     "bonus4_nom": "Lucent Tithes",
-    "bonus4_effet": "Exécuter un ennemi puissant te soigne et libère des papillons du Néant.",
-    "build": "exécutions / Néant",
+    "bonus4_effet": "Exécuter un ennemi puissant te soigne et libère des papillons abyssaux.",
+    "build": "exécutions / Abyssal",
     "meta_s_plus": false
   },
   {
@@ -337,7 +337,7 @@
     "bonus2_effet": "Grenades ou missiles Nanotech : résistance cumulable aux dégâts à bout portant.",
     "bonus4_nom": "Lethal Weave",
     "bonus4_effet": "Tuer des cibles effilochées rend de l'énergie de grenade, ou des munitions spéciales si elle est pleine.",
-    "build": "Filament / grenades",
+    "build": "Filobscur / grenades",
     "meta_s_plus": false
   },
   {
@@ -447,7 +447,7 @@
     "bonus2_effet": "Amplifié : fusils à fusion, fusion linéaire et armes Heat plus maniables, rechargent et ventilent plus vite.",
     "bonus4_nom": "Shock and Clear",
     "bonus4_effet": "Kills par Jolt ou sur cible Jolt : création de Traces ioniques.",
-    "build": "Arc / fusion",
+    "build": "Cryo-électrique / fusion",
     "meta_s_plus": true
   },
   {
@@ -521,10 +521,10 @@
     "famille": "Portail / Pinnacle",
     "source": "Activités Pinnacle",
     "bonus2_nom": "Gift of the Ley Lines",
-    "bonus2_effet": "Enchaîner les kills en Néant fait apparaître une brèche du Néant.",
+    "bonus2_effet": "Enchaîner les kills abyssaux fait apparaître une brèche abyssale.",
     "bonus4_nom": "Techeun's Foresight",
-    "bonus4_effet": "Après une brèche ramassée, ton prochain kill Néant déclenche une détonation.",
-    "build": "Néant",
+    "bonus4_effet": "Après une brèche ramassée, ton prochain kill abyssal déclenche une détonation.",
+    "build": "Abyssal",
     "meta_s_plus": false
   },
   {
@@ -612,7 +612,7 @@
     "bonus2_effet": "Se déplacer vite accélère la régénération ; sprint à fond = Speed Booster.",
     "bonus4_nom": "Dielectric Drift",
     "bonus4_effet": "Glisser avec Speed Booster électrocute (Jolt) les ennemis devant toi.",
-    "build": "mobilité / Arc",
+    "build": "mobilité / Cryo-électrique",
     "meta_s_plus": false
   }
 ]

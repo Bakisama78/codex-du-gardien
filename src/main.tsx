@@ -14,6 +14,8 @@ import { SetPage } from './pages/SetPage';
 import { BuilderPage } from './pages/BuilderPage';
 import { MyBuildsPage } from './pages/MyBuildsPage';
 import { IntentPage } from './pages/IntentPage';
+import { DestinationsPage } from './pages/DestinationsPage';
+import { ExoticsPage } from './pages/ExoticsPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 
 const router = createBrowserRouter([
@@ -26,6 +28,8 @@ const router = createBrowserRouter([
       { path: '/builder', element: <BuilderPage /> },
       { path: '/mes-builds', element: <MyBuildsPage /> },
       { path: '/envie', element: <IntentPage /> },
+      { path: '/destinations', element: <DestinationsPage /> },
+      { path: '/exotiques', element: <ExoticsPage /> },
       { path: '*', element: <NotFoundPage /> },
     ],
   },
