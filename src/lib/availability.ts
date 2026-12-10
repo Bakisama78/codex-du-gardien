@@ -1,5 +1,5 @@
 import type { ArmorSet } from './data';
-import { CONQUESTS, conquestsForSet } from './conquests';
+import { conquestsForSet } from './loot';
 
 /**
  * Où et quand obtenir chaque set aujourd'hui.
@@ -133,10 +133,9 @@ export const EXTRA_SOURCES: Record<string, ExtraSource[]> = {
 /** Sources d'un set : pass (liste ci-dessus) puis Conquêtes (données générées). */
 export function extraSourcesOf(slug: string): ExtraSource[] {
   const list = [...(EXTRA_SOURCES[slug] ?? [])];
-  const cs = conquestsForSet(slug);
+  const { all, list: cs } = conquestsForSet(slug);
   if (cs.length) {
-    const all = cs.length === CONQUESTS.length;
-    const viaEngram = cs.every((c) => c.setsEngramme.includes(slug));
+    const viaEngram = all;
     list.push({
       kind: 'conquete',
       label: all ? 'Toutes les Conquêtes' : `Conquêtes : ${cs.map((c) => `${c.nom} (${c.niveau})`).join(', ')}`,

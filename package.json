@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "fetch-images": "node scripts/fetch-images.mjs",
     "deploy": "node scripts/deploy.mjs",
-    "conquetes": "node scripts/conquests-data.mjs"
+    "butin": "node scripts/loot-data.mjs"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.1",

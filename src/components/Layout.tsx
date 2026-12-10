@@ -7,7 +7,7 @@ const NAV = [
   { to: '/sets', label: 'Catalogue' },
   { to: '/destinations', label: 'Destinations' },
   { to: '/exotiques', label: 'Exotiques' },
-  { to: '/conquetes', label: 'Conquêtes' },
+  { to: '/butin', label: 'Butin' },
   { to: '/envie', label: 'Trouve ton set' },
   { to: '/builder', label: 'Constructeur' },
   { to: '/mes-builds', label: 'Mes builds' },

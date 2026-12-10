@@ -1,0 +1,2061 @@
+{
+ "verifie": "2026-12-10",
+ "version": "245114.26.10.13.2000-1-bnet.66137",
+ "communConquetes": {
+  "sets": [
+   "techsec"
+  ],
+  "armes": [
+   "Aube de l'aurore",
+   "Calcination d'Achab",
+   "Déclin faustien",
+   "Dispholidus-4fr",
+   "Dissident littoral",
+   "Jurisprudent",
+   "Mercure-A",
+   "Qua Nilus II"
+  ]
+ },
+ "activites": [
+  {
+   "slug": "raid-dernier-voeu",
+   "categorie": "raid",
+   "nom": "Dernier vœu",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Raid",
+   "description": "« L'opportunité de toute une vie. »",
+   "recompense": [],
+   "image": "/images/butin/raid-dernier-voeu.jpg",
+   "sets": [
+    "great-hunt"
+   ],
+   "armes": [
+    "Force Tékienne",
+    "La Suprématie",
+    "Lien séculaire",
+    "Mille voix",
+    "Nation des bêtes",
+    "Os bavard",
+    "Prédateur du zénith",
+    "Transfiguration"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "raid-jardin-du-salut",
+   "categorie": "raid",
+   "nom": "Jardin du Salut",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Raid",
+   "description": "« Le Jardin vous appelle. »",
+   "recompense": [],
+   "image": "/images/butin/raid-jardin-du-salut.jpg",
+   "sets": [
+    "kentarch-3"
+   ],
+   "armes": [
+    "Œil omniscient",
+    "Oracle téméraire",
+    "Prophète de l'apocalypse",
+    "Provenance sacrée",
+    "Récompense de zélote",
+    "Rédemption accumulée",
+    "Tyrannie des cieux",
+    "Vérité antique"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "raid-crypte-de-la-pierre",
+   "categorie": "raid",
+   "nom": "Crypte de la pierre",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Raid",
+   "description": "Les liens de l'héritage doivent être rompus.",
+   "recompense": [],
+   "image": "/images/butin/raid-crypte-de-la-pierre.jpg",
+   "sets": [
+    "legacys-oath"
+   ],
+   "armes": [
+    "Administration",
+    "Commémoration",
+    "Héritage",
+    "Legs",
+    "Postérité",
+    "Regard du lendemain",
+    "Succession"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "raid-le-caveau-de-verre",
+   "categorie": "raid",
+   "nom": "Le Caveau de verre",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Raid",
+   "description": "Sous Vénus, le mal s'agite...",
+   "recompense": [],
+   "image": "/images/butin/raid-le-caveau-de-verre.jpg",
+   "sets": [
+    "atheons-memory"
+   ],
+   "armes": [
+    "Exégèse du Vex",
+    "Grande Faucheuse",
+    "Grande Faucheuse (temps perdu)",
+    "Mesure corrective",
+    "Mesure corrective (temps perdu)",
+    "Vengeance de Heze",
+    "Vengeance de Heze (temps perdu)",
+    "Vengeance de Praedyth",
+    "Vengeance de Praedyth (temps perdu)",
+    "Verdict rendu",
+    "Verdict rendu (temps perdu)",
+    "Vision des confluences",
+    "Vision des confluences (temps perdu)"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "raid-serment-du-disciple",
+   "categorie": "raid",
+   "nom": "Serment du disciple",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Raid",
+   "description": "Le Disciple appelle...",
+   "recompense": [],
+   "image": "/images/butin/raid-serment-du-disciple.jpg",
+   "sets": [
+    "resonant-fury"
+   ],
+   "armes": [
+    "Cataclysmique",
+    "Cataclysmique (expert)",
+    "Délivrance",
+    "Délivrance (expert)",
+    "Insidieuse",
+    "Insidieuse (expert)",
+    "Obligation collective",
+    "Ruine de Lubrae",
+    "Ruine de Lubrae (expert)",
+    "Soumission",
+    "Soumission (expert)",
+    "Tolérance",
+    "Tolérance (expert)"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "raid-la-chute-du-roi",
+   "categorie": "raid",
+   "nom": "La Chute du roi",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Raid",
+   "description": "Longue vie au Roi...",
+   "recompense": [],
+   "image": "/images/butin/raid-la-chute-du-roi.jpg",
+   "sets": [
+    "oryxs-memory"
+   ],
+   "armes": [
+    "Arrêt de Qullim",
+    "Arrêt de Qullim (Tourmenté)",
+    "Châtiment de Merain",
+    "Châtiment de Merain (Tourmenté)",
+    "Défi de Yasmin",
+    "Défi de Yasmin (Tourmenté)",
+    "Fin de Chelchis",
+    "Fin de Chelchis (Tourmenté)",
+    "Fléau de Zaouli",
+    "Fléau de Zaouli (Tourmenté)",
+    "Jugement dernier de Midha",
+    "Jugement dernier de Midha (Tourmenté)",
+    "Once de méchanceté"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "raid-origine-des-cauchemars",
+   "categorie": "raid",
+   "nom": "Origine des Cauchemars",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Raid",
+   "description": "Une sombre menace a pris racine.",
+   "recompense": [],
+   "image": "/images/butin/raid-origine-des-cauchemars.jpg",
+   "sets": [
+    "nezarecs-nightmare"
+   ],
+   "armes": [
+    "Détresse de Koraxis",
+    "Détresse de Koraxis (expert)",
+    "Finalité conditionnelle",
+    "Fureur de Rufus",
+    "Fureur de Rufus (expert)",
+    "Mépris de Briar",
+    "Mépris de Briar (expert)",
+    "Oblation de Nessa",
+    "Oblation de Nessa (expert)",
+    "Révérence de Mykel",
+    "Révérence de Mykel (expert)",
+    "Tristesse d'Acasia",
+    "Tristesse d'Acasia (expert)"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "raid-la-chute-de-cropta",
+   "categorie": "raid",
+   "nom": "La Chute de Cropta",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Raid",
+   "description": "Il attend dans les ténèbres souterraines.",
+   "recompense": [],
+   "image": "/images/butin/raid-la-chute-de-cropta.jpg",
+   "sets": [
+    "crotas-memory"
+   ],
+   "armes": [
+    "Apparition alliée",
+    "Carapace du Gouffre",
+    "Destructeur d'épées",
+    "Destructeur d'épées (expert)",
+    "Gouffre nécrotique",
+    "La Parole de Cropta",
+    "La Parole de Cropta (expert)",
+    "La rébellion de l'Abysse",
+    "La rébellion de l'Abysse (expert)",
+    "Le Chant d'Ir Yût",
+    "Le Chant d'Ir Yût (expert)",
+    "Le décret de l'Âme suprême",
+    "Le décret de l'Âme suprême (expert)",
+    "Les Crocs d'Ir Yût",
+    "Les Crocs d'Ir Yût (expert)"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "raid-oree-du-salut",
+   "categorie": "raid",
+   "nom": "Orée du Salut",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Raid",
+   "description": "Libérez la Lumière.",
+   "recompense": [],
+   "image": "/images/butin/raid-oree-du-salut.jpg",
+   "sets": [
+    "promised"
+   ],
+   "armes": [
+    "Anomalie critique",
+    "Anomalie critique (expert)",
+    "Déviance imminente",
+    "Déviance imminente (expert)",
+    "Euphonie",
+    "Imminence",
+    "Imminence (expert)",
+    "Invalidation",
+    "Invalidation (expert)",
+    "Non-dénouement",
+    "Non-dénouement (expert)",
+    "Summum bonum",
+    "Summum bonum (expert)"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "raid-le-desert-perpetuel",
+   "categorie": "raid",
+   "nom": "Le Désert perpétuel",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Raid",
+   "description": "Franchissez le seuil de l'infini.",
+   "recompense": [],
+   "image": "/images/butin/raid-le-desert-perpetuel.jpg",
+   "sets": [
+    "collective-psyche",
+    "wayward-psyche"
+   ],
+   "armes": [
+    "Antériorité",
+    "Intercalaire",
+    "Lance fugace",
+    "Néant cosmique",
+    "Omniprésence",
+    "Où et quand",
+    "Ovation tourbillonnante",
+    "Pointe sempiternelle",
+    "Possible limite",
+    "Sablier opaque"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "donjon-le-trone-brise",
+   "categorie": "donjon",
+   "nom": "Le Trône brisé",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Donjon",
+   "description": "Affrontez la malédiction qui infeste Cité des rêves.",
+   "recompense": [],
+   "image": "/images/butin/donjon-le-trone-brise.jpg",
+   "sets": [
+    "techeuns-regalia"
+   ],
+   "armes": [],
+   "partages": 0
+  },
+  {
+   "slug": "donjon-fosse-de-l-heresie",
+   "categorie": "donjon",
+   "nom": "Fosse de l'hérésie",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Donjon",
+   "description": "Sous le Port du malheur, la Ruche garde ses plus sombres secrets.",
+   "recompense": [],
+   "image": "/images/butin/donjon-fosse-de-l-heresie.jpg",
+   "sets": [
+    "apostates-blade"
+   ],
+   "armes": [
+    "Prémonition"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "donjon-prophetie",
+   "categorie": "donjon",
+   "nom": "Prophétie",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Donjon",
+   "description": "Entrez dans le royaume des Neuf et posez la question suivante : « Quelle est la nature des Ténèbres ? »",
+   "recompense": [],
+   "image": "/images/butin/donjon-prophetie.jpg",
+   "sets": [
+    "coda"
+   ],
+   "armes": [
+    "Décideur",
+    "Dernier souffle",
+    "Espace négatif",
+    "Heure la plus sombre",
+    "ICÉLOS_FàP_v1.0.2",
+    "ICÉLOS_R_v1.0.2",
+    "Implacable",
+    "Jugement",
+    "Longue marche",
+    "Morsure de la veuve",
+    "Mort subite",
+    "Procureur",
+    "Taule",
+    "Verdict expéditif",
+    "Vipère de la mort"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "donjon-etreinte-de-l-avarice",
+   "categorie": "donjon",
+   "nom": "Étreinte de l'avarice",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Donjon",
+   "description": "Une mise en garde pour les aventuriers souhaitant abandonner leur humanité en échange de trésors.",
+   "recompense": [],
+   "image": "/images/butin/donjon-etreinte-de-l-avarice.jpg",
+   "sets": [
+    "yearning-echo"
+   ],
+   "armes": [
+    "Eyasluna",
+    "Héros des âges",
+    "Matador 64",
+    "Vue d'aigle"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "donjon-dualite",
+   "categorie": "donjon",
+   "nom": "Dualité",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Donjon",
+   "description": "Plongez dans l'esprit de l'empereur en exil à la recherche de sombres secrets.",
+   "recompense": [],
+   "image": "/images/butin/donjon-dualite.jpg",
+   "sets": [
+    "deep-explorer"
+   ],
+   "armes": [
+    "Cardiombre",
+    "Chasse-tempête",
+    "Dé pipé",
+    "Effroi sans fin",
+    "Impardonnable",
+    "L'Épicurien",
+    "Nouveau but"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "donjon-fleche-de-la-vigie",
+   "categorie": "donjon",
+   "nom": "Flèche de la vigie",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Donjon",
+   "description": "Les machinations vont bon train dans ces ruines envahies de poussière. Mettez-y un terme.",
+   "recompense": [],
+   "image": "/images/butin/donjon-fleche-de-la-vigie.jpg",
+   "sets": [
+    "tm-custom"
+   ],
+   "armes": [
+    "Bras long",
+    "Carabine de septième Séraphin",
+    "Hiérarchie des besoins",
+    "Revolver d'officier de septième Séraphin",
+    "Terminus : Horizon",
+    "Vigile liminaire",
+    "Vol violent"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "donjon-fantomes-des-profondeurs",
+   "categorie": "donjon",
+   "nom": "Fantômes des Profondeurs",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Donjon",
+   "description": "Noyez-vous dans les profondeurs ou élevez-vous.",
+   "recompense": [],
+   "image": "/images/butin/donjon-fantomes-des-profondeurs.jpg",
+   "sets": [
+    "taken-king"
+   ],
+   "armes": [
+    "Appétit rapace",
+    "Chance obséquieuse",
+    "De glace",
+    "Épitaphe du Nouveau-Pacifique",
+    "Le Navigateur",
+    "Pas de quartier"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "donjon-ruine-de-la-guerriere",
+   "categorie": "donjon",
+   "nom": "Ruine de la Guerrière",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Donjon",
+   "description": "Nichés au plus profond des montagnes de la ZME, des Infâmes revendiquent un château de l'Âge noir contenant de dangereuses reliques. Une vengeance corrompue couve dans ses bas-fonds.",
+   "recompense": [],
+   "image": "/images/butin/donjon-ruine-de-la-guerriere.jpg",
+   "sets": [
+    "dark-age"
+   ],
+   "armes": [
+    "Bonté redevable",
+    "Faucille du Culte draconique",
+    "Lance de Naeem",
+    "Lignée enterrée",
+    "Murmure vengeur"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "donjon-hote-vesper",
+   "categorie": "donjon",
+   "nom": "Hôte Vesper",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Donjon",
+   "description": "Défiez l'algorithme. Tranchez dans sa toile.",
+   "recompense": [],
+   "image": "/images/butin/donjon-hote-vesper.jpg",
+   "sets": [
+    "spacewalk"
+   ],
+   "armes": [
+    "Arrêt gravitationnel SV",
+    "Bâton de vitesse SV",
+    "Brise-glace",
+    "Inhibiteur refroidissant SV",
+    "Propulseur pyroélectrique SV"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "donjon-dogme-fragmente",
+   "categorie": "donjon",
+   "nom": "Dogme fragmenté",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Donjon",
+   "description": "Les caveaux les plus profonds regorgent de puissance.",
+   "recompense": [],
+   "image": "/images/butin/donjon-dogme-fragmente.jpg",
+   "sets": [
+    "flain"
+   ],
+   "armes": [
+    "Foreuse finale",
+    "Sans amour",
+    "Sans mérite",
+    "Sans voix"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "donjon-equilibre",
+   "categorie": "donjon",
+   "nom": "Équilibre",
+   "niveau": null,
+   "ordre": 0,
+   "type": "Donjon",
+   "description": "Entre le feu et l'ombre, le chemin de l'harmonie.",
+   "recompense": [],
+   "image": "/images/butin/donjon-equilibre.jpg",
+   "sets": [
+    "sage-protector"
+   ],
+   "armes": [
+    "Acharnement",
+    "Complot raffiné",
+    "Griffe renfrognée",
+    "Haut Tyran",
+    "Hoirie",
+    "Idéal zélé",
+    "Le Précurseur",
+    "Ombre voltaïque"
+   ],
+   "partages": 0
+  },
+  {
+   "slug": "conquete-ultime-la-lame-lumiere",
+   "categorie": "conquete",
+   "nom": "La Lame-Lumière",
+   "niveau": "Ultime",
+   "ordre": 3,
+   "type": "Mission",
+   "description": "Récupérez un artéfact sur un monument dédié à Oryx, situé dans les marais du monde du trône de Savathûn.",
+   "recompense": [
+    "Équipement des Opérations d'escouade (Engramme de palier 5)"
+   ],
+   "image": "/images/butin/conquete-ultime-la-lame-lumiere.jpg",
+   "sets": [],
+   "armes": [],
+   "partages": 19
+  },
+  {
+   "slug": "conquete-grand-maitre-braquage-sur-mars",
+   "categorie": "conquete",
+   "nom": "Braquage sur Mars",
+   "niveau": "Grand-maître",
+   "ordre": 2,
+   "type": "Mission",
+   "description": "Attaquez le campus légendaire du Futurescape de BrayTech sur Mars pour récupérer les fragments de code de l'esprit inférieur Charlemagne.",
+   "recompense": [
+    "Équipement des Opérations d'escouade (Engramme de palier 5)"
+   ],
+   "image": "/images/butin/conquete-grand-maitre-braquage-sur-mars.jpg",
+   "sets": [],
+   "armes": [],
+   "partages": 19
+  },
+  {
+   "slug": "conquete-grand-maitre-bastion-ecarlate",
+   "categorie": "conquete",
+   "nom": "Bastion écarlate",
+   "niveau": "Grand-maître",
+   "ordre": 2,
+   "type": "Mission",
+   "description": "Enquêtez sur le Bastion écarlate récemment érigé et découvrez sa sombre utilité.",
+   "recompense": [
+    "Équipement des Opérations d'escouade (Engramme de palier 5)"
+   ],
+   "image": "/images/butin/conquete-grand-maitre-bastion-ecarlate.jpg",
+   "sets": [],
+   "armes": [],
+   "partages": 19
+  },
+  {
+   "slug": "conquete-grand-maitre-trafiquant-d-armes",
+   "categorie": "conquete",
+   "nom": "Trafiquant d'armes",
+   "niveau": "Grand-maître",
+   "ordre": 2,
+   "type": "Mission",
+   "description": "Mettez fin à l'influence d'un artilleur notoire qui fournit des armes à la Légion de l'Ombre.",
+   "recompense": [
+    "Équipement des Opérations d'escouade (Engramme de palier 5)"
+   ],
+   "image": "/images/butin/conquete-grand-maitre-trafiquant-d-armes.jpg",
+   "sets": [
+    "ferropotent"
+   ],
+   "armes": [
+    "Fusil à pompe éprouvé de Hawthorne",
+    "Je-ne-sais-quoi",
+    "Keraunios",
+    "Le Flambeau",
+    "Monodie-44",
+    "Motif-41",
+    "Nox Sidereal IV",
+    "Psi Aeterna IV",
+    "Quatre-vingt-six",
+    "Soir SI4",
+    "Triple lauréat"
+   ],
+   "partages": 31
+  },
+  {
+   "slug": "conquete-grand-maitre-zme-indocile",
+   "categorie": "conquete",
+   "nom": "ZME indocile",
+   "niveau": "Grand-maître",
+   "ordre": 2,
+   "type": "Mission",
+   "description": "Libérez les prisonniers d'un avant-poste de la Pyramide de la Légion de l'Ombre dans la ZME.",
+   "recompense": [
+    "Équipement des Opérations d'escouade (Engramme de palier 5)"
+   ],
+   "image": "/images/butin/conquete-grand-maitre-zme-indocile.jpg",
+   "sets": [],
+   "armes": [],
+   "partages": 30
+  },
+  {
+   "slug": "conquete-grand-maitre-heliostat",
+   "categorie": "conquete",
+   "nom": "Héliostat",
+   "niveau": "Grand-maître",
+   "ordre": 2,
+   "type": "Mission exotique",
+   "description": "Infiltrez-vous dans un complexe de l'Âge d'or oublié pour empêcher le Chef d'orchestre de lancer un WARSAT dangereusement modifié.",
+   "recompense": [
+    "Équipement des Opérations d'escouade (Engramme de palier 5)"
+   ],
+   "image": "/images/butin/conquete-grand-maitre-heliostat.jpg",
+   "sets": [
+    "bushido"
+   ],
+   "armes": [
+    "Brume séraphique",
+    "Chance incroyable",
+    "Le Héron",
+    "Mémorisateur forcé",
+    "Micromort",
+    "Mort romantique",
+    "Phoneutria Fera",
+    "Pré-Astyanax IV",
+    "Pterois-4fr",
+    "Racine repliée",
+    "Roi Orféo",
+    "Sixième sens",
+    "Submersion",
+    "Synanceia",
+    "Tâche à accomplir",
+    "Taeniura",
+    "Théodolite",
+    "Trachinus",
+    "Tranchant inflexible"
+   ],
+   "partages": 22
+  },
+  {
+   "slug": "conquete-grand-maitre-disgrace",
+   "categorie": "conquete",
+   "nom": "Disgrâce",
+   "niveau": "Grand-maître",
+   "ordre": 2,
+   "type": "Mission",
+   "description": "Terrassez Navôta, la Prêtresse de la Ruche déshonorée dans le Cosmodrome.",
+   "recompense": [
+    "Équipement des Opérations d'escouade (Engramme de palier 5)"
+   ],
+   "image": "/images/butin/conquete-grand-maitre-disgrace.jpg",
+   "sets": [],
+   "armes": [],
+   "partages": 19
+  },
+  {
+   "slug": "conquete-maitrise-forteresse-du-chef-d-orchestre",
+   "categorie": "conquete",
+   "nom": "Forteresse du Chef d'orchestre",
+   "niveau": "Maîtrise",
+   "ordre": 1,
+   "type": "Mission",
+   "description": "Affrontez les forces du Chef d'orchestre sur les champs de bataille disputés de l'Ancienne Russie. Combattez dans plusieurs zones d'opération, dont un complexe militaire de l'Âge d'or ou encore une forteresse abandonnée des Déchus. Sécurisez des artéfacts précieux de l'Âge d'or avant vos ennemis !",
+   "recompense": [
+    "Équipement des Opérations d'escouade (Engramme de palier 4)"
+   ],
+   "image": "/images/butin/conquete-maitrise-forteresse-du-chef-d-orchestre.jpg",
+   "sets": [],
+   "armes": [],
+   "partages": 19
+  },
+  {
+   "slug": "conquete-maitrise-derealisation",
+   "categorie": "conquete",
+   "nom": "Déréalisation",
+   "niveau": "Maîtrise",
+   "ordre": 1,
+   "type": "Mission exotique",
+   "description": "Enquêtez sur la source d'un mystérieux pouvoir corrompu et revendiquez-le avant que quelqu'un d'autre ne le fasse.",
+   "recompense": [
+    "Équipement des Opérations d'escouade (Engramme de palier 4)"
+   ],
+   "image": "/images/butin/conquete-maitrise-derealisation.jpg",
+   "sets": [],
+   "armes": [],
+   "partages": 21
+  },
+  {
+   "slug": "conquete-ultime-bouclier-de-seraphin",
+   "categorie": "conquete",
+   "nom": "Bouclier de Séraphin",
+   "niveau": "Ultime",
+   "ordre": 3,
+   "type": "Mission exotique",
+   "description": "Infiltrez la station de Séraphin qui orbite autour de la Terre pour implanter un virus dans le réseau des WARSAT.",
+   "recompense": [
+    "Équipement des Opérations d'escouade (Engramme de palier 5)"
+   ],
+   "image": "/images/butin/conquete-ultime-bouclier-de-seraphin.jpg",
+   "sets": [],
+   "armes": [],
+   "partages": 21
+  },
+  {
+   "slug": "conquete-expert-geole-tenebreuse",
+   "categorie": "conquete",
+   "nom": "Geôle ténébreuse",
+   "niveau": "Expert",
+   "ordre": 0,
+   "type": "Mission",
+   "description": "Poursuivez la Ruche dans la prison au fond du Cuirassé.",
+   "recompense": [
+    "Équipement des Opérations d'escouade (Engramme de palier 3)"
+   ],
+   "image": "/images/butin/conquete-expert-geole-tenebreuse.jpg",
+   "sets": [],
+   "armes": [],
+   "partages": 30
+  },
+  {
+   "slug": "conquete-expert-lune",
+   "categorie": "conquete",
+   "nom": "Lune",
+   "niveau": "Expert",
+   "ordre": 0,
+   "type": "Mission",
+   "description": "Infiltrez un bunker de Séraphin enfoui sous la poussière de la Lune pour récupérer les fragments de code de l'esprit inférieur Malahayati.",
+   "recompense": [
+    "Équipement des Opérations d'escouade (Engramme de palier 3)"
+   ],
+   "image": "/images/butin/conquete-expert-lune.jpg",
+   "sets": [],
+   "armes": [],
+   "partages": 19
+  }
+ ],
+ "armes": {
+  "Force Tékienne": {
+   "type": "Fusil à fusion",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/force-tekienne.jpg"
+  },
+  "La Suprématie": {
+   "type": "Fusil de précision",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/la-suprematie.jpg"
+  },
+  "Lien séculaire": {
+   "type": "Fusil automatique",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/lien-seculaire.jpg"
+  },
+  "Mille voix": {
+   "type": "Fusil à fusion",
+   "element": "Solaire",
+   "exotique": true,
+   "icon": "/images/butin/armes/mille-voix.jpg"
+  },
+  "Nation des bêtes": {
+   "type": "Revolver",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/nation-des-betes.jpg"
+  },
+  "Os bavard": {
+   "type": "Fusil à impulsion",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/os-bavard.jpg"
+  },
+  "Prédateur du zénith": {
+   "type": "Lance-roquettes",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/predateur-du-zenith.jpg"
+  },
+  "Transfiguration": {
+   "type": "Fusil d'éclaireur",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/transfiguration.jpg"
+  },
+  "Œil omniscient": {
+   "type": "Fusil de précision",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/il-omniscient.jpg"
+  },
+  "Oracle téméraire": {
+   "type": "Fusil automatique",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/oracle-temeraire.jpg"
+  },
+  "Prophète de l'apocalypse": {
+   "type": "Fusil à pompe",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/prophete-de-l-apocalypse.jpg"
+  },
+  "Provenance sacrée": {
+   "type": "Fusil à impulsion",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/provenance-sacree.jpg"
+  },
+  "Récompense de zélote": {
+   "type": "Fusil à fusion",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/recompense-de-zelote.jpg"
+  },
+  "Rédemption accumulée": {
+   "type": "Arc de combat",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/redemption-accumulee.jpg"
+  },
+  "Tyrannie des cieux": {
+   "type": "Arc de combat",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/tyrannie-des-cieux.jpg"
+  },
+  "Vérité antique": {
+   "type": "Revolver",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/verite-antique.jpg"
+  },
+  "Administration": {
+   "type": "Fusil d'éclaireur",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/administration.jpg"
+  },
+  "Commémoration": {
+   "type": "Mitrailleuse",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/commemoration.jpg"
+  },
+  "Héritage": {
+   "type": "Fusil à pompe",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/heritage.jpg"
+  },
+  "Legs": {
+   "type": "Épée",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/legs.jpg"
+  },
+  "Postérité": {
+   "type": "Revolver",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/posterite.jpg"
+  },
+  "Regard du lendemain": {
+   "type": "Lance-roquettes",
+   "element": "Solaire",
+   "exotique": true,
+   "icon": "/images/butin/armes/regard-du-lendemain.jpg"
+  },
+  "Succession": {
+   "type": "Fusil de précision",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/succession.jpg"
+  },
+  "Exégèse du Vex": {
+   "type": "Fusil à fusion",
+   "element": "Solaire",
+   "exotique": true,
+   "icon": "/images/butin/armes/exegese-du-vex.jpg"
+  },
+  "Grande Faucheuse": {
+   "type": "Revolver",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/grande-faucheuse.jpg"
+  },
+  "Grande Faucheuse (temps perdu)": {
+   "type": "Revolver",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/grande-faucheuse-temps-perdu.jpg"
+  },
+  "Mesure corrective": {
+   "type": "Mitrailleuse",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/mesure-corrective.jpg"
+  },
+  "Mesure corrective (temps perdu)": {
+   "type": "Mitrailleuse",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/mesure-corrective-temps-perdu.jpg"
+  },
+  "Vengeance de Heze": {
+   "type": "Lance-roquettes",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/vengeance-de-heze.jpg"
+  },
+  "Vengeance de Heze (temps perdu)": {
+   "type": "Lance-roquettes",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/vengeance-de-heze-temps-perdu.jpg"
+  },
+  "Vengeance de Praedyth": {
+   "type": "Fusil de précision",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/vengeance-de-praedyth.jpg"
+  },
+  "Vengeance de Praedyth (temps perdu)": {
+   "type": "Fusil de précision",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/vengeance-de-praedyth-temps-perdu.jpg"
+  },
+  "Verdict rendu": {
+   "type": "Fusil à pompe",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/verdict-rendu.jpg"
+  },
+  "Verdict rendu (temps perdu)": {
+   "type": "Fusil à pompe",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/verdict-rendu-temps-perdu.jpg"
+  },
+  "Vision des confluences": {
+   "type": "Fusil d'éclaireur",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/vision-des-confluences.jpg"
+  },
+  "Vision des confluences (temps perdu)": {
+   "type": "Fusil d'éclaireur",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/vision-des-confluences-temps-perdu.jpg"
+  },
+  "Cataclysmique": {
+   "type": "Fusil à fusion linéaire",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/cataclysmique.jpg"
+  },
+  "Cataclysmique (expert)": {
+   "type": "Fusil à fusion linéaire",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/cataclysmique-expert.jpg"
+  },
+  "Délivrance": {
+   "type": "Fusil à fusion",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/delivrance.jpg"
+  },
+  "Délivrance (expert)": {
+   "type": "Fusil à fusion",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/delivrance-expert.jpg"
+  },
+  "Insidieuse": {
+   "type": "Fusil à impulsion",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/insidieuse.jpg"
+  },
+  "Insidieuse (expert)": {
+   "type": "Fusil à impulsion",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/insidieuse-expert.jpg"
+  },
+  "Obligation collective": {
+   "type": "Fusil à impulsion",
+   "element": "Abyssal",
+   "exotique": true,
+   "icon": "/images/butin/armes/obligation-collective.jpg"
+  },
+  "Ruine de Lubrae": {
+   "type": "Glaive",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/ruine-de-lubrae.jpg"
+  },
+  "Ruine de Lubrae (expert)": {
+   "type": "Glaive",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/ruine-de-lubrae-expert.jpg"
+  },
+  "Soumission": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/soumission.jpg"
+  },
+  "Soumission (expert)": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/soumission-expert.jpg"
+  },
+  "Tolérance": {
+   "type": "Lance-grenades",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/tolerance.jpg"
+  },
+  "Tolérance (expert)": {
+   "type": "Lance-grenades",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/tolerance-expert.jpg"
+  },
+  "Arrêt de Qullim": {
+   "type": "Mitrailleuse",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/arret-de-qullim.jpg"
+  },
+  "Arrêt de Qullim (Tourmenté)": {
+   "type": "Mitrailleuse",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/arret-de-qullim-tourmente.jpg"
+  },
+  "Châtiment de Merain": {
+   "type": "Fusil à impulsion",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/chatiment-de-merain.jpg"
+  },
+  "Châtiment de Merain (Tourmenté)": {
+   "type": "Fusil à impulsion",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/chatiment-de-merain-tourmente.jpg"
+  },
+  "Défi de Yasmin": {
+   "type": "Fusil de précision",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/defi-de-yasmin.jpg"
+  },
+  "Défi de Yasmin (Tourmenté)": {
+   "type": "Fusil de précision",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/defi-de-yasmin-tourmente.jpg"
+  },
+  "Fin de Chelchis": {
+   "type": "Fusil d'éclaireur",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/fin-de-chelchis.jpg"
+  },
+  "Fin de Chelchis (Tourmenté)": {
+   "type": "Fusil d'éclaireur",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/fin-de-chelchis-tourmente.jpg"
+  },
+  "Fléau de Zaouli": {
+   "type": "Revolver",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/fleau-de-zaouli.jpg"
+  },
+  "Fléau de Zaouli (Tourmenté)": {
+   "type": "Revolver",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/fleau-de-zaouli-tourmente.jpg"
+  },
+  "Jugement dernier de Midha": {
+   "type": "Fusil à fusion",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/jugement-dernier-de-midha.jpg"
+  },
+  "Jugement dernier de Midha (Tourmenté)": {
+   "type": "Fusil à fusion",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/jugement-dernier-de-midha-tourmente.jpg"
+  },
+  "Once de méchanceté": {
+   "type": "Fusil d'éclaireur",
+   "element": "Cinétique",
+   "exotique": true,
+   "icon": "/images/butin/armes/once-de-mechancete.jpg"
+  },
+  "Détresse de Koraxis": {
+   "type": "Lance-grenades",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/detresse-de-koraxis.jpg"
+  },
+  "Détresse de Koraxis (expert)": {
+   "type": "Lance-grenades",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/detresse-de-koraxis-expert.jpg"
+  },
+  "Finalité conditionnelle": {
+   "type": "Fusil à pompe",
+   "element": "Stase",
+   "exotique": true,
+   "icon": "/images/butin/armes/finalite-conditionnelle.jpg"
+  },
+  "Fureur de Rufus": {
+   "type": "Fusil automatique",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/fureur-de-rufus.jpg"
+  },
+  "Fureur de Rufus (expert)": {
+   "type": "Fusil automatique",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/fureur-de-rufus-expert.jpg"
+  },
+  "Mépris de Briar": {
+   "type": "Fusil à fusion linéaire",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/mepris-de-briar.jpg"
+  },
+  "Mépris de Briar (expert)": {
+   "type": "Fusil à fusion linéaire",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/mepris-de-briar-expert.jpg"
+  },
+  "Oblation de Nessa": {
+   "type": "Fusil à pompe",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/oblation-de-nessa.jpg"
+  },
+  "Oblation de Nessa (expert)": {
+   "type": "Fusil à pompe",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/oblation-de-nessa-expert.jpg"
+  },
+  "Révérence de Mykel": {
+   "type": "Pistolet",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/reverence-de-mykel.jpg"
+  },
+  "Révérence de Mykel (expert)": {
+   "type": "Pistolet",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/reverence-de-mykel-expert.jpg"
+  },
+  "Tristesse d'Acasia": {
+   "type": "Fusil à rayon",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/tristesse-d-acasia.jpg"
+  },
+  "Tristesse d'Acasia (expert)": {
+   "type": "Fusil à rayon",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/tristesse-d-acasia-expert.jpg"
+  },
+  "Apparition alliée": {
+   "type": "Fusil automatique",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/apparition-alliee.jpg"
+  },
+  "Carapace du Gouffre": {
+   "type": "Fusil automatique",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/carapace-du-gouffre.jpg"
+  },
+  "Destructeur d'épées": {
+   "type": "Fusil à pompe",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/destructeur-d-epees.jpg"
+  },
+  "Destructeur d'épées (expert)": {
+   "type": "Fusil à pompe",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/destructeur-d-epees-expert.jpg"
+  },
+  "Gouffre nécrotique": {
+   "type": "Fusil automatique",
+   "element": "Cinétique",
+   "exotique": true,
+   "icon": "/images/butin/armes/gouffre-necrotique.jpg"
+  },
+  "La Parole de Cropta": {
+   "type": "Revolver",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/la-parole-de-cropta.jpg"
+  },
+  "La Parole de Cropta (expert)": {
+   "type": "Revolver",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/la-parole-de-cropta-expert.jpg"
+  },
+  "La rébellion de l'Abysse": {
+   "type": "Fusil automatique",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/la-rebellion-de-l-abysse.jpg"
+  },
+  "La rébellion de l'Abysse (expert)": {
+   "type": "Fusil automatique",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/la-rebellion-de-l-abysse-expert.jpg"
+  },
+  "Le Chant d'Ir Yût": {
+   "type": "Mitrailleuse",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/le-chant-d-ir-yut.jpg"
+  },
+  "Le Chant d'Ir Yût (expert)": {
+   "type": "Mitrailleuse",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/le-chant-d-ir-yut-expert.jpg"
+  },
+  "Le décret de l'Âme suprême": {
+   "type": "Fusil à impulsion",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/le-decret-de-l-ame-supreme.jpg"
+  },
+  "Le décret de l'Âme suprême (expert)": {
+   "type": "Fusil à impulsion",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/le-decret-de-l-ame-supreme-expert.jpg"
+  },
+  "Les Crocs d'Ir Yût": {
+   "type": "Fusil d'éclaireur",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/les-crocs-d-ir-yut.jpg"
+  },
+  "Les Crocs d'Ir Yût (expert)": {
+   "type": "Fusil d'éclaireur",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/les-crocs-d-ir-yut-expert.jpg"
+  },
+  "Anomalie critique": {
+   "type": "Fusil de précision",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/anomalie-critique.jpg"
+  },
+  "Anomalie critique (expert)": {
+   "type": "Fusil de précision",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/anomalie-critique-expert.jpg"
+  },
+  "Déviance imminente": {
+   "type": "Glaive",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/deviance-imminente.jpg"
+  },
+  "Déviance imminente (expert)": {
+   "type": "Glaive",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/deviance-imminente-expert.jpg"
+  },
+  "Euphonie": {
+   "type": "Fusil à fusion linéaire",
+   "element": "Filobscur",
+   "exotique": true,
+   "icon": "/images/butin/armes/euphonie.jpg"
+  },
+  "Imminence": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/imminence.jpg"
+  },
+  "Imminence (expert)": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/imminence-expert.jpg"
+  },
+  "Invalidation": {
+   "type": "Fusil à impulsion",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/invalidation.jpg"
+  },
+  "Invalidation (expert)": {
+   "type": "Fusil à impulsion",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/invalidation-expert.jpg"
+  },
+  "Non-dénouement": {
+   "type": "Arc de combat",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/non-denouement.jpg"
+  },
+  "Non-dénouement (expert)": {
+   "type": "Arc de combat",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/non-denouement-expert.jpg"
+  },
+  "Summum bonum": {
+   "type": "Épée",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/summum-bonum.jpg"
+  },
+  "Summum bonum (expert)": {
+   "type": "Épée",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/summum-bonum-expert.jpg"
+  },
+  "Antériorité": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/anteriorite.jpg"
+  },
+  "Intercalaire": {
+   "type": "Fusil automatique",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/intercalaire.jpg"
+  },
+  "Lance fugace": {
+   "type": "Fusil de précision",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/lance-fugace.jpg"
+  },
+  "Néant cosmique": {
+   "type": "Fusil à pompe",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/neant-cosmique.jpg"
+  },
+  "Omniprésence": {
+   "type": "Lance-grenades",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/omnipresence.jpg"
+  },
+  "Où et quand": {
+   "type": "Lance-roquettes",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/ou-et-quand.jpg"
+  },
+  "Ovation tourbillonnante": {
+   "type": "Lance-roquettes",
+   "element": "Filobscur",
+   "exotique": true,
+   "icon": "/images/butin/armes/ovation-tourbillonnante.jpg"
+  },
+  "Pointe sempiternelle": {
+   "type": "Fusil automatique",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/pointe-sempiternelle.jpg"
+  },
+  "Possible limite": {
+   "type": "Fusil à fusion",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/possible-limite.jpg"
+  },
+  "Sablier opaque": {
+   "type": "Arc de combat",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/sablier-opaque.jpg"
+  },
+  "Prémonition": {
+   "type": "Fusil à impulsion",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/premonition.jpg"
+  },
+  "Décideur": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/decideur.jpg"
+  },
+  "Dernier souffle": {
+   "type": "Fusil automatique",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/dernier-souffle.jpg"
+  },
+  "Espace négatif": {
+   "type": "Épée",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/espace-negatif.jpg"
+  },
+  "Heure la plus sombre": {
+   "type": "Fusil à impulsion",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/heure-la-plus-sombre.jpg"
+  },
+  "ICÉLOS_FàP_v1.0.2": {
+   "type": "Fusil à pompe",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/icelos-fap-v1-0-2.jpg"
+  },
+  "ICÉLOS_R_v1.0.2": {
+   "type": "Revolver",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/icelos-r-v1-0-2.jpg"
+  },
+  "Implacable": {
+   "type": "Fusil à impulsion",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/implacable.jpg"
+  },
+  "Jugement": {
+   "type": "Revolver",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/jugement.jpg"
+  },
+  "Longue marche": {
+   "type": "Fusil de précision",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/longue-marche.jpg"
+  },
+  "Morsure de la veuve": {
+   "type": "Fusil de précision",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/morsure-de-la-veuve.jpg"
+  },
+  "Mort subite": {
+   "type": "Fusil à pompe",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/mort-subite.jpg"
+  },
+  "Procureur": {
+   "type": "Fusil automatique",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/procureur.jpg"
+  },
+  "Taule": {
+   "type": "Lance-roquettes",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/taule.jpg"
+  },
+  "Verdict expéditif": {
+   "type": "Pistolet",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/verdict-expeditif.jpg"
+  },
+  "Vipère de la mort": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/vipere-de-la-mort.jpg"
+  },
+  "Eyasluna": {
+   "type": "Revolver",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/eyasluna.jpg"
+  },
+  "Héros des âges": {
+   "type": "Épée",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/heros-des-ages.jpg"
+  },
+  "Matador 64": {
+   "type": "Fusil à pompe",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/matador-64.jpg"
+  },
+  "Vue d'aigle": {
+   "type": "Fusil de précision",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/vue-d-aigle.jpg"
+  },
+  "Cardiombre": {
+   "type": "Épée",
+   "element": "Abyssal",
+   "exotique": true,
+   "icon": "/images/butin/armes/cardiombre.jpg"
+  },
+  "Chasse-tempête": {
+   "type": "Fusil à fusion linéaire",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/chasse-tempete.jpg"
+  },
+  "Dé pipé": {
+   "type": "Mitrailleuse",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/de-pipe.jpg"
+  },
+  "Effroi sans fin": {
+   "type": "Lance-grenades",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/effroi-sans-fin.jpg"
+  },
+  "Impardonnable": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/impardonnable.jpg"
+  },
+  "L'Épicurien": {
+   "type": "Fusil à fusion",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/l-epicurien.jpg"
+  },
+  "Nouveau but": {
+   "type": "Fusil à impulsion",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/nouveau-but.jpg"
+  },
+  "Bras long": {
+   "type": "Fusil d'éclaireur",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/bras-long.jpg"
+  },
+  "Carabine de septième Séraphin": {
+   "type": "Fusil automatique",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/carabine-de-septieme-seraphin.jpg"
+  },
+  "Hiérarchie des besoins": {
+   "type": "Arc de combat",
+   "element": "Solaire",
+   "exotique": true,
+   "icon": "/images/butin/armes/hierarchie-des-besoins.jpg"
+  },
+  "Revolver d'officier de septième Séraphin": {
+   "type": "Revolver",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/revolver-d-officier-de-septieme-seraphin.jpg"
+  },
+  "Terminus : Horizon": {
+   "type": "Mitrailleuse",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/terminus-horizon.jpg"
+  },
+  "Vigile liminaire": {
+   "type": "Pistolet",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/vigile-liminaire.jpg"
+  },
+  "Vol violent": {
+   "type": "Lance-grenades",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/vol-violent.jpg"
+  },
+  "Appétit rapace": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/appetit-rapace.jpg"
+  },
+  "Chance obséquieuse": {
+   "type": "Glaive",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/chance-obsequieuse.jpg"
+  },
+  "De glace": {
+   "type": "Lance-roquettes",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/de-glace.jpg"
+  },
+  "Épitaphe du Nouveau-Pacifique": {
+   "type": "Lance-grenades",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/epitaphe-du-nouveau-pacifique.jpg"
+  },
+  "Le Navigateur": {
+   "type": "Fusil à rayon",
+   "element": "Filobscur",
+   "exotique": true,
+   "icon": "/images/butin/armes/le-navigateur.jpg"
+  },
+  "Pas de quartier": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/pas-de-quartier.jpg"
+  },
+  "Bonté redevable": {
+   "type": "Pistolet",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/bonte-redevable.jpg"
+  },
+  "Faucille du Culte draconique": {
+   "type": "Épée",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/faucille-du-culte-draconique.jpg"
+  },
+  "Lance de Naeem": {
+   "type": "Fusil de précision",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/lance-de-naeem.jpg"
+  },
+  "Lignée enterrée": {
+   "type": "Pistolet",
+   "element": "Abyssal",
+   "exotique": true,
+   "icon": "/images/butin/armes/lignee-enterree.jpg"
+  },
+  "Murmure vengeur": {
+   "type": "Arc de combat",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/murmure-vengeur.jpg"
+  },
+  "Arrêt gravitationnel SV": {
+   "type": "Fusil à fusion",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/arret-gravitationnel-sv.jpg"
+  },
+  "Bâton de vitesse SV": {
+   "type": "Lance-grenades",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/baton-de-vitesse-sv.jpg"
+  },
+  "Brise-glace": {
+   "type": "Fusil de précision",
+   "element": "Solaire",
+   "exotique": true,
+   "icon": "/images/butin/armes/brise-glace.jpg"
+  },
+  "Inhibiteur refroidissant SV": {
+   "type": "Lance-grenades",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/inhibiteur-refroidissant-sv.jpg"
+  },
+  "Propulseur pyroélectrique SV": {
+   "type": "Fusil automatique",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/propulseur-pyroelectrique-sv.jpg"
+  },
+  "Foreuse finale": {
+   "type": "Fusil à fusion linéaire",
+   "element": "Solaire",
+   "exotique": true,
+   "icon": "/images/butin/armes/foreuse-finale.jpg"
+  },
+  "Sans amour": {
+   "type": "Revolver",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/sans-amour.jpg"
+  },
+  "Sans mérite": {
+   "type": "Fusil d'éclaireur",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/sans-merite.jpg"
+  },
+  "Sans voix": {
+   "type": "Fusil à pompe",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/sans-voix.jpg"
+  },
+  "Acharnement": {
+   "type": "Mitrailleuse",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/acharnement.jpg"
+  },
+  "Complot raffiné": {
+   "type": "Fusil de précision",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/complot-raffine.jpg"
+  },
+  "Griffe renfrognée": {
+   "type": "Épée",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/griffe-renfrognee.jpg"
+  },
+  "Haut Tyran": {
+   "type": "Fusil à impulsion",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/haut-tyran.jpg"
+  },
+  "Hoirie": {
+   "type": "Arc de combat",
+   "element": "Solaire",
+   "exotique": true,
+   "icon": "/images/butin/armes/hoirie.jpg"
+  },
+  "Idéal zélé": {
+   "type": "Fusil automatique",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/ideal-zele.jpg"
+  },
+  "Le Précurseur": {
+   "type": "Fusil automatique",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/le-precurseur.jpg"
+  },
+  "Ombre voltaïque": {
+   "type": "Fusil d'éclaireur",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/ombre-voltaique.jpg"
+  },
+  "Fusil à pompe éprouvé de Hawthorne": {
+   "type": "Fusil à pompe",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/fusil-a-pompe-eprouve-de-hawthorne.jpg"
+  },
+  "Je-ne-sais-quoi": {
+   "type": "Fusil de précision",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/je-ne-sais-quoi.jpg"
+  },
+  "Keraunios": {
+   "type": "Fusil à rayon",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/keraunios.jpg"
+  },
+  "Le Flambeau": {
+   "type": "Fusil à fusion",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/le-flambeau.jpg"
+  },
+  "Monodie-44": {
+   "type": "Fusil à fusion",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/monodie-44.jpg"
+  },
+  "Motif-41": {
+   "type": "Lance-grenades",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/motif-41.jpg"
+  },
+  "Nox Sidereal IV": {
+   "type": "Fusil à fusion",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/nox-sidereal-iv.jpg"
+  },
+  "Psi Aeterna IV": {
+   "type": "Fusil à impulsion",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/psi-aeterna-iv.jpg"
+  },
+  "Quatre-vingt-six": {
+   "type": "Épée",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/quatre-vingt-six.jpg"
+  },
+  "Soir SI4": {
+   "type": "Pistolet",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/soir-si4.jpg"
+  },
+  "Triple lauréat": {
+   "type": "Revolver",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/triple-laureat.jpg"
+  },
+  "Brume séraphique": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/brume-seraphique.jpg"
+  },
+  "Chance incroyable": {
+   "type": "Lance-grenades",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/chance-incroyable.jpg"
+  },
+  "Le Héron": {
+   "type": "Glaive",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/le-heron.jpg"
+  },
+  "Mémorisateur forcé": {
+   "type": "Fusil d'éclaireur",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/memorisateur-force.jpg"
+  },
+  "Micromort": {
+   "type": "Lance-roquettes",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/micromort.jpg"
+  },
+  "Mort romantique": {
+   "type": "Lance-grenades",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/mort-romantique.jpg"
+  },
+  "Phoneutria Fera": {
+   "type": "Revolver",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/phoneutria-fera.jpg"
+  },
+  "Pré-Astyanax IV": {
+   "type": "Arc de combat",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/pre-astyanax-iv.jpg"
+  },
+  "Pterois-4fr": {
+   "type": "Fusil à fusion",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/pterois-4fr.jpg"
+  },
+  "Racine repliée": {
+   "type": "Lance-roquettes",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/racine-repliee.jpg"
+  },
+  "Roi Orféo": {
+   "type": "Arc de combat",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/roi-orfeo.jpg"
+  },
+  "Sixième sens": {
+   "type": "Revolver",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/sixieme-sens.jpg"
+  },
+  "Submersion": {
+   "type": "Arc de combat",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/submersion.jpg"
+  },
+  "Synanceia": {
+   "type": "Épée",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/synanceia.jpg"
+  },
+  "Tâche à accomplir": {
+   "type": "Fusil à rayon",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/tache-a-accomplir.jpg"
+  },
+  "Taeniura": {
+   "type": "Fusil à rayon",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/taeniura.jpg"
+  },
+  "Théodolite": {
+   "type": "Lance-grenades",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/theodolite.jpg"
+  },
+  "Trachinus": {
+   "type": "Fusil à pompe",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/trachinus.jpg"
+  },
+  "Tranchant inflexible": {
+   "type": "Épée",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/tranchant-inflexible.jpg"
+  },
+  "Mercure-A": {
+   "type": "Arc de combat",
+   "element": "Cinétique",
+   "exotique": false,
+   "icon": "/images/butin/armes/mercure-a.jpg"
+  },
+  "Dispholidus-4fr": {
+   "type": "Fusil à fusion linéaire",
+   "element": "Cryo-électrique",
+   "exotique": false,
+   "icon": "/images/butin/armes/dispholidus-4fr.jpg"
+  },
+  "Qua Nilus II": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Filobscur",
+   "exotique": false,
+   "icon": "/images/butin/armes/qua-nilus-ii.jpg"
+  },
+  "Aube de l'aurore": {
+   "type": "Épée",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/aube-de-l-aurore.jpg"
+  },
+  "Calcination d'Achab": {
+   "type": "Fusil automatique",
+   "element": "Solaire",
+   "exotique": false,
+   "icon": "/images/butin/armes/calcination-d-achab.jpg"
+  },
+  "Jurisprudent": {
+   "type": "Fusil d'éclaireur",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/jurisprudent.jpg"
+  },
+  "Déclin faustien": {
+   "type": "Pistolet",
+   "element": "Stase",
+   "exotique": false,
+   "icon": "/images/butin/armes/declin-faustien.jpg"
+  },
+  "Dissident littoral": {
+   "type": "Fusil de précision",
+   "element": "Abyssal",
+   "exotique": false,
+   "icon": "/images/butin/armes/dissident-littoral.jpg"
+  }
+ }
+}

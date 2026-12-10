@@ -1,6 +1,6 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { createBrowserRouter, RouterProvider } from 'react-router';
+import { createBrowserRouter, Navigate, RouterProvider } from 'react-router';
 import '@fontsource/inter/400.css';
 import '@fontsource/inter/500.css';
 import '@fontsource/inter/600.css';
@@ -16,7 +16,7 @@ import { MyBuildsPage } from './pages/MyBuildsPage';
 import { IntentPage } from './pages/IntentPage';
 import { DestinationsPage } from './pages/DestinationsPage';
 import { ExoticsPage } from './pages/ExoticsPage';
-import { ConquestsPage } from './pages/ConquestsPage';
+import { LootPage } from './pages/LootPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 
 const router = createBrowserRouter([
@@ -31,7 +31,8 @@ const router = createBrowserRouter([
       { path: '/envie', element: <IntentPage /> },
       { path: '/destinations', element: <DestinationsPage /> },
       { path: '/exotiques', element: <ExoticsPage /> },
-      { path: '/conquetes', element: <ConquestsPage /> },
+      { path: '/butin', element: <LootPage /> },
+      { path: '/conquetes', element: <Navigate to="/butin?vue=conquetes" replace /> },
       { path: '*', element: <NotFoundPage /> },
     ],
   },
