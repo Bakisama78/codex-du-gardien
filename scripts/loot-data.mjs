@@ -112,7 +112,7 @@ function activityNamed(name) {
 }
 
 // Exotiques obtenus par une quête faite dans l'activité : leur source dans les Collections ne la nomme pas.
-const QUEST_EXOTICS = { 'Jardin du Salut': ['Divinité'], 'Le Trône brisé': ['Tueur de souhaits'], "Étreinte de l'avarice": ['Gjallarhorn'] };
+const QUEST_EXOTICS = { 'Jardin du Salut': ['Divinité'], 'Le Trône brisé': ['Tueur de souhaits'], "Étreinte de l'avarice": ['Gjallarhorn'], "Fosse de l'hérésie": ['Xénophage'] };
 
 // --- Raids et donjons : Collections ---
 const activities = [];

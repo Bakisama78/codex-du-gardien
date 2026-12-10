@@ -334,7 +334,8 @@
     "apostates-blade"
    ],
    "armes": [
-    "Prémonition"
+    "Prémonition",
+    "Xénophage"
    ],
    "partages": 0
   },
@@ -1478,6 +1479,12 @@
    "element": "Abyssal",
    "exotique": false,
    "icon": "/images/butin/armes/premonition.jpg"
+  },
+  "Xénophage": {
+   "type": "Mitrailleuse",
+   "element": "Solaire",
+   "exotique": true,
+   "icon": "/images/butin/armes/xenophage.jpg"
   },
   "Décideur": {
    "type": "Pistolet-mitrailleur",
