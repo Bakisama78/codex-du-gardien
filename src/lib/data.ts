@@ -2,6 +2,12 @@ import rawSets from '../../d2-sets-armure.json';
 import rawImages from '../data/images.json';
 import rawFr from '../data/fr.json';
 
+/** Chemin d'une image de public/ en tenant compte du sous-dossier de publication (ex. /d2-armures/ sur GitHub Pages). */
+export function asset<T extends string | null | undefined>(path: T): T {
+  if (!path || !path.startsWith('/')) return path;
+  return (import.meta.env.BASE_URL.replace(/\/$/, '') + path) as T;
+}
+
 export type ClassKey = 'titan' | 'chasseur' | 'arcaniste';
 export type PieceKey = 'casque' | 'gants' | 'torse' | 'jambes' | 'objet-de-classe';
 export type FamilyKey = 'raid' | 'donjon' | 'planete' | 'portail' | 'pvp';
@@ -125,7 +131,7 @@ export const SETS: ArmorSet[] = (rawSets as RawSet[]).map((s) => {
     lieu: f?.lieu ?? null,
     origineDestination: f?.origineDestination ?? 'aucune',
     correction: f?.correction ?? null,
-    imageActivite: f?.imageActivite ?? null,
+    imageActivite: asset(f?.imageActivite ?? null),
   };
 });
 
@@ -171,7 +177,7 @@ export function getPiece(slug: string, cls: ClassKey, piece: PieceKey): PieceIma
   const img = images[slug]?.classes[cls]?.[piece];
   if (!img) return undefined;
   const nameEn = (img as PieceImages).name;
-  return { ...img, nameEn, name: fr.pieces[slug]?.[cls]?.[piece] ?? nameEn };
+  return { ...img, icon: asset(img.icon), screenshot: asset(img.screenshot), nameEn, name: fr.pieces[slug]?.[cls]?.[piece] ?? nameEn };
 }
 
 export function hasImages(slug: string) {

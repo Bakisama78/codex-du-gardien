@@ -1,5 +1,5 @@
 import rawExo from '../data/exotiques.json';
-import { fold, SETS, type ArmorSet, type ClassKey, type PieceKey } from './data';
+import { asset, fold, SETS, type ArmorSet, type ClassKey, type PieceKey } from './data';
 
 export interface Perk { nom: string; description: string }
 export interface ExoticWeapon {
@@ -24,7 +24,11 @@ export interface ExoticArmor {
   perk: Perk; icon: string | null; screenshot: string | null;
 }
 
-const exo = rawExo as unknown as { armes: ExoticWeapon[]; armures: ExoticArmor[] };
+const raw = rawExo as unknown as { armes: ExoticWeapon[]; armures: ExoticArmor[] };
+const exo = {
+  armes: raw.armes.map((w) => ({ ...w, icon: asset(w.icon), screenshot: asset(w.screenshot) })),
+  armures: raw.armures.map((a) => ({ ...a, icon: asset(a.icon), screenshot: asset(a.screenshot) })),
+};
 export const WEAPONS = exo.armes;
 export const ARMORS = exo.armures;
 export const WEAPON_BY_SLUG = new Map(WEAPONS.map((w) => [w.slug, w]));
