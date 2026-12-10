@@ -111,6 +111,9 @@ function activityNamed(name) {
   return cands.sort((a, b) => (b.pgcrImage ? 2 : 0) + (b.displayProperties?.description ? 1 : 0) - ((a.pgcrImage ? 2 : 0) + (a.displayProperties?.description ? 1 : 0)))[0];
 }
 
+// Exotiques obtenus par une quête faite dans l'activité : leur source dans les Collections ne la nomme pas.
+const QUEST_EXOTICS = { 'Jardin du Salut': ['Divinité'], 'Le Trône brisé': ['Tueur de souhaits'], "Étreinte de l'avarice": ['Gjallarhorn'] };
+
 // --- Raids et donjons : Collections ---
 const activities = [];
 const sourceMatches = (src, name) => {
@@ -123,6 +126,10 @@ for (const [cat, list] of [['raid', RAIDS], ['donjon', DUNGEONS]]) {
     const loot = newLoot();
     for (const c of Object.values(collectibles)) {
       if (c.sourceString && sourceMatches(c.sourceString, name)) addItem(c.itemHash, loot);
+    }
+    for (const w of QUEST_EXOTICS[name] ?? []) {
+      if (!realByName.has(w)) throw new Error(`Exotique introuvable : ${w}`);
+      loot.weapons.add(w);
     }
     const a = activityNamed(name);
     activities.push({ cat, name, a, loot, typeLabel: cat === 'raid' ? 'Raid' : 'Donjon' });

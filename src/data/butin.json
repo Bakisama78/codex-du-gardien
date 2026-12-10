@@ -56,6 +56,7 @@
     "kentarch-3"
    ],
    "armes": [
+    "Divinité",
     "Œil omniscient",
     "Oracle téméraire",
     "Prophète de l'apocalypse",
@@ -314,7 +315,9 @@
    "sets": [
     "techeuns-regalia"
    ],
-   "armes": [],
+   "armes": [
+    "Tueur de souhaits"
+   ],
    "partages": 0
   },
   {
@@ -382,6 +385,7 @@
    ],
    "armes": [
     "Eyasluna",
+    "Gjallarhorn",
     "Héros des âges",
     "Matador 64",
     "Vue d'aigle"
@@ -826,6 +830,12 @@
    "element": "Cinétique",
    "exotique": false,
    "icon": "/images/butin/armes/transfiguration.jpg"
+  },
+  "Divinité": {
+   "type": "Fusil à rayon",
+   "element": "Cryo-électrique",
+   "exotique": true,
+   "icon": "/images/butin/armes/divinite.jpg"
   },
   "Œil omniscient": {
    "type": "Fusil de précision",
@@ -1457,6 +1467,12 @@
    "exotique": false,
    "icon": "/images/butin/armes/sablier-opaque.jpg"
   },
+  "Tueur de souhaits": {
+   "type": "Arc de combat",
+   "element": "Cinétique",
+   "exotique": true,
+   "icon": "/images/butin/armes/tueur-de-souhaits.jpg"
+  },
   "Prémonition": {
    "type": "Fusil à impulsion",
    "element": "Abyssal",
@@ -1558,6 +1574,12 @@
    "element": "Stase",
    "exotique": false,
    "icon": "/images/butin/armes/eyasluna.jpg"
+  },
+  "Gjallarhorn": {
+   "type": "Lance-roquettes",
+   "element": "Solaire",
+   "exotique": true,
+   "icon": "/images/butin/armes/gjallarhorn.jpg"
   },
   "Héros des âges": {
    "type": "Épée",
