@@ -7,6 +7,7 @@ const NAV = [
   { to: '/sets', label: 'Catalogue' },
   { to: '/destinations', label: 'Destinations' },
   { to: '/exotiques', label: 'Exotiques' },
+  { to: '/conquetes', label: 'Conquêtes' },
   { to: '/envie', label: 'Trouve ton set' },
   { to: '/builder', label: 'Constructeur' },
   { to: '/mes-builds', label: 'Mes builds' },
@@ -28,7 +29,7 @@ export function Layout() {
             <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4l10 5.5v8.5c0 5.4-4.3 8.6-10 10-5.7-1.4-10-4.6-10-10V9.5z" fill="none" stroke="#E0B44C" strokeWidth="2.2" strokeLinejoin="round" /><path d="M16 11v10M11 16h10" stroke="#E6EAF1" strokeWidth="2" strokeLinecap="round" /></svg>
             <span className="font-display text-xl font-bold tracking-[0.18em]">ARSENAL</span>
           </Link>
-          <nav aria-label="Navigation principale" className="hidden md:block">
+          <nav aria-label="Navigation principale" className="hidden lg:block">
             <ul className="flex items-center gap-1">
               {NAV.map((n) => (
                 <li key={n.to}>
@@ -43,12 +44,12 @@ export function Layout() {
             </ul>
           </nav>
           <GuardianPicker variant="select" className="hidden xl:flex" />
-          <button type="button" className="btn btn-ghost md:hidden" aria-expanded={open} aria-controls="menu-mobile" aria-label="Menu" onClick={() => setOpen((o) => !o)}>
+          <button type="button" className="btn btn-ghost lg:hidden" aria-expanded={open} aria-controls="menu-mobile" aria-label="Menu" onClick={() => setOpen((o) => !o)}>
             <Icon name={open ? 'close' : 'menu'} />
           </button>
         </div>
         {open && (
-          <nav id="menu-mobile" aria-label="Navigation mobile" className="animate-fade-up border-t border-line md:hidden">
+          <nav id="menu-mobile" aria-label="Navigation mobile" className="animate-fade-up border-t border-line lg:hidden">
             <ul className="flex flex-col p-2">
               {NAV.map((n) => (
                 <li key={n.to}>

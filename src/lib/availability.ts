@@ -1,4 +1,5 @@
 import type { ArmorSet } from './data';
+import { CONQUESTS, conquestsForSet } from './conquests';
 
 /**
  * Où et quand obtenir chaque set aujourd'hui.
@@ -119,21 +120,34 @@ const PASS = {
   horsLaLoi: { label: 'Pass « Hors-la-loi »', detail: 'Du 2 décembre 2025 au 9 juin 2026. Pass terminé (archivé).' },
 };
 const pass = (p: keyof typeof PASS): ExtraSource => ({ kind: 'pass', ...PASS[p], active: false });
-const conquest = (list: string, detail = "Le set fait partie des récompenses de l'activité reprise par la Conquête."): ExtraSource =>
-  ({ kind: 'conquete', label: list, detail, active: true });
 
 export const EXTRA_SOURCES: Record<string, ExtraSource[]> = {
   techsec: [pass('restitution')],
   'last-discipline': [pass('restitution')],
   'disaster-corps': [pass('ferCendres')],
   'smoke-jumper': [pass('ferCendres')],
-  ferropotent: [pass('horsLaLoi'), conquest('Conquête Grand-maître : Trafiquant d\'armes')],
+  ferropotent: [pass('horsLaLoi')],
   'wild-anthem': [pass('horsLaLoi')],
-  bushido: [conquest('Conquête Grand-maître : Héliostat')],
-  eutechnology: [conquest('Conquêtes : Héliostat (Grand-maître), Déréalisation (Maîtrise), Bouclier de Séraphin (Ultime), Lune (Expert)')],
-  luminopotent: [conquest('Conquêtes : La Lame-Lumière, Bastion écarlate, Trafiquant d\'armes, Disgrâce, Forteresse du Chef d\'orchestre, Geôle ténébreuse, Lune')],
-  'triumphal-anthem': [conquest('La plupart des Conquêtes', "Via les récompenses d'armes hebdomadaires de l'Avant-garde, communes à presque toutes les activités.")],
 };
+
+/** Sources d'un set : pass (liste ci-dessus) puis Conquêtes (données générées). */
+export function extraSourcesOf(slug: string): ExtraSource[] {
+  const list = [...(EXTRA_SOURCES[slug] ?? [])];
+  const cs = conquestsForSet(slug);
+  if (cs.length) {
+    const all = cs.length === CONQUESTS.length;
+    const viaEngram = cs.every((c) => c.setsEngramme.includes(slug));
+    list.push({
+      kind: 'conquete',
+      label: all ? 'Toutes les Conquêtes' : `Conquêtes : ${cs.map((c) => `${c.nom} (${c.niveau})`).join(', ')}`,
+      detail: viaEngram
+        ? "Dans l'engramme « Équipement des Opérations d'escouade » donné en fin de Conquête."
+        : 'Dans les récompenses de la mission reprise par la Conquête.',
+      active: true,
+    });
+  }
+  return list;
+}
 
 /** Disponibilité d'un set à la date donnée (par défaut : maintenant). */
 export function availabilityOf(set: ArmorSet, now = new Date()): Availability {

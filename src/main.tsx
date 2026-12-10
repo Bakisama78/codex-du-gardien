@@ -16,6 +16,7 @@ import { MyBuildsPage } from './pages/MyBuildsPage';
 import { IntentPage } from './pages/IntentPage';
 import { DestinationsPage } from './pages/DestinationsPage';
 import { ExoticsPage } from './pages/ExoticsPage';
+import { ConquestsPage } from './pages/ConquestsPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 
 const router = createBrowserRouter([
@@ -30,6 +31,7 @@ const router = createBrowserRouter([
       { path: '/envie', element: <IntentPage /> },
       { path: '/destinations', element: <DestinationsPage /> },
       { path: '/exotiques', element: <ExoticsPage /> },
+      { path: '/conquetes', element: <ConquestsPage /> },
       { path: '*', element: <NotFoundPage /> },
     ],
   },

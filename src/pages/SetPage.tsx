@@ -1,4 +1,4 @@
-import { availabilityOf, EXTRA_SOURCES, VERIFIED_ON } from '../lib/availability';
+import { availabilityOf, extraSourcesOf, VERIFIED_ON } from '../lib/availability';
 import { useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router';
 import { FAMILY_COLORS, isClassKey, PIECES, SET_BY_SLUG, similarSets, slugify, type ClassKey } from '../lib/data';
@@ -25,7 +25,7 @@ export function SetPage() {
   if (!set) return <NotFoundPage />;
   const similar = similarSets(set);
   const availability = availabilityOf(set);
-  const extras = EXTRA_SOURCES[set.slug] ?? [];
+  const extras = extraSourcesOf(set.slug);
 
   /** Remplit les emplacements libres du brouillon avec ce set (jusqu'à 4 pièces pour activer les deux bonus). */
   const addToBuilder = () => {
