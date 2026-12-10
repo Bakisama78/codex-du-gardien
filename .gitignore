@@ -1,0 +1,14 @@
+node_modules
+dist
+.cache
+.env
+*.env
+
+# Images générées par `npm run fetch-images` (≈170 Mo, régénérables)
+public/images/
+
+# Réglages locaux de l'éditeur / de l'aperçu
+.claude/
+
+# Cache de compilation TypeScript
+*.tsbuildinfo

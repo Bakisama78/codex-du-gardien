@@ -1,0 +1,5714 @@
+{
+ "great-hunt": {
+  "set": "Great Hunt",
+  "manifestName": "Great Hunt",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Helm of the Great Hunt",
+     "hash": 3305541779,
+     "icon": "/images/great-hunt/titan/casque-icon.jpg",
+     "screenshot": "/images/great-hunt/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Gauntlets of the Great Hunt",
+     "hash": 798548386,
+     "icon": "/images/great-hunt/titan/gants-icon.jpg",
+     "screenshot": "/images/great-hunt/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Plate of the Great Hunt",
+     "hash": 2245795974,
+     "icon": "/images/great-hunt/titan/torse-icon.jpg",
+     "screenshot": "/images/great-hunt/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Greaves of the Great Hunt",
+     "hash": 3308728284,
+     "icon": "/images/great-hunt/titan/jambes-icon.jpg",
+     "screenshot": "/images/great-hunt/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Mark of the Great Hunt",
+     "hash": 2988244847,
+     "icon": "/images/great-hunt/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/great-hunt/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Mask of the Great Hunt",
+     "hash": 3606008111,
+     "icon": "/images/great-hunt/chasseur/casque-icon.jpg",
+     "screenshot": "/images/great-hunt/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Grips of the Great Hunt",
+     "hash": 1424596150,
+     "icon": "/images/great-hunt/chasseur/gants-icon.jpg",
+     "screenshot": "/images/great-hunt/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Vest of the Great Hunt",
+     "hash": 411363450,
+     "icon": "/images/great-hunt/chasseur/torse-icon.jpg",
+     "screenshot": "/images/great-hunt/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Strides of the Great Hunt",
+     "hash": 2636978448,
+     "icon": "/images/great-hunt/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/great-hunt/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Cloak of the Great Hunt",
+     "hash": 59816779,
+     "icon": "/images/great-hunt/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/great-hunt/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Hood of the Great Hunt",
+     "hash": 272616828,
+     "icon": "/images/great-hunt/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/great-hunt/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Gloves of the Great Hunt",
+     "hash": 1669070837,
+     "icon": "/images/great-hunt/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/great-hunt/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Robes of the Great Hunt",
+     "hash": 4274862443,
+     "icon": "/images/great-hunt/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/great-hunt/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Boots of the Great Hunt",
+     "hash": 3245192919,
+     "icon": "/images/great-hunt/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/great-hunt/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Bond of the Great Hunt",
+     "hash": 3014562562,
+     "icon": "/images/great-hunt/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/great-hunt/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "kentarch-3": {
+  "set": "Kentarch 3",
+  "manifestName": "Kentarch 3",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Helm of Righteousness",
+     "hash": 3218395433,
+     "icon": "/images/kentarch-3/titan/casque-icon.jpg",
+     "screenshot": "/images/kentarch-3/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Gauntlets of Exaltation",
+     "hash": 1009804448,
+     "icon": "/images/kentarch-3/titan/gants-icon.jpg",
+     "screenshot": "/images/kentarch-3/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Plate of Transcendence",
+     "hash": 1743776488,
+     "icon": "/images/kentarch-3/titan/torse-icon.jpg",
+     "screenshot": "/images/kentarch-3/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Greaves of Ascendancy",
+     "hash": 3999711322,
+     "icon": "/images/kentarch-3/titan/jambes-icon.jpg",
+     "screenshot": "/images/kentarch-3/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Temptation's Mark",
+     "hash": 3445873861,
+     "icon": "/images/kentarch-3/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/kentarch-3/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Cowl of Righteousness",
+     "hash": 316165677,
+     "icon": "/images/kentarch-3/chasseur/casque-icon.jpg",
+     "screenshot": "/images/kentarch-3/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Grips of Exaltation",
+     "hash": 968831388,
+     "icon": "/images/kentarch-3/chasseur/gants-icon.jpg",
+     "screenshot": "/images/kentarch-3/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Vest of Transcendence",
+     "hash": 1078817668,
+     "icon": "/images/kentarch-3/chasseur/torse-icon.jpg",
+     "screenshot": "/images/kentarch-3/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Strides of Ascendancy",
+     "hash": 4266726694,
+     "icon": "/images/kentarch-3/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/kentarch-3/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Cloak of Temptation",
+     "hash": 1822544601,
+     "icon": "/images/kentarch-3/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/kentarch-3/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Mask of Righteousness",
+     "hash": 1138770162,
+     "icon": "/images/kentarch-3/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/kentarch-3/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Gloves of Exaltation",
+     "hash": 1563546587,
+     "icon": "/images/kentarch-3/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/kentarch-3/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Robes of Transcendence",
+     "hash": 440521013,
+     "icon": "/images/kentarch-3/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/kentarch-3/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Boots of Ascendancy",
+     "hash": 13586765,
+     "icon": "/images/kentarch-3/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/kentarch-3/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Temptation's Bond",
+     "hash": 3433082888,
+     "icon": "/images/kentarch-3/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/kentarch-3/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "legacys-oath": {
+  "set": "Legacy's Oath",
+  "manifestName": "Legacy's Oath",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Legacy's Oath Helm",
+     "hash": 129329474,
+     "icon": "/images/legacys-oath/titan/casque-icon.jpg",
+     "screenshot": "/images/legacys-oath/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Legacy's Oath Gauntlets",
+     "hash": 3763941291,
+     "icon": "/images/legacys-oath/titan/gants-icon.jpg",
+     "screenshot": "/images/legacys-oath/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Legacy's Oath Plate",
+     "hash": 3046896869,
+     "icon": "/images/legacys-oath/titan/torse-icon.jpg",
+     "screenshot": "/images/legacys-oath/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Legacy's Oath Greaves",
+     "hash": 943612349,
+     "icon": "/images/legacys-oath/titan/jambes-icon.jpg",
+     "screenshot": "/images/legacys-oath/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Legacy's Oath Mark",
+     "hash": 1702811704,
+     "icon": "/images/legacys-oath/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/legacys-oath/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Legacy's Oath Mask",
+     "hash": 3572161646,
+     "icon": "/images/legacys-oath/chasseur/casque-icon.jpg",
+     "screenshot": "/images/legacys-oath/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Legacy's Oath Grips",
+     "hash": 726855135,
+     "icon": "/images/legacys-oath/chasseur/gants-icon.jpg",
+     "screenshot": "/images/legacys-oath/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Legacy's Oath Vest",
+     "hash": 1657654553,
+     "icon": "/images/legacys-oath/chasseur/torse-icon.jpg",
+     "screenshot": "/images/legacys-oath/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Legacy's Oath Strides",
+     "hash": 3943072673,
+     "icon": "/images/legacys-oath/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/legacys-oath/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Legacy's Oath Cloak",
+     "hash": 3013397204,
+     "icon": "/images/legacys-oath/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/legacys-oath/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Legacy's Oath Cowl",
+     "hash": 4191732605,
+     "icon": "/images/legacys-oath/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/legacys-oath/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Legacy's Oath Gloves",
+     "hash": 2654264556,
+     "icon": "/images/legacys-oath/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/legacys-oath/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Legacy's Oath Robes",
+     "hash": 3001197620,
+     "icon": "/images/legacys-oath/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/legacys-oath/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Legacy's Oath Boots",
+     "hash": 3299996694,
+     "icon": "/images/legacys-oath/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/legacys-oath/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Legacy's Oath Bond",
+     "hash": 4210958601,
+     "icon": "/images/legacys-oath/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/legacys-oath/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "atheons-memory": {
+  "set": "Atheon's Memory",
+  "manifestName": "Atheon's Memory",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Kabr's Battlecage",
+     "hash": 695173568,
+     "icon": "/images/atheons-memory/titan/casque-icon.jpg",
+     "screenshot": "/images/atheons-memory/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Kabr's Brazen Grips",
+     "hash": 2556214161,
+     "icon": "/images/atheons-memory/titan/gants-icon.jpg",
+     "screenshot": "/images/atheons-memory/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Kabr's Wrath",
+     "hash": 3352305223,
+     "icon": "/images/atheons-memory/titan/torse-icon.jpg",
+     "screenshot": "/images/atheons-memory/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Kabr's Forceful Greaves",
+     "hash": 1962906467,
+     "icon": "/images/atheons-memory/titan/jambes-icon.jpg",
+     "screenshot": "/images/atheons-memory/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Light of the Great Prism",
+     "hash": 4067802966,
+     "icon": "/images/atheons-memory/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/atheons-memory/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Prime Zealot Mask",
+     "hash": 656307180,
+     "icon": "/images/atheons-memory/chasseur/casque-icon.jpg",
+     "screenshot": "/images/atheons-memory/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Prime Zealot Gloves",
+     "hash": 4105572261,
+     "icon": "/images/atheons-memory/chasseur/gants-icon.jpg",
+     "screenshot": "/images/atheons-memory/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Prime Zealot Cuirass",
+     "hash": 2245093627,
+     "icon": "/images/atheons-memory/chasseur/torse-icon.jpg",
+     "screenshot": "/images/atheons-memory/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Prime Zealot Strides",
+     "hash": 157934631,
+     "icon": "/images/atheons-memory/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/atheons-memory/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Shattered Vault Cloak",
+     "hash": 601809810,
+     "icon": "/images/atheons-memory/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/atheons-memory/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Facade of the Hezen Lords",
+     "hash": 3091179819,
+     "icon": "/images/atheons-memory/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/atheons-memory/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Gloves of the Hezen Lords",
+     "hash": 1371860250,
+     "icon": "/images/atheons-memory/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/atheons-memory/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Cuirass of the Hezen Lords",
+     "hash": 3391112046,
+     "icon": "/images/atheons-memory/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/atheons-memory/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Tread of the Hezen Lords",
+     "hash": 3094263124,
+     "icon": "/images/atheons-memory/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/atheons-memory/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Fragment of the Prime",
+     "hash": 4133560887,
+     "icon": "/images/atheons-memory/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/atheons-memory/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "resonant-fury": {
+  "set": "Resonant Fury",
+  "manifestName": "Resonant Fury",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Resonant Fury Helm",
+     "hash": 680713005,
+     "icon": "/images/resonant-fury/titan/casque-icon.jpg",
+     "screenshot": "/images/resonant-fury/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Resonant Fury Gauntlets",
+     "hash": 1333378716,
+     "icon": "/images/resonant-fury/titan/gants-icon.jpg",
+     "screenshot": "/images/resonant-fury/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Resonant Fury Plate",
+     "hash": 1962502788,
+     "icon": "/images/resonant-fury/titan/torse-icon.jpg",
+     "screenshot": "/images/resonant-fury/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Resonant Fury Greaves",
+     "hash": 336306726,
+     "icon": "/images/resonant-fury/titan/jambes-icon.jpg",
+     "screenshot": "/images/resonant-fury/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Resonant Fury Mark",
+     "hash": 2706229721,
+     "icon": "/images/resonant-fury/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/resonant-fury/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Resonant Fury Mask",
+     "hash": 3300005657,
+     "icon": "/images/resonant-fury/chasseur/casque-icon.jpg",
+     "screenshot": "/images/resonant-fury/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Resonant Fury Grips",
+     "hash": 2771790736,
+     "icon": "/images/resonant-fury/chasseur/gants-icon.jpg",
+     "screenshot": "/images/resonant-fury/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Resonant Fury Vest",
+     "hash": 4246884536,
+     "icon": "/images/resonant-fury/chasseur/torse-icon.jpg",
+     "screenshot": "/images/resonant-fury/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Resonant Fury Strides",
+     "hash": 3130426090,
+     "icon": "/images/resonant-fury/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/resonant-fury/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Resonant Fury Cloak",
+     "hash": 2642378837,
+     "icon": "/images/resonant-fury/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/resonant-fury/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Resonant Fury Cowl",
+     "hash": 2504952530,
+     "icon": "/images/resonant-fury/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/resonant-fury/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Resonant Fury Gloves",
+     "hash": 2971305787,
+     "icon": "/images/resonant-fury/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/resonant-fury/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Resonant Fury Robes",
+     "hash": 1461764245,
+     "icon": "/images/resonant-fury/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/resonant-fury/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Resonant Fury Boots",
+     "hash": 1379769261,
+     "icon": "/images/resonant-fury/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/resonant-fury/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Resonant Fury Bond",
+     "hash": 159255784,
+     "icon": "/images/resonant-fury/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/resonant-fury/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "oryxs-memory": {
+  "set": "Oryx's Memory",
+  "manifestName": "Oryx's Memory",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "War Numen's Crown",
+     "hash": 1265664091,
+     "icon": "/images/oryxs-memory/titan/casque-icon.jpg",
+     "screenshot": "/images/oryxs-memory/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "War Numen's Fist",
+     "hash": 2766419210,
+     "icon": "/images/oryxs-memory/titan/gants-icon.jpg",
+     "screenshot": "/images/oryxs-memory/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "War Numen's Chest",
+     "hash": 804869182,
+     "icon": "/images/oryxs-memory/titan/torse-icon.jpg",
+     "screenshot": "/images/oryxs-memory/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "War Numen's Boots",
+     "hash": 1805631268,
+     "icon": "/images/oryxs-memory/titan/jambes-icon.jpg",
+     "screenshot": "/images/oryxs-memory/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "War Numen's Mark",
+     "hash": 558850503,
+     "icon": "/images/oryxs-memory/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/oryxs-memory/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Darkhollow Mask",
+     "hash": 2892249111,
+     "icon": "/images/oryxs-memory/chasseur/casque-icon.jpg",
+     "screenshot": "/images/oryxs-memory/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Darkhollow Grasps",
+     "hash": 1965763230,
+     "icon": "/images/oryxs-memory/chasseur/gants-icon.jpg",
+     "screenshot": "/images/oryxs-memory/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Darkhollow Chiton",
+     "hash": 402458066,
+     "icon": "/images/oryxs-memory/chasseur/torse-icon.jpg",
+     "screenshot": "/images/oryxs-memory/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Darkhollow Treads",
+     "hash": 2385145720,
+     "icon": "/images/oryxs-memory/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/oryxs-memory/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Darkhollow Mantle",
+     "hash": 1039275747,
+     "icon": "/images/oryxs-memory/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/oryxs-memory/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Mouth of Ur",
+     "hash": 662286992,
+     "icon": "/images/oryxs-memory/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/oryxs-memory/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Grasp of Eir",
+     "hash": 418390881,
+     "icon": "/images/oryxs-memory/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/oryxs-memory/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Chasm of Yul",
+     "hash": 3912717495,
+     "icon": "/images/oryxs-memory/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/oryxs-memory/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Path of Xol",
+     "hash": 1913339475,
+     "icon": "/images/oryxs-memory/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/oryxs-memory/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Bond of the Wormlore",
+     "hash": 1746069510,
+     "icon": "/images/oryxs-memory/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/oryxs-memory/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "nezarecs-nightmare": {
+  "set": "Nezarec's Nightmare",
+  "manifestName": "Nezarec's Nightmare",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Helm of Agony",
+     "hash": 1020854508,
+     "icon": "/images/nezarecs-nightmare/titan/casque-icon.jpg",
+     "screenshot": "/images/nezarecs-nightmare/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Gauntlets of Agony",
+     "hash": 2862524208,
+     "icon": "/images/nezarecs-nightmare/titan/gants-icon.jpg",
+     "screenshot": "/images/nezarecs-nightmare/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Plate of Agony",
+     "hash": 3128778747,
+     "icon": "/images/nezarecs-nightmare/titan/torse-icon.jpg",
+     "screenshot": "/images/nezarecs-nightmare/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Greaves of Agony",
+     "hash": 522481959,
+     "icon": "/images/nezarecs-nightmare/titan/jambes-icon.jpg",
+     "screenshot": "/images/nezarecs-nightmare/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Mark of Agony",
+     "hash": 1485494930,
+     "icon": "/images/nezarecs-nightmare/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/nezarecs-nightmare/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Mask of Trepidation",
+     "hash": 4205026632,
+     "icon": "/images/nezarecs-nightmare/chasseur/casque-icon.jpg",
+     "screenshot": "/images/nezarecs-nightmare/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Grips of Trepidation",
+     "hash": 3552360921,
+     "icon": "/images/nezarecs-nightmare/chasseur/gants-icon.jpg",
+     "screenshot": "/images/nezarecs-nightmare/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Vest of Trepidation",
+     "hash": 155603519,
+     "icon": "/images/nezarecs-nightmare/chasseur/torse-icon.jpg",
+     "screenshot": "/images/nezarecs-nightmare/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Boots of Trepidation",
+     "hash": 2149579211,
+     "icon": "/images/nezarecs-nightmare/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/nezarecs-nightmare/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Cloak of Trepidation",
+     "hash": 1402762062,
+     "icon": "/images/nezarecs-nightmare/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/nezarecs-nightmare/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Mask of Detestation",
+     "hash": 1563030563,
+     "icon": "/images/nezarecs-nightmare/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/nezarecs-nightmare/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Wraps of Detestation",
+     "hash": 2659095794,
+     "icon": "/images/nezarecs-nightmare/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/nezarecs-nightmare/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Robes of Detestation",
+     "hash": 3461374774,
+     "icon": "/images/nezarecs-nightmare/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/nezarecs-nightmare/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Boots of Detestation",
+     "hash": 3060334092,
+     "icon": "/images/nezarecs-nightmare/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/nezarecs-nightmare/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Bond of Detestation",
+     "hash": 2832578527,
+     "icon": "/images/nezarecs-nightmare/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/nezarecs-nightmare/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "crotas-memory": {
+  "set": "Crota's Memory",
+  "manifestName": "Crota's Memory",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Willbreaker's Watch",
+     "hash": 3936708974,
+     "icon": "/images/crotas-memory/titan/casque-icon.jpg",
+     "screenshot": "/images/crotas-memory/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Willbreaker's Fists",
+     "hash": 1091402463,
+     "icon": "/images/crotas-memory/titan/gants-icon.jpg",
+     "screenshot": "/images/crotas-memory/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Willbreaker's Resolve",
+     "hash": 2541339673,
+     "icon": "/images/crotas-memory/titan/torse-icon.jpg",
+     "screenshot": "/images/crotas-memory/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Willbreaker's Greaves",
+     "hash": 12652705,
+     "icon": "/images/crotas-memory/titan/jambes-icon.jpg",
+     "screenshot": "/images/crotas-memory/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Mark of the Pit",
+     "hash": 3897082324,
+     "icon": "/images/crotas-memory/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/crotas-memory/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Unyielding Casque",
+     "hash": 1651596266,
+     "icon": "/images/crotas-memory/chasseur/casque-icon.jpg",
+     "screenshot": "/images/crotas-memory/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Dogged Gage",
+     "hash": 1232699955,
+     "icon": "/images/crotas-memory/chasseur/gants-icon.jpg",
+     "screenshot": "/images/crotas-memory/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Relentless Harness",
+     "hash": 2781601117,
+     "icon": "/images/crotas-memory/chasseur/torse-icon.jpg",
+     "screenshot": "/images/crotas-memory/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Tireless Striders",
+     "hash": 967550725,
+     "icon": "/images/crotas-memory/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/crotas-memory/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Shroud of Flies",
+     "hash": 373079184,
+     "icon": "/images/crotas-memory/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/crotas-memory/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Deathsinger's Gaze",
+     "hash": 2502349621,
+     "icon": "/images/crotas-memory/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/crotas-memory/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Deathsinger's Grip",
+     "hash": 1136719236,
+     "icon": "/images/crotas-memory/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/crotas-memory/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Deathsinger's Mantle",
+     "hash": 3423597948,
+     "icon": "/images/crotas-memory/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/crotas-memory/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Deathsinger's Herald",
+     "hash": 2684381358,
+     "icon": "/images/crotas-memory/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/crotas-memory/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Bone Circlet",
+     "hash": 414567409,
+     "icon": "/images/crotas-memory/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/crotas-memory/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "promised": {
+  "set": "Promised",
+  "manifestName": "Promised",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Promised Reunion Helm",
+     "hash": 3256796439,
+     "icon": "/images/promised/titan/casque-icon.jpg",
+     "screenshot": "/images/promised/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Promised Reunion Gauntlets",
+     "hash": 2330310558,
+     "icon": "/images/promised/titan/gants-icon.jpg",
+     "screenshot": "/images/promised/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Promised Reunion Plate",
+     "hash": 1286143186,
+     "icon": "/images/promised/titan/torse-icon.jpg",
+     "screenshot": "/images/promised/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Promised Reunion Greaves",
+     "hash": 2749693048,
+     "icon": "/images/promised/titan/jambes-icon.jpg",
+     "screenshot": "/images/promised/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Promised Reunion Mark",
+     "hash": 1922960867,
+     "icon": "/images/promised/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/promised/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Promised Reign Mask",
+     "hash": 3462510907,
+     "icon": "/images/promised/chasseur/casque-icon.jpg",
+     "screenshot": "/images/promised/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Promised Reign Grips",
+     "hash": 668401898,
+     "icon": "/images/promised/chasseur/gants-icon.jpg",
+     "screenshot": "/images/promised/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Promised Reign Vest",
+     "hash": 2981434142,
+     "icon": "/images/promised/chasseur/torse-icon.jpg",
+     "screenshot": "/images/promised/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Promised Reign Strides",
+     "hash": 4002581124,
+     "icon": "/images/promised/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/promised/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Promised Reign Cloak",
+     "hash": 2311061287,
+     "icon": "/images/promised/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/promised/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Promised Victory Hood",
+     "hash": 1504514464,
+     "icon": "/images/promised/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/promised/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Promised Victory Wraps",
+     "hash": 3365555057,
+     "icon": "/images/promised/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/promised/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Promised Victory Robes",
+     "hash": 3543048103,
+     "icon": "/images/promised/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/promised/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Promised Victory Boots",
+     "hash": 3196704707,
+     "icon": "/images/promised/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/promised/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Promised Victory Bond",
+     "hash": 387932854,
+     "icon": "/images/promised/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/promised/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "collective-psyche": {
+  "set": "Collective Psyche",
+  "manifestName": "Collective Psyche",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Collective Psyche Helm",
+     "hash": 3396725088,
+     "icon": "/images/collective-psyche/titan/casque-icon.jpg",
+     "screenshot": "/images/collective-psyche/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Collective Psyche Gauntlets",
+     "hash": 1004271921,
+     "icon": "/images/collective-psyche/titan/gants-icon.jpg",
+     "screenshot": "/images/collective-psyche/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Collective Psyche Plate",
+     "hash": 3415771751,
+     "icon": "/images/collective-psyche/titan/torse-icon.jpg",
+     "screenshot": "/images/collective-psyche/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Collective Psyche Greaves",
+     "hash": 835524739,
+     "icon": "/images/collective-psyche/titan/jambes-icon.jpg",
+     "screenshot": "/images/collective-psyche/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Collective Psyche Mark",
+     "hash": 4131269494,
+     "icon": "/images/collective-psyche/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/collective-psyche/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Collective Psyche Casque",
+     "hash": 2559878186,
+     "icon": "/images/collective-psyche/chasseur/casque-icon.jpg",
+     "screenshot": "/images/collective-psyche/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Collective Psyche Sleeves",
+     "hash": 2565439347,
+     "icon": "/images/collective-psyche/chasseur/gants-icon.jpg",
+     "screenshot": "/images/collective-psyche/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Collective Psyche Cuirass",
+     "hash": 2396904861,
+     "icon": "/images/collective-psyche/chasseur/torse-icon.jpg",
+     "screenshot": "/images/collective-psyche/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Collective Psyche Strides",
+     "hash": 2300393285,
+     "icon": "/images/collective-psyche/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/collective-psyche/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Collective Psyche Cloak",
+     "hash": 3858892752,
+     "icon": "/images/collective-psyche/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/collective-psyche/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Collective Psyche Cover",
+     "hash": 1822989949,
+     "icon": "/images/collective-psyche/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/collective-psyche/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Collective Psyche Gloves",
+     "hash": 285521900,
+     "icon": "/images/collective-psyche/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/collective-psyche/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Collective Psyche Robes",
+     "hash": 1880646964,
+     "icon": "/images/collective-psyche/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/collective-psyche/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Collective Psyche Boots",
+     "hash": 931254038,
+     "icon": "/images/collective-psyche/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/collective-psyche/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Collective Psyche Bond",
+     "hash": 3090407945,
+     "icon": "/images/collective-psyche/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/collective-psyche/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "wayward-psyche": {
+  "set": "Wayward Psyche",
+  "manifestName": "Wayward Psyche Set",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Wayward Psyche Helm",
+     "hash": 2458069069,
+     "icon": "/images/wayward-psyche/titan/casque-icon.jpg",
+     "screenshot": "/images/wayward-psyche/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Wayward Psyche Gauntlets",
+     "hash": 3110734908,
+     "icon": "/images/wayward-psyche/titan/gants-icon.jpg",
+     "screenshot": "/images/wayward-psyche/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Wayward Psyche Plate",
+     "hash": 2919430564,
+     "icon": "/images/wayward-psyche/titan/torse-icon.jpg",
+     "screenshot": "/images/wayward-psyche/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Wayward Psyche Greaves",
+     "hash": 2496543558,
+     "icon": "/images/wayward-psyche/titan/jambes-icon.jpg",
+     "screenshot": "/images/wayward-psyche/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Wayward Psyche Mark",
+     "hash": 3663260665,
+     "icon": "/images/wayward-psyche/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/wayward-psyche/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Wayward Psyche Casque",
+     "hash": 2061864953,
+     "icon": "/images/wayward-psyche/chasseur/casque-icon.jpg",
+     "screenshot": "/images/wayward-psyche/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Wayward Psyche Sleeves",
+     "hash": 1575226736,
+     "icon": "/images/wayward-psyche/chasseur/gants-icon.jpg",
+     "screenshot": "/images/wayward-psyche/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Wayward Psyche Cuirass",
+     "hash": 1550311576,
+     "icon": "/images/wayward-psyche/chasseur/torse-icon.jpg",
+     "screenshot": "/images/wayward-psyche/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Wayward Psyche Strides",
+     "hash": 1892285258,
+     "icon": "/images/wayward-psyche/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/wayward-psyche/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Wayward Psyche Cloak",
+     "hash": 4240773301,
+     "icon": "/images/wayward-psyche/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/wayward-psyche/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Wayward Psyche Cover",
+     "hash": 2115178968,
+     "icon": "/images/wayward-psyche/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/wayward-psyche/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Wayward Psyche Gloves",
+     "hash": 2578879401,
+     "icon": "/images/wayward-psyche/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/wayward-psyche/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Wayward Psyche Robes",
+     "hash": 1182916911,
+     "icon": "/images/wayward-psyche/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/wayward-psyche/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Wayward Psyche Boots",
+     "hash": 2404890235,
+     "icon": "/images/wayward-psyche/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/wayward-psyche/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Wayward Psyche Bond",
+     "hash": 2896109758,
+     "icon": "/images/wayward-psyche/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/wayward-psyche/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "pantheos-resplendent": {
+  "set": "Pantheos Resplendent",
+  "manifestName": "Pantheos Resplendent",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Pantheos Resplendent Helm",
+     "hash": 2145853080,
+     "icon": "/images/pantheos-resplendent/titan/casque-icon.jpg",
+     "screenshot": "/images/pantheos-resplendent/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Pantheos Resplendent Gauntlets",
+     "hash": 2609656681,
+     "icon": "/images/pantheos-resplendent/titan/gants-icon.jpg",
+     "screenshot": "/images/pantheos-resplendent/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Pantheos Resplendent Plate",
+     "hash": 1774949103,
+     "icon": "/images/pantheos-resplendent/titan/torse-icon.jpg",
+     "screenshot": "/images/pantheos-resplendent/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Pantheos Resplendent Greaves",
+     "hash": 2901598523,
+     "icon": "/images/pantheos-resplendent/titan/jambes-icon.jpg",
+     "screenshot": "/images/pantheos-resplendent/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Pantheos Resplendent Mark",
+     "hash": 3022107774,
+     "icon": "/images/pantheos-resplendent/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/pantheos-resplendent/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Pantheos Resplendent Mask",
+     "hash": 1074455580,
+     "icon": "/images/pantheos-resplendent/chasseur/casque-icon.jpg",
+     "screenshot": "/images/pantheos-resplendent/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Pantheos Resplendent Grasps",
+     "hash": 2429332885,
+     "icon": "/images/pantheos-resplendent/chasseur/gants-icon.jpg",
+     "screenshot": "/images/pantheos-resplendent/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Pantheos Resplendent Vest",
+     "hash": 751380107,
+     "icon": "/images/pantheos-resplendent/chasseur/torse-icon.jpg",
+     "screenshot": "/images/pantheos-resplendent/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Pantheos Resplendent Strides",
+     "hash": 176521975,
+     "icon": "/images/pantheos-resplendent/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/pantheos-resplendent/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Pantheos Resplendent Cloak",
+     "hash": 3827624354,
+     "icon": "/images/pantheos-resplendent/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/pantheos-resplendent/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Pantheos Resplendent Hood",
+     "hash": 3773004861,
+     "icon": "/images/pantheos-resplendent/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/pantheos-resplendent/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Pantheos Resplendent Gloves",
+     "hash": 2235536812,
+     "icon": "/images/pantheos-resplendent/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/pantheos-resplendent/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Pantheos Resplendent Robes",
+     "hash": 2089000948,
+     "icon": "/images/pantheos-resplendent/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/pantheos-resplendent/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Pantheos Resplendent Boots",
+     "hash": 3305726422,
+     "icon": "/images/pantheos-resplendent/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/pantheos-resplendent/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Pantheos Resplendent Bond",
+     "hash": 2832830921,
+     "icon": "/images/pantheos-resplendent/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/pantheos-resplendent/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "yearning-echo": {
+  "set": "Yearning Echo",
+  "manifestName": "Yearning Echo",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Descending Echo Helm",
+     "hash": 3054810834,
+     "icon": "/images/yearning-echo/titan/casque-icon.jpg",
+     "screenshot": "/images/yearning-echo/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Descending Echo Gauntlets",
+     "hash": 3521164091,
+     "icon": "/images/yearning-echo/titan/gants-icon.jpg",
+     "screenshot": "/images/yearning-echo/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Descending Echo Cage",
+     "hash": 4011328661,
+     "icon": "/images/yearning-echo/titan/torse-icon.jpg",
+     "screenshot": "/images/yearning-echo/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Descending Echo Greaves",
+     "hash": 1929627565,
+     "icon": "/images/yearning-echo/titan/jambes-icon.jpg",
+     "screenshot": "/images/yearning-echo/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Descending Echo Mark",
+     "hash": 2708820200,
+     "icon": "/images/yearning-echo/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/yearning-echo/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Twisting Echo Mask",
+     "hash": 3229172222,
+     "icon": "/images/yearning-echo/chasseur/casque-icon.jpg",
+     "screenshot": "/images/yearning-echo/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Twisting Echo Grips",
+     "hash": 2457568303,
+     "icon": "/images/yearning-echo/chasseur/gants-icon.jpg",
+     "screenshot": "/images/yearning-echo/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Twisting Echo Vest",
+     "hash": 3276657033,
+     "icon": "/images/yearning-echo/chasseur/torse-icon.jpg",
+     "screenshot": "/images/yearning-echo/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Twisting Echo Strides",
+     "hash": 2607610961,
+     "icon": "/images/yearning-echo/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/yearning-echo/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Twisting Echo Cloak",
+     "hash": 761993028,
+     "icon": "/images/yearning-echo/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/yearning-echo/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Corrupting Echo Cover",
+     "hash": 649961471,
+     "icon": "/images/yearning-echo/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/yearning-echo/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Corrupting Echo Gloves",
+     "hash": 583828678,
+     "icon": "/images/yearning-echo/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/yearning-echo/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Corrupting Echo Robes",
+     "hash": 167514474,
+     "icon": "/images/yearning-echo/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/yearning-echo/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Corrupting Echo Boots",
+     "hash": 567315392,
+     "icon": "/images/yearning-echo/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/yearning-echo/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Corrupting Echo Bond",
+     "hash": 804332155,
+     "icon": "/images/yearning-echo/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/yearning-echo/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "deep-explorer": {
+  "set": "Deep Explorer",
+  "manifestName": "Deep Explorer",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Deep Explorer Helmet",
+     "hash": 620368682,
+     "icon": "/images/deep-explorer/titan/casque-icon.jpg",
+     "screenshot": "/images/deep-explorer/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Deep Explorer Gauntlets",
+     "hash": 625929843,
+     "icon": "/images/deep-explorer/titan/gants-icon.jpg",
+     "screenshot": "/images/deep-explorer/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Deep Explorer Plate",
+     "hash": 2458622621,
+     "icon": "/images/deep-explorer/titan/torse-icon.jpg",
+     "screenshot": "/images/deep-explorer/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Deep Explorer Greaves",
+     "hash": 360883781,
+     "icon": "/images/deep-explorer/titan/jambes-icon.jpg",
+     "screenshot": "/images/deep-explorer/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Deep Explorer Mark",
+     "hash": 3920610512,
+     "icon": "/images/deep-explorer/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/deep-explorer/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Deep Explorer Mask",
+     "hash": 2965807150,
+     "icon": "/images/deep-explorer/chasseur/casque-icon.jpg",
+     "screenshot": "/images/deep-explorer/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Deep Explorer Grasps",
+     "hash": 3991113631,
+     "icon": "/images/deep-explorer/chasseur/gants-icon.jpg",
+     "screenshot": "/images/deep-explorer/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Deep Explorer Vest",
+     "hash": 2800738009,
+     "icon": "/images/deep-explorer/chasseur/torse-icon.jpg",
+     "screenshot": "/images/deep-explorer/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Deep Explorer Strides",
+     "hash": 2912260705,
+     "icon": "/images/deep-explorer/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/deep-explorer/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Deep Explorer Cloak",
+     "hash": 244497300,
+     "icon": "/images/deep-explorer/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/deep-explorer/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Deep Explorer Hood",
+     "hash": 1272123715,
+     "icon": "/images/deep-explorer/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/deep-explorer/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Deep Explorer Gloves",
+     "hash": 1943628306,
+     "icon": "/images/deep-explorer/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/deep-explorer/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Deep Explorer Vestments",
+     "hash": 579470806,
+     "icon": "/images/deep-explorer/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/deep-explorer/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Deep Explorer Boots",
+     "hash": 2344969900,
+     "icon": "/images/deep-explorer/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/deep-explorer/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Deep Explorer Bond",
+     "hash": 4204065279,
+     "icon": "/images/deep-explorer/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/deep-explorer/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "tm-custom": {
+  "set": "TM Custom",
+  "manifestName": "TM Custom",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "TM-Cogburn Custom Cover",
+     "hash": 2431571592,
+     "icon": "/images/tm-custom/titan/casque-icon.jpg",
+     "screenshot": "/images/tm-custom/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "TM-Cogburn Custom Gauntlets",
+     "hash": 1778905881,
+     "icon": "/images/tm-custom/titan/gants-icon.jpg",
+     "screenshot": "/images/tm-custom/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "TM-Cogburn Custom Plate",
+     "hash": 1639070591,
+     "icon": "/images/tm-custom/titan/torse-icon.jpg",
+     "screenshot": "/images/tm-custom/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "TM-Cogburn Custom Legguards",
+     "hash": 376021003,
+     "icon": "/images/tm-custom/titan/jambes-icon.jpg",
+     "screenshot": "/images/tm-custom/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "TM-Cogburn Custom Mark",
+     "hash": 3310583438,
+     "icon": "/images/tm-custom/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/tm-custom/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "TM-Earp Custom Hood",
+     "hash": 50055852,
+     "icon": "/images/tm-custom/chasseur/casque-icon.jpg",
+     "screenshot": "/images/tm-custom/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "TM-Earp Custom Grips",
+     "hash": 3540897637,
+     "icon": "/images/tm-custom/chasseur/gants-icon.jpg",
+     "screenshot": "/images/tm-custom/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "TM-Earp Custom Vest",
+     "hash": 3388177083,
+     "icon": "/images/tm-custom/chasseur/torse-icon.jpg",
+     "screenshot": "/images/tm-custom/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "TM-Earp Custom Chaps",
+     "hash": 3463666663,
+     "icon": "/images/tm-custom/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/tm-custom/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "TM-Earp Custom Cloaked Stetson",
+     "hash": 2169453906,
+     "icon": "/images/tm-custom/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/tm-custom/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "TM-Moss Custom Hat",
+     "hash": 3127484245,
+     "icon": "/images/tm-custom/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/tm-custom/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "TM-Moss Custom Gloves",
+     "hash": 1803327524,
+     "icon": "/images/tm-custom/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/tm-custom/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "TM-Moss Custom Duster",
+     "hash": 4209729564,
+     "icon": "/images/tm-custom/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/tm-custom/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "TM-Moss Custom Pants",
+     "hash": 3733973454,
+     "icon": "/images/tm-custom/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/tm-custom/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "TM-Moss Custom Bond",
+     "hash": 1625156497,
+     "icon": "/images/tm-custom/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/tm-custom/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "taken-king": {
+  "set": "Taken King",
+  "manifestName": "Taken King",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Helm of the Taken King",
+     "hash": 2602753271,
+     "icon": "/images/taken-king/titan/casque-icon.jpg",
+     "screenshot": "/images/taken-king/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Gauntlets of the Taken King",
+     "hash": 1676164222,
+     "icon": "/images/taken-king/titan/gants-icon.jpg",
+     "screenshot": "/images/taken-king/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Plate of the Taken King",
+     "hash": 567982130,
+     "icon": "/images/taken-king/titan/torse-icon.jpg",
+     "screenshot": "/images/taken-king/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Greaves of the Taken King",
+     "hash": 2520107224,
+     "icon": "/images/taken-king/titan/jambes-icon.jpg",
+     "screenshot": "/images/taken-king/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Mark of the Taken King",
+     "hash": 738765507,
+     "icon": "/images/taken-king/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/taken-king/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Mask of the Taken King",
+     "hash": 3278707259,
+     "icon": "/images/taken-king/chasseur/casque-icon.jpg",
+     "screenshot": "/images/taken-king/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Grasps of the Taken King",
+     "hash": 484598250,
+     "icon": "/images/taken-king/chasseur/gants-icon.jpg",
+     "screenshot": "/images/taken-king/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Vest of the Taken King",
+     "hash": 1923008030,
+     "icon": "/images/taken-king/chasseur/torse-icon.jpg",
+     "screenshot": "/images/taken-king/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Strides of the Taken King",
+     "hash": 3818777476,
+     "icon": "/images/taken-king/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/taken-king/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Cloak of the Taken King",
+     "hash": 1252635175,
+     "icon": "/images/taken-king/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/taken-king/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Hood of the Taken King",
+     "hash": 1887060758,
+     "icon": "/images/taken-king/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/taken-king/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Gloves of the Taken King",
+     "hash": 3091154407,
+     "icon": "/images/taken-king/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/taken-king/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Vestment of the Taken King",
+     "hash": 2124362257,
+     "icon": "/images/taken-king/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/taken-king/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Boots of the Taken King",
+     "hash": 1843960105,
+     "icon": "/images/taken-king/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/taken-king/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Bond of the Taken King",
+     "hash": 24824876,
+     "icon": "/images/taken-king/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/taken-king/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "dark-age": {
+  "set": "Dark Age",
+  "manifestName": "Dark Age",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Dark Age Helm",
+     "hash": 3434864121,
+     "icon": "/images/dark-age/titan/casque-icon.jpg",
+     "screenshot": "/images/dark-age/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Dark Age Gauntlets",
+     "hash": 2948225904,
+     "icon": "/images/dark-age/titan/gants-icon.jpg",
+     "screenshot": "/images/dark-age/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Dark Age Chestrig",
+     "hash": 818195096,
+     "icon": "/images/dark-age/titan/torse-icon.jpg",
+     "screenshot": "/images/dark-age/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Dark Age Sabatons",
+     "hash": 3265284426,
+     "icon": "/images/dark-age/titan/jambes-icon.jpg",
+     "screenshot": "/images/dark-age/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Dark Age Mark",
+     "hash": 3508656821,
+     "icon": "/images/dark-age/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/dark-age/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Dark Age Mask",
+     "hash": 2633620365,
+     "icon": "/images/dark-age/chasseur/casque-icon.jpg",
+     "screenshot": "/images/dark-age/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Dark Age Grips",
+     "hash": 3286183036,
+     "icon": "/images/dark-age/chasseur/gants-icon.jpg",
+     "screenshot": "/images/dark-age/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Dark Age Harness",
+     "hash": 4149732324,
+     "icon": "/images/dark-age/chasseur/torse-icon.jpg",
+     "screenshot": "/images/dark-age/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Dark Age Strides",
+     "hash": 2289110918,
+     "icon": "/images/dark-age/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/dark-age/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Dark Age Cloak",
+     "hash": 1023052601,
+     "icon": "/images/dark-age/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/dark-age/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Dark Age Visor",
+     "hash": 410984756,
+     "icon": "/images/dark-age/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/dark-age/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Dark Age Gloves",
+     "hash": 3112219725,
+     "icon": "/images/dark-age/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/dark-age/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Dark Age Overcoat",
+     "hash": 302622707,
+     "icon": "/images/dark-age/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/dark-age/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Dark Age Legbraces",
+     "hash": 3783018767,
+     "icon": "/images/dark-age/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/dark-age/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Dark Age Bond",
+     "hash": 2508048682,
+     "icon": "/images/dark-age/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/dark-age/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "coda": {
+  "set": "CODA",
+  "manifestName": "CODA",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Crushing Helm (CODA)",
+     "hash": 4111282147,
+     "icon": "/images/coda/titan/casque-icon.jpg",
+     "screenshot": "/images/coda/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Crushing Guard (CODA)",
+     "hash": 487819442,
+     "icon": "/images/coda/titan/gants-icon.jpg",
+     "screenshot": "/images/coda/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Crushing Plate (CODA)",
+     "hash": 688405494,
+     "icon": "/images/coda/titan/torse-icon.jpg",
+     "screenshot": "/images/coda/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Crushing Greaves (CODA)",
+     "hash": 1313515212,
+     "icon": "/images/coda/titan/jambes-icon.jpg",
+     "screenshot": "/images/coda/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Mark Judgment (CODA)",
+     "hash": 442490015,
+     "icon": "/images/coda/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/coda/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Flowing Cowl (CODA)",
+     "hash": 3240907311,
+     "icon": "/images/coda/chasseur/casque-icon.jpg",
+     "screenshot": "/images/coda/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Flowing Grips (CODA)",
+     "hash": 1059495350,
+     "icon": "/images/coda/chasseur/gants-icon.jpg",
+     "screenshot": "/images/coda/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Flowing Vest (CODA)",
+     "hash": 3599596410,
+     "icon": "/images/coda/chasseur/torse-icon.jpg",
+     "screenshot": "/images/coda/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Flowing Boots (CODA)",
+     "hash": 2271877648,
+     "icon": "/images/coda/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/coda/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Cloak Judgment (CODA)",
+     "hash": 3248049739,
+     "icon": "/images/coda/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/coda/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Channeling Cowl (CODA)",
+     "hash": 2118047552,
+     "icon": "/images/coda/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/coda/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Channeling Wraps (CODA)",
+     "hash": 3979088145,
+     "icon": "/images/coda/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/coda/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Channeling Robes (CODA)",
+     "hash": 3392386759,
+     "icon": "/images/coda/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/coda/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Channeling Treads (CODA)",
+     "hash": 3385780451,
+     "icon": "/images/coda/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/coda/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Bond Judgment (CODA)",
+     "hash": 4107884502,
+     "icon": "/images/coda/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/coda/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "techeuns-regalia": {
+  "set": "Techeun's Regalia",
+  "manifestName": "Techeun's Regalia",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Techeun's Regalia Helmet",
+     "hash": 2009401631,
+     "icon": "/images/techeuns-regalia/titan/casque-icon.jpg",
+     "screenshot": "/images/techeuns-regalia/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Techeun's Regalia Gauntlets",
+     "hash": 2367623270,
+     "icon": "/images/techeuns-regalia/titan/gants-icon.jpg",
+     "screenshot": "/images/techeuns-regalia/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Techeun's Regalia Plate",
+     "hash": 950387978,
+     "icon": "/images/techeuns-regalia/titan/torse-icon.jpg",
+     "screenshot": "/images/techeuns-regalia/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Techeun's Regalia Greaves",
+     "hash": 1926755680,
+     "icon": "/images/techeuns-regalia/titan/jambes-icon.jpg",
+     "screenshot": "/images/techeuns-regalia/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Techeun's Regalia Mark",
+     "hash": 1587205659,
+     "icon": "/images/techeuns-regalia/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/techeuns-regalia/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Techeun's Regalia Mask",
+     "hash": 4263497347,
+     "icon": "/images/techeuns-regalia/chasseur/casque-icon.jpg",
+     "screenshot": "/images/techeuns-regalia/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Techeun's Regalia Grips",
+     "hash": 1106068818,
+     "icon": "/images/techeuns-regalia/chasseur/gants-icon.jpg",
+     "screenshot": "/images/techeuns-regalia/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Techeun's Regalia Vest",
+     "hash": 2438408214,
+     "icon": "/images/techeuns-regalia/chasseur/torse-icon.jpg",
+     "screenshot": "/images/techeuns-regalia/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Techeun's Regalia Strides",
+     "hash": 1507307244,
+     "icon": "/images/techeuns-regalia/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/techeuns-regalia/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Techeun's Regalia Cloak",
+     "hash": 1768035391,
+     "icon": "/images/techeuns-regalia/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/techeuns-regalia/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Techeun's Regalia Hood",
+     "hash": 1228973722,
+     "icon": "/images/techeuns-regalia/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/techeuns-regalia/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Techeun's Regalia Gloves",
+     "hash": 3466245347,
+     "icon": "/images/techeuns-regalia/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/techeuns-regalia/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Techeun's Regalia Robes",
+     "hash": 826300973,
+     "icon": "/images/techeuns-regalia/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/techeuns-regalia/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Techeun's Regalia Boots",
+     "hash": 1092257813,
+     "icon": "/images/techeuns-regalia/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/techeuns-regalia/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Techeun's Regalia Bond",
+     "hash": 3235179552,
+     "icon": "/images/techeuns-regalia/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/techeuns-regalia/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "apostates-blade": {
+  "set": "Apostate's Blade",
+  "manifestName": "Apostate's Blade",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Apostate's Blade Helm",
+     "hash": 1393530461,
+     "icon": "/images/apostates-blade/titan/casque-icon.jpg",
+     "screenshot": "/images/apostates-blade/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Apostate's Blade Gauntlets",
+     "hash": 280416716,
+     "icon": "/images/apostates-blade/titan/gants-icon.jpg",
+     "screenshot": "/images/apostates-blade/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Apostate's Blade Plate",
+     "hash": 3622930836,
+     "icon": "/images/apostates-blade/titan/torse-icon.jpg",
+     "screenshot": "/images/apostates-blade/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Apostate's Blade Greaves",
+     "hash": 926252150,
+     "icon": "/images/apostates-blade/titan/jambes-icon.jpg",
+     "screenshot": "/images/apostates-blade/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Apostate's Blade Mark",
+     "hash": 496251113,
+     "icon": "/images/apostates-blade/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/apostates-blade/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Apostate's Blade Mask",
+     "hash": 834580249,
+     "icon": "/images/apostates-blade/chasseur/casque-icon.jpg",
+     "screenshot": "/images/apostates-blade/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Apostate's Blade Grips",
+     "hash": 306365328,
+     "icon": "/images/apostates-blade/chasseur/gants-icon.jpg",
+     "screenshot": "/images/apostates-blade/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Apostate's Blade Vest",
+     "hash": 2817890488,
+     "icon": "/images/apostates-blade/chasseur/torse-icon.jpg",
+     "screenshot": "/images/apostates-blade/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Apostate's Blade Strides",
+     "hash": 665000682,
+     "icon": "/images/apostates-blade/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/apostates-blade/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Apostate's Blade Cloak",
+     "hash": 1213384789,
+     "icon": "/images/apostates-blade/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/apostates-blade/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Apostate's Blade Hood",
+     "hash": 3602570948,
+     "icon": "/images/apostates-blade/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/apostates-blade/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Apostate's Blade Gloves",
+     "hash": 3549765533,
+     "icon": "/images/apostates-blade/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/apostates-blade/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Apostate's Blade Robe",
+     "hash": 2621477411,
+     "icon": "/images/apostates-blade/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/apostates-blade/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Apostate's Blade Boots",
+     "hash": 1195966527,
+     "icon": "/images/apostates-blade/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/apostates-blade/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Apostate's Blade Bond",
+     "hash": 1903284250,
+     "icon": "/images/apostates-blade/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/apostates-blade/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "spacewalk": {
+  "set": "Spacewalk",
+  "manifestName": "Spacewalk",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Spacewalk Helm",
+     "hash": 2084761228,
+     "icon": "/images/spacewalk/titan/casque-icon.jpg",
+     "screenshot": "/images/spacewalk/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Spacewalk Gauntlets",
+     "hash": 1280635717,
+     "icon": "/images/spacewalk/titan/gants-icon.jpg",
+     "screenshot": "/images/spacewalk/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Spacewalk Plate",
+     "hash": 1756488475,
+     "icon": "/images/spacewalk/titan/torse-icon.jpg",
+     "screenshot": "/images/spacewalk/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Spacewalk Greaves",
+     "hash": 1627862215,
+     "icon": "/images/spacewalk/titan/jambes-icon.jpg",
+     "screenshot": "/images/spacewalk/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Spacewalk Mark",
+     "hash": 113307954,
+     "icon": "/images/spacewalk/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/spacewalk/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Spacewalk Cowl",
+     "hash": 3215894536,
+     "icon": "/images/spacewalk/chasseur/casque-icon.jpg",
+     "screenshot": "/images/spacewalk/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Spacewalk Grasps",
+     "hash": 2563228825,
+     "icon": "/images/spacewalk/chasseur/gants-icon.jpg",
+     "screenshot": "/images/spacewalk/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Spacewalk Vest",
+     "hash": 2041120767,
+     "icon": "/images/spacewalk/chasseur/torse-icon.jpg",
+     "screenshot": "/images/spacewalk/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Spacewalk Strides",
+     "hash": 1160343947,
+     "icon": "/images/spacewalk/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/spacewalk/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Spacewalk Cloak",
+     "hash": 3712633614,
+     "icon": "/images/spacewalk/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/spacewalk/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Spacewalk Cover",
+     "hash": 1562512013,
+     "icon": "/images/spacewalk/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/spacewalk/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Spacewalk Gloves",
+     "hash": 2215074684,
+     "icon": "/images/spacewalk/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/spacewalk/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Spacewalk Robes",
+     "hash": 1989796068,
+     "icon": "/images/spacewalk/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/spacewalk/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Spacewalk Boots",
+     "hash": 1218002566,
+     "icon": "/images/spacewalk/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/spacewalk/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Spacewalk Bond",
+     "hash": 3158083641,
+     "icon": "/images/spacewalk/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/spacewalk/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "flain": {
+  "set": "Flain",
+  "manifestName": "Flain",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Skull of the Flain",
+     "hash": 3894685757,
+     "icon": "/images/flain/titan/casque-icon.jpg",
+     "screenshot": "/images/flain/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Grips of the Flain",
+     "hash": 2357217708,
+     "icon": "/images/flain/titan/gants-icon.jpg",
+     "screenshot": "/images/flain/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Carapace of the Flain",
+     "hash": 3881761780,
+     "icon": "/images/flain/titan/torse-icon.jpg",
+     "screenshot": "/images/flain/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Claws of the Flain",
+     "hash": 3427407318,
+     "icon": "/images/flain/titan/jambes-icon.jpg",
+     "screenshot": "/images/flain/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Attendant's Mark",
+     "hash": 330624457,
+     "icon": "/images/flain/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/flain/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Mask of the Flain",
+     "hash": 2795645257,
+     "icon": "/images/flain/chasseur/casque-icon.jpg",
+     "screenshot": "/images/flain/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Grasps of the Flain",
+     "hash": 204173504,
+     "icon": "/images/flain/chasseur/gants-icon.jpg",
+     "screenshot": "/images/flain/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Scales of the Flain",
+     "hash": 1881459336,
+     "icon": "/images/flain/chasseur/torse-icon.jpg",
+     "screenshot": "/images/flain/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Hooks of the Flain",
+     "hash": 3194080506,
+     "icon": "/images/flain/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/flain/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Husk's Cloak",
+     "hash": 3583556837,
+     "icon": "/images/flain/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/flain/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Visage of the Flain",
+     "hash": 4047554908,
+     "icon": "/images/flain/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/flain/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Reach of the Flain",
+     "hash": 1148938453,
+     "icon": "/images/flain/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/flain/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Adornment of the Flain",
+     "hash": 283174091,
+     "icon": "/images/flain/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/flain/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Talons of the Flain",
+     "hash": 2725060663,
+     "icon": "/images/flain/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/flain/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Weaver's Bond",
+     "hash": 2934857698,
+     "icon": "/images/flain/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/flain/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "sage-protector": {
+  "set": "Sage Protector",
+  "manifestName": "Sage Protector",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Sage Protector Helm",
+     "hash": 4118260899,
+     "icon": "/images/sage-protector/titan/casque-icon.jpg",
+     "screenshot": "/images/sage-protector/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Sage Protector Gauntlets",
+     "hash": 919358834,
+     "icon": "/images/sage-protector/titan/gants-icon.jpg",
+     "screenshot": "/images/sage-protector/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Sage Protector Plate",
+     "hash": 279565494,
+     "icon": "/images/sage-protector/titan/torse-icon.jpg",
+     "screenshot": "/images/sage-protector/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Sage Protector Greaves",
+     "hash": 1320597132,
+     "icon": "/images/sage-protector/titan/jambes-icon.jpg",
+     "screenshot": "/images/sage-protector/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Sage Protector Mark",
+     "hash": 3945736543,
+     "icon": "/images/sage-protector/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/sage-protector/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Sage Protector Cowl",
+     "hash": 112779239,
+     "icon": "/images/sage-protector/chasseur/casque-icon.jpg",
+     "screenshot": "/images/sage-protector/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Sage Protector Grips",
+     "hash": 2354448750,
+     "icon": "/images/sage-protector/chasseur/gants-icon.jpg",
+     "screenshot": "/images/sage-protector/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Sage Protector Vest",
+     "hash": 1867581826,
+     "icon": "/images/sage-protector/chasseur/torse-icon.jpg",
+     "screenshot": "/images/sage-protector/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Sage Protector Strides",
+     "hash": 142559592,
+     "icon": "/images/sage-protector/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/sage-protector/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Sage Protector Cloak",
+     "hash": 1091577811,
+     "icon": "/images/sage-protector/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/sage-protector/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Sage Protector Cover",
+     "hash": 1786011928,
+     "icon": "/images/sage-protector/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/sage-protector/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Sage Protector Gloves",
+     "hash": 2249815529,
+     "icon": "/images/sage-protector/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/sage-protector/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Sage Protector Robes",
+     "hash": 640369263,
+     "icon": "/images/sage-protector/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/sage-protector/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Sage Protector Boots",
+     "hash": 2541757371,
+     "icon": "/images/sage-protector/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/sage-protector/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Sage Protector Bond",
+     "hash": 1887527934,
+     "icon": "/images/sage-protector/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/sage-protector/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "seventh-seraph": {
+  "set": "Seventh Seraph",
+  "manifestName": "Seventh Seraph",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Seventh Seraph Helmet",
+     "hash": 1899944006,
+     "icon": "/images/seventh-seraph/titan/casque-icon.jpg",
+     "screenshot": "/images/seventh-seraph/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Seventh Seraph Gauntlets",
+     "hash": 1296681495,
+     "icon": "/images/seventh-seraph/titan/gants-icon.jpg",
+     "screenshot": "/images/seventh-seraph/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Seventh Seraph Plate",
+     "hash": 1673892193,
+     "icon": "/images/seventh-seraph/titan/torse-icon.jpg",
+     "screenshot": "/images/seventh-seraph/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Seventh Seraph Greaves",
+     "hash": 2680862009,
+     "icon": "/images/seventh-seraph/titan/jambes-icon.jpg",
+     "screenshot": "/images/seventh-seraph/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Seventh Seraph Mark",
+     "hash": 2880957884,
+     "icon": "/images/seventh-seraph/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/seventh-seraph/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Seventh Seraph Cowl",
+     "hash": 1826620274,
+     "icon": "/images/seventh-seraph/chasseur/casque-icon.jpg",
+     "screenshot": "/images/seventh-seraph/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Seventh Seraph Grips",
+     "hash": 2251396699,
+     "icon": "/images/seventh-seraph/chasseur/gants-icon.jpg",
+     "screenshot": "/images/seventh-seraph/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Seventh Seraph Vest",
+     "hash": 618725557,
+     "icon": "/images/seventh-seraph/chasseur/torse-icon.jpg",
+     "screenshot": "/images/seventh-seraph/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Seventh Seraph Strides",
+     "hash": 701436877,
+     "icon": "/images/seventh-seraph/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/seventh-seraph/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Seventh Seraph Cloak",
+     "hash": 3611287432,
+     "icon": "/images/seventh-seraph/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/seventh-seraph/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Seventh Seraph Hood",
+     "hash": 3706448895,
+     "icon": "/images/seventh-seraph/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/seventh-seraph/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Seventh Seraph Gloves",
+     "hash": 3640316102,
+     "icon": "/images/seventh-seraph/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/seventh-seraph/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Seventh Seraph Robes",
+     "hash": 3571299690,
+     "icon": "/images/seventh-seraph/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/seventh-seraph/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Seventh Seraph Boots",
+     "hash": 3623802816,
+     "icon": "/images/seventh-seraph/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/seventh-seraph/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Seventh Seraph Bond",
+     "hash": 4208117371,
+     "icon": "/images/seventh-seraph/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/seventh-seraph/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "wildwood": {
+  "set": "Wildwood",
+  "manifestName": "Wildwood",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Wildwood Helm",
+     "hash": 2876804565,
+     "icon": "/images/wildwood/titan/casque-icon.jpg",
+     "screenshot": "/images/wildwood/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Wildwood Gauntlets",
+     "hash": 1552647844,
+     "icon": "/images/wildwood/titan/gants-icon.jpg",
+     "screenshot": "/images/wildwood/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Wildwood Plate",
+     "hash": 4117549980,
+     "icon": "/images/wildwood/titan/torse-icon.jpg",
+     "screenshot": "/images/wildwood/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Wildwood Greaves",
+     "hash": 3483293774,
+     "icon": "/images/wildwood/titan/jambes-icon.jpg",
+     "screenshot": "/images/wildwood/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Wildwood Mark",
+     "hash": 1532976913,
+     "icon": "/images/wildwood/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/wildwood/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Wildwood Mask",
+     "hash": 2478852409,
+     "icon": "/images/wildwood/chasseur/casque-icon.jpg",
+     "screenshot": "/images/wildwood/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Wildwood Grips",
+     "hash": 2374991792,
+     "icon": "/images/wildwood/chasseur/gants-icon.jpg",
+     "screenshot": "/images/wildwood/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Wildwood Vest",
+     "hash": 276510936,
+     "icon": "/images/wildwood/chasseur/torse-icon.jpg",
+     "screenshot": "/images/wildwood/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Wildwood Strides",
+     "hash": 2733627018,
+     "icon": "/images/wildwood/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/wildwood/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Wildwood Cloak",
+     "hash": 3391430133,
+     "icon": "/images/wildwood/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/wildwood/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Wildwood Cover",
+     "hash": 2881668722,
+     "icon": "/images/wildwood/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/wildwood/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Wildwood Gloves",
+     "hash": 3306445147,
+     "icon": "/images/wildwood/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/wildwood/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Wildwood Robes",
+     "hash": 601487797,
+     "icon": "/images/wildwood/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/wildwood/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Wildwood Boots",
+     "hash": 1756485325,
+     "icon": "/images/wildwood/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/wildwood/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Wildwood Bond",
+     "hash": 3594049672,
+     "icon": "/images/wildwood/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/wildwood/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "exodus-down": {
+  "set": "Exodus Down",
+  "manifestName": "Exodus Down",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Exodus Down Helm",
+     "hash": 99093622,
+     "icon": "/images/exodus-down/titan/casque-icon.jpg",
+     "screenshot": "/images/exodus-down/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Exodus Down Gauntlets",
+     "hash": 1303083975,
+     "icon": "/images/exodus-down/titan/gants-icon.jpg",
+     "screenshot": "/images/exodus-down/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Exodus Down Plate",
+     "hash": 3333520369,
+     "icon": "/images/exodus-down/titan/torse-icon.jpg",
+     "screenshot": "/images/exodus-down/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Exodus Down Greaves",
+     "hash": 55889673,
+     "icon": "/images/exodus-down/titan/jambes-icon.jpg",
+     "screenshot": "/images/exodus-down/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Exodus Down Mark",
+     "hash": 1192406156,
+     "icon": "/images/exodus-down/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/exodus-down/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Exodus Down Mask",
+     "hash": 2577507538,
+     "icon": "/images/exodus-down/chasseur/casque-icon.jpg",
+     "screenshot": "/images/exodus-down/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Exodus Down Grips",
+     "hash": 3043860795,
+     "icon": "/images/exodus-down/chasseur/gants-icon.jpg",
+     "screenshot": "/images/exodus-down/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Exodus Down Vest",
+     "hash": 636661397,
+     "icon": "/images/exodus-down/chasseur/torse-icon.jpg",
+     "screenshot": "/images/exodus-down/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Exodus Down Strides",
+     "hash": 1452324269,
+     "icon": "/images/exodus-down/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/exodus-down/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Exodus Down Cloak",
+     "hash": 3629120232,
+     "icon": "/images/exodus-down/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/exodus-down/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Exodus Down Hood",
+     "hash": 1461412143,
+     "icon": "/images/exodus-down/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/exodus-down/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Exodus Down Gloves",
+     "hash": 3574967478,
+     "icon": "/images/exodus-down/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/exodus-down/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Exodus Down Robes",
+     "hash": 3722582138,
+     "icon": "/images/exodus-down/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/exodus-down/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Exodus Down Boots",
+     "hash": 492382480,
+     "icon": "/images/exodus-down/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/exodus-down/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Exodus Down Bond",
+     "hash": 3371035467,
+     "icon": "/images/exodus-down/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/exodus-down/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "dreambane": {
+  "set": "Dreambane",
+  "manifestName": "Dreambane",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Dreambane Helm",
+     "hash": 103494859,
+     "icon": "/images/dreambane/titan/casque-icon.jpg",
+     "screenshot": "/images/dreambane/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Dreambane Gauntlets",
+     "hash": 2296158778,
+     "icon": "/images/dreambane/titan/gants-icon.jpg",
+     "screenshot": "/images/dreambane/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Dreambane Plate",
+     "hash": 3224065934,
+     "icon": "/images/dreambane/titan/torse-icon.jpg",
+     "screenshot": "/images/dreambane/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Dreambane Greaves",
+     "hash": 3977088116,
+     "icon": "/images/dreambane/titan/jambes-icon.jpg",
+     "screenshot": "/images/dreambane/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Dreambane Mark",
+     "hash": 3542160471,
+     "icon": "/images/dreambane/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/dreambane/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Dreambane Cowl",
+     "hash": 3060098719,
+     "icon": "/images/dreambane/chasseur/casque-icon.jpg",
+     "screenshot": "/images/dreambane/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Dreambane Grips",
+     "hash": 3418320358,
+     "icon": "/images/dreambane/chasseur/gants-icon.jpg",
+     "screenshot": "/images/dreambane/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Dreambane Vest",
+     "hash": 1327035786,
+     "icon": "/images/dreambane/chasseur/torse-icon.jpg",
+     "screenshot": "/images/dreambane/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Dreambane Strides",
+     "hash": 2977452768,
+     "icon": "/images/dreambane/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/dreambane/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Dreambane Cloak",
+     "hash": 1963853467,
+     "icon": "/images/dreambane/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/dreambane/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Dreambane Hood",
+     "hash": 1428562840,
+     "icon": "/images/dreambane/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/dreambane/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Dreambane Gloves",
+     "hash": 1892366441,
+     "icon": "/images/dreambane/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/dreambane/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Dreambane Robes",
+     "hash": 469791215,
+     "icon": "/images/dreambane/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/dreambane/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Dreambane Boots",
+     "hash": 2184308283,
+     "icon": "/images/dreambane/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/dreambane/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Dreambane Bond",
+     "hash": 1716949886,
+     "icon": "/images/dreambane/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/dreambane/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "crystocrene": {
+  "set": "Crystocrene",
+  "manifestName": "Crystocrene",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Crystocrene Helm",
+     "hash": 1409538404,
+     "icon": "/images/crystocrene/titan/casque-icon.jpg",
+     "screenshot": "/images/crystocrene/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Crystocrene Gauntlets",
+     "hash": 1356732989,
+     "icon": "/images/crystocrene/titan/gants-icon.jpg",
+     "screenshot": "/images/crystocrene/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Crystocrene Plate",
+     "hash": 1982012355,
+     "icon": "/images/crystocrene/titan/torse-icon.jpg",
+     "screenshot": "/images/crystocrene/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Crystocrene Greaves",
+     "hash": 3722358623,
+     "icon": "/images/crystocrene/titan/jambes-icon.jpg",
+     "screenshot": "/images/crystocrene/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Crystocrene Mark",
+     "hash": 1263716154,
+     "icon": "/images/crystocrene/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/crystocrene/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Crystocrene Cowl",
+     "hash": 492357704,
+     "icon": "/images/crystocrene/chasseur/casque-icon.jpg",
+     "screenshot": "/images/crystocrene/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Crystocrene Grips",
+     "hash": 4134659289,
+     "icon": "/images/crystocrene/chasseur/gants-icon.jpg",
+     "screenshot": "/images/crystocrene/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Crystocrene Vest",
+     "hash": 2893611839,
+     "icon": "/images/crystocrene/chasseur/torse-icon.jpg",
+     "screenshot": "/images/crystocrene/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Crystocrene Strides",
+     "hash": 2731877579,
+     "icon": "/images/crystocrene/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/crystocrene/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Crystocrene Cloak",
+     "hash": 4140770382,
+     "icon": "/images/crystocrene/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/crystocrene/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Crystocrene Hood",
+     "hash": 128816179,
+     "icon": "/images/crystocrene/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/crystocrene/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Crystocrene Gloves",
+     "hash": 2382720962,
+     "icon": "/images/crystocrene/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/crystocrene/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Crystocrene Robes",
+     "hash": 4143953830,
+     "icon": "/images/crystocrene/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/crystocrene/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Crystocrene Boots",
+     "hash": 131899516,
+     "icon": "/images/crystocrene/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/crystocrene/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Crystocrene Bond",
+     "hash": 591435279,
+     "icon": "/images/crystocrene/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/crystocrene/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "reverie-dawn": {
+  "set": "Reverie Dawn",
+  "manifestName": "Reverie Dawn",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Reverie Dawn Helm",
+     "hash": 720200086,
+     "icon": "/images/reverie-dawn/titan/casque-icon.jpg",
+     "screenshot": "/images/reverie-dawn/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Reverie Dawn Gauntlets",
+     "hash": 1924293735,
+     "icon": "/images/reverie-dawn/titan/gants-icon.jpg",
+     "screenshot": "/images/reverie-dawn/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Reverie Dawn Plate",
+     "hash": 2178430353,
+     "icon": "/images/reverie-dawn/titan/torse-icon.jpg",
+     "screenshot": "/images/reverie-dawn/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Reverie Dawn Greaves",
+     "hash": 677099433,
+     "icon": "/images/reverie-dawn/titan/jambes-icon.jpg",
+     "screenshot": "/images/reverie-dawn/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Reverie Dawn Mark",
+     "hash": 78892972,
+     "icon": "/images/reverie-dawn/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/reverie-dawn/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Reverie Dawn Casque",
+     "hash": 4086489106,
+     "icon": "/images/reverie-dawn/chasseur/casque-icon.jpg",
+     "screenshot": "/images/reverie-dawn/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Reverie Dawn Grasps",
+     "hash": 257978235,
+     "icon": "/images/reverie-dawn/chasseur/gants-icon.jpg",
+     "screenshot": "/images/reverie-dawn/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Reverie Dawn Hauberk",
+     "hash": 966839765,
+     "icon": "/images/reverie-dawn/chasseur/torse-icon.jpg",
+     "screenshot": "/images/reverie-dawn/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Reverie Dawn Strides",
+     "hash": 3002985709,
+     "icon": "/images/reverie-dawn/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/reverie-dawn/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Reverie Dawn Cloak",
+     "hash": 88788776,
+     "icon": "/images/reverie-dawn/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/reverie-dawn/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Reverie Dawn Hood",
+     "hash": 663055813,
+     "icon": "/images/reverie-dawn/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/reverie-dawn/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Reverie Dawn Gloves",
+     "hash": 1402155924,
+     "icon": "/images/reverie-dawn/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/reverie-dawn/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Reverie Dawn Tabard",
+     "hash": 1144358828,
+     "icon": "/images/reverie-dawn/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/reverie-dawn/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Reverie Dawn Boots",
+     "hash": 1265437086,
+     "icon": "/images/reverie-dawn/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/reverie-dawn/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Reverie Dawn Bond",
+     "hash": 3843014113,
+     "icon": "/images/reverie-dawn/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/reverie-dawn/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "veritas": {
+  "set": "Veritas",
+  "manifestName": "Veritas",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Veritas Helm",
+     "hash": 3849865029,
+     "icon": "/images/veritas/titan/casque-icon.jpg",
+     "screenshot": "/images/veritas/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Veritas Gauntlets",
+     "hash": 293997844,
+     "icon": "/images/veritas/titan/gants-icon.jpg",
+     "screenshot": "/images/veritas/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Veritas Plate",
+     "hash": 3380735020,
+     "icon": "/images/veritas/titan/torse-icon.jpg",
+     "screenshot": "/images/veritas/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Veritas Greaves",
+     "hash": 157279006,
+     "icon": "/images/veritas/titan/jambes-icon.jpg",
+     "screenshot": "/images/veritas/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Veritas Mark",
+     "hash": 1784423009,
+     "icon": "/images/veritas/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/veritas/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Veritas Cowl",
+     "hash": 1297433145,
+     "icon": "/images/veritas/chasseur/casque-icon.jpg",
+     "screenshot": "/images/veritas/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Veritas Grips",
+     "hash": 1193572528,
+     "icon": "/images/veritas/chasseur/gants-icon.jpg",
+     "screenshot": "/images/veritas/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Veritas Vest",
+     "hash": 905917400,
+     "icon": "/images/veritas/chasseur/torse-icon.jpg",
+     "screenshot": "/images/veritas/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Veritas Strides",
+     "hash": 1552207754,
+     "icon": "/images/veritas/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/veritas/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Veritas Cloak",
+     "hash": 4020836597,
+     "icon": "/images/veritas/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/veritas/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Veritas Hood",
+     "hash": 490208484,
+     "icon": "/images/veritas/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/veritas/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Veritas Gloves",
+     "hash": 437403069,
+     "icon": "/images/veritas/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/veritas/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Veritas Robe",
+     "hash": 3006725699,
+     "icon": "/images/veritas/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/veritas/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Veritas Boots",
+     "hash": 2803028703,
+     "icon": "/images/veritas/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/veritas/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Veritas Bond",
+     "hash": 2288429498,
+     "icon": "/images/veritas/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/veritas/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "thunderhead": {
+  "set": "Thunderhead",
+  "manifestName": "Thunderhead",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Thunderhead Helm",
+     "hash": 4250191599,
+     "icon": "/images/thunderhead/titan/casque-icon.jpg",
+     "screenshot": "/images/thunderhead/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Thunderhead Gauntlets",
+     "hash": 2534916982,
+     "icon": "/images/thunderhead/titan/gants-icon.jpg",
+     "screenshot": "/images/thunderhead/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Thunderhead Plate",
+     "hash": 3434538298,
+     "icon": "/images/thunderhead/titan/torse-icon.jpg",
+     "screenshot": "/images/thunderhead/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Thunderhead Greaves",
+     "hash": 3747196112,
+     "icon": "/images/thunderhead/titan/jambes-icon.jpg",
+     "screenshot": "/images/thunderhead/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Thunderhead Mark",
+     "hash": 2658534155,
+     "icon": "/images/thunderhead/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/thunderhead/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Thunderhead Mask",
+     "hash": 1691247683,
+     "icon": "/images/thunderhead/chasseur/casque-icon.jpg",
+     "screenshot": "/images/thunderhead/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Thunderhead Grips",
+     "hash": 2362752274,
+     "icon": "/images/thunderhead/chasseur/gants-icon.jpg",
+     "screenshot": "/images/thunderhead/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Thunderhead Vest",
+     "hash": 1982705366,
+     "icon": "/images/thunderhead/chasseur/torse-icon.jpg",
+     "screenshot": "/images/thunderhead/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Thunderhead Strides",
+     "hash": 2764093868,
+     "icon": "/images/thunderhead/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/thunderhead/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Thunderhead Cloak",
+     "hash": 1312332543,
+     "icon": "/images/thunderhead/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/thunderhead/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Thunderhead Cover",
+     "hash": 3259089614,
+     "icon": "/images/thunderhead/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/thunderhead/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Thunderhead Gloves",
+     "hash": 4284293055,
+     "icon": "/images/thunderhead/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/thunderhead/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Thunderhead Robes",
+     "hash": 1271409273,
+     "icon": "/images/thunderhead/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/thunderhead/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Thunderhead Boots",
+     "hash": 3205543169,
+     "icon": "/images/thunderhead/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/thunderhead/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Thunderhead Bond",
+     "hash": 3010135860,
+     "icon": "/images/thunderhead/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/thunderhead/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "first-ascent": {
+  "set": "First Ascent",
+  "manifestName": "First Ascent",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "First Ascent Helm",
+     "hash": 2676089954,
+     "icon": "/images/first-ascent/titan/casque-icon.jpg",
+     "screenshot": "/images/first-ascent/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "First Ascent Gauntlets",
+     "hash": 1974157643,
+     "icon": "/images/first-ascent/titan/gants-icon.jpg",
+     "screenshot": "/images/first-ascent/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "First Ascent Plate",
+     "hash": 3430954245,
+     "icon": "/images/first-ascent/titan/torse-icon.jpg",
+     "screenshot": "/images/first-ascent/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "First Ascent Greaves",
+     "hash": 3490372701,
+     "icon": "/images/first-ascent/titan/jambes-icon.jpg",
+     "screenshot": "/images/first-ascent/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "First Ascent Mark",
+     "hash": 2086972248,
+     "icon": "/images/first-ascent/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/first-ascent/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "First Ascent Casque",
+     "hash": 2468561950,
+     "icon": "/images/first-ascent/chasseur/casque-icon.jpg",
+     "screenshot": "/images/first-ascent/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "First Ascent Grips",
+     "hash": 1738534735,
+     "icon": "/images/first-ascent/chasseur/gants-icon.jpg",
+     "screenshot": "/images/first-ascent/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "First Ascent Vest",
+     "hash": 3211013545,
+     "icon": "/images/first-ascent/chasseur/torse-icon.jpg",
+     "screenshot": "/images/first-ascent/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "First Ascent Strides",
+     "hash": 2313034993,
+     "icon": "/images/first-ascent/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/first-ascent/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "First Ascent Cloak",
+     "hash": 696349540,
+     "icon": "/images/first-ascent/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/first-ascent/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "First Ascent Hood",
+     "hash": 869273765,
+     "icon": "/images/first-ascent/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/first-ascent/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "First Ascent Gloves",
+     "hash": 1608373876,
+     "icon": "/images/first-ascent/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/first-ascent/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "First Ascent Robes",
+     "hash": 3555622028,
+     "icon": "/images/first-ascent/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/first-ascent/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "First Ascent Boots",
+     "hash": 1896112510,
+     "icon": "/images/first-ascent/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/first-ascent/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "First Ascent Bond",
+     "hash": 1493379009,
+     "icon": "/images/first-ascent/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/first-ascent/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "aion-renewal": {
+  "set": "AION Renewal",
+  "manifestName": "AION Renewal",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "AION Renewal Helm",
+     "hash": 351882401,
+     "icon": "/images/aion-renewal/titan/casque-icon.jpg",
+     "screenshot": "/images/aion-renewal/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "AION Renewal Gauntlets",
+     "hash": 1148225208,
+     "icon": "/images/aion-renewal/titan/gants-icon.jpg",
+     "screenshot": "/images/aion-renewal/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "AION Renewal Plate",
+     "hash": 3718617552,
+     "icon": "/images/aion-renewal/titan/torse-icon.jpg",
+     "screenshot": "/images/aion-renewal/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "AION Renewal Greaves",
+     "hash": 3478460146,
+     "icon": "/images/aion-renewal/titan/jambes-icon.jpg",
+     "screenshot": "/images/aion-renewal/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "AION Renewal Mark",
+     "hash": 3070333453,
+     "icon": "/images/aion-renewal/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/aion-renewal/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "AION Renewal Mask",
+     "hash": 1021364471,
+     "icon": "/images/aion-renewal/chasseur/casque-icon.jpg",
+     "screenshot": "/images/aion-renewal/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "AION Renewal Grips",
+     "hash": 94775422,
+     "icon": "/images/aion-renewal/chasseur/gants-icon.jpg",
+     "screenshot": "/images/aion-renewal/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "AION Renewal Vest",
+     "hash": 3218422834,
+     "icon": "/images/aion-renewal/chasseur/torse-icon.jpg",
+     "screenshot": "/images/aion-renewal/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "AION Renewal Strides",
+     "hash": 938718424,
+     "icon": "/images/aion-renewal/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/aion-renewal/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "AION Renewal Cloak",
+     "hash": 3389206211,
+     "icon": "/images/aion-renewal/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/aion-renewal/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "AION Renewal Hood",
+     "hash": 4251796172,
+     "icon": "/images/aion-renewal/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/aion-renewal/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "AION Renewal Gloves",
+     "hash": 3406093957,
+     "icon": "/images/aion-renewal/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/aion-renewal/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "AION Renewal Robes",
+     "hash": 2903426907,
+     "icon": "/images/aion-renewal/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/aion-renewal/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "AION Renewal Boots",
+     "hash": 3328966151,
+     "icon": "/images/aion-renewal/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/aion-renewal/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "AION Renewal Bond",
+     "hash": 1643127154,
+     "icon": "/images/aion-renewal/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/aion-renewal/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "aion-adapter": {
+  "set": "AION Adapter",
+  "manifestName": "AION Adapter",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "AION Adapter Helm",
+     "hash": 4271003923,
+     "icon": "/images/aion-adapter/titan/casque-icon.jpg",
+     "screenshot": "/images/aion-adapter/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "AION Adapter Gauntlets",
+     "hash": 1764010530,
+     "icon": "/images/aion-adapter/titan/gants-icon.jpg",
+     "screenshot": "/images/aion-adapter/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "AION Adapter Plate",
+     "hash": 2632499718,
+     "icon": "/images/aion-adapter/titan/torse-icon.jpg",
+     "screenshot": "/images/aion-adapter/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "AION Adapter Greaves",
+     "hash": 4274190428,
+     "icon": "/images/aion-adapter/titan/jambes-icon.jpg",
+     "screenshot": "/images/aion-adapter/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "AION Adapter Mark",
+     "hash": 3374948591,
+     "icon": "/images/aion-adapter/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/aion-adapter/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "AION Adapter Mask",
+     "hash": 3013134961,
+     "icon": "/images/aion-adapter/chasseur/casque-icon.jpg",
+     "screenshot": "/images/aion-adapter/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "AION Adapter Grips",
+     "hash": 1629686472,
+     "icon": "/images/aion-adapter/chasseur/gants-icon.jpg",
+     "screenshot": "/images/aion-adapter/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "AION Adapter Vest",
+     "hash": 3798581184,
+     "icon": "/images/aion-adapter/chasseur/torse-icon.jpg",
+     "screenshot": "/images/aion-adapter/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "AION Adapter Strides",
+     "hash": 2306671522,
+     "icon": "/images/aion-adapter/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/aion-adapter/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "AION Adapter Cloak",
+     "hash": 2725736573,
+     "icon": "/images/aion-adapter/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/aion-adapter/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "AION Adapter Hood",
+     "hash": 2247786986,
+     "icon": "/images/aion-adapter/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/aion-adapter/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "AION Adapter Gloves",
+     "hash": 1828890675,
+     "icon": "/images/aion-adapter/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/aion-adapter/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "AION Adapter Robes",
+     "hash": 2528292701,
+     "icon": "/images/aion-adapter/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/aion-adapter/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "AION Adapter Boots",
+     "hash": 1563741445,
+     "icon": "/images/aion-adapter/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/aion-adapter/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "AION Adapter Bond",
+     "hash": 119770768,
+     "icon": "/images/aion-adapter/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/aion-adapter/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "shrewd-survivor": {
+  "set": "Shrewd Survivor",
+  "manifestName": "Shrewd Survivor",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Shrewd Survivor Helm",
+     "hash": 2051364144,
+     "icon": "/images/shrewd-survivor/titan/casque-icon.jpg",
+     "screenshot": "/images/shrewd-survivor/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Shrewd Survivor Gauntlets",
+     "hash": 1849147777,
+     "icon": "/images/shrewd-survivor/titan/gants-icon.jpg",
+     "screenshot": "/images/shrewd-survivor/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Shrewd Survivor Plate",
+     "hash": 2629237079,
+     "icon": "/images/shrewd-survivor/titan/torse-icon.jpg",
+     "screenshot": "/images/shrewd-survivor/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Shrewd Survivor Greaves",
+     "hash": 3343993331,
+     "icon": "/images/shrewd-survivor/titan/jambes-icon.jpg",
+     "screenshot": "/images/shrewd-survivor/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Shrewd Survivor Mark",
+     "hash": 462589222,
+     "icon": "/images/shrewd-survivor/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/shrewd-survivor/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Shrewd Survivor Cowl",
+     "hash": 2158178052,
+     "icon": "/images/shrewd-survivor/chasseur/casque-icon.jpg",
+     "screenshot": "/images/shrewd-survivor/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Shrewd Survivor Grips",
+     "hash": 1722491869,
+     "icon": "/images/shrewd-survivor/chasseur/gants-icon.jpg",
+     "screenshot": "/images/shrewd-survivor/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Shrewd Survivor Vest",
+     "hash": 3531425635,
+     "icon": "/images/shrewd-survivor/chasseur/torse-icon.jpg",
+     "screenshot": "/images/shrewd-survivor/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Shrewd Survivor Strides",
+     "hash": 4046540927,
+     "icon": "/images/shrewd-survivor/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/shrewd-survivor/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Shrewd Survivor Cloak",
+     "hash": 2430248538,
+     "icon": "/images/shrewd-survivor/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/shrewd-survivor/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Shrewd Survivor Cover",
+     "hash": 2263018101,
+     "icon": "/images/shrewd-survivor/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/shrewd-survivor/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Shrewd Survivor Gloves",
+     "hash": 938861252,
+     "icon": "/images/shrewd-survivor/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/shrewd-survivor/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Shrewd Survivor Robe",
+     "hash": 3475188156,
+     "icon": "/images/shrewd-survivor/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/shrewd-survivor/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Shrewd Survivor Boots",
+     "hash": 2869507310,
+     "icon": "/images/shrewd-survivor/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/shrewd-survivor/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Shrewd Survivor Bond",
+     "hash": 932088625,
+     "icon": "/images/shrewd-survivor/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/shrewd-survivor/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "thriving-survivor": {
+  "set": "Thriving Survivor",
+  "manifestName": "Thriving Survivor",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Thriving Survivor Helm",
+     "hash": 2891930926,
+     "icon": "/images/thriving-survivor/titan/casque-icon.jpg",
+     "screenshot": "/images/thriving-survivor/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Thriving Survivor Gauntlets",
+     "hash": 3917237407,
+     "icon": "/images/thriving-survivor/titan/gants-icon.jpg",
+     "screenshot": "/images/thriving-survivor/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Thriving Survivor Plate",
+     "hash": 3093390809,
+     "icon": "/images/thriving-survivor/titan/torse-icon.jpg",
+     "screenshot": "/images/thriving-survivor/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Thriving Survivor Greaves",
+     "hash": 2838384481,
+     "icon": "/images/thriving-survivor/titan/jambes-icon.jpg",
+     "screenshot": "/images/thriving-survivor/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Thriving Survivor Mark",
+     "hash": 537150100,
+     "icon": "/images/thriving-survivor/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/thriving-survivor/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Thriving Survivor Cowl",
+     "hash": 1953372754,
+     "icon": "/images/thriving-survivor/chasseur/casque-icon.jpg",
+     "screenshot": "/images/thriving-survivor/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Thriving Survivor Grips",
+     "hash": 2419726011,
+     "icon": "/images/thriving-survivor/chasseur/gants-icon.jpg",
+     "screenshot": "/images/thriving-survivor/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Thriving Survivor Vest",
+     "hash": 365930261,
+     "icon": "/images/thriving-survivor/chasseur/torse-icon.jpg",
+     "screenshot": "/images/thriving-survivor/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Thriving Survivor Strides",
+     "hash": 828189485,
+     "icon": "/images/thriving-survivor/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/thriving-survivor/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Thriving Survivor Cloak",
+     "hash": 3358389096,
+     "icon": "/images/thriving-survivor/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/thriving-survivor/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Thriving Survivor Cover",
+     "hash": 1616916151,
+     "icon": "/images/thriving-survivor/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/thriving-survivor/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Thriving Survivor Gloves",
+     "hash": 690430270,
+     "icon": "/images/thriving-survivor/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/thriving-survivor/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Thriving Survivor Robe",
+     "hash": 3781374706,
+     "icon": "/images/thriving-survivor/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/thriving-survivor/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Thriving Survivor Boots",
+     "hash": 1109812632,
+     "icon": "/images/thriving-survivor/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/thriving-survivor/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Thriving Survivor Bond",
+     "hash": 123224963,
+     "icon": "/images/thriving-survivor/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/thriving-survivor/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "lustrous": {
+  "set": "Lustrous",
+  "manifestName": "Lustrous",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Lustrous Helm",
+     "hash": 3585698380,
+     "icon": "/images/lustrous/titan/casque-icon.jpg",
+     "screenshot": "/images/lustrous/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Lustrous Gauntlets",
+     "hash": 2739996165,
+     "icon": "/images/lustrous/titan/gants-icon.jpg",
+     "screenshot": "/images/lustrous/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Lustrous Plate",
+     "hash": 2901472731,
+     "icon": "/images/lustrous/titan/torse-icon.jpg",
+     "screenshot": "/images/lustrous/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Lustrous Greaves",
+     "hash": 2662868359,
+     "icon": "/images/lustrous/titan/jambes-icon.jpg",
+     "screenshot": "/images/lustrous/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Lustrous Mark",
+     "hash": 1641172978,
+     "icon": "/images/lustrous/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/lustrous/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Lustrous Casque",
+     "hash": 1209319450,
+     "icon": "/images/lustrous/chasseur/casque-icon.jpg",
+     "screenshot": "/images/lustrous/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Lustrous Grips",
+     "hash": 3446591075,
+     "icon": "/images/lustrous/chasseur/gants-icon.jpg",
+     "screenshot": "/images/lustrous/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Lustrous Vest",
+     "hash": 3643047597,
+     "icon": "/images/lustrous/chasseur/torse-icon.jpg",
+     "screenshot": "/images/lustrous/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Lustrous Strides",
+     "hash": 1072603541,
+     "icon": "/images/lustrous/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/lustrous/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Lustrous Cloak",
+     "hash": 1756958880,
+     "icon": "/images/lustrous/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/lustrous/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Lustrous Cover",
+     "hash": 1025347717,
+     "icon": "/images/lustrous/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/lustrous/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Lustrous Sleeves",
+     "hash": 1806024532,
+     "icon": "/images/lustrous/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/lustrous/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Lustrous Robes",
+     "hash": 1809917548,
+     "icon": "/images/lustrous/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/lustrous/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Lustrous Boots",
+     "hash": 2052186462,
+     "icon": "/images/lustrous/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/lustrous/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Lustrous Bond",
+     "hash": 213708705,
+     "icon": "/images/lustrous/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/lustrous/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "techsec": {
+  "set": "Techsec",
+  "manifestName": "Techsec",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Techsec Helm",
+     "hash": 517096395,
+     "icon": "/images/techsec/titan/casque-icon.jpg",
+     "screenshot": "/images/techsec/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Techsec Gauntlets",
+     "hash": 2709760314,
+     "icon": "/images/techsec/titan/gants-icon.jpg",
+     "screenshot": "/images/techsec/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Techsec Plate",
+     "hash": 2401760398,
+     "icon": "/images/techsec/titan/torse-icon.jpg",
+     "screenshot": "/images/techsec/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Techsec Boots",
+     "hash": 95722356,
+     "icon": "/images/techsec/titan/jambes-icon.jpg",
+     "screenshot": "/images/techsec/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Techsec Mark",
+     "hash": 2719854935,
+     "icon": "/images/techsec/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/techsec/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Techsec Mask",
+     "hash": 2292070913,
+     "icon": "/images/techsec/chasseur/casque-icon.jpg",
+     "screenshot": "/images/techsec/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Techsec Grasps",
+     "hash": 3129990424,
+     "icon": "/images/techsec/chasseur/gants-icon.jpg",
+     "screenshot": "/images/techsec/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Techsec Vest",
+     "hash": 503854896,
+     "icon": "/images/techsec/chasseur/torse-icon.jpg",
+     "screenshot": "/images/techsec/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Techsec Strides",
+     "hash": 1589715538,
+     "icon": "/images/techsec/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/techsec/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Techsec Cloak",
+     "hash": 4150538093,
+     "icon": "/images/techsec/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/techsec/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Techsec Hood",
+     "hash": 2082858804,
+     "icon": "/images/techsec/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/techsec/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Techsec Gloves",
+     "hash": 489126477,
+     "icon": "/images/techsec/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/techsec/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Techsec Vestment",
+     "hash": 4052965875,
+     "icon": "/images/techsec/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/techsec/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Techsec Boots",
+     "hash": 1159925519,
+     "icon": "/images/techsec/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/techsec/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Techsec Bond",
+     "hash": 1963424554,
+     "icon": "/images/techsec/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/techsec/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "smoke-jumper": {
+  "set": "Smoke Jumper",
+  "manifestName": "Smoke Jumper Set",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Smoke Jumper Helm",
+     "hash": 1575046822,
+     "icon": "/images/smoke-jumper/titan/casque-icon.jpg",
+     "screenshot": "/images/smoke-jumper/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Smoke Jumper Gauntlets",
+     "hash": 589006711,
+     "icon": "/images/smoke-jumper/titan/gants-icon.jpg",
+     "screenshot": "/images/smoke-jumper/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Smoke Jumper Plate",
+     "hash": 3347493825,
+     "icon": "/images/smoke-jumper/titan/torse-icon.jpg",
+     "screenshot": "/images/smoke-jumper/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Smoke Jumper Boots",
+     "hash": 2397541401,
+     "icon": "/images/smoke-jumper/titan/jambes-icon.jpg",
+     "screenshot": "/images/smoke-jumper/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Smoke Jumper Mark",
+     "hash": 4129998876,
+     "icon": "/images/smoke-jumper/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/smoke-jumper/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Smoke Jumper Mask",
+     "hash": 2941172034,
+     "icon": "/images/smoke-jumper/chasseur/casque-icon.jpg",
+     "screenshot": "/images/smoke-jumper/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Smoke Jumper Grasps",
+     "hash": 2280816555,
+     "icon": "/images/smoke-jumper/chasseur/gants-icon.jpg",
+     "screenshot": "/images/smoke-jumper/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Smoke Jumper Vest",
+     "hash": 2348082405,
+     "icon": "/images/smoke-jumper/chasseur/torse-icon.jpg",
+     "screenshot": "/images/smoke-jumper/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Smoke Jumper Strides",
+     "hash": 3755454909,
+     "icon": "/images/smoke-jumper/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/smoke-jumper/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Smoke Jumper Cloak",
+     "hash": 1003997240,
+     "icon": "/images/smoke-jumper/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/smoke-jumper/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Smoke Jumper Hood",
+     "hash": 3577550601,
+     "icon": "/images/smoke-jumper/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/smoke-jumper/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Smoke Jumper Gloves",
+     "hash": 986078848,
+     "icon": "/images/smoke-jumper/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/smoke-jumper/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Smoke Jumper Vestment",
+     "hash": 3788059976,
+     "icon": "/images/smoke-jumper/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/smoke-jumper/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Smoke Jumper Boots",
+     "hash": 63899322,
+     "icon": "/images/smoke-jumper/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/smoke-jumper/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Smoke Jumper Bond",
+     "hash": 1619647653,
+     "icon": "/images/smoke-jumper/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/smoke-jumper/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "ferropotent": {
+  "set": "Ferropotent",
+  "manifestName": "Ferropotent",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Ferropotent Head",
+     "hash": 3031404418,
+     "icon": "/images/ferropotent/titan/casque-icon.jpg",
+     "screenshot": "/images/ferropotent/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Ferropotent Gauntlets",
+     "hash": 2370945771,
+     "icon": "/images/ferropotent/titan/gants-icon.jpg",
+     "screenshot": "/images/ferropotent/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Ferropotent Plate",
+     "hash": 3554497829,
+     "icon": "/images/ferropotent/titan/torse-icon.jpg",
+     "screenshot": "/images/ferropotent/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Ferropotent Greaves",
+     "hash": 3462703357,
+     "icon": "/images/ferropotent/titan/jambes-icon.jpg",
+     "screenshot": "/images/ferropotent/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Ferropotent Mark",
+     "hash": 2676446840,
+     "icon": "/images/ferropotent/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/ferropotent/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Ferropotent Mask",
+     "hash": 3173749166,
+     "icon": "/images/ferropotent/chasseur/casque-icon.jpg",
+     "screenshot": "/images/ferropotent/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Ferropotent Grips",
+     "hash": 4199055647,
+     "icon": "/images/ferropotent/chasseur/gants-icon.jpg",
+     "screenshot": "/images/ferropotent/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Ferropotent Cuirass",
+     "hash": 2849508185,
+     "icon": "/images/ferropotent/chasseur/torse-icon.jpg",
+     "screenshot": "/images/ferropotent/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Ferropotent Strides",
+     "hash": 3120202721,
+     "icon": "/images/ferropotent/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/ferropotent/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Ferropotent Cloak",
+     "hash": 293267476,
+     "icon": "/images/ferropotent/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/ferropotent/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Ferropotent Cover",
+     "hash": 1066619413,
+     "icon": "/images/ferropotent/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/ferropotent/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Ferropotent Gloves",
+     "hash": 4037429988,
+     "icon": "/images/ferropotent/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/ferropotent/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Ferropotent Robes",
+     "hash": 4066564572,
+     "icon": "/images/ferropotent/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/ferropotent/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Ferropotent Boots",
+     "hash": 1248547982,
+     "icon": "/images/ferropotent/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/ferropotent/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Ferropotent Bond",
+     "hash": 1057430865,
+     "icon": "/images/ferropotent/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/ferropotent/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "luminopotent": {
+  "set": "Luminopotent",
+  "manifestName": "Luminopotent",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Luminopotent Helm",
+     "hash": 2816737729,
+     "icon": "/images/luminopotent/titan/casque-icon.jpg",
+     "screenshot": "/images/luminopotent/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Luminopotent Gauntlets",
+     "hash": 3654657240,
+     "icon": "/images/luminopotent/titan/gants-icon.jpg",
+     "screenshot": "/images/luminopotent/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Luminopotent Plate",
+     "hash": 3307308272,
+     "icon": "/images/luminopotent/titan/torse-icon.jpg",
+     "screenshot": "/images/luminopotent/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Luminopotent Greaves",
+     "hash": 1689821714,
+     "icon": "/images/luminopotent/titan/jambes-icon.jpg",
+     "screenshot": "/images/luminopotent/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Luminopotent Mark",
+     "hash": 2192886829,
+     "icon": "/images/luminopotent/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/luminopotent/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Luminopotent Mask",
+     "hash": 593554567,
+     "icon": "/images/luminopotent/chasseur/casque-icon.jpg",
+     "screenshot": "/images/luminopotent/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Luminopotent Grips",
+     "hash": 2835120910,
+     "icon": "/images/luminopotent/chasseur/gants-icon.jpg",
+     "screenshot": "/images/luminopotent/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Luminopotent Cuirass",
+     "hash": 2883433250,
+     "icon": "/images/luminopotent/chasseur/torse-icon.jpg",
+     "screenshot": "/images/luminopotent/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Luminopotent Strides",
+     "hash": 1047792392,
+     "icon": "/images/luminopotent/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/luminopotent/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Luminopotent Cloak",
+     "hash": 2107326067,
+     "icon": "/images/luminopotent/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/luminopotent/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Luminopotent Cover",
+     "hash": 1966593658,
+     "icon": "/images/luminopotent/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/luminopotent/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Luminopotent Gloves",
+     "hash": 3737830979,
+     "icon": "/images/luminopotent/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/luminopotent/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Luminopotent Robes",
+     "hash": 3345056013,
+     "icon": "/images/luminopotent/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/luminopotent/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Luminopotent Boots",
+     "hash": 1829877749,
+     "icon": "/images/luminopotent/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/luminopotent/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Luminopotent Bond",
+     "hash": 1924898304,
+     "icon": "/images/luminopotent/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/luminopotent/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "disaster-corps": {
+  "set": "Disaster Corps",
+  "manifestName": "Disaster Corps Set",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Disaster Corps Helm",
+     "hash": 3408026115,
+     "icon": "/images/disaster-corps/titan/casque-icon.jpg",
+     "screenshot": "/images/disaster-corps/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Disaster Corps Gauntlets",
+     "hash": 250597586,
+     "icon": "/images/disaster-corps/titan/gants-icon.jpg",
+     "screenshot": "/images/disaster-corps/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Disaster Corps Plate",
+     "hash": 3428369046,
+     "icon": "/images/disaster-corps/titan/torse-icon.jpg",
+     "screenshot": "/images/disaster-corps/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Disaster Corps Greaves",
+     "hash": 651836012,
+     "icon": "/images/disaster-corps/titan/jambes-icon.jpg",
+     "screenshot": "/images/disaster-corps/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Disaster Corps Mark",
+     "hash": 2757996223,
+     "icon": "/images/disaster-corps/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/disaster-corps/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Disaster Corps Mask",
+     "hash": 2571112423,
+     "icon": "/images/disaster-corps/chasseur/casque-icon.jpg",
+     "screenshot": "/images/disaster-corps/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Disaster Corps Grasps",
+     "hash": 517814638,
+     "icon": "/images/disaster-corps/chasseur/gants-icon.jpg",
+     "screenshot": "/images/disaster-corps/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Disaster Corps Vest",
+     "hash": 438409602,
+     "icon": "/images/disaster-corps/chasseur/torse-icon.jpg",
+     "screenshot": "/images/disaster-corps/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Disaster Corps Strides",
+     "hash": 2600892776,
+     "icon": "/images/disaster-corps/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/disaster-corps/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Disaster Corps Cloak",
+     "hash": 3957372883,
+     "icon": "/images/disaster-corps/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/disaster-corps/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Disaster Corps Hood",
+     "hash": 2992986244,
+     "icon": "/images/disaster-corps/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/disaster-corps/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Disaster Corps Gloves",
+     "hash": 2557300061,
+     "icon": "/images/disaster-corps/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/disaster-corps/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Disaster Corps Vestment",
+     "hash": 2804194275,
+     "icon": "/images/disaster-corps/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/disaster-corps/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Disaster Corps Boots",
+     "hash": 586381823,
+     "icon": "/images/disaster-corps/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/disaster-corps/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Disaster Corps Bond",
+     "hash": 1703017178,
+     "icon": "/images/disaster-corps/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/disaster-corps/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "last-discipline": {
+  "set": "Last Discipline",
+  "manifestName": "Last Discipline",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Last Discipline Helm",
+     "hash": 2629942414,
+     "icon": "/images/last-discipline/titan/casque-icon.jpg",
+     "screenshot": "/images/last-discipline/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Last Discipline Gauntlets",
+     "hash": 4079706495,
+     "icon": "/images/last-discipline/titan/gants-icon.jpg",
+     "screenshot": "/images/last-discipline/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Last Discipline Plate",
+     "hash": 1459620921,
+     "icon": "/images/last-discipline/titan/torse-icon.jpg",
+     "screenshot": "/images/last-discipline/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Last Discipline Greaves",
+     "hash": 3000956609,
+     "icon": "/images/last-discipline/titan/jambes-icon.jpg",
+     "screenshot": "/images/last-discipline/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Last Discipline Mark",
+     "hash": 2773786868,
+     "icon": "/images/last-discipline/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/last-discipline/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Last Discipline Mask",
+     "hash": 4112577340,
+     "icon": "/images/last-discipline/chasseur/casque-icon.jpg",
+     "screenshot": "/images/last-discipline/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Last Discipline Grasps",
+     "hash": 1172384181,
+     "icon": "/images/last-discipline/chasseur/gants-icon.jpg",
+     "screenshot": "/images/last-discipline/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Last Discipline Vest",
+     "hash": 2752429099,
+     "icon": "/images/last-discipline/chasseur/torse-icon.jpg",
+     "screenshot": "/images/last-discipline/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Last Discipline Strides",
+     "hash": 2748506263,
+     "icon": "/images/last-discipline/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/last-discipline/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Last Discipline Cloak",
+     "hash": 1109145282,
+     "icon": "/images/last-discipline/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/last-discipline/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Last Discipline Hood",
+     "hash": 2932138009,
+     "icon": "/images/last-discipline/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/last-discipline/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Last Discipline Gloves",
+     "hash": 2403923088,
+     "icon": "/images/last-discipline/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/last-discipline/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Last Discipline Vestment",
+     "hash": 2025110456,
+     "icon": "/images/last-discipline/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/last-discipline/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Last Discipline Boots",
+     "hash": 2762558442,
+     "icon": "/images/last-discipline/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/last-discipline/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Last Discipline Bond",
+     "hash": 420604757,
+     "icon": "/images/last-discipline/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/last-discipline/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "triumphal-anthem": {
+  "set": "Triumphal Anthem",
+  "manifestName": "Triumphal Anthem",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Triumphal Anthem Helm",
+     "hash": 3470352892,
+     "icon": "/images/triumphal-anthem/titan/casque-icon.jpg",
+     "screenshot": "/images/triumphal-anthem/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Triumphal Anthem Gauntlets",
+     "hash": 571839605,
+     "icon": "/images/triumphal-anthem/titan/gants-icon.jpg",
+     "screenshot": "/images/triumphal-anthem/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Triumphal Anthem Plate",
+     "hash": 2324823787,
+     "icon": "/images/triumphal-anthem/titan/torse-icon.jpg",
+     "screenshot": "/images/triumphal-anthem/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Triumphal Anthem Greaves",
+     "hash": 2147961687,
+     "icon": "/images/triumphal-anthem/titan/jambes-icon.jpg",
+     "screenshot": "/images/triumphal-anthem/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Triumphal Anthem Mark",
+     "hash": 1064523906,
+     "icon": "/images/triumphal-anthem/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/triumphal-anthem/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Triumphal Anthem Mask",
+     "hash": 3855332578,
+     "icon": "/images/triumphal-anthem/chasseur/casque-icon.jpg",
+     "screenshot": "/images/triumphal-anthem/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Triumphal Anthem Grips",
+     "hash": 3153400267,
+     "icon": "/images/triumphal-anthem/chasseur/gants-icon.jpg",
+     "screenshot": "/images/triumphal-anthem/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Triumphal Anthem Vest",
+     "hash": 4071845509,
+     "icon": "/images/triumphal-anthem/chasseur/torse-icon.jpg",
+     "screenshot": "/images/triumphal-anthem/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Triumphal Anthem Strides",
+     "hash": 374648029,
+     "icon": "/images/triumphal-anthem/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/triumphal-anthem/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Triumphal Anthem Cloak",
+     "hash": 2727863512,
+     "icon": "/images/triumphal-anthem/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/triumphal-anthem/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Triumphal Anthem Cover",
+     "hash": 2480734911,
+     "icon": "/images/triumphal-anthem/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/triumphal-anthem/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Triumphal Anthem Gloves",
+     "hash": 2414602118,
+     "icon": "/images/triumphal-anthem/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/triumphal-anthem/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Triumphal Anthem Robes",
+     "hash": 350102826,
+     "icon": "/images/triumphal-anthem/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/triumphal-anthem/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Triumphal Anthem Boots",
+     "hash": 1973631360,
+     "icon": "/images/triumphal-anthem/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/triumphal-anthem/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Triumphal Anthem Bond",
+     "hash": 986920507,
+     "icon": "/images/triumphal-anthem/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/triumphal-anthem/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "wild-anthem": {
+  "set": "Wild Anthem",
+  "manifestName": "Wild Anthem",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Wild Anthem Helm",
+     "hash": 2278464039,
+     "icon": "/images/wild-anthem/titan/casque-icon.jpg",
+     "screenshot": "/images/wild-anthem/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Wild Anthem Gauntlets",
+     "hash": 225063086,
+     "icon": "/images/wild-anthem/titan/gants-icon.jpg",
+     "screenshot": "/images/wild-anthem/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Wild Anthem Plate",
+     "hash": 1644825026,
+     "icon": "/images/wild-anthem/titan/torse-icon.jpg",
+     "screenshot": "/images/wild-anthem/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Wild Anthem Greaves",
+     "hash": 2732598696,
+     "icon": "/images/wild-anthem/titan/jambes-icon.jpg",
+     "screenshot": "/images/wild-anthem/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Wild Anthem Mark",
+     "hash": 1334855187,
+     "icon": "/images/wild-anthem/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/wild-anthem/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Wild Anthem Mask",
+     "hash": 2039591531,
+     "icon": "/images/wild-anthem/chasseur/casque-icon.jpg",
+     "screenshot": "/images/wild-anthem/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Wild Anthem Grips",
+     "hash": 361848666,
+     "icon": "/images/wild-anthem/chasseur/gants-icon.jpg",
+     "screenshot": "/images/wild-anthem/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Wild Anthem Vest",
+     "hash": 217940910,
+     "icon": "/images/wild-anthem/chasseur/torse-icon.jpg",
+     "screenshot": "/images/wild-anthem/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Wild Anthem Strides",
+     "hash": 1618320532,
+     "icon": "/images/wild-anthem/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/wild-anthem/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Wild Anthem Cloak",
+     "hash": 536035447,
+     "icon": "/images/wild-anthem/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/wild-anthem/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Wild Anthem Cover",
+     "hash": 1930651768,
+     "icon": "/images/wild-anthem/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/wild-anthem/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Wild Anthem Gloves",
+     "hash": 2394455241,
+     "icon": "/images/wild-anthem/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/wild-anthem/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Wild Anthem Robes",
+     "hash": 2134373071,
+     "icon": "/images/wild-anthem/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/wild-anthem/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Wild Anthem Boots",
+     "hash": 2686397083,
+     "icon": "/images/wild-anthem/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/wild-anthem/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Wild Anthem Bond",
+     "hash": 3805886046,
+     "icon": "/images/wild-anthem/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/wild-anthem/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "bushido": {
+  "set": "Bushido",
+  "manifestName": "Bushido",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Bushido Helm",
+     "hash": 407922163,
+     "icon": "/images/bushido/titan/casque-icon.jpg",
+     "screenshot": "/images/bushido/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Bushido Gauntlets",
+     "hash": 2195895938,
+     "icon": "/images/bushido/titan/gants-icon.jpg",
+     "screenshot": "/images/bushido/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Bushido Plate",
+     "hash": 2199272806,
+     "icon": "/images/bushido/titan/torse-icon.jpg",
+     "screenshot": "/images/bushido/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Bushido Greaves",
+     "hash": 4281618492,
+     "icon": "/images/bushido/titan/jambes-icon.jpg",
+     "screenshot": "/images/bushido/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Bushido Mark",
+     "hash": 2517367247,
+     "icon": "/images/bushido/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/bushido/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Bushido Cowl",
+     "hash": 1465235089,
+     "icon": "/images/bushido/chasseur/casque-icon.jpg",
+     "screenshot": "/images/bushido/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Bushido Grips",
+     "hash": 81786728,
+     "icon": "/images/bushido/chasseur/gants-icon.jpg",
+     "screenshot": "/images/bushido/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Bushido Vest",
+     "hash": 1154629600,
+     "icon": "/images/bushido/chasseur/torse-icon.jpg",
+     "screenshot": "/images/bushido/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Bushido Strides",
+     "hash": 1183125954,
+     "icon": "/images/bushido/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/bushido/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Bushido Cloak",
+     "hash": 464665629,
+     "icon": "/images/bushido/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/bushido/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Bushido Cowl",
+     "hash": 545935602,
+     "icon": "/images/bushido/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/bushido/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Bushido Gloves",
+     "hash": 970712027,
+     "icon": "/images/bushido/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/bushido/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Bushido Robes",
+     "hash": 2046361909,
+     "icon": "/images/bushido/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/bushido/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Bushido Boots",
+     "hash": 3715719501,
+     "icon": "/images/bushido/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/bushido/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Bushido Bond",
+     "hash": 743956488,
+     "icon": "/images/bushido/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/bushido/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "swordmaster": {
+  "set": "Swordmaster",
+  "manifestName": "Swordmaster",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Swordmaster's Helm",
+     "hash": 1883377784,
+     "icon": "/images/swordmaster/titan/casque-icon.jpg",
+     "screenshot": "/images/swordmaster/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Swordmaster's Gauntlets",
+     "hash": 2347181257,
+     "icon": "/images/swordmaster/titan/gants-icon.jpg",
+     "screenshot": "/images/swordmaster/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Swordmaster's Plate",
+     "hash": 262826703,
+     "icon": "/images/swordmaster/titan/torse-icon.jpg",
+     "screenshot": "/images/swordmaster/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Swordmaster's Greaves",
+     "hash": 2639123099,
+     "icon": "/images/swordmaster/titan/jambes-icon.jpg",
+     "screenshot": "/images/swordmaster/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Swordmaster's Mark",
+     "hash": 1934339678,
+     "icon": "/images/swordmaster/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/swordmaster/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Swordmaster's Mask",
+     "hash": 1343009820,
+     "icon": "/images/swordmaster/chasseur/casque-icon.jpg",
+     "screenshot": "/images/swordmaster/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Swordmaster's Grips",
+     "hash": 2697887125,
+     "icon": "/images/swordmaster/chasseur/gants-icon.jpg",
+     "screenshot": "/images/swordmaster/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Swordmaster's Vest",
+     "hash": 1604556427,
+     "icon": "/images/swordmaster/chasseur/torse-icon.jpg",
+     "screenshot": "/images/swordmaster/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Swordmaster's Strides",
+     "hash": 445076215,
+     "icon": "/images/swordmaster/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/swordmaster/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Swordmaster's Cloak",
+     "hash": 385833378,
+     "icon": "/images/swordmaster/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/swordmaster/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Swordmaster's Cover",
+     "hash": 3520307277,
+     "icon": "/images/swordmaster/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/swordmaster/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Swordmaster's Gloves",
+     "hash": 4172973116,
+     "icon": "/images/swordmaster/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/swordmaster/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Swordmaster's Robes",
+     "hash": 1504698788,
+     "icon": "/images/swordmaster/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/swordmaster/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Swordmaster's Boots",
+     "hash": 3558781766,
+     "icon": "/images/swordmaster/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/swordmaster/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Swordmaster's Bond",
+     "hash": 2248528889,
+     "icon": "/images/swordmaster/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/swordmaster/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "eutechnology": {
+  "set": "Eutechnology",
+  "manifestName": "Eutechnology",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Eutechnology Helm",
+     "hash": 1975004305,
+     "icon": "/images/eutechnology/titan/casque-icon.jpg",
+     "screenshot": "/images/eutechnology/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Eutechnology Gauntlets",
+     "hash": 591555944,
+     "icon": "/images/eutechnology/titan/gants-icon.jpg",
+     "screenshot": "/images/eutechnology/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Eutechnology Plate",
+     "hash": 433193440,
+     "icon": "/images/eutechnology/titan/torse-icon.jpg",
+     "screenshot": "/images/eutechnology/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Eutechnology Greaves",
+     "hash": 1692895170,
+     "icon": "/images/eutechnology/titan/jambes-icon.jpg",
+     "screenshot": "/images/eutechnology/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Eutechnology Mark",
+     "hash": 4038196765,
+     "icon": "/images/eutechnology/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/eutechnology/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Eutechnology Cowl",
+     "hash": 1152238701,
+     "icon": "/images/eutechnology/chasseur/casque-icon.jpg",
+     "screenshot": "/images/eutechnology/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Eutechnology Sleeves",
+     "hash": 2270938588,
+     "icon": "/images/eutechnology/chasseur/gants-icon.jpg",
+     "screenshot": "/images/eutechnology/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Eutechnology Vest",
+     "hash": 726639044,
+     "icon": "/images/eutechnology/chasseur/torse-icon.jpg",
+     "screenshot": "/images/eutechnology/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Eutechnology Strides",
+     "hash": 1232186726,
+     "icon": "/images/eutechnology/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/eutechnology/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Eutechnology Cloak",
+     "hash": 1936503321,
+     "icon": "/images/eutechnology/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/eutechnology/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Eutechnology Cover",
+     "hash": 4285848704,
+     "icon": "/images/eutechnology/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/eutechnology/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Eutechnology Gloves",
+     "hash": 1851922001,
+     "icon": "/images/eutechnology/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/eutechnology/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Eutechnology Robes",
+     "hash": 2897411591,
+     "icon": "/images/eutechnology/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/eutechnology/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Eutechnology Boots",
+     "hash": 1683071779,
+     "icon": "/images/eutechnology/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/eutechnology/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Eutechnology Bond",
+     "hash": 4078840342,
+     "icon": "/images/eutechnology/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/eutechnology/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "per-audacia": {
+  "set": "Per Audacia",
+  "manifestName": "Per Audacia",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Per Audacia Helm",
+     "hash": 2373605528,
+     "icon": "/images/per-audacia/titan/casque-icon.jpg",
+     "screenshot": "/images/per-audacia/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Per Audacia Gauntlets",
+     "hash": 2837409129,
+     "icon": "/images/per-audacia/titan/gants-icon.jpg",
+     "screenshot": "/images/per-audacia/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Per Audacia Plate",
+     "hash": 3364872431,
+     "icon": "/images/per-audacia/titan/torse-icon.jpg",
+     "screenshot": "/images/per-audacia/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Per Audacia Greaves",
+     "hash": 3129350971,
+     "icon": "/images/per-audacia/titan/jambes-icon.jpg",
+     "screenshot": "/images/per-audacia/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Per Audacia Mark",
+     "hash": 317063806,
+     "icon": "/images/per-audacia/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/per-audacia/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Per Audacia Casque",
+     "hash": 479136420,
+     "icon": "/images/per-audacia/chasseur/casque-icon.jpg",
+     "screenshot": "/images/per-audacia/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Per Audacia Grips",
+     "hash": 43450237,
+     "icon": "/images/per-audacia/chasseur/gants-icon.jpg",
+     "screenshot": "/images/per-audacia/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Per Audacia Cuirass",
+     "hash": 3913444611,
+     "icon": "/images/per-audacia/chasseur/torse-icon.jpg",
+     "screenshot": "/images/per-audacia/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Per Audacia Strides",
+     "hash": 2367602335,
+     "icon": "/images/per-audacia/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/per-audacia/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Per Audacia Cloak",
+     "hash": 2812267642,
+     "icon": "/images/per-audacia/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/per-audacia/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Per Audacia Cover",
+     "hash": 2679378699,
+     "icon": "/images/per-audacia/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/per-audacia/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Per Audacia Gloves",
+     "hash": 1001635962,
+     "icon": "/images/per-audacia/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/per-audacia/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Per Audacia Robes",
+     "hash": 107146958,
+     "icon": "/images/per-audacia/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/per-audacia/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Per Audacia Boots",
+     "hash": 2682565300,
+     "icon": "/images/per-audacia/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/per-audacia/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Per Audacia Bond",
+     "hash": 849595799,
+     "icon": "/images/per-audacia/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/per-audacia/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "iron-panoply": {
+  "set": "Iron Panoply",
+  "manifestName": "Iron Panoply Set",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Iron Panoply Helm",
+     "hash": 3631616612,
+     "icon": "/images/iron-panoply/titan/casque-icon.jpg",
+     "screenshot": "/images/iron-panoply/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Iron Panoply Gauntlets",
+     "hash": 3578811197,
+     "icon": "/images/iron-panoply/titan/gants-icon.jpg",
+     "screenshot": "/images/iron-panoply/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Iron Panoply Plate",
+     "hash": 4126332611,
+     "icon": "/images/iron-panoply/titan/torse-icon.jpg",
+     "screenshot": "/images/iron-panoply/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Iron Panoply Greaves",
+     "hash": 1649469535,
+     "icon": "/images/iron-panoply/titan/jambes-icon.jpg",
+     "screenshot": "/images/iron-panoply/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Iron Panoply Mark",
+     "hash": 3408036410,
+     "icon": "/images/iron-panoply/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/iron-panoply/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Iron Panoply Mask",
+     "hash": 4193009504,
+     "icon": "/images/iron-panoply/chasseur/casque-icon.jpg",
+     "screenshot": "/images/iron-panoply/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Iron Panoply Grasps",
+     "hash": 1800556337,
+     "icon": "/images/iron-panoply/chasseur/gants-icon.jpg",
+     "screenshot": "/images/iron-panoply/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Iron Panoply Vest",
+     "hash": 2195844199,
+     "icon": "/images/iron-panoply/chasseur/torse-icon.jpg",
+     "screenshot": "/images/iron-panoply/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Iron Panoply Strides",
+     "hash": 1631809155,
+     "icon": "/images/iron-panoply/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/iron-panoply/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Iron Panoply Cloak",
+     "hash": 2911341942,
+     "icon": "/images/iron-panoply/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/iron-panoply/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Iron Panoply Hood",
+     "hash": 2898513455,
+     "icon": "/images/iron-panoply/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/iron-panoply/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Iron Panoply Gloves",
+     "hash": 717101494,
+     "icon": "/images/iron-panoply/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/iron-panoply/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Iron Panoply Vestment",
+     "hash": 3053825914,
+     "icon": "/images/iron-panoply/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/iron-panoply/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Iron Panoply Boots",
+     "hash": 1929483792,
+     "icon": "/images/iron-panoply/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/iron-panoply/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Iron Panoply Bond",
+     "hash": 2702279243,
+     "icon": "/images/iron-panoply/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/iron-panoply/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "iron-battalion": {
+  "set": "Iron Battalion",
+  "manifestName": "Iron Battalion Set",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Iron Battalion Helm",
+     "hash": 1448206048,
+     "icon": "/images/iron-battalion/titan/casque-icon.jpg",
+     "screenshot": "/images/iron-battalion/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Iron Battalion Gauntlets",
+     "hash": 3350720177,
+     "icon": "/images/iron-battalion/titan/gants-icon.jpg",
+     "screenshot": "/images/iron-battalion/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Iron Battalion Plate",
+     "hash": 1994130151,
+     "icon": "/images/iron-battalion/titan/torse-icon.jpg",
+     "screenshot": "/images/iron-battalion/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Iron Battalion Greaves",
+     "hash": 3181972995,
+     "icon": "/images/iron-battalion/titan/jambes-icon.jpg",
+     "screenshot": "/images/iron-battalion/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Iron Battalion Mark",
+     "hash": 2709627894,
+     "icon": "/images/iron-battalion/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/iron-battalion/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Iron Battalion Cowl",
+     "hash": 2242619636,
+     "icon": "/images/iron-battalion/chasseur/casque-icon.jpg",
+     "screenshot": "/images/iron-battalion/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Iron Battalion Grips",
+     "hash": 1115024653,
+     "icon": "/images/iron-battalion/chasseur/gants-icon.jpg",
+     "screenshot": "/images/iron-battalion/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Iron Battalion Vest",
+     "hash": 832474547,
+     "icon": "/images/iron-battalion/chasseur/torse-icon.jpg",
+     "screenshot": "/images/iron-battalion/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Iron Battalion Strides",
+     "hash": 1785823695,
+     "icon": "/images/iron-battalion/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/iron-battalion/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Iron Battalion Cloak",
+     "hash": 3037900522,
+     "icon": "/images/iron-battalion/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/iron-battalion/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Iron Battalion Cover",
+     "hash": 3738911103,
+     "icon": "/images/iron-battalion/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/iron-battalion/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Iron Battalion Gloves",
+     "hash": 3672778310,
+     "icon": "/images/iron-battalion/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/iron-battalion/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Iron Battalion Robes",
+     "hash": 1621183978,
+     "icon": "/images/iron-battalion/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/iron-battalion/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Iron Battalion Boots",
+     "hash": 3656265024,
+     "icon": "/images/iron-battalion/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/iron-battalion/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Iron Battalion Bond",
+     "hash": 2258001659,
+     "icon": "/images/iron-battalion/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/iron-battalion/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "twofold-crown": {
+  "set": "Twofold Crown",
+  "manifestName": "Twofold Crown",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Twofold Crown Helm",
+     "hash": 1330142838,
+     "icon": "/images/twofold-crown/titan/casque-icon.jpg",
+     "screenshot": "/images/twofold-crown/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Twofold Crown Gauntlets",
+     "hash": 2534133191,
+     "icon": "/images/twofold-crown/titan/gants-icon.jpg",
+     "screenshot": "/images/twofold-crown/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Twofold Crown Plate",
+     "hash": 1230148081,
+     "icon": "/images/twofold-crown/titan/torse-icon.jpg",
+     "screenshot": "/images/twofold-crown/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Twofold Crown Greaves",
+     "hash": 1286938889,
+     "icon": "/images/twofold-crown/titan/jambes-icon.jpg",
+     "screenshot": "/images/twofold-crown/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Twofold Crown Mark",
+     "hash": 3384001164,
+     "icon": "/images/twofold-crown/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/twofold-crown/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Twofold Crown Mask",
+     "hash": 2962027628,
+     "icon": "/images/twofold-crown/chasseur/casque-icon.jpg",
+     "screenshot": "/images/twofold-crown/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Twofold Crown Grasps",
+     "hash": 2116325413,
+     "icon": "/images/twofold-crown/chasseur/gants-icon.jpg",
+     "screenshot": "/images/twofold-crown/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Twofold Crown Vest",
+     "hash": 1590014587,
+     "icon": "/images/twofold-crown/chasseur/torse-icon.jpg",
+     "screenshot": "/images/twofold-crown/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Twofold Crown Strides",
+     "hash": 2463655079,
+     "icon": "/images/twofold-crown/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/twofold-crown/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Twofold Crown Cloak",
+     "hash": 4241698066,
+     "icon": "/images/twofold-crown/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/twofold-crown/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Twofold Crown Cowl",
+     "hash": 85371703,
+     "icon": "/images/twofold-crown/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/twofold-crown/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Twofold Crown Gloves",
+     "hash": 3453853118,
+     "icon": "/images/twofold-crown/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/twofold-crown/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Twofold Crown Robes",
+     "hash": 2896769138,
+     "icon": "/images/twofold-crown/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/twofold-crown/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Twofold Crown Boots",
+     "hash": 3873235480,
+     "icon": "/images/twofold-crown/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/twofold-crown/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Twofold Crown Bond",
+     "hash": 3533586691,
+     "icon": "/images/twofold-crown/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/twofold-crown/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "new-demotic": {
+  "set": "New Demotic",
+  "manifestName": "New Demotic",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "New Demotic Helm",
+     "hash": 1019345429,
+     "icon": "/images/new-demotic/titan/casque-icon.jpg",
+     "screenshot": "/images/new-demotic/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "New Demotic Gauntlets",
+     "hash": 3990156004,
+     "icon": "/images/new-demotic/titan/gants-icon.jpg",
+     "screenshot": "/images/new-demotic/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "New Demotic Plate",
+     "hash": 2195018204,
+     "icon": "/images/new-demotic/titan/torse-icon.jpg",
+     "screenshot": "/images/new-demotic/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "New Demotic Greaves",
+     "hash": 1201273998,
+     "icon": "/images/new-demotic/titan/jambes-icon.jpg",
+     "screenshot": "/images/new-demotic/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "New Demotic Mark",
+     "hash": 3480851793,
+     "icon": "/images/new-demotic/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/new-demotic/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "New Demotic Mask",
+     "hash": 2838679265,
+     "icon": "/images/new-demotic/chasseur/casque-icon.jpg",
+     "screenshot": "/images/new-demotic/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "New Demotic Grasps",
+     "hash": 3676598776,
+     "icon": "/images/new-demotic/chasseur/gants-icon.jpg",
+     "screenshot": "/images/new-demotic/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "New Demotic Vest",
+     "hash": 4096683536,
+     "icon": "/images/new-demotic/chasseur/torse-icon.jpg",
+     "screenshot": "/images/new-demotic/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "New Demotic Strides",
+     "hash": 1711866418,
+     "icon": "/images/new-demotic/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/new-demotic/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "New Demotic Cloak",
+     "hash": 3023838797,
+     "icon": "/images/new-demotic/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/new-demotic/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "New Demotic Cover",
+     "hash": 2214884208,
+     "icon": "/images/new-demotic/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/new-demotic/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "New Demotic Gloves",
+     "hash": 1971091137,
+     "icon": "/images/new-demotic/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/new-demotic/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "New Demotic Robes",
+     "hash": 4154731415,
+     "icon": "/images/new-demotic/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/new-demotic/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "New Demotic Boots",
+     "hash": 3041479219,
+     "icon": "/images/new-demotic/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/new-demotic/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "New Demotic Bond",
+     "hash": 1988083558,
+     "icon": "/images/new-demotic/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/new-demotic/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "cruel-electrum": {
+  "set": "Cruel Electrum",
+  "manifestName": "Cruel Electrum",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Cruel Electrum Helm",
+     "hash": 2149717194,
+     "icon": "/images/cruel-electrum/titan/casque-icon.jpg",
+     "screenshot": "/images/cruel-electrum/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Cruel Electrum Gauntlets",
+     "hash": 2196855059,
+     "icon": "/images/cruel-electrum/titan/gants-icon.jpg",
+     "screenshot": "/images/cruel-electrum/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Cruel Electrum Plate",
+     "hash": 381670717,
+     "icon": "/images/cruel-electrum/titan/torse-icon.jpg",
+     "screenshot": "/images/cruel-electrum/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Cruel Electrum Greaves",
+     "hash": 1931809125,
+     "icon": "/images/cruel-electrum/titan/jambes-icon.jpg",
+     "screenshot": "/images/cruel-electrum/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Cruel Electrum Mark",
+     "hash": 1885235312,
+     "icon": "/images/cruel-electrum/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/cruel-electrum/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Cruel Electrum Mask",
+     "hash": 442462278,
+     "icon": "/images/cruel-electrum/chasseur/casque-icon.jpg",
+     "screenshot": "/images/cruel-electrum/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Cruel Electrum Grips",
+     "hash": 4134167063,
+     "icon": "/images/cruel-electrum/chasseur/gants-icon.jpg",
+     "screenshot": "/images/cruel-electrum/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Cruel Electrum Vest",
+     "hash": 2719275361,
+     "icon": "/images/cruel-electrum/chasseur/torse-icon.jpg",
+     "screenshot": "/images/cruel-electrum/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Cruel Electrum Strides",
+     "hash": 1223380281,
+     "icon": "/images/cruel-electrum/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/cruel-electrum/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Cruel Electrum Cloak",
+     "hash": 3926341052,
+     "icon": "/images/cruel-electrum/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/cruel-electrum/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Cruel Electrum Hood",
+     "hash": 2346028079,
+     "icon": "/images/cruel-electrum/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/cruel-electrum/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Cruel Electrum Gloves",
+     "hash": 164616118,
+     "icon": "/images/cruel-electrum/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/cruel-electrum/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Cruel Electrum Robes",
+     "hash": 3740518778,
+     "icon": "/images/cruel-electrum/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/cruel-electrum/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Cruel Electrum Boots",
+     "hash": 1376998416,
+     "icon": "/images/cruel-electrum/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/cruel-electrum/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Cruel Electrum Bond",
+     "hash": 3388972107,
+     "icon": "/images/cruel-electrum/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/cruel-electrum/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "cyberserpent-null": {
+  "set": "Cyberserpent Null",
+  "manifestName": "Cyberserpent Null",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Cyberserpent Null Helm",
+     "hash": 4182898491,
+     "icon": "/images/cyberserpent-null/titan/casque-icon.jpg",
+     "screenshot": "/images/cyberserpent-null/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Cyberserpent Null Gauntlets",
+     "hash": 1388789482,
+     "icon": "/images/cyberserpent-null/titan/gants-icon.jpg",
+     "screenshot": "/images/cyberserpent-null/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Cyberserpent Null Plate",
+     "hash": 1239854366,
+     "icon": "/images/cyberserpent-null/titan/torse-icon.jpg",
+     "screenshot": "/images/cyberserpent-null/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Cyberserpent Null Greaves",
+     "hash": 428001412,
+     "icon": "/images/cyberserpent-null/titan/jambes-icon.jpg",
+     "screenshot": "/images/cyberserpent-null/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Cyberserpent Null Mark",
+     "hash": 569481511,
+     "icon": "/images/cyberserpent-null/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/cyberserpent-null/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Cyberserpent Null Mask",
+     "hash": 697518687,
+     "icon": "/images/cyberserpent-null/chasseur/casque-icon.jpg",
+     "screenshot": "/images/cyberserpent-null/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Cyberserpent Null Grips",
+     "hash": 672962726,
+     "icon": "/images/cyberserpent-null/chasseur/gants-icon.jpg",
+     "screenshot": "/images/cyberserpent-null/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Cyberserpent Null Vest",
+     "hash": 3805392714,
+     "icon": "/images/cyberserpent-null/chasseur/torse-icon.jpg",
+     "screenshot": "/images/cyberserpent-null/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Cyberserpent Null Strides",
+     "hash": 190415264,
+     "icon": "/images/cyberserpent-null/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/cyberserpent-null/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Cyberserpent Null Cloak",
+     "hash": 3976176219,
+     "icon": "/images/cyberserpent-null/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/cyberserpent-null/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Cyberserpent Null Cover",
+     "hash": 2374137962,
+     "icon": "/images/cyberserpent-null/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/cyberserpent-null/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Cyberserpent Null Gloves",
+     "hash": 1955241651,
+     "icon": "/images/cyberserpent-null/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/cyberserpent-null/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Cyberserpent Null Robes",
+     "hash": 4055612125,
+     "icon": "/images/cyberserpent-null/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/cyberserpent-null/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Cyberserpent Null Boots",
+     "hash": 1690092421,
+     "icon": "/images/cyberserpent-null/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/cyberserpent-null/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Cyberserpent Null Bond",
+     "hash": 1647090192,
+     "icon": "/images/cyberserpent-null/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/cyberserpent-null/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ },
+ "circuit": {
+  "set": "Circuit",
+  "manifestName": "Circuit",
+  "classes": {
+   "titan": {
+    "casque": {
+     "name": "Circuit Keeper",
+     "hash": 1742878074,
+     "icon": "/images/circuit/titan/casque-icon.jpg",
+     "screenshot": "/images/circuit/titan/casque.jpg"
+    },
+    "gants": {
+     "name": "Circuit Gauntlets",
+     "hash": 3514115395,
+     "icon": "/images/circuit/titan/gants-icon.jpg",
+     "screenshot": "/images/circuit/titan/gants.jpg"
+    },
+    "torse": {
+     "name": "Circuit Chestplate",
+     "hash": 3381988877,
+     "icon": "/images/circuit/titan/torse-icon.jpg",
+     "screenshot": "/images/circuit/titan/torse.jpg"
+    },
+    "jambes": {
+     "name": "Circuit Striders",
+     "hash": 1606162165,
+     "icon": "/images/circuit/titan/jambes-icon.jpg",
+     "screenshot": "/images/circuit/titan/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Racer's Mark",
+     "hash": 1961831168,
+     "icon": "/images/circuit/titan/objet-de-classe-icon.jpg",
+     "screenshot": "/images/circuit/titan/objet-de-classe.jpg"
+    }
+   },
+   "chasseur": {
+    "casque": {
+     "name": "Circuit Defender",
+     "hash": 1897185158,
+     "icon": "/images/circuit/chasseur/casque-icon.jpg",
+     "screenshot": "/images/circuit/chasseur/casque.jpg"
+    },
+    "gants": {
+     "name": "Circuit Gauntlets",
+     "hash": 911145047,
+     "icon": "/images/circuit/chasseur/gants-icon.jpg",
+     "screenshot": "/images/circuit/chasseur/gants.jpg"
+    },
+    "torse": {
+     "name": "Circuit Chestplate",
+     "hash": 3783353505,
+     "icon": "/images/circuit/chasseur/torse-icon.jpg",
+     "screenshot": "/images/circuit/chasseur/torse.jpg"
+    },
+    "jambes": {
+     "name": "Circuit Striders",
+     "hash": 2719679865,
+     "icon": "/images/circuit/chasseur/jambes-icon.jpg",
+     "screenshot": "/images/circuit/chasseur/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Racer's Scarf",
+     "hash": 270891260,
+     "icon": "/images/circuit/chasseur/objet-de-classe-icon.jpg",
+     "screenshot": "/images/circuit/chasseur/objet-de-classe.jpg"
+    }
+   },
+   "arcaniste": {
+    "casque": {
+     "name": "Circuit Runner",
+     "hash": 2067398905,
+     "icon": "/images/circuit/arcaniste/casque-icon.jpg",
+     "screenshot": "/images/circuit/arcaniste/casque.jpg"
+    },
+    "gants": {
+     "name": "Circuit Gauntlets",
+     "hash": 1580760688,
+     "icon": "/images/circuit/arcaniste/gants-icon.jpg",
+     "screenshot": "/images/circuit/arcaniste/gants.jpg"
+    },
+    "torse": {
+     "name": "Circuit Chestplate",
+     "hash": 3780494232,
+     "icon": "/images/circuit/arcaniste/torse-icon.jpg",
+     "screenshot": "/images/circuit/arcaniste/torse.jpg"
+    },
+    "jambes": {
+     "name": "Circuit Striders",
+     "hash": 1897819210,
+     "icon": "/images/circuit/arcaniste/jambes-icon.jpg",
+     "screenshot": "/images/circuit/arcaniste/jambes.jpg"
+    },
+    "objet-de-classe": {
+     "name": "Racer's Bond",
+     "hash": 2175988661,
+     "icon": "/images/circuit/arcaniste/objet-de-classe-icon.jpg",
+     "screenshot": "/images/circuit/arcaniste/objet-de-classe.jpg"
+    }
+   }
+  }
+ }
+}
