@@ -2,6 +2,7 @@ import { useMemo } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { CLASSES, classLabel, fold, isClassKey, PIECES, pieceLabel, type ClassKey, type PieceKey } from '../lib/data';
 import { AMMOS, ARMORS, ELEMENT_COLORS, ELEMENTS, WEAPONS } from '../lib/exotics';
+import { guideFor } from '../lib/guides';
 import { PageHeader } from '../components/Layout';
 import { useGuardian } from '../hooks/useStore';
 import { ArmorImage } from '../components/ArmorImage';
@@ -107,6 +108,7 @@ export function ExoticsPage() {
                     <div><dt className="inline text-ink-3">Source : </dt><dd className="inline text-ink-2">{w.source ?? 'non indiquée'}</dd></div>
                     <div><dt className="inline text-ink-3">Catalyseur : </dt><dd className="inline text-ink-2">{w.catalyseur ? (w.catalyseur.obtention ?? 'source non indiquée') : 'aucun'}</dd></div>
                     {w.catalyseur?.effets[0] && <div><dt className="inline text-ink-3">Effet : </dt><dd className="inline text-gold">{w.catalyseur.effets[0].nom}</dd></div>}
+                    {guideFor(w.slug) && <div><dt className="inline text-ink-3">Guide : </dt><dd className="inline font-semibold text-gold">disponible sur la fiche</dd></div>}
                   </dl>
                   <span className="mt-auto inline-flex items-center gap-1 pt-2 text-sm font-semibold text-gold">Voir le build <Icon name="arrowRight" size={14} /></span>
                 </div>

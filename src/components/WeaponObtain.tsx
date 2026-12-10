@@ -1,8 +1,12 @@
 import type { ExoticWeapon } from '../lib/exotics';
+import { guideFor, GUIDES_VERIFIED } from '../lib/guides';
+
+const KIND_LABEL = { wiki: 'Wiki', article: 'Article', video: 'Vidéo' } as const;
 
 /** Source de l'arme et catalyseur (où l'obtenir, comment le débloquer, ce qu'il ajoute). */
 export function WeaponObtain({ weapon, compact = false }: { weapon: ExoticWeapon; compact?: boolean }) {
   const c = weapon.catalyseur;
+  const guide = guideFor(weapon.slug);
   return (
     <dl className={`grid gap-3 rounded-lg border border-line bg-bg/60 p-3 text-sm ${compact ? '' : 'sm:grid-cols-2'}`}>
       <div>
@@ -23,6 +27,26 @@ export function WeaponObtain({ weapon, compact = false }: { weapon: ExoticWeapon
           <dd className="mt-0.5 text-ink-3">Pas de catalyseur</dd>
         )}
       </div>
+      {guide && (
+        <div className={compact ? '' : 'sm:col-span-2'}>
+          <dt className="label text-gold">Guides</dt>
+          <dd className="mt-0.5 flex flex-col gap-1.5">
+            <span className="text-xs text-ink-2">{guide.raison}</span>
+            <ul className="flex flex-col gap-1">
+              {guide.liens.map((l) => (
+                <li key={l.url}>
+                  <a href={l.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-baseline gap-2 text-sm text-ink underline decoration-ink-3/50 underline-offset-2 hover:text-gold">
+                    <span className="rounded border border-line px-1 text-[10px] font-semibold tracking-wide text-ink-3 uppercase no-underline">{KIND_LABEL[l.kind]}</span>
+                    {l.label}
+                    <span className="sr-only"> (s'ouvre dans un nouvel onglet)</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <span className="text-[11px] text-ink-3">Liens vérifiés le {GUIDES_VERIFIED}. Les guides peuvent dater d'avant les dernières mises à jour.</span>
+          </dd>
+        </div>
+      )}
     </dl>
   );
 }

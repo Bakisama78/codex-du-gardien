@@ -1,0 +1,885 @@
+{
+ "verifie": "2026-12-10",
+ "armes": {
+  "aconit": {
+   "raison": "Catalyseur : S'obtient dans la mission exotique « Héliostat ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Wolfsbane (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Wolfsbane",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Aconit%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "brise-glace": {
+   "raison": "Obtention : Hôte Vesper.",
+   "liens": [
+    {
+     "label": "Destinypedia : Ice Breaker (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Ice_Breaker",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Brise-glace%20qu%C3%AAte%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "cardiombre": {
+   "raison": "Obtention : Donjon « Dualité ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Heartshadow (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Heartshadow",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Cardiombre%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "chaos-deterministe": {
+   "raison": "Obtention : Quête exotique « Ce qui reste ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Deterministic Chaos (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Deterministic_Chaos",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Chaos%20d%C3%A9terministe%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "chasse-a-laffut": {
+   "raison": "Obtention : Quête exotique Joker.",
+   "liens": [
+    {
+     "label": "Destinypedia : Still Hunt (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Still_Hunt",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Chasse%20%C3%A0%20l'aff%C3%BBt%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "chorale-solitaire": {
+   "raison": "Obtention : Mission exotique Rappel. Catalyseur : S'obtient dans la mission exotique Rappel.",
+   "liens": [
+    {
+     "label": "Destinypedia : Choir of One (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Choir_of_One",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Chorale%20solitaire%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "croc-du-bourreau": {
+   "raison": "Obtention : Forteresse revenante. Catalyseur : S'obtient dans la mission exotique « La Chute du Kall ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Slayer's Fang (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Slayer's_Fang",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Croc%20du%20Bourreau%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "cryosthesie-77k": {
+   "raison": "Catalyseur : S'obtient en terminant une quête de la Saison du Symbiote.",
+   "liens": [
+    {
+     "label": "Destinypedia : Cryosthesia 77K (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Cryosthesia_77K",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Cryosth%C3%A9sie%2077K%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "dallage": {
+   "raison": "Catalyseur : S'obtient auprès de Spectre après une quête de La Forme Finale.",
+   "liens": [
+    {
+     "label": "Destinypedia : Tessellation (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Tessellation",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Dallage%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "dernier-avertissement": {
+   "raison": "Obtention : Quête exotique « Le dernier filobscur ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Final Warning (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Final_Warning",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Dernier%20avertissement%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "divination-de-ticuu": {
+   "raison": "Catalyseur : S'obtient en terminant une quête du Pass saisonnier de la Saison 13.",
+   "liens": [
+    {
+     "label": "Destinypedia : Ticuu's Divination (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Ticuu's_Divination",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Divination%20de%20Ticuu%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "divinite": {
+   "raison": "Obtention : Un défi ou une quête exotique. Catalyseur : Obtenu soit dans un raid, soit dans un donjon.",
+   "liens": [
+    {
+     "label": "Destinypedia : Divinity (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Divinity",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Divinit%C3%A9%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "dualite": {
+   "raison": "Catalyseur : S'obtient en terminant une quête de la Saison de la Traque.",
+   "liens": [
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Dualit%C3%A9%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "euphonie": {
+   "raison": "Obtention : Raid Orée du Salut. Catalyseur : Obtenu soit dans un raid, soit dans un donjon.",
+   "liens": [
+    {
+     "label": "Destinypedia : Euphony (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Euphony",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Euphonie%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "exegese-du-vex": {
+   "raison": "Obtention : Raid « Le Caveau de verre ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Vex Mythoclast (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Vex_Mythoclast",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Ex%C3%A9g%C3%A8se%20du%20Vex%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "finalite-conditionnelle": {
+   "raison": "Obtention : Raid « Origine des Cauchemars ». Catalyseur : Obtenu soit dans un raid, soit dans un donjon.",
+   "liens": [
+    {
+     "label": "Destinypedia : Conditional Finality (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Conditional_Finality",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Finalit%C3%A9%20conditionnelle%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "foreuse-finale": {
+   "raison": "Obtention : Dogme fragmenté.",
+   "liens": [
+    {
+     "label": "Destinypedia : Finality's Auger (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Finality's_Auger",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Foreuse%20finale%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "garde-souhaits": {
+   "raison": "Obtention : Mission « Malchance ». Catalyseur : S'obtient dans la mission « Malchance ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Wish-Keeper (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Wish-Keeper",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Garde-souhaits%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "gjallarhorn": {
+   "raison": "Obtention : Quête « Quand les loups se déchaînent ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Gjallarhorn (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Gjallarhorn",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Gjallarhorn%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "gouffre-necrotique": {
+   "raison": "Obtention : Raid « La Chute de Cropta ». Catalyseur : S'obtient dans le raid « La Chute de Cropta ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Necrochasm (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Necrochasm",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Gouffre%20n%C3%A9crotique%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "hierarchie-des-besoins": {
+   "raison": "Obtention : Donjon « Flèche de la vigie ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Hierarchy of Needs (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Hierarchy_of_Needs",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Hi%C3%A9rarchie%20des%20besoins%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "hoirie": {
+   "raison": "Obtention : Équilibre. Catalyseur : S'obtient dans le donjon « Équilibre ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Heirloom (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Heirloom",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Hoirie%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "infection-parfaite": {
+   "raison": "Mission exotique « Dernière heure » (Zero Hour), dans les Opérations de prestige : énigmes, salle des coffres et catalyseur.",
+   "liens": [
+    {
+     "label": "Destinypedia : Outbreak Perfected (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Outbreak_Perfected",
+     "kind": "wiki"
+    },
+    {
+     "label": "Shacknews : guide de la mission Dernière heure (Zero Hour)",
+     "url": "https://www.shacknews.com/article/111630/outbreak-perfected-zero-hour-destiny-2",
+     "kind": "article"
+    },
+    {
+     "label": "Pro Game Guides : améliorations et catalyseurs",
+     "url": "https://progameguides.com/destiny/how-to-get-all-zero-hour-upgrades-and-catalysts-in-destiny-2/",
+     "kind": "article"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Infection%20parfaite%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "lintrus": {
+   "raison": "Catalyseur : S'obtient dans une quête.",
+   "liens": [
+    {
+     "label": "Destinypedia : Trespasser (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Trespasser",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20L'Intrus%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "la-faucheuse": {
+   "raison": "Obtention : Un défi ou une quête exotique.",
+   "liens": [
+    {
+     "label": "Destinypedia : Deathbringer (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Deathbringer",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20La%20Faucheuse%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "la-gouvernante": {
+   "raison": "Obtention : Un défi ou une quête exotique.",
+   "liens": [
+    {
+     "label": "Destinypedia : The Chaperone (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/The_Chaperone",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20La%20Gouvernante%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "la-manticore": {
+   "raison": "Catalyseur : S'obtient dans une quête du Pass saisonnier.",
+   "liens": [
+    {
+     "label": "Destinypedia : The Manticore (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/The_Manticore",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20La%20Manticore%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "lame-daction": {
+   "raison": "Obtention : Quête exotique du Tableau des preuves.",
+   "liens": [
+    {
+     "label": "Destinypedia : Edge of Action (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Edge_of_Action",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Lame%20d'action%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "lame-dintention": {
+   "raison": "Obtention : Quête exotique du Tableau des preuves.",
+   "liens": [
+    {
+     "label": "Destinypedia : Edge of Intent (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Edge_of_Intent",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Lame%20d'intention%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "lame-de-competition": {
+   "raison": "Obtention : Quête exotique du Tableau des preuves.",
+   "liens": [
+    {
+     "label": "Destinypedia : Edge of Concurrence (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Edge_of_Concurrence",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Lame%20de%20comp%C3%A9tition%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "lamentation": {
+   "raison": "Obtention : Quête exotique « Lamentation perdue ». Catalyseur : Obtenu soit dans un raid, soit dans un donjon.",
+   "liens": [
+    {
+     "label": "Destinypedia : The Lament (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/The_Lament",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Lamentation%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "le-navigateur": {
+   "raison": "Obtention : Donjon « Fantômes des Profondeurs ». Catalyseur : S'obtient dans un affrontement secret du donjon « Fantômes des Profondeurs ». Déblocage du catalyseur : Éliminez des cibles avec Le Navigateur et terminez à nouveau l'affrontement secret.",
+   "liens": [
+    {
+     "label": "Destinypedia : The Navigator (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/The_Navigator",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Le%20Navigateur%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "ligne-dunivers-zero": {
+   "raison": "Quête à énigmes sur Mars (fragments de mémoire de l'IA Rasputin) et catalyseur.",
+   "liens": [
+    {
+     "label": "Destinypedia : Worldline Zero (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Worldline_Zero",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Ligne%20d'univers%20z%C3%A9ro%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "lignee-enterree": {
+   "raison": "Obtention : Donjon « Ruine de la Guerrière ». Catalyseur : S'obtient en résolvant le puzzle de catalyseur de « Ruine de la Guerrière ». Déblocage du catalyseur : Éliminez des cibles en utilisant Lignée enterrée et aidez des joueurs à terminer leur puzzle de catalyseur pour Lignée enterrée.",
+   "liens": [
+    {
+     "label": "Destinypedia : Buried Bloodline (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Buried_Bloodline",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Lign%C3%A9e%20enterr%C3%A9e%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "malveillance": {
+   "raison": "Obtention : Un défi ou une quête exotique.",
+   "liens": [
+    {
+     "label": "Destinypedia : Malfeasance (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Malfeasance",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Malveillance%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "messager-mort": {
+   "raison": "Obtention : Quête exotique « Vox Obscura ». Catalyseur : Mission exotique « Vox Obscura » dans les Opérations de prestige.",
+   "liens": [
+    {
+     "label": "Destinypedia : Dead Messenger (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Dead_Messenger",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Messager%20mort%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "mille-voix": {
+   "raison": "Obtention : Terminez le raid « Dernier vœu ».",
+   "liens": [
+    {
+     "label": "Destinypedia : One Thousand Voices (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/One_Thousand_Voices",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Mille%20voix%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "morsure-hivernale": {
+   "raison": "Obtention : Quête exotique « Fouleuse ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Winterbite (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Winterbite",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Morsure%20hivernale%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "murmure-du-ver": {
+   "raison": "Mission exotique « Le Murmure », dans les Opérations de prestige : parcours chronométré et catalyseur.",
+   "liens": [
+    {
+     "label": "Destinypedia : Whisper of the Worm (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Whisper_of_the_Worm",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Murmure%20du%20Ver%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "obligation-collective": {
+   "raison": "Obtention : Raid « Serment du disciple ». Catalyseur : Obtenu soit dans un raid, soit dans un donjon.",
+   "liens": [
+    {
+     "label": "Destinypedia : Collective Obligation (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Collective_Obligation",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Obligation%20collective%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "ombre-de-cull": {
+   "raison": "Catalyseur : S'obtient dans la mission Oblation.",
+   "liens": [
+    {
+     "label": "Destinypedia : Cull's Shadow (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Cull's_Shadow",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Ombre%20de%20Cull%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "once-de-mechancete": {
+   "raison": "Obtention : Raid « La Chute du roi ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Touch of Malice (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Touch_of_Malice",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Once%20de%20m%C3%A9chancet%C3%A9%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "osteo-striga": {
+   "raison": "Obtention : Quête exotique « Vox Obscura ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Osteo Striga (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Osteo_Striga",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Osteo%20Striga%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "ovation-tourbillonnante": {
+   "raison": "Obtention : Raid « Le Désert perpétuel ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Whirling Ovation (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Whirling_Ovation",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Ovation%20tourbillonnante%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "parasite": {
+   "raison": "Obtention : Quête exotique « Des reines et des vers ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Parasite (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Parasite",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Parasite%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "poigne-du-salut": {
+   "raison": "Obtention : Quête « Le prototype de stase ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Salvation's Grip (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Salvation's_Grip",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Poigne%20du%20Salut%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "predecesseur": {
+   "raison": "Obtention : Quête « Opus Magnum ». Catalyseur : Obtenu à partir d'une quête exotique 30e anniversaire.",
+   "liens": [
+    {
+     "label": "Destinypedia : Forerunner (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Forerunner",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Pr%C3%A9d%C3%A9cesseur%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "recit-dun-homme-mort": {
+   "raison": "Obtention : Quête exotique « Présage ». Catalyseur : Mission exotique « Présage » dans les Opérations de prestige.",
+   "liens": [
+    {
+     "label": "Destinypedia : Dead Man's Tale (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Dead_Man's_Tale",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20R%C3%A9cit%20d'un%20homme%20mort%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "regard-du-lendemain": {
+   "raison": "Obtention : Raid « Crypte de la pierre ». Catalyseur : Obtenu soit dans un raid, soit dans un donjon.",
+   "liens": [
+    {
+     "label": "Destinypedia : Eyes of Tomorrow (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Eyes_of_Tomorrow",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Regard%20du%20lendemain%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "revision-zero": {
+   "raison": "Obtention : Mission « Opération : Bouclier de Séraphin ». Catalyseur : Mission exotique « Opération : Bouclier de Séraphin » dans les Opérations de prestige.",
+   "liens": [
+    {
+     "label": "Destinypedia : Revision Zero (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Revision_Zero",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20R%C3%A9vision%20z%C3%A9ro%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "serment-deriana": {
+   "raison": "Catalyseur : S'obtient grâce à la Quête « Le Serment ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Eriana's Vow (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Eriana's_Vow",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Serment%20d'%C3%89riana%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "symetrie": {
+   "raison": "Catalyseur : S'obtient avec la quête « Symétrie repensée. ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Symmetry (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Symmetry",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Sym%C3%A9trie%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "tarrabah": {
+   "raison": "Catalyseur : Obtenu soit dans un raid, soit dans un donjon.",
+   "liens": [
+    {
+     "label": "Destinypedia : Tarrabah (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Tarrabah",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Tarrabah%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "tombe-delicate": {
+   "raison": "Catalyseur : S'obtient dans une quête du Pass saisonnier.",
+   "liens": [
+    {
+     "label": "Destinypedia : Delicate Tomb (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Delicate_Tomb",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Tombe%20d%C3%A9licate%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "tueur-de-souhaits": {
+   "raison": "Obtention : Un défi ou une quête exotique. Catalyseur : Obtenu soit dans un raid, soit dans un donjon.",
+   "liens": [
+    {
+     "label": "Destinypedia : Wish-Ender (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Wish-Ender",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Tueur%20de%20souhaits%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "tumulus-dyadique": {
+   "raison": "Catalyseur : S'obtient dans la quête « Le chemin corrompu ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Barrow-Dyad (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Barrow-Dyad",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Tumulus%20dyadique%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "vexcalibur": {
+   "raison": "Obtention : Quête exotique « //module.manuel.AVALON// ».",
+   "liens": [
+    {
+     "label": "Destinypedia : Vexcalibur (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Vexcalibur",
+     "kind": "wiki"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Vexcalibur%20qu%C3%AAte%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "xenophage": {
+   "raison": "Obtention : Un défi ou une quête exotique. Catalyseur : Obtenu soit dans un raid, soit dans un donjon.",
+   "liens": [
+    {
+     "label": "Destinypedia : Xenophage (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Xenophage",
+     "kind": "wiki"
+    },
+    {
+     "label": "Shacknews : quête « The Journey »",
+     "url": "https://www.shacknews.com/article/114700/get-the-xenophage-exotic-machine-gun-in-destiny-2",
+     "kind": "article"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20X%C3%A9nophage%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  }
+ }
+}
