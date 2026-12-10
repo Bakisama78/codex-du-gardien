@@ -1,0 +1,154 @@
+import type { ArmorSet } from './data';
+
+/**
+ * Où et quand obtenir chaque set aujourd'hui.
+ * Situation du jeu vérifiée le 10 décembre 2026 : Destiny 2 est dans sa dernière mise à jour
+ * (« Monument des Triomphes », 9 juin 2026). Les événements saisonniers (Solstice, Lueurs, Fête des âmes
+ * perdues, Jeux des Gardiens) ne reviennent plus ; le Portail a été intégré au Directeur.
+ * Rotations : Bannière de Fer une semaine toutes les quatre ; Jugement d'Osiris chaque week-end
+ * (vendredi → mardi, 18 h, heure de Paris), sauf pendant la Bannière de Fer.
+ * Sources : bungie.net (Monument of Triumph is Live), senseos.gg, kyberscorner.com, grindout.com, lfcarry.com.
+ * À mettre à jour ici quand la situation du jeu change.
+ */
+export const VERIFIED_ON = '10 décembre 2026';
+
+export type AvailabilityStatus = 'disponible' | 'rotation' | 'autre' | 'indisponible' | 'incertain';
+
+export interface Availability {
+  status: AvailabilityStatus;
+  /** Libellé court pour les badges (« Disponible », « Bannière de Fer : 15–22 déc. »…). */
+  short: string;
+  /** Où et comment l'obtenir aujourd'hui. */
+  where: string;
+  /** Précision (dates, condition, doute). */
+  note?: string;
+  /** Vrai si on peut le farmer en ce moment même. */
+  now: boolean;
+}
+
+export const STATUS_LABEL: Record<AvailabilityStatus, string> = {
+  disponible: 'Disponible',
+  rotation: 'Selon le calendrier',
+  autre: 'Autrement',
+  indisponible: 'Plus disponible',
+  incertain: 'À vérifier en jeu',
+};
+
+export const STATUS_COLOR: Record<AvailabilityStatus, string> = {
+  disponible: '#5FD3A6',
+  rotation: '#7FA8FF',
+  autre: '#E0B44C',
+  indisponible: '#FF7A66',
+  incertain: '#9AA3B2',
+};
+
+// Bannière de Fer : semaines connues (reset du mardi 18 h, heure de Paris = 17 h UTC).
+// Cadence d'une semaine toutes les quatre ; les dates après décembre 2026 sont projetées.
+const IRON_BANNER: [string, string][] = [
+  ['2026-11-17T17:00:00Z', '2026-11-24T17:00:00Z'],
+  ['2026-12-15T17:00:00Z', '2026-12-22T17:00:00Z'],
+  ['2027-01-12T17:00:00Z', '2027-01-19T17:00:00Z'],
+  ['2027-02-09T17:00:00Z', '2027-02-16T17:00:00Z'],
+];
+
+const fmt = (d: Date) => d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', timeZone: 'Europe/Paris' });
+
+function ironBanner(now: Date) {
+  for (const [a, b] of IRON_BANNER) {
+    const start = new Date(a);
+    const end = new Date(b);
+    if (now < end) return { active: now >= start, start, end };
+  }
+  return null;
+}
+
+/** Jugement d'Osiris : du vendredi 17 h UTC au mardi 17 h UTC, sauf semaine de Bannière de Fer. */
+function trials(now: Date) {
+  const inWeekend = (d: Date) => {
+    const day = d.getUTCDay();
+    const h = d.getUTCHours();
+    return day === 6 || day === 0 || day === 1 || (day === 5 && h >= 17) || (day === 2 && h < 17);
+  };
+  const blocked = (d: Date) => IRON_BANNER.some(([a, b]) => d >= new Date(a) && d < new Date(b));
+  if (inWeekend(now) && !blocked(now)) return { active: true, next: now };
+  // Prochain vendredi 17 h UTC qui ne tombe pas pendant la Bannière de Fer.
+  const next = new Date(now);
+  next.setUTCHours(17, 0, 0, 0);
+  for (let i = 0; i < 60; i++) {
+    if (next.getUTCDay() === 5 && next > now && !blocked(next)) break;
+    next.setUTCDate(next.getUTCDate() + 1);
+  }
+  return { active: false, next };
+}
+
+const UNCERTAIN_PORTAL =
+  "Le Portail n'existe plus en tant que tel depuis le Monument des Triomphes : ses opérations sont dans le Directeur. Bungie n'indique plus de source pour ce set.";
+
+/** Disponibilité d'un set à la date donnée (par défaut : maintenant). */
+export function availabilityOf(set: ArmorSet, now = new Date()): Availability {
+  const ok = (where: string, note?: string): Availability => ({ status: 'disponible', short: 'Disponible', where, note, now: true });
+
+  switch (set.slug) {
+    case 'lustrous':
+      return {
+        status: 'autre', short: 'Engrammes de Solstice', now: true,
+        where: "Le Solstice ne revient plus. Les pièces s'obtiennent au hasard dans les engrammes de Solstice vendus contre des Marques légendaires par les vendeurs du Monument des Triomphes (Tour).",
+        note: "Une pièce aléatoire, toutes classes confondues : à confirmer dans le stock du vendeur.",
+      };
+    case 'seventh-seraph':
+      return {
+        status: 'indisponible', short: 'Pass terminé', now: false,
+        where: 'Récompense du pass saisonnier, qui est terminé.',
+        note: "Aucune autre source connue à ce jour.",
+      };
+    case 'pantheos-resplendent':
+      return {
+        status: 'indisponible', short: 'Activité terminée', now: false,
+        where: "Le Panthéon était une activité limitée dans le temps ; il n'est plus jouable.",
+        note: 'Pourrait revenir avec le retour du contenu retiré annoncé par Bungie (aucune date).',
+      };
+    case 'wild-anthem':
+      return { status: 'incertain', short: 'À vérifier en jeu', now: false, where: 'Source inconnue dans les données du jeu.' };
+    case 'circuit':
+      return ok('Ligue de course de Passereaux, désormais permanente.', "Cosmétiques associés chez le vendeur « Dévotion » du Monument des Triomphes.");
+    case 'cyberserpent-null':
+      return ok('Gambit : parties du Gambit et colis de réputation du Vagabond.');
+    case 'per-audacia':
+      return ok("Parties de Gloire (classées) de l'Épreuve.");
+    case 'shrewd-survivor':
+    case 'thriving-survivor':
+      return ok('Activités Rebelles (Renegades).', "Nécessite l'extension Renegades.");
+    case 'aion-renewal':
+    case 'aion-adapter':
+      return ok('Exploration de Kepler, désormais dans le Directeur.');
+    case 'iron-panoply':
+    case 'iron-battalion': {
+      const ib = ironBanner(now);
+      if (!ib) return { status: 'rotation', short: 'Bannière de Fer', now: false, where: 'Bannière de Fer, une semaine toutes les quatre.', note: 'Prochaines dates non connues.' };
+      return ib.active
+        ? { status: 'disponible', short: `Bannière de Fer jusqu'au ${fmt(ib.end)}`, now: true, where: `Bannière de Fer, en cours jusqu'au ${fmt(ib.end)}.`, note: 'Revient une semaine toutes les quatre.' }
+        : { status: 'rotation', short: `Bannière de Fer : ${fmt(ib.start)}`, now: false, where: `Bannière de Fer, du ${fmt(ib.start)} au ${fmt(ib.end)}.`, note: 'Une semaine toutes les quatre ; dates après décembre projetées.' };
+    }
+    case 'twofold-crown':
+    case 'new-demotic':
+    case 'cruel-electrum': {
+      const t = trials(now);
+      return t.active
+        ? { status: 'disponible', short: 'Osiris ce week-end', now: true, where: "Défis du Jugement d'Osiris, ouvert ce week-end (jusqu'au mardi 18 h).", note: 'Chaque week-end sauf pendant la Bannière de Fer.' }
+        : { status: 'rotation', short: `Osiris : ${fmt(t.next)}`, now: false, where: `Défis du Jugement d'Osiris, à partir du vendredi ${fmt(t.next)} (18 h).`, note: 'Chaque week-end du vendredi au mardi, sauf pendant la Bannière de Fer.' };
+    }
+  }
+
+  switch (set.family) {
+    case 'raid':
+      return ok(`Raid « ${set.activite} », à refaire chaque semaine.`, set.slug === 'wayward-psyche' ? 'Version épique du raid.' : undefined);
+    case 'donjon':
+      return ok(`Donjon « ${set.activite} ».`, 'Certains donjons demandent un accès payant.');
+    case 'planete':
+      return ok(set.destination ? `Activités de la destination (${set.destination}).` : `${set.activite}.`);
+    case 'portail':
+      return { status: 'incertain', short: 'À vérifier en jeu', now: false, where: `Opérations du Directeur (ancien ${set.activite}).`, note: UNCERTAIN_PORTAL };
+    default:
+      return { status: 'incertain', short: 'À vérifier en jeu', now: false, where: set.activite };
+  }
+}

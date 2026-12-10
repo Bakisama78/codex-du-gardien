@@ -1,3 +1,5 @@
+import type { ArmorSet } from '../lib/data';
+import { availabilityOf, STATUS_COLOR } from '../lib/availability';
 import { FAMILY_COLORS, familyLabel, type FamilyKey } from '../lib/data';
 import { Icon } from './Icon';
 import { useFavorites } from '../hooks/useStore';
@@ -44,5 +46,17 @@ export function FavoriteButton({ slug, name, className = '', withLabel = false }
       <Icon name="star" filled={on} size={withLabel ? 16 : 17} />
       {withLabel && (on ? 'Favori' : 'Ajouter aux favoris')}
     </button>
+  );
+}
+
+/** Disponibilité actuelle d'un set (pastille colorée + libellé court). */
+export function AvailabilityBadge({ set, className = '' }: { set: ArmorSet; className?: string }) {
+  const a = availabilityOf(set);
+  const c = STATUS_COLOR[a.status];
+  return (
+    <span className={`inline-flex items-center gap-1.5 rounded-full border px-2 py-0.5 text-[11px] font-semibold ${className}`} style={{ color: c, borderColor: `${c}55`, background: `${c}12` }} title={a.where}>
+      <span className="h-1.5 w-1.5 rounded-full" style={{ background: c }} aria-hidden="true" />
+      {a.short}
+    </span>
   );
 }

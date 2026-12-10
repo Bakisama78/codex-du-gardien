@@ -1,10 +1,11 @@
+import { availabilityOf, VERIFIED_ON } from '../lib/availability';
 import { useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router';
 import { FAMILY_COLORS, isClassKey, PIECES, SET_BY_SLUG, similarSets, slugify, type ClassKey } from '../lib/data';
 import { useDraft, useGuardian, EMPTY_SLOTS } from '../hooks/useStore';
 import { Gallery } from '../components/Gallery';
 import { BonusBlock } from '../components/BonusBlock';
-import { FamilyBadge, FavoriteButton, MetaBadge, TagChip } from '../components/Badges';
+import { FamilyBadge, FavoriteButton, MetaBadge, TagChip, AvailabilityBadge } from '../components/Badges';
 import { SetCard } from '../components/SetCard';
 import { Icon } from '../components/Icon';
 import { NotFoundPage } from './NotFoundPage';
@@ -23,6 +24,7 @@ export function SetPage() {
 
   if (!set) return <NotFoundPage />;
   const similar = similarSets(set);
+  const availability = availabilityOf(set);
 
   /** Remplit les emplacements libres du brouillon avec ce set (jusqu'à 4 pièces pour activer les deux bonus). */
   const addToBuilder = () => {
@@ -66,6 +68,13 @@ export function SetPage() {
                   <span className="text-ink-3">Hors planète</span>
                 )}
                 {set.correction && <span className="ml-2 text-xs text-ink-3" title={set.correction}>(à vérifier en jeu)</span>}
+              </dd>
+              <dt className="text-ink-3">Obtenir</dt>
+              <dd className="flex flex-col gap-1">
+                <AvailabilityBadge set={set} className="self-start" />
+                <span className="text-ink">{availability.where}</span>
+                {availability.note && <span className="text-xs text-ink-3">{availability.note}</span>}
+                <span className="text-xs text-ink-3">Situation vérifiée le {VERIFIED_ON}.</span>
               </dd>
               <dt className="text-ink-3">Build</dt>
               <dd className="flex flex-wrap gap-1.5">

@@ -13,6 +13,8 @@ export interface Filters {
   tags: string[];
   meta: boolean;
   fav: boolean;
+  /** Seulement les sets qu'on peut obtenir en ce moment. */
+  dispo: boolean;
   tri: SortKey;
   classe: ClassKey;
   vue: ViewKey;
@@ -34,6 +36,7 @@ export function useCatalogFilters() {
       tags: params.getAll('tag'),
       meta: params.get('meta') === '1',
       fav: params.get('favoris') === '1',
+      dispo: params.get('dispo') === '1',
       tri: tri === 'famille' || tri === 'meta' ? tri : 'az',
       classe: isClassKey(classe) ? classe : defaultClass,
       vue: params.get('vue') === 'tableau' ? 'tableau' : 'cartes',
@@ -52,6 +55,7 @@ export function useCatalogFilters() {
       if (patch.tags) setAll('tag', patch.tags);
       if ('meta' in patch) set('meta', patch.meta ? '1' : null);
       if ('fav' in patch) set('favoris', patch.fav ? '1' : null);
+      if ('dispo' in patch) set('dispo', patch.dispo ? '1' : null);
       if (patch.tri) set('tri', patch.tri === 'az' ? null : patch.tri);
       if (patch.classe) set('classe', patch.classe === defaultClass ? null : patch.classe);
       if (patch.vue) set('vue', patch.vue === 'cartes' ? null : patch.vue);
@@ -68,7 +72,7 @@ export function useCatalogFilters() {
   }, [setParams]);
 
   const activeCount =
-    filters.familles.length + filters.sources.length + filters.tags.length + Number(filters.meta) + Number(filters.fav) + Number(!!filters.q);
+    filters.familles.length + filters.sources.length + filters.tags.length + Number(filters.meta) + Number(filters.fav) + Number(filters.dispo) + Number(!!filters.q);
 
   return { filters, update, reset, activeCount };
 }

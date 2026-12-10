@@ -1,7 +1,7 @@
 import { Link } from 'react-router';
 import { altText, classLabel, coverPiece, FAMILY_COLORS, type ArmorSet, type ClassKey } from '../lib/data';
 import { ArmorImage } from './ArmorImage';
-import { FamilyBadge, FavoriteButton, MetaBadge, TagChip } from './Badges';
+import { AvailabilityBadge, FamilyBadge, FavoriteButton, MetaBadge, TagChip } from './Badges';
 
 export function SetCard({ set, cls }: { set: ArmorSet; cls: ClassKey }) {
   const { piece, img } = coverPiece(set.slug, cls);
@@ -26,6 +26,7 @@ export function SetCard({ set, cls }: { set: ArmorSet; cls: ClassKey }) {
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
           <FamilyBadge family={set.family} />
           {set.destination && <span className="text-xs text-ink-3">{set.destination}</span>}
+          <AvailabilityBadge set={set} className="ml-auto" />
         </div>
         {/* L'activité qui donne le set est mise en avant ; le nom du set vient en second. */}
         <h3 className="text-xl leading-tight font-bold">

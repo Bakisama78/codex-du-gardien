@@ -1,3 +1,4 @@
+import { availabilityOf } from '../lib/availability';
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router';
 import { altText, byNom, coverPiece, FAMILIES, fold, SETS, type ArmorSet } from '../lib/data';
@@ -28,6 +29,7 @@ export function CatalogPage() {
       (!filters.tags.length || filters.tags.every((t) => s.tags.includes(t))) &&
       (!filters.meta || s.meta_s_plus) &&
       (!filters.fav || favs.includes(s.slug)) &&
+      (!filters.dispo || availabilityOf(s).now) &&
       words.every((w) => haystack.get(s.slug)!.includes(w)),
     );
     // Les cartes affichent l'activité en titre : le tri A → Z suit ce titre, puis le nom du set.

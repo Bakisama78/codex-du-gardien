@@ -76,6 +76,9 @@ function ToggleChips({ filters, update, favCount }: Props) {
       <button type="button" className="chip" aria-pressed={filters.meta} onClick={() => update({ meta: !filters.meta })} style={filters.meta ? { borderColor: '#E0B44C', color: '#E0B44C' } : undefined}>
         Méta S+
       </button>
+      <button type="button" className="chip" aria-pressed={filters.dispo} onClick={() => update({ dispo: !filters.dispo })} style={filters.dispo ? { borderColor: '#5FD3A6', color: '#5FD3A6' } : undefined}>
+        Disponible maintenant
+      </button>
       <button type="button" className="chip" aria-pressed={filters.fav} onClick={() => update({ fav: !filters.fav })}>
         <Icon name="star" size={13} filled={filters.fav} /> Favoris <span className="text-ink-3">{favCount}</span>
       </button>

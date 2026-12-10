@@ -4,7 +4,7 @@ import { altText, coverPiece, DESTINATIONS, FAMILY_COLORS, type ArmorSet, type C
 import { PageHeader } from '../components/Layout';
 import { ClassToggle } from '../components/ClassToggle';
 import { ArmorImage } from '../components/ArmorImage';
-import { FamilyBadge, MetaBadge } from '../components/Badges';
+import { AvailabilityBadge, FamilyBadge, MetaBadge } from '../components/Badges';
 import { useGuardian } from '../hooks/useStore';
 
 const ALL = [...DESTINATIONS.planets, DESTINATIONS.offPlanet];
@@ -104,6 +104,7 @@ function SetRow({ set, cls }: { set: ArmorSet; cls: ClassKey }) {
           <p className="flex items-center gap-2 font-display text-lg leading-tight font-bold group-hover:text-gold">
             <span className="truncate">{set.nom}</span>
             {set.meta_s_plus && <MetaBadge />}
+            <AvailabilityBadge set={set} />
           </p>
           <p className="truncate text-xs text-ink-3">{set.bonus2Fr} · {set.bonus4Fr}</p>
           <p className="truncate text-xs text-ink-3">{set.build}</p>
