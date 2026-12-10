@@ -1,4 +1,4 @@
-import { availabilityOf, VERIFIED_ON } from '../lib/availability';
+import { availabilityOf, EXTRA_SOURCES, VERIFIED_ON } from '../lib/availability';
 import { useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router';
 import { FAMILY_COLORS, isClassKey, PIECES, SET_BY_SLUG, similarSets, slugify, type ClassKey } from '../lib/data';
@@ -25,6 +25,7 @@ export function SetPage() {
   if (!set) return <NotFoundPage />;
   const similar = similarSets(set);
   const availability = availabilityOf(set);
+  const extras = EXTRA_SOURCES[set.slug] ?? [];
 
   /** Remplit les emplacements libres du brouillon avec ce set (jusqu'à 4 pièces pour activer les deux bonus). */
   const addToBuilder = () => {
@@ -76,6 +77,24 @@ export function SetPage() {
                 {availability.note && <span className="text-xs text-ink-3">{availability.note}</span>}
                 <span className="text-xs text-ink-3">Situation vérifiée le {VERIFIED_ON}.</span>
               </dd>
+              {extras.length > 0 && (
+                <>
+                  <dt className="text-ink-3">Autres sources</dt>
+                  <dd>
+                    <ul className="flex flex-col gap-1.5">
+                      {extras.map((x) => (
+                        <li key={x.label} className="flex flex-col">
+                          <span className={x.active ? 'text-ink' : 'text-ink-3 line-through decoration-ink-3/50'}>
+                            <span className="mr-1.5 rounded bg-surface-2 px-1.5 py-0.5 text-[10px] font-semibold tracking-wide text-ink-2 uppercase no-underline">{x.kind === 'pass' ? 'Pass' : 'Conquête'}</span>
+                            {x.label}
+                          </span>
+                          <span className="text-xs text-ink-3">{x.detail}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </dd>
+                </>
+              )}
               <dt className="text-ink-3">Build</dt>
               <dd className="flex flex-wrap gap-1.5">
                 {set.tags.map((t) => <Link key={t} to={`/sets?tag=${encodeURIComponent(t)}`} className="hover:opacity-80"><TagChip tag={t} /></Link>)}

@@ -89,15 +89,50 @@ const GAME_DATA_NOTE = "D'après les récompenses indiquées par le jeu au 10 d�
 const FORMER_PORTAL: Record<string, { where: string; note?: string }> = {
   techsec: { where: "Opérations de l'Avant-garde et opérations en solo (Directeur), assauts ; aussi dans les récompenses d'armes hebdomadaires de Zavala." },
   'smoke-jumper': { where: 'Opérations en solo et missions du Directeur.' },
-  ferropotent: { where: 'Missions et opérations en solo du Directeur.', note: 'Était aussi une récompense du pass « Hors-la-loi », désormais archivé.' },
+  ferropotent: { where: 'Missions et opérations en solo du Directeur.' },
   luminopotent: { where: "Missions, opérations en solo et opérations de l'Avant-garde ; aussi dans les récompenses d'armes hebdomadaires de Zavala." },
   'disaster-corps': { where: "L'Épreuve (JcJ) : Rixe rouge, Contrôle de zone…" },
   'last-discipline': { where: "L'Épreuve (JcJ) et Jugement d'Osiris ; aussi dans les récompenses d'armes hebdomadaires de Zavala." },
   'triumphal-anthem': { where: "L'Épreuve (JcJ), dont Compétitif ; aussi Jugement d'Osiris, Bannière de Fer et récompenses hebdomadaires de Zavala." },
-  'wild-anthem': { where: "L'Épreuve (JcJ) : Domination…", note: 'Était aussi une récompense du pass « Hors-la-loi », désormais archivé.' },
+  'wild-anthem': { where: "L'Épreuve (JcJ) : Domination…" },
   bushido: { where: "Xûr (Tour) : « Offres d'équipement étrange » ; aussi missions exotiques (Présage, Héliostat).", note: 'Le stock de Xûr change chaque semaine ; en vente le 10 décembre 2026.' },
   swordmaster: { where: "Xûr (Tour) : « Offres d'équipement étrange ».", note: 'Seule source trouvée ; le stock de Xûr change chaque semaine (en vente le 10 décembre 2026).' },
   eutechnology: { where: 'Missions exotiques, Nuit noire, assauts et arène saisonnière.' },
+};
+
+export interface ExtraSource {
+  kind: 'pass' | 'conquete';
+  label: string;
+  detail: string;
+  /** Encore obtenable aujourd'hui. */
+  active: boolean;
+}
+
+/**
+ * Autres sources trouvées dans les données du jeu (10 décembre 2026).
+ * Pass : récompenses des pass saisonniers (progression du pass), avec leurs dates.
+ * Conquêtes : la Conquête reprend une activité dont la table de récompenses contient le set.
+ */
+const PASS = {
+  restitution: { label: 'Pass « Restitution »', detail: 'Saison : Restitution, du 15 juillet au 9 septembre 2025. Pass terminé (archivé).' },
+  ferCendres: { label: 'Pass « Fer et Cendres »', detail: 'Du 9 septembre au 2 décembre 2025. Pass terminé (archivé).' },
+  horsLaLoi: { label: 'Pass « Hors-la-loi »', detail: 'Du 2 décembre 2025 au 9 juin 2026. Pass terminé (archivé).' },
+};
+const pass = (p: keyof typeof PASS): ExtraSource => ({ kind: 'pass', ...PASS[p], active: false });
+const conquest = (list: string, detail = "Le set fait partie des récompenses de l'activité reprise par la Conquête."): ExtraSource =>
+  ({ kind: 'conquete', label: list, detail, active: true });
+
+export const EXTRA_SOURCES: Record<string, ExtraSource[]> = {
+  techsec: [pass('restitution')],
+  'last-discipline': [pass('restitution')],
+  'disaster-corps': [pass('ferCendres')],
+  'smoke-jumper': [pass('ferCendres')],
+  ferropotent: [pass('horsLaLoi'), conquest('Conquête Grand-maître : Trafiquant d\'armes')],
+  'wild-anthem': [pass('horsLaLoi')],
+  bushido: [conquest('Conquête Grand-maître : Héliostat')],
+  eutechnology: [conquest('Conquêtes : Héliostat (Grand-maître), Déréalisation (Maîtrise), Bouclier de Séraphin (Ultime), Lune (Expert)')],
+  luminopotent: [conquest('Conquêtes : La Lame-Lumière, Bastion écarlate, Trafiquant d\'armes, Disgrâce, Forteresse du Chef d\'orchestre, Geôle ténébreuse, Lune')],
+  'triumphal-anthem': [conquest('La plupart des Conquêtes', "Via les récompenses d'armes hebdomadaires de l'Avant-garde, communes à presque toutes les activités.")],
 };
 
 /** Disponibilité d'un set à la date donnée (par défaut : maintenant). */
