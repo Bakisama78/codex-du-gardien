@@ -1,4 +1,4 @@
-# Destiny 2 : Build pour les nuls
+# Le Codex du Gardien
 
 Site statique (Vite + React + TypeScript + Tailwind) pour explorer, filtrer et combiner les 56 sets d'armure de `d2-sets-armure.json`.
 
@@ -24,7 +24,7 @@ La clé ne sert qu'au script Node `fetch-images`. Elle n'est jamais envoyée au 
 | Commande | Rôle |
 | --- | --- |
 | `npm run fetch-images` | Lit le manifest Bungie (anglais et français), rattache chaque set à sa `DestinyEquipableItemSetDefinition`, télécharge les images dans `public/images/` et génère `src/data/images.json`, `src/data/fr.json` (noms français, activités, planètes) et `src/data/exotiques.json` (armes et armures exotiques). Affiche un rapport. Les fichiers déjà présents ne sont pas retéléchargés. |
-| `npm run deploy` | Construit le site pour GitHub Pages et le publie sur la branche `gh-pages` (adresse : https://bakisama78.github.io/destiny2-build-pour-les-nuls/). Vérifie avant que la clé API n'est pas dans les fichiers publiés. |
+| `npm run deploy` | Construit le site pour GitHub Pages et le publie sur la branche `gh-pages` (adresse : https://bakisama78.github.io/codex-du-gardien/). Vérifie avant que la clé API n'est pas dans les fichiers publiés. |
 | `npm run dev` | Serveur de développement (http://localhost:5173). |
 | `npm run build` | Vérification TypeScript et build de production dans `dist/`. |
 | `npm run preview` | Sert le build de production en local. |

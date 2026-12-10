@@ -25,11 +25,11 @@ export function Layout() {
       </a>
       <header className="sticky top-0 z-40 border-b border-line/80 bg-bg/85 backdrop-blur-md">
         <div className="mx-auto flex h-14 max-w-[1400px] items-center justify-between gap-4 px-4 sm:px-6">
-          <Link to="/" className="flex items-center gap-2.5" aria-label="Destiny 2 : Build pour les nuls, accueil">
+          <Link to="/" className="flex items-center gap-2.5" aria-label="Le Codex du Gardien, accueil">
             <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4l10 5.5v8.5c0 5.4-4.3 8.6-10 10-5.7-1.4-10-4.6-10-10V9.5z" fill="none" stroke="#E0B44C" strokeWidth="2.2" strokeLinejoin="round" /><path d="M16 11v10M11 16h10" stroke="#E6EAF1" strokeWidth="2" strokeLinecap="round" /></svg>
             <span className="flex flex-col leading-none">
               <span className="font-display text-[10px] font-semibold tracking-[0.3em] text-gold uppercase">Destiny 2</span>
-              <span className="font-display text-lg font-bold tracking-[0.06em] whitespace-nowrap">Build pour les nuls</span>
+              <span className="font-display text-lg font-bold tracking-[0.06em] whitespace-nowrap">Le Codex du Gardien</span>
             </span>
           </Link>
           <nav aria-label="Navigation principale" className="hidden lg:block">

@@ -31,7 +31,7 @@ export function MyBuildsPage() {
     const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
     const a = document.createElement('a');
     a.href = url;
-    a.download = `d2-builds-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `codex-builds-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(url);
   };
@@ -48,7 +48,7 @@ export function MyBuildsPage() {
       setFavs([...new Set([...favs, ...incomingFavs])]);
       setMessage(`Import réussi : ${added.length} build${added.length > 1 ? 's' : ''}, ${incomingFavs.length} favori${incomingFavs.length > 1 ? 's' : ''}.`);
     } catch {
-      setMessage("Fichier invalide : attendu un export JSON de Destiny 2 : Build pour les nuls.");
+      setMessage("Fichier invalide : attendu un export JSON du Codex du Gardien.");
     }
   };
 

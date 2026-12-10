@@ -2,7 +2,7 @@ import rawSets from '../../d2-sets-armure.json';
 import rawImages from '../data/images.json';
 import rawFr from '../data/fr.json';
 
-/** Chemin d'une image de public/ en tenant compte du sous-dossier de publication (ex. /destiny2-build-pour-les-nuls/ sur GitHub Pages). */
+/** Chemin d'une image de public/ en tenant compte du sous-dossier de publication (ex. /codex-du-gardien/ sur GitHub Pages). */
 export function asset<T extends string | null | undefined>(path: T): T {
   if (!path || !path.startsWith('/')) return path;
   return (import.meta.env.BASE_URL.replace(/\/$/, '') + path) as T;
