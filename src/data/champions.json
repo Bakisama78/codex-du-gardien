@@ -20,42 +20,267 @@
   }
  },
  "armes": {
+  "aconit": [
+   "implacable"
+  ],
+  "aile-de-vigilance": [
+   "implacable"
+  ],
+  "alethonyme": [
+   "implacable"
+  ],
+  "anarchie": [
+   "surcharge"
+  ],
   "arbalete": [
+   "barriere"
+  ],
+  "as-de-pique": [
    "barriere"
   ],
   "bastion": [
    "implacable"
   ],
+  "belle-affaire": [
+   "surcharge"
+  ],
+  "bobine-de-wardcliff": [
+   "implacable"
+  ],
+  "borealis": [
+   "barriere"
+  ],
+  "brise-glace": [
+   "barriere"
+  ],
   "canon-tracteur": [
+   "surcharge"
+  ],
+  "cardiombre": [
+   "surcharge"
+  ],
+  "casse-cou": [
+   "surcharge"
+  ],
+  "centrifuse": [
+   "surcharge"
+  ],
+  "cerberus-1": [
    "surcharge"
   ],
   "chaos-deterministe": [
    "barriere"
   ],
+  "chardon": [
+   "barriere"
+  ],
+  "chasse-a-laffut": [
+   "barriere"
+  ],
+  "chorale-solitaire": [
+   "surcharge"
+  ],
+  "coeur-de-glace": [
+   "barriere"
+  ],
+  "courbe-verglacee": [
+   "implacable"
+  ],
+  "cristal-de-promethee": [
+   "surcharge"
+  ],
   "croc-du-bourreau": [
    "surcharge"
+  ],
+  "cryosthesie-77k": [
+   "implacable"
   ],
   "d-a-r-c-i": [
    "surcharge"
   ],
+  "dallage": [
+   "implacable"
+  ],
+  "dernier-avertissement": [
+   "surcharge"
+  ],
+  "dernieres-paroles": [
+   "implacable"
+  ],
+  "divination-de-ticuu": [
+   "implacable"
+  ],
   "divinite": [
    "surcharge"
+  ],
+  "diviseur-dondes": [
+   "surcharge"
+  ],
+  "dualite": [
+   "implacable"
+  ],
+  "effigie-desastreuse": [
+   "implacable"
+  ],
+  "elu-du-voyageur": [
+   "surcharge"
+  ],
+  "empereur-des-rats": [
+   "barriere"
+  ],
+  "ergo-sum": [
+   "surcharge"
+  ],
+  "euphonie": [
+   "barriere"
+  ],
+  "ex-diris": [
+   "implacable"
+  ],
+  "exegese-du-vex": [
+   "barriere"
+  ],
+  "fafnir": [
+   "implacable"
+  ],
+  "fardeau-dizanagi": [
+   "barriere"
   ],
   "finalite-conditionnelle": [
    "surcharge",
    "implacable"
   ],
+  "foreuse-finale": [
+   "implacable"
+  ],
+  "frappe-nuageuse": [
+   "barriere"
+  ],
+  "garance": [
+   "implacable"
+  ],
+  "garde-souhaits": [
+   "implacable"
+  ],
+  "girouette": [
+   "barriere"
+  ],
+  "gjallarhorn": [
+   "barriere"
+  ],
+  "gouffre-necrotique": [
+   "surcharge"
+  ],
+  "goule-trinitaire": [
+   "surcharge"
+  ],
+  "grande-ouverture": [
+   "implacable"
+  ],
+  "griffe-noire": [
+   "surcharge"
+  ],
+  "guide-stellaire": [
+   "surcharge"
+  ],
+  "heritage-evident": [
+   "surcharge"
+  ],
+  "hierarchie-des-besoins": [
+   "implacable"
+  ],
   "hoirie": [
    "implacable"
+  ],
+  "image-de-lesprit-dormant": [
+   "barriere"
+  ],
+  "impitoyable": [
+   "implacable"
+  ],
+  "impulsion-lorentz": [
+   "barriere"
+  ],
+  "infection-parfaite": [
+   "surcharge"
+  ],
+  "jotunn": [
+   "implacable"
+  ],
+  "khvostov-7g-0x": [
+   "barriere"
+  ],
+  "lintrus": [
+   "barriere"
+  ],
+  "lopportun": [
+   "barriere"
+  ],
+  "la-colonie": [
+   "surcharge"
+  ],
+  "la-faucheuse": [
+   "surcharge"
+  ],
+  "la-gouvernante": [
+   "barriere"
+  ],
+  "la-manticore": [
+   "surcharge"
+  ],
+  "lame-daction": [
+   "barriere"
+  ],
+  "lame-dintention": [
+   "implacable"
+  ],
+  "lame-de-competition": [
+   "surcharge"
+  ],
+  "lame-praxique": [
+   "barriere"
   ],
   "lamentation": [
    "barriere"
   ],
+  "lance-de-polaris": [
+   "barriere"
+  ],
+  "lance-du-graviton": [
+   "barriere"
+  ],
+  "le-lapin-de-jade": [
+   "implacable"
+  ],
   "le-monarque": [
+   "surcharge"
+  ],
+  "le-navigateur": [
    "surcharge"
   ],
   "le-parjure": [
    "implacable"
+  ],
+  "le-prospecteur": [
+   "implacable"
+  ],
+  "le-quatrieme-cavalier": [
+   "implacable"
+  ],
+  "legende-dacrius": [
+   "surcharge"
+  ],
+  "ligne-dunivers-zero": [
+   "implacable"
+  ],
+  "lignee-enterree": [
+   "barriere"
+  ],
+  "lion-de-guerre": [
+   "implacable"
+  ],
+  "lumina": [
+   "surcharge"
   ],
   "maitre-du-tonnerre": [
    "surcharge"
@@ -63,14 +288,89 @@
   "malveillance": [
    "implacable"
   ],
+  "messager-mort": [
+   "implacable"
+  ],
+  "microcosme": [
+   "barriere"
+  ],
+  "mille-voix": [
+   "implacable"
+  ],
+  "monte-carlo": [
+   "implacable"
+  ],
   "morsure-hivernale": [
    "implacable"
+  ],
+  "mort-rouge-reformee": [
+   "implacable"
+  ],
+  "murmure-du-ver": [
+   "barriere"
+  ],
+  "neo-finis-terrae": [
+   "barriere"
+  ],
+  "nouveau-malpais": [
+   "implacable"
+  ],
+  "obligation-collective": [
+   "barriere"
+  ],
+  "ombre-de-cull": [
+   "implacable"
+  ],
+  "ombres-et-lumiere": [
+   "surcharge"
+  ],
+  "once-de-mechancete": [
+   "barriere"
+  ],
+  "osteo-striga": [
+   "surcharge"
   ],
   "outil-de-folie": [
    "surcharge"
   ],
+  "outil-multifonction-mida": [
+   "barriere"
+  ],
+  "ovation-tourbillonnante": [
+   "barriere"
+  ],
+  "parasite": [
+   "barriere"
+  ],
+  "pique-du-graviton": [
+   "surcharge"
+  ],
+  "pochette-dallumettes-de-tommy": [
+   "surcharge"
+  ],
   "poigne-du-salut": [
    "implacable"
+  ],
+  "poupee-vaudou": [
+   "implacable"
+  ],
+  "predecesseur": [
+   "implacable"
+  ],
+  "rapace-noir": [
+   "barriere"
+  ],
+  "rayon-de-soleil": [
+   "implacable"
+  ],
+  "recit-dun-homme-mort": [
+   "barriere"
+  ],
+  "regard-du-lendemain": [
+   "implacable"
+  ],
+  "regne-de-suros": [
+   "barriere"
   ],
   "renard-a-deux-queues": [
    "surcharge"
@@ -81,8 +381,20 @@
   "ruines-du-diable": [
    "implacable"
   ],
+  "sceptre-dager": [
+   "surcharge"
+  ],
+  "seigneur-des-loups": [
+   "implacable"
+  ],
   "serment-deriana": [
    "barriere"
+  ],
+  "serment-des-embraseurs": [
+   "barriere"
+  ],
+  "service-de-luzaku": [
+   "surcharge"
   ],
   "souffle-du-dragon": [
    "implacable"
@@ -90,8 +402,47 @@
   "souffle-du-leviathan": [
    "implacable"
   ],
+  "sturm": [
+   "implacable"
+  ],
+  "symetrie": [
+   "surcharge"
+  ],
+  "tarrabah": [
+   "barriere"
+  ],
+  "telesto": [
+   "surcharge"
+  ],
+  "tempete-de-vif-argent": [
+   "implacable"
+  ],
+  "tombe-delicate": [
+   "surcharge"
+  ],
+  "tresor-asseche": [
+   "surcharge"
+  ],
+  "troisieme-iteration": [
+   "barriere"
+  ],
+  "trop-long-a-expliquer": [
+   "barriere"
+  ],
   "tueur-de-souhaits": [
    "barriere"
+  ],
+  "tumulus-dyadique": [
+   "surcharge"
+  ],
+  "verite": [
+   "implacable"
+  ],
+  "vexcalibur": [
+   "surcharge"
+  ],
+  "xenophage": [
+   "implacable"
   ]
  }
 }

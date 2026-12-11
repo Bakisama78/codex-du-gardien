@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router';
 import { altText, classLabel, coverPiece, pieceLabel, type ClassKey } from '../lib/data';
 import { ELEMENT_COLORS, recommendFor, suggestCombo, type ExoticWeapon, type ScoredArmor } from '../lib/exotics';
 import { WeaponObtain } from './WeaponObtain';
+import { ArtifactPicks } from './ArtifactPicks';
 import { EMPTY_SLOTS, useDraft, useGuardian } from '../hooks/useStore';
 import { ArmorImage } from './ArmorImage';
 import { ClassToggle } from './ClassToggle';
@@ -61,6 +62,7 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
               ))}
             </ul>
             <WeaponObtain weapon={weapon} />
+            <ArtifactPicks weapon={weapon} />
             {reco.profile.themes.length > 0 && (
               <p className="text-sm text-[#5FD3A6]">Ce que l'arme appelle : {reco.profile.themes.map((t) => t.theme.label).join(', ')}.</p>
             )}

@@ -11,7 +11,8 @@
     "deploy": "node scripts/deploy.mjs",
     "butin": "node scripts/loot-data.mjs",
     "guides": "node scripts/guides-data.mjs",
-    "champions": "node scripts/champions-data.mjs"
+    "champions": "node scripts/champions-data.mjs",
+    "artefact": "node scripts/artifact-data.mjs"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.1",

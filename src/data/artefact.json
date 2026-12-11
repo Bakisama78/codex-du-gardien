@@ -1,0 +1,387 @@
+{
+ "verifie": "2026-12-11",
+ "nom": "Outillage de curiosité",
+ "description": "Les choses sont seulement devenues intéressantes après la première excuse.",
+ "icon": "/images/artefact/artefact.png",
+ "depuisProfil": true,
+ "paliers": [
+  {
+   "titre": "Palier 1",
+   "points": 0,
+   "mods": [
+    {
+     "nom": "Revolver anti-barrière",
+     "description": "Vos revolvers équipés tirent des munitions perforatrices de bouclier et étourdissent les Champions bloqueurs.",
+     "icon": "/images/artefact/revolver-anti-barriere.png",
+     "elements": [],
+     "armes": [
+      "Revolver"
+     ],
+     "champion": true
+    },
+    {
+     "nom": "Fusil de précision anti-barrière",
+     "description": "Vos fusils de précision équipés tirent des munitions perforatrices de bouclier et étourdissent les Champions bloqueurs.",
+     "icon": "/images/artefact/fusil-de-precision-anti-barriere.png",
+     "elements": [],
+     "armes": [
+      "Fusil de précision"
+     ],
+     "champion": true
+    },
+    {
+     "nom": "Fusil à impulsion surchargé",
+     "description": "Les fusils à impulsion équipés tirent des munitions perturbatrices qui étourdissent la cible, ralentissant la régénération d'énergie de compétence et réduisant les dégâts infligés par un combattant. Efficace contre les Champions surchargés.",
+     "icon": "/images/artefact/fusil-a-impulsion-surcharge.png",
+     "elements": [],
+     "armes": [
+      "Fusil à impulsion"
+     ],
+     "champion": true
+    },
+    {
+     "nom": "Pistolet-mitrailleur surchargé",
+     "description": "Les pistolets-mitrailleurs équipés tirent des munitions perturbatrices qui étourdissent la cible, ralentissant la régénération d'énergie de compétence et réduisant les dégâts infligés par un combattant. Efficace contre les Champions surchargés.",
+     "icon": "/images/artefact/pistolet-mitrailleur-surcharge.png",
+     "elements": [],
+     "armes": [
+      "Pistolet-mitrailleur"
+     ],
+     "champion": true
+    },
+    {
+     "nom": "Arc imparable",
+     "description": "Les arbalètes et les arcs bandés à fond pendant un court moment déclenchent une puissante charge explosive qui étourdit les combattants sans bouclier. Efficace contre les Champions implacables.",
+     "icon": "/images/artefact/arc-imparable.png",
+     "elements": [],
+     "armes": [
+      "Arc de combat",
+      "Arbalète"
+     ],
+     "champion": true
+    },
+    {
+     "nom": "Fusion étourdissante",
+     "description": "En maniant un fusil à fusion ou un fusil à fusion linéaire, regarder brièvement dans le viseur déclenche une puissante charge qui étourdit les combattants dépourvus de bouclier. Efficace contre les Champions implacables.",
+     "icon": "/images/artefact/fusion-etourdissante.png",
+     "elements": [],
+     "armes": [
+      "Fusil à fusion",
+      "Fusil à fusion linéaire"
+     ],
+     "champion": true
+    },
+    {
+     "nom": "Munitions brise-boucliers",
+     "description": "Vos mitrailleuses tirent des munitions perforatrices de bouclier et étourdissent les Champions bloqueurs.",
+     "icon": "/images/artefact/munitions-brise-boucliers.png",
+     "elements": [],
+     "armes": [
+      "Mitrailleuse"
+     ],
+     "champion": true
+    }
+   ]
+  },
+  {
+   "titre": "Palier 2",
+   "points": 3,
+   "mods": [
+    {
+     "nom": "Impact, choc, pesanteur",
+     "description": "Donne accès aux mods de casque : Siphon cinétique/abyssal et Siphon cinétique/cryo-électrique. Ces mods associent deux siphons élémentaires pour un coût réduit.",
+     "icon": "/images/artefact/impact-choc-pesanteur.png",
+     "elements": [
+      "Cryo-électrique",
+      "Abyssal",
+      "Cinétique"
+     ],
+     "armes": [],
+     "champion": false
+    },
+    {
+     "nom": "Charge gravitovoltaïque",
+     "description": "Quand vous avez un Super cryo-électrique ou abyssal équipé, augmente de 1 le maximum de cumuls de charge d'armure que vous pouvez porter.",
+     "icon": "/images/artefact/charge-gravitovoltaique.png",
+     "elements": [
+      "Cryo-électrique",
+      "Abyssal"
+     ],
+     "armes": [],
+     "champion": false
+    },
+    {
+     "nom": "Maniement d'expert",
+     "description": "Les frags à l'arme confèrent un bonus cumulé à la stabilité qui se réinitialise quand vous rechargez ou rangez l'arme. Les épées gagnent de la résistance de la garde.",
+     "icon": "/images/artefact/maniement-d-expert.png",
+     "elements": [],
+     "armes": [
+      "Épée"
+     ],
+     "champion": false
+    },
+    {
+     "nom": "Gâchette la plus rapide",
+     "description": "Si le premier tir peu après avoir rechargé ou dégainé votre arme est un tir de précision, vous gagnez de la résistance au sursaut.",
+     "icon": "/images/artefact/gachette-la-plus-rapide.png",
+     "elements": [],
+     "armes": [],
+     "champion": false
+    },
+    {
+     "nom": "Siphon élémentaire",
+     "description": "Les frags rapides à l'aide d'une arme cinétique ou d'une arme correspondant à votre Super équipé créent un objet élémentaire à ramasser qui correspond à votre Super équipé.",
+     "icon": "/images/artefact/siphon-elementaire.png",
+     "elements": [
+      "Cinétique"
+     ],
+     "armes": [],
+     "champion": false
+    },
+    {
+     "nom": "Puissance de feu avant concentrée",
+     "description": "Les dégâts continus infligés par les fusils à fusion, les fusils à fusion linéaire et les mitrailleuses octroient un bonus de stabilité, de portée et d'aide à la visée à ces armes pendant un court moment.",
+     "icon": "/images/artefact/puissance-de-feu-avant-concentree.png",
+     "elements": [],
+     "armes": [
+      "Fusil à fusion",
+      "Fusil à fusion linéaire",
+      "Mitrailleuse"
+     ],
+     "champion": false
+    },
+    {
+     "nom": "Surplus à rabais de l'Avant-garde",
+     "description": "Tous les mods détecteurs de munitions ont un coût réduit.",
+     "icon": "/images/artefact/surplus-a-rabais-de-l-avant-garde.png",
+     "elements": [],
+     "armes": [],
+     "champion": false
+    }
+   ]
+  },
+  {
+   "titre": "Palier 3",
+   "points": 5,
+   "mods": [
+    {
+     "nom": "Profiter de l'avantage",
+     "description": "Briser le bouclier d'un combattant augmente la stabilité, le maniement et la vitesse de rechargement d'arme. Les épées obtiennent une résistance de garde améliorée.",
+     "icon": "/images/artefact/profiter-de-l-avantage.png",
+     "elements": [],
+     "armes": [
+      "Épée"
+     ],
+     "champion": false
+    },
+    {
+     "nom": "Synthèse cinétique",
+     "description": "Les dégâts d'arme cinétique continus et les frags rapides ont une chance de générer une seule brique de munitions. Ramasser cette brique vous donne des munitions pour les armes à dégâts cinétiques équipées et octroie de la progression de munitions lourdes et spéciales.",
+     "icon": "/images/artefact/synthese-cinetique.png",
+     "elements": [
+      "Cinétique"
+     ],
+     "armes": [],
+     "champion": false
+    },
+    {
+     "nom": "Rechargement à distance",
+     "description": "Les tirs de précision avec des arcs et des fusils de précision confèrent un bonus cumulé à leur vitesse de rechargement.",
+     "icon": "/images/artefact/rechargement-a-distance.png",
+     "elements": [],
+     "armes": [
+      "Fusil de précision",
+      "Arc de combat"
+     ],
+     "champion": false
+    },
+    {
+     "nom": "Riposte",
+     "description": "Peu après avoir paré avec une épée, vos attaques lourdes et légères étourdissent les combattants sans bouclier. Efficace contre les Champions implacables.",
+     "icon": "/images/artefact/riposte.png",
+     "elements": [],
+     "armes": [
+      "Épée"
+     ],
+     "champion": true
+    },
+    {
+     "nom": "Douleur contre puissance",
+     "description": "Les frags rapides contre des combattants affaiblis vous confèrent Dévoration.",
+     "icon": "/images/artefact/douleur-contre-puissance.png",
+     "elements": [
+      "Abyssal"
+     ],
+     "armes": [],
+     "champion": false
+    },
+    {
+     "nom": "Proxémie féroce",
+     "description": "Les frags par coup de grâce confèrent de l'énergie de grenades et de mêlée.",
+     "icon": "/images/artefact/proxemie-feroce.png",
+     "elements": [],
+     "armes": [],
+     "champion": false
+    },
+    {
+     "nom": "Remède rapide",
+     "description": "Les frags rapides à la mitrailleuse vous soignent.",
+     "icon": "/images/artefact/remede-rapide.png",
+     "elements": [],
+     "armes": [
+      "Mitrailleuse"
+     ],
+     "champion": false
+    }
+   ]
+  },
+  {
+   "titre": "Palier 4",
+   "points": 7,
+   "mods": [
+    {
+     "nom": "Diélectrique",
+     "description": "Éliminer des cibles souffrant de malus cryo-électriques confère Charge éclair. Éliminer rapidement des cibles souffrant de malus cryo-électriques fait apparaître un orbe de puissance et restaure une petite portion de santé.",
+     "icon": "/images/artefact/dielectrique.png",
+     "elements": [
+      "Cryo-électrique"
+     ],
+     "armes": [],
+     "champion": false
+    },
+    {
+     "nom": "Spécialiste des armures",
+     "description": "Briser le bouclier d'un combattant vous confère temporairement de la résistance aux dégâts et des dégâts de mêlée augmentés.",
+     "icon": "/images/artefact/specialiste-des-armures.png",
+     "elements": [],
+     "armes": [],
+     "champion": false
+    },
+    {
+     "nom": "Énergie de contre",
+     "description": "Quand vous ou un membre de votre escouade étourdissez un Champion, vous gagnez de l'énergie pour votre compétence la moins chargée.",
+     "icon": "/images/artefact/energie-de-contre.png",
+     "elements": [],
+     "armes": [],
+     "champion": false
+    },
+    {
+     "nom": "Combo Lame d'argent",
+     "description": "Faites une courte pause après une attaque légère, puis réalisez un combo attaque légère et attaque lourde pour énergiser votre épée pendant un court moment, ce qui lui confère un bonus de dégâts et de vitesse de charge.",
+     "icon": "/images/artefact/combo-lame-d-argent.png",
+     "elements": [],
+     "armes": [
+      "Épée"
+     ],
+     "champion": false
+    },
+    {
+     "nom": "Lame de singularité",
+     "description": "Quand vous bénéficiez d'un bonus élémentaire abyssal, les coups de mêlée et d'épée affaiblissent les cibles, et les frags à l'épée et en mêlée créent une rafale affaiblissante.",
+     "icon": "/images/artefact/lame-de-singularite.png",
+     "elements": [
+      "Abyssal"
+     ],
+     "armes": [
+      "Épée"
+     ],
+     "champion": false
+    },
+    {
+     "nom": "Secousses aveuglantes",
+     "description": "Les frags de combattants affectés par une Secousse infligent Cécité aux combattants avoisinants.",
+     "icon": "/images/artefact/secousses-aveuglantes.png",
+     "elements": [
+      "Cryo-électrique"
+     ],
+     "armes": [],
+     "champion": false
+    },
+    {
+     "nom": "Équité de précision",
+     "description": "Les frags de précision font progresser un gros orbe de puissance, qui augmente les dégâts d'arme lorsqu'il est ramassé. Les cibles de rang élevé font progresser plus vite.",
+     "icon": "/images/artefact/equite-de-precision.png",
+     "elements": [],
+     "armes": [],
+     "champion": false
+    }
+   ]
+  },
+  {
+   "titre": "Palier 5",
+   "points": 10,
+   "mods": [
+    {
+     "nom": "Orbes élémentaires : cryo-électriques",
+     "description": "Les frags à l'arme cryo-électrique ont une chance de faire apparaître un orbe élémentaire cryo-électrique. Les orbes cryo-électriques peuvent être lancés ou tirés pour créer une explosion cryo-électrique qui inflige Secousse aux ennemis touchés.",
+     "icon": "/images/artefact/orbes-elementaires-cryo-electriques.png",
+     "elements": [
+      "Cryo-électrique"
+     ],
+     "armes": [],
+     "champion": false
+    },
+    {
+     "nom": "Rupture cinétique",
+     "description": "Les dégâts d'arme cinétique sur un combattant puissant ont une chance de créer une rupture cinétique. Cibler cette rupture crée une explosion qui inflige des dégâts et fait chanceler les combattants. Efficace contre les Champions implacables.",
+     "icon": "/images/artefact/rupture-cinetique.png",
+     "elements": [
+      "Cinétique"
+     ],
+     "armes": [],
+     "champion": true
+    },
+    {
+     "nom": "Méditation du tireur",
+     "description": "Les tirs au fusil de précision octroient un cumul de dégâts de fusil de précision, de stabilité et de bonus de rechargement pendant un court moment. Les tirs au fusil de précision avec des munitions lourdes comptent pour plus d'un tir.",
+     "icon": "/images/artefact/meditation-du-tireur.png",
+     "elements": [],
+     "armes": [
+      "Fusil de précision"
+     ],
+     "champion": false
+    },
+    {
+     "nom": "Combo Tempête de lames",
+     "description": "Réaliser trois attaques légères à l'épée suivies d'une attaque lourde invoque des lames ténébreuses qui vous entourent afin d'infliger des dégâts et de désorienter les combattants. Les frags à l'épée allongent la durée de ces lames ténébreuses.",
+     "icon": "/images/artefact/combo-tempete-de-lames.png",
+     "elements": [],
+     "armes": [
+      "Épée"
+     ],
+     "champion": false
+    },
+    {
+     "nom": "Infestation abyssale",
+     "description": "Éliminer une cible affaiblie fait apparaître un projectile traqueur qui affaiblit d'autres cibles.",
+     "icon": "/images/artefact/infestation-abyssale.png",
+     "elements": [
+      "Abyssal"
+     ],
+     "armes": [],
+     "champion": false
+    },
+    {
+     "nom": "Tazer Tag",
+     "description": "Les coups de mêlée cryo-électriques infligent une Secousse aux combattants et augmentent les dégâts pendant un court moment.",
+     "icon": "/images/artefact/tazer-tag.png",
+     "elements": [
+      "Cryo-électrique"
+     ],
+     "armes": [],
+     "champion": false
+    },
+    {
+     "nom": "Électroadhésion",
+     "description": "Les grenades fluctuantes cryo-électriques, magnétiques et à fusion infligent plus de dégâts lorsqu'elles sont attachées aux combattants. En cas de frag, elles libèrent des micro-missiles qui traquent les combattants avoisinants.",
+     "icon": "/images/artefact/electroadhesion.png",
+     "elements": [
+      "Cryo-électrique"
+     ],
+     "armes": [],
+     "champion": false
+    }
+   ]
+  }
+ ]
+}

@@ -15,7 +15,7 @@ export function WeaponObtain({ weapon, compact = false }: { weapon: ExoticWeapon
       <div className={compact ? '' : 'sm:col-span-2'}>
         <dt className="label">Anti-champion</dt>
         {champ ? (
-          <dd className="mt-1 flex flex-wrap items-center gap-2"><ChampionBadge slug={weapon.slug} full /><span className="text-xs text-ink-3">Capacité intégrée à l'arme (texte de son atout dans le jeu).</span></dd>
+          <dd className="mt-1 flex flex-wrap items-center gap-2"><ChampionBadge slug={weapon.slug} full /><span className="text-xs text-ink-3">Atout intégré à l'arme depuis la mise à jour du 9 juin 2026.</span></dd>
         ) : (
           <dd className="mt-0.5 text-xs text-ink-3">Depuis la mise à jour du 9 juin 2026, chaque arme a un atout anti-champion, mais le jeu ne précise pas lequel dans ses données pour celle-ci : regarde la description de l'arme en jeu.</dd>
         )}

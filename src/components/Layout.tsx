@@ -8,6 +8,7 @@ const NAV = [
   { to: '/destinations', label: 'Destinations' },
   { to: '/exotiques', label: 'Exotiques' },
   { to: '/butin', label: 'Butin' },
+  { to: '/artefact', label: 'Artefact' },
   { to: '/envie', label: 'Trouve ton set' },
   { to: '/builder', label: 'Constructeur' },
   { to: '/mes-builds', label: 'Mes builds' },
@@ -32,13 +33,13 @@ export function Layout() {
               <span className="font-display text-lg font-bold tracking-[0.06em] whitespace-nowrap">Le Codex du Gardien</span>
             </span>
           </Link>
-          <nav aria-label="Navigation principale" className="hidden lg:block">
+          <nav aria-label="Navigation principale" className="hidden xl:block">
             <ul className="flex items-center gap-1">
               {NAV.map((n) => (
                 <li key={n.to}>
                   <NavLink
                     to={n.to}
-                    className={({ isActive }) => `relative rounded-md px-3 py-2 font-display text-[15px] font-semibold tracking-wide transition-colors duration-150 ${isActive ? 'text-ink after:absolute after:inset-x-3 after:-bottom-[9px] after:h-0.5 after:bg-gold' : 'text-ink-3 hover:text-ink'}`}
+                    className={({ isActive }) => `relative rounded-md px-2.5 py-2 font-display text-[15px] font-semibold tracking-wide whitespace-nowrap transition-colors duration-150 ${isActive ? 'text-ink after:absolute after:inset-x-2.5 after:-bottom-[9px] after:h-0.5 after:bg-gold' : 'text-ink-3 hover:text-ink'}`}
                   >
                     {n.label}
                   </NavLink>
@@ -46,13 +47,13 @@ export function Layout() {
               ))}
             </ul>
           </nav>
-          <GuardianPicker variant="select" className="hidden xl:flex" />
-          <button type="button" className="btn btn-ghost lg:hidden" aria-expanded={open} aria-controls="menu-mobile" aria-label="Menu" onClick={() => setOpen((o) => !o)}>
+          <GuardianPicker variant="select" className="hidden 2xl:flex" />
+          <button type="button" className="btn btn-ghost xl:hidden" aria-expanded={open} aria-controls="menu-mobile" aria-label="Menu" onClick={() => setOpen((o) => !o)}>
             <Icon name={open ? 'close' : 'menu'} />
           </button>
         </div>
         {open && (
-          <nav id="menu-mobile" aria-label="Navigation mobile" className="animate-fade-up border-t border-line lg:hidden">
+          <nav id="menu-mobile" aria-label="Navigation mobile" className="animate-fade-up border-t border-line xl:hidden">
             <ul className="flex flex-col p-2">
               {NAV.map((n) => (
                 <li key={n.to}>

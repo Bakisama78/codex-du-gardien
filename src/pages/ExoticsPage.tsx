@@ -101,11 +101,6 @@ export function ExoticsPage() {
       <p className="mb-4 text-sm text-ink-3" aria-live="polite">
         {tab === 'armes' ? `${weapons.length} arme${weapons.length > 1 ? 's' : ''}` : `${armors.length} armure${armors.length > 1 ? 's' : ''} · ${classLabel(cls)}`}
       </p>
-      {tab === 'armes' && champion && (
-        <p className="-mt-2 mb-4 text-xs text-ink-3">
-          Toutes les armes ont un atout anti-champion depuis le 9 juin 2026, mais le jeu ne le décrit que pour 24 exotiques : seules celles-ci sont filtrées. Pour les autres, regarde l'arme en jeu.
-        </p>
-      )}
 
       {tab === 'armes' ? (
         <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">

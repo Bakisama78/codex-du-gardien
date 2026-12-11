@@ -24,6 +24,7 @@ async function table(name) {
 }
 const items = await table('DestinyInventoryItemDefinition');
 const breakers = await table('DestinyBreakerTypeDefinition');
+const sandbox = await table('DestinySandboxPerkDefinition');
 
 // Clés stables (enum Bungie) : 1 = Perce-bouclier, 2 = Surcharge, 3 = Implacable.
 const KEYS = { 1: 'barriere', 2: 'surcharge', 3: 'implacable' };
@@ -51,18 +52,39 @@ const TAG = { Chancellement: 'implacable', Perturbation: 'surcharge', 'Perforati
 const TAG_RE = /\[(Chancellement|Perturbation|Perforation de bouclier)\]/g;
 // Exotiques qui changent de type selon leur mode (annonce Bungie, mise à jour « Edge of Fate »).
 const BOTH = { 'finalite-conditionnelle': ['surcharge', 'implacable'] };
+// Source principale depuis le 9 juin 2026 : l'atout intrinsèque de l'arme porte un effet
+// « [Perturbation] Surchargé », « [Chancellement] Implacable » ou « [Perforation de bouclier] … ».
+const PERK_TYPE = {};
+for (const [h, p] of Object.entries(sandbox)) {
+  const m = (p.displayProperties?.name ?? '').match(/^\[(Chancellement|Perturbation|Perforation de bouclier)\]/);
+  if (m) PERK_TYPE[h] = TAG[m[1]];
+}
+const sources = { intrinseque: 0, texte: 0, ancien: 0 };
 const armes = {};
 for (const w of weapons) {
   const i = items[w.hash];
+  const fromIntrinsic = new Set();
+  for (const s of i?.sockets?.socketEntries ?? []) {
+    const plug = items[s.singleInitialItemHash];
+    if (plug?.plug?.plugCategoryIdentifier !== 'intrinsics') continue;
+    for (const p of plug.perks ?? []) if (PERK_TYPE[p.perkHash]) fromIntrinsic.add(PERK_TYPE[p.perkHash]);
+  }
   const fromText = new Set();
   for (const s of i?.sockets?.socketEntries ?? []) {
     for (const h of [s.singleInitialItemHash, ...(s.reusablePlugItems ?? []).map((x) => x.plugItemHash)]) {
       for (const m of (items[h]?.displayProperties?.description ?? '').matchAll(TAG_RE)) fromText.add(TAG[m[1]]);
     }
   }
-  const keys = BOTH[w.slug] ?? (fromText.size ? [...fromText] : byHash[i?.breakerTypeHash] ? [byHash[i.breakerTypeHash]] : []);
+  let keys = [];
+  if (BOTH[w.slug]) keys = BOTH[w.slug];
+  else if (fromIntrinsic.size) { keys = [...fromIntrinsic]; sources.intrinseque++; }
+  else if (fromText.size) { keys = [...fromText]; sources.texte++; }
+  else if (byHash[i?.breakerTypeHash]) { keys = [byHash[i.breakerTypeHash]]; sources.ancien++; }
   if (keys.length) armes[w.slug] = keys;
 }
 
+console.log(`Armes : ${Object.keys(armes).length}/${weapons.length} (atout intrinsèque ${sources.intrinseque}, texte ${sources.texte}, ancien champ ${sources.ancien})`);
+const sans = weapons.filter((w) => !armes[w.slug]).map((w) => w.nom);
+if (sans.length) console.log(`Sans donnée : ${sans.join(', ')}`);
 fs.writeFileSync(path.join(ROOT, 'src', 'data', 'champions.json'), JSON.stringify({ types, armes }, null, 1));
 for (const [k, t] of Object.entries(types)) console.log(`${k.padEnd(11)} ${t.nom.padEnd(16)} icône:${t.icon ? 'oui' : 'NON'} | ${Object.entries(armes).filter(([, v]) => v.includes(k)).map(([s]) => s).join(', ')}`);
