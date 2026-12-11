@@ -3,7 +3,7 @@ import { Link, useSearchParams } from 'react-router';
 import { CLASSES, classLabel, fold, isClassKey, PIECES, pieceLabel, type ClassKey, type PieceKey } from '../lib/data';
 import { AMMOS, ARMORS, ELEMENT_COLORS, ELEMENTS, WEAPONS } from '../lib/exotics';
 import { guideFor } from '../lib/guides';
-import { CHAMPIONS, championOf, isChampionKey } from '../lib/champions';
+import { CHAMPIONS, championsOf, isChampionKey } from '../lib/champions';
 import { ChampionBadge } from '../components/ChampionBadge';
 import { PageHeader } from '../components/Layout';
 import { useGuardian } from '../hooks/useStore';
@@ -35,7 +35,7 @@ export function ExoticsPage() {
   const weapons = useMemo(() => {
     const w = fold(q);
     return WEAPONS.filter((x) =>
-      (!element || x.element === element) && (!ammo || x.munition === ammo) && (!champion || championOf(x.slug)?.key === champion) &&
+      (!element || x.element === element) && (!ammo || x.munition === ammo) && (!champion || championsOf(x.slug).some((c) => c.key === champion)) &&
       (!w || fold([x.nom, x.nomEn ?? '', x.type, x.source ?? '', x.catalyseur?.obtention ?? '', ...x.perks.map((p) => `${p.nom} ${p.description}`)].join(' ')).includes(w)));
   }, [q, element, ammo, champion]);
 
@@ -101,6 +101,11 @@ export function ExoticsPage() {
       <p className="mb-4 text-sm text-ink-3" aria-live="polite">
         {tab === 'armes' ? `${weapons.length} arme${weapons.length > 1 ? 's' : ''}` : `${armors.length} armure${armors.length > 1 ? 's' : ''} · ${classLabel(cls)}`}
       </p>
+      {tab === 'armes' && champion && (
+        <p className="-mt-2 mb-4 text-xs text-ink-3">
+          Toutes les armes ont un atout anti-champion depuis le 9 juin 2026, mais le jeu ne le décrit que pour 24 exotiques : seules celles-ci sont filtrées. Pour les autres, regarde l'arme en jeu.
+        </p>
+      )}
 
       {tab === 'armes' ? (
         <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
@@ -112,7 +117,7 @@ export function ExoticsPage() {
                   <div className="flex flex-wrap items-center gap-1.5">
                     <ElementBadge element={w.element} />
                     <span className="text-xs text-ink-3">{w.type}{w.munition ? ` · ${w.munition}` : ''}</span>
-                    <span className="ml-auto"><ChampionBadge slug={w.slug} /></span>
+                    <span className="ml-auto flex gap-1"><ChampionBadge slug={w.slug} /></span>
                   </div>
                   <h2 className="text-xl leading-tight font-bold group-hover:text-gold">{w.nom}</h2>
                   {w.perks[0] && <p className="line-clamp-2 text-sm text-ink-3"><span className="font-semibold text-ink-2">{w.perks[0].nom}</span> — {w.perks[0].description}</p>}

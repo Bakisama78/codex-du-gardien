@@ -20,22 +20,78 @@
   }
  },
  "armes": {
-  "arbalete": "barriere",
-  "bastion": "implacable",
-  "canon-tracteur": "surcharge",
-  "d-a-r-c-i": "surcharge",
-  "divinite": "surcharge",
-  "finalite-conditionnelle": "implacable",
-  "le-monarque": "surcharge",
-  "le-parjure": "implacable",
-  "maitre-du-tonnerre": "surcharge",
-  "malveillance": "implacable",
-  "outil-de-folie": "surcharge",
-  "poigne-du-salut": "surcharge",
-  "revision-zero": "barriere",
-  "ruines-du-diable": "implacable",
-  "serment-deriana": "barriere",
-  "souffle-du-leviathan": "implacable",
-  "tueur-de-souhaits": "barriere"
+  "arbalete": [
+   "barriere"
+  ],
+  "bastion": [
+   "implacable"
+  ],
+  "canon-tracteur": [
+   "surcharge"
+  ],
+  "chaos-deterministe": [
+   "barriere"
+  ],
+  "croc-du-bourreau": [
+   "surcharge"
+  ],
+  "d-a-r-c-i": [
+   "surcharge"
+  ],
+  "divinite": [
+   "surcharge"
+  ],
+  "finalite-conditionnelle": [
+   "surcharge",
+   "implacable"
+  ],
+  "hoirie": [
+   "implacable"
+  ],
+  "lamentation": [
+   "barriere"
+  ],
+  "le-monarque": [
+   "surcharge"
+  ],
+  "le-parjure": [
+   "implacable"
+  ],
+  "maitre-du-tonnerre": [
+   "surcharge"
+  ],
+  "malveillance": [
+   "implacable"
+  ],
+  "morsure-hivernale": [
+   "implacable"
+  ],
+  "outil-de-folie": [
+   "surcharge"
+  ],
+  "poigne-du-salut": [
+   "implacable"
+  ],
+  "renard-a-deux-queues": [
+   "surcharge"
+  ],
+  "revision-zero": [
+   "barriere"
+  ],
+  "ruines-du-diable": [
+   "implacable"
+  ],
+  "serment-deriana": [
+   "barriere"
+  ],
+  "souffle-du-dragon": [
+   "implacable"
+  ],
+  "souffle-du-leviathan": [
+   "implacable"
+  ],
+  "tueur-de-souhaits": [
+   "barriere"
+  ]
  }
 }

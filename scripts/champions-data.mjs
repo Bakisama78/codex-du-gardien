@@ -44,11 +44,25 @@ for (const b of Object.values(breakers)) {
 const raw = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'data', 'exotiques.json'), 'utf8'));
 const weapons = Array.isArray(raw.armes) ? raw.armes : Object.values(raw.armes ?? raw);
 const byHash = Object.fromEntries(Object.entries(types).map(([k, t]) => [t.hash, k]));
+// Depuis la mise à jour du 9 juin 2026, l'anti-champion d'un exotique est décrit dans le texte de son atout
+// (« Efficace contre les [Chancellement] Champions implacables »). Ce texte prime sur breakerTypeHash,
+// parfois resté à l'ancienne valeur (ex. Poigne du Salut, aujourd'hui anti-Implacable).
+const TAG = { Chancellement: 'implacable', Perturbation: 'surcharge', 'Perforation de bouclier': 'barriere' };
+const TAG_RE = /\[(Chancellement|Perturbation|Perforation de bouclier)\]/g;
+// Exotiques qui changent de type selon leur mode (annonce Bungie, mise à jour « Edge of Fate »).
+const BOTH = { 'finalite-conditionnelle': ['surcharge', 'implacable'] };
 const armes = {};
 for (const w of weapons) {
-  const k = byHash[items[w.hash]?.breakerTypeHash];
-  if (k) armes[w.slug] = k;
+  const i = items[w.hash];
+  const fromText = new Set();
+  for (const s of i?.sockets?.socketEntries ?? []) {
+    for (const h of [s.singleInitialItemHash, ...(s.reusablePlugItems ?? []).map((x) => x.plugItemHash)]) {
+      for (const m of (items[h]?.displayProperties?.description ?? '').matchAll(TAG_RE)) fromText.add(TAG[m[1]]);
+    }
+  }
+  const keys = BOTH[w.slug] ?? (fromText.size ? [...fromText] : byHash[i?.breakerTypeHash] ? [byHash[i.breakerTypeHash]] : []);
+  if (keys.length) armes[w.slug] = keys;
 }
 
 fs.writeFileSync(path.join(ROOT, 'src', 'data', 'champions.json'), JSON.stringify({ types, armes }, null, 1));
-for (const [k, t] of Object.entries(types)) console.log(`${k.padEnd(11)} ${t.nom.padEnd(16)} icône:${t.icon ? 'oui' : 'NON'} | ${Object.entries(armes).filter(([, v]) => v === k).map(([s]) => s).join(', ')}`);
+for (const [k, t] of Object.entries(types)) console.log(`${k.padEnd(11)} ${t.nom.padEnd(16)} icône:${t.icon ? 'oui' : 'NON'} | ${Object.entries(armes).filter(([, v]) => v.includes(k)).map(([s]) => s).join(', ')}`);
