@@ -1,5 +1,7 @@
 import type { ExoticWeapon } from '../lib/exotics';
 import { guideFor, GUIDES_VERIFIED } from '../lib/guides';
+import { championOf } from '../lib/champions';
+import { ChampionBadge } from './ChampionBadge';
 
 const KIND_LABEL = { wiki: 'Wiki', article: 'Article', video: 'Vidéo' } as const;
 
@@ -7,8 +9,15 @@ const KIND_LABEL = { wiki: 'Wiki', article: 'Article', video: 'Vidéo' } as cons
 export function WeaponObtain({ weapon, compact = false }: { weapon: ExoticWeapon; compact?: boolean }) {
   const c = weapon.catalyseur;
   const guide = guideFor(weapon.slug);
+  const champ = championOf(weapon.slug);
   return (
     <dl className={`grid gap-3 rounded-lg border border-line bg-bg/60 p-3 text-sm ${compact ? '' : 'sm:grid-cols-2'}`}>
+      {champ && (
+        <div className={compact ? '' : 'sm:col-span-2'}>
+          <dt className="label">Anti-champion</dt>
+          <dd className="mt-1 flex flex-wrap items-center gap-2"><ChampionBadge slug={weapon.slug} full /><span className="text-xs text-ink-3">Capacité intégrée à l'arme, sans mod d'artefact.</span></dd>
+        </div>
+      )}
       <div>
         <dt className="label">Obtenir l'arme</dt>
         <dd className="mt-0.5 text-ink">{weapon.source ?? <span className="text-ink-3">Source non indiquée par le jeu</span>}</dd>

@@ -1,0 +1,41 @@
+{
+ "types": {
+  "barriere": {
+   "nom": "Brise-bouclier",
+   "description": "Les armes qui infligent Brise-bouclier sont efficaces contre les Champions bloqueurs.",
+   "icon": "/images/champions/barriere.png",
+   "hash": 485622768
+  },
+  "surcharge": {
+   "nom": "Perturbation",
+   "description": "Les armes qui infligent Perturbation sont efficaces contre les Champions surchargés.",
+   "icon": "/images/champions/surcharge.png",
+   "hash": 2611060930
+  },
+  "implacable": {
+   "nom": "Chancellement",
+   "description": "Les armes pouvant faire chanceler les ennemis sont efficaces contre les Champions implacables.",
+   "icon": "/images/champions/implacable.png",
+   "hash": 3178805705
+  }
+ },
+ "armes": {
+  "arbalete": "barriere",
+  "bastion": "implacable",
+  "canon-tracteur": "surcharge",
+  "d-a-r-c-i": "surcharge",
+  "divinite": "surcharge",
+  "finalite-conditionnelle": "implacable",
+  "le-monarque": "surcharge",
+  "le-parjure": "implacable",
+  "maitre-du-tonnerre": "surcharge",
+  "malveillance": "implacable",
+  "outil-de-folie": "surcharge",
+  "poigne-du-salut": "surcharge",
+  "revision-zero": "barriere",
+  "ruines-du-diable": "implacable",
+  "serment-deriana": "barriere",
+  "souffle-du-leviathan": "implacable",
+  "tueur-de-souhaits": "barriere"
+ }
+}

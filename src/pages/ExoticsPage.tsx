@@ -3,6 +3,8 @@ import { Link, useSearchParams } from 'react-router';
 import { CLASSES, classLabel, fold, isClassKey, PIECES, pieceLabel, type ClassKey, type PieceKey } from '../lib/data';
 import { AMMOS, ARMORS, ELEMENT_COLORS, ELEMENTS, WEAPONS } from '../lib/exotics';
 import { guideFor } from '../lib/guides';
+import { CHAMPIONS, championOf, isChampionKey } from '../lib/champions';
+import { ChampionBadge } from '../components/ChampionBadge';
 import { PageHeader } from '../components/Layout';
 import { useGuardian } from '../hooks/useStore';
 import { ArmorImage } from '../components/ArmorImage';
@@ -17,6 +19,8 @@ export function ExoticsPage() {
   const q = params.get('q') ?? '';
   const element = params.get('element');
   const ammo = params.get('munition');
+  const champ = params.get('champion');
+  const champion = isChampionKey(champ) ? champ : null;
   const c = params.get('classe');
   const { defaultClass } = useGuardian();
   const cls: ClassKey = isClassKey(c) ? c : defaultClass;
@@ -31,9 +35,9 @@ export function ExoticsPage() {
   const weapons = useMemo(() => {
     const w = fold(q);
     return WEAPONS.filter((x) =>
-      (!element || x.element === element) && (!ammo || x.munition === ammo) &&
+      (!element || x.element === element) && (!ammo || x.munition === ammo) && (!champion || championOf(x.slug)?.key === champion) &&
       (!w || fold([x.nom, x.nomEn ?? '', x.type, x.source ?? '', x.catalyseur?.obtention ?? '', ...x.perks.map((p) => `${p.nom} ${p.description}`)].join(' ')).includes(w)));
-  }, [q, element, ammo]);
+  }, [q, element, ammo, champion]);
 
   const armors = useMemo(() => {
     const w = fold(q);
@@ -76,6 +80,13 @@ export function ExoticsPage() {
             {AMMOS.map((m) => (
               <button key={m} type="button" className="chip" aria-pressed={ammo === m} onClick={() => set({ munition: ammo === m ? null : m })}>{m}</button>
             ))}
+            <span className="mx-1 h-5 w-px self-center bg-line" aria-hidden="true" />
+            {CHAMPIONS.map((c) => (
+              <button key={c.key} type="button" className="chip" aria-pressed={champion === c.key} onClick={() => set({ champion: champion === c.key ? null : c.key })}
+                title={`Armes avec ${c.type.nom} (anti-${c.label})`} style={champion === c.key ? { borderColor: c.color, color: c.color } : undefined}>
+                {c.type.icon && <img src={c.type.icon} alt="" className="h-4 w-4" />}{c.label}
+              </button>
+            ))}
           </div>
         ) : (
           <div className="flex flex-wrap items-center gap-2">
@@ -101,6 +112,7 @@ export function ExoticsPage() {
                   <div className="flex flex-wrap items-center gap-1.5">
                     <ElementBadge element={w.element} />
                     <span className="text-xs text-ink-3">{w.type}{w.munition ? ` · ${w.munition}` : ''}</span>
+                    <span className="ml-auto"><ChampionBadge slug={w.slug} /></span>
                   </div>
                   <h2 className="text-xl leading-tight font-bold group-hover:text-gold">{w.nom}</h2>
                   {w.perks[0] && <p className="line-clamp-2 text-sm text-ink-3"><span className="font-semibold text-ink-2">{w.perks[0].nom}</span> — {w.perks[0].description}</p>}

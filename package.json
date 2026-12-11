@@ -10,7 +10,8 @@
     "fetch-images": "node scripts/fetch-images.mjs",
     "deploy": "node scripts/deploy.mjs",
     "butin": "node scripts/loot-data.mjs",
-    "guides": "node scripts/guides-data.mjs"
+    "guides": "node scripts/guides-data.mjs",
+    "champions": "node scripts/champions-data.mjs"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.1",
