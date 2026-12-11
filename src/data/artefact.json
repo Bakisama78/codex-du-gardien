@@ -1,385 +1,1885 @@
 {
  "verifie": "2026-12-11",
- "nom": "Outillage de curiosité",
- "description": "Les choses sont seulement devenues intéressantes après la première excuse.",
- "icon": "/images/artefact/artefact.png",
- "depuisProfil": true,
- "paliers": [
+ "source": "https://gamerant.com/destiny-2-all-artifacts-best-perks-monument-of-triumph/",
+ "artefacts": [
   {
-   "titre": "Palier 1",
-   "points": 0,
-   "mods": [
+   "slug": "regulateur-repulsif-anp",
+   "nom": "Régulateur répulsif ANP",
+   "nomEn": "NPA Repulsor Regulator",
+   "origine": "Saison des Profondeurs",
+   "description": "« Devrait être fiable, mais s'il s'arrête de fonctionner, vous vous en rendrez compte presque immédiatement. » – Sous-commandante Sloane",
+   "icon": "/images/artefact/artefact-npa-repulsor-regulator.jpg",
+   "elements": [
+    "Cryo-électrique",
+    "Abyssal",
+    "Filobscur"
+   ],
+   "armes": [
+    "Glaive",
+    "Fusil automatique"
+   ],
+   "actif": false,
+   "colonnes": [
     {
-     "nom": "Revolver anti-barrière",
-     "description": "Vos revolvers équipés tirent des munitions perforatrices de bouclier et étourdissent les Champions bloqueurs.",
-     "icon": "/images/artefact/revolver-anti-barriere.png",
-     "elements": [],
-     "armes": [
-      "Revolver"
-     ],
-     "champion": true
+     "titre": "Colonne 1 : utilisable dans les 7 emplacements",
+     "mods": [
+      {
+       "nom": "Effilochage amélioré",
+       "nomEn": "Improved Unraveling",
+       "description": "Augmentez la quantité de dégâts infligés en Effilochant une cible.",
+       "icon": "/images/artefact/improved-unraveling.png",
+       "elements": [],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Flux volatil",
+       "nomEn": "Volatile Flow",
+       "description": "Ramasser un orbe de puissance confère des munitions volatiles à vos armes abyssales.",
+       "icon": "/images/artefact/volatile-flow.png",
+       "elements": [
+        "Abyssal"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Jusqu'à la brèche",
+       "nomEn": "Unto the Breach",
+       "description": "Éliminer une cible qui subit un malus abyssal crée une Brèche abyssale quand vous avez votre doctrine abyssale ou prismatique équipée.",
+       "icon": "/images/artefact/unto-the-breach.png",
+       "elements": [
+        "Abyssal",
+        "Prismatique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Énergisé",
+       "nomEn": "Amped Up",
+       "description": "Vous restez plus longtemps sous l'effet d'Amplificateur quand vous avez votre doctrine cryo-électrique ou prismatique équipée.",
+       "icon": "/images/artefact/amped-up.png",
+       "elements": [
+        "Cryo-électrique",
+        "Prismatique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Riposte foudroyante",
+       "nomEn": "Thunderous Retort",
+       "description": "Confère un bonus de dégâts au Super cryo-électrique si ce dernier est activé durant une blessure critique ou sous l'effet d'Amplificateur. Dure jusqu'à la fin de l'activation du Super.",
+       "icon": "/images/artefact/thunderous-retort.png",
+       "elements": [
+        "Cryo-électrique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Tir soutenu",
+       "nomEn": "Sustained Fire",
+       "description": "Infliger des dégâts à des combattants ou soigner des alliés en continu avec un fusil automatique vous confère une résistance aux dégâts.",
+       "icon": "/images/artefact/sustained-fire.png",
+       "elements": [],
+       "armes": [
+        "Fusil automatique"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Orbes de brisure",
+       "nomEn": "Shatter Orbs",
+       "description": "La première fois que vous brisez le bouclier d'un combattant, vous créez un orbe de puissance si vous le faites avec le type de dégâts correspondant.",
+       "icon": "/images/artefact/shatter-orbs.png",
+       "elements": [],
+       "armes": [],
+       "champion": false
+      }
+     ]
     },
     {
-     "nom": "Fusil de précision anti-barrière",
-     "description": "Vos fusils de précision équipés tirent des munitions perforatrices de bouclier et étourdissent les Champions bloqueurs.",
-     "icon": "/images/artefact/fusil-de-precision-anti-barriere.png",
-     "elements": [],
-     "armes": [
-      "Fusil de précision"
-     ],
-     "champion": true
+     "titre": "Colonne 2 : seulement dans les 5 derniers emplacements",
+     "mods": [
+      {
+       "nom": "Soldat de filobscur",
+       "nomEn": "Strand Soldier",
+       "description": "Vos armes filobscures ont des munitions effilochantes dès que vous obtenez Maille tissée quand vous avez votre doctrine filobscure ou prismatique équipée.",
+       "icon": "/images/artefact/strand-soldier.png",
+       "elements": [
+        "Filobscur",
+        "Prismatique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Glaive neutralisant",
+       "nomEn": "Suppressing Glaive",
+       "description": "Blesser des combattants avec votre glaive les neutralise et les empêche temporairement d'utiliser des compétences.",
+       "icon": "/images/artefact/suppressing-glaive.png",
+       "elements": [],
+       "armes": [
+        "Glaive"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Brèche protectrice",
+       "nomEn": "Protective Breach",
+       "description": "Ramasser une Brèche abyssale vous procure un surbouclier supplémentaire ou restaure votre surbouclier actuel.",
+       "icon": "/images/artefact/protective-breach.png",
+       "elements": [
+        "Abyssal"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Charge de contre",
+       "nomEn": "Counter Charge",
+       "description": "Gagnez une charge d'armure quand vous étourdissez un Champion.",
+       "icon": "/images/artefact/counter-charge.png",
+       "elements": [],
+       "armes": [],
+       "champion": true
+      },
+      {
+       "nom": "Briques de l'au-delà",
+       "nomEn": "Bricks From Beyond",
+       "description": "Vaincre un combattant puissant avec une arme abyssale donne une chance de générer de la progression de munitions lourdes pour vous et vos coéquipiers.",
+       "icon": "/images/artefact/bricks-from-beyond.png",
+       "elements": [
+        "Abyssal"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Grenades à surcharge",
+       "nomEn": "Overload Grenades",
+       "description": "Les grenades abyssales perturbent les combattants et les étourdissent, ralentissant la régénération d'énergie de compétence et réduisant les dégâts infligés par un combattant. Efficace contre les Champions surchargés.",
+       "icon": "/images/artefact/overload-grenades.png",
+       "elements": [
+        "Abyssal"
+       ],
+       "armes": [],
+       "champion": true
+      },
+      {
+       "nom": "Recharge automatique du ciblage",
+       "nomEn": "Targeting Autoloader",
+       "description": "Lorsqu'un fusil automatique est équipé, éliminer des combattants recharge votre arme équipée et augmente temporairement les dégâts d'arme. Les frags quand vous êtes encerclé octroient un bonus de progression.",
+       "icon": "/images/artefact/targeting-autoloader.png",
+       "elements": [],
+       "armes": [
+        "Fusil automatique"
+       ],
+       "champion": false
+      }
+     ]
     },
     {
-     "nom": "Fusil à impulsion surchargé",
-     "description": "Les fusils à impulsion équipés tirent des munitions perturbatrices qui étourdissent la cible, ralentissant la régénération d'énergie de compétence et réduisant les dégâts infligés par un combattant. Efficace contre les Champions surchargés.",
-     "icon": "/images/artefact/fusil-a-impulsion-surcharge.png",
-     "elements": [],
-     "armes": [
-      "Fusil à impulsion"
-     ],
-     "champion": true
-    },
-    {
-     "nom": "Pistolet-mitrailleur surchargé",
-     "description": "Les pistolets-mitrailleurs équipés tirent des munitions perturbatrices qui étourdissent la cible, ralentissant la régénération d'énergie de compétence et réduisant les dégâts infligés par un combattant. Efficace contre les Champions surchargés.",
-     "icon": "/images/artefact/pistolet-mitrailleur-surcharge.png",
-     "elements": [],
-     "armes": [
-      "Pistolet-mitrailleur"
-     ],
-     "champion": true
-    },
-    {
-     "nom": "Arc imparable",
-     "description": "Les arbalètes et les arcs bandés à fond pendant un court moment déclenchent une puissante charge explosive qui étourdit les combattants sans bouclier. Efficace contre les Champions implacables.",
-     "icon": "/images/artefact/arc-imparable.png",
-     "elements": [],
-     "armes": [
-      "Arc de combat",
-      "Arbalète"
-     ],
-     "champion": true
-    },
-    {
-     "nom": "Fusion étourdissante",
-     "description": "En maniant un fusil à fusion ou un fusil à fusion linéaire, regarder brièvement dans le viseur déclenche une puissante charge qui étourdit les combattants dépourvus de bouclier. Efficace contre les Champions implacables.",
-     "icon": "/images/artefact/fusion-etourdissante.png",
-     "elements": [],
-     "armes": [
-      "Fusil à fusion",
-      "Fusil à fusion linéaire"
-     ],
-     "champion": true
-    },
-    {
-     "nom": "Munitions brise-boucliers",
-     "description": "Vos mitrailleuses tirent des munitions perforatrices de bouclier et étourdissent les Champions bloqueurs.",
-     "icon": "/images/artefact/munitions-brise-boucliers.png",
-     "elements": [],
-     "armes": [
-      "Mitrailleuse"
-     ],
-     "champion": true
+     "titre": "Colonne 3 : 2 emplacements au maximum",
+     "mods": [
+      {
+       "nom": "Aiguille cosmique conductrice",
+       "nomEn": "Conductive Cosmic Needle",
+       "description": "Les cibles affectées par des malus de filobscur subissent plus de dégâts des compétences abyssales et cryo-électriques.",
+       "icon": "/images/artefact/conductive-cosmic-needle.png",
+       "elements": [
+        "Cryo-électrique",
+        "Abyssal",
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Choc et effroi",
+       "nomEn": "Shock and Awe",
+       "description": "Les frags cryo-électriques sous l'effet d'Amplificateur attirent un éclair qui inflige des dégâts ainsi que des Secousses aux cibles.",
+       "icon": "/images/artefact/shock-and-awe.png",
+       "elements": [
+        "Cryo-électrique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Supernova",
+       "nomEn": "Supernova",
+       "description": "Ramasser une Brèche abyssale permet à votre prochaine source de dégâts abyssaux de créer un grand rayon affaiblissant.",
+       "icon": "/images/artefact/supernova.png",
+       "elements": [
+        "Abyssal"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Chef d'équipe",
+       "nomEn": "Squad Goals",
+       "description": "Réaliser un coup de grâce sous l'effet d'Amplificateur confère Amplificateur aux alliés proches. Réaliser un coup de grâce quand vous bénéficiez de Maille tissée confère Maille tissée aux alliés proches. Réaliser un coup de grâce quand vous bénéficiez de Dévoration confère Dévoration aux alliés proches.",
+       "icon": "/images/artefact/squad-goals.png",
+       "elements": [
+        "Cryo-électrique",
+        "Abyssal",
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Deuxième coup de foudre",
+       "nomEn": "Lightning Strikes Twice",
+       "description": "Après avoir jeté une grenade cryo-électrique, vous obtenez une recharge de grenade améliorée pendant un bref moment. Les frags cryo-électriques augmentent la durée de ce bonus.",
+       "icon": "/images/artefact/lightning-strikes-twice.png",
+       "elements": [
+        "Cryo-électrique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Garde passive agressive",
+       "nomEn": "Passive Aggressive Guard",
+       "description": "Vous subissez moins de dégâts des combattants proches quand vous maniez un glaive.",
+       "icon": "/images/artefact/passive-aggressive-guard.png",
+       "elements": [],
+       "armes": [
+        "Glaive"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Canalisation d'arme abyssale",
+       "nomEn": "Void Weapon Channeling",
+       "description": "Vous gagnez un bonus temporaire aux dégâts d'arme abyssale après avoir vaincu une cible avec une arme abyssale alors qu'au moins une de vos compétences abyssales est totalement chargée. Ces dégâts bonus augmentent en fonction de votre nombre de compétences abyssales totalement chargées.",
+       "icon": "/images/artefact/void-weapon-channeling.png",
+       "elements": [
+        "Abyssal"
+       ],
+       "armes": [],
+       "champion": false
+      }
+     ]
     }
    ]
   },
   {
-   "titre": "Palier 2",
-   "points": 3,
-   "mods": [
+   "slug": "encensoir-a-feuilles-de-reine",
+   "nom": "Encensoir à feuilles de Reine",
+   "nomEn": "Queensfoil Censer",
+   "origine": "Saison du Souhait",
+   "description": "Les magies des Éveillés et des Ahamkaras se mélangent de la fumée s'élevant de cet encensoir en volutes tourbillonnantes…",
+   "icon": "/images/artefact/artefact-queensfoil-censer.jpg",
+   "elements": [
+    "Solaire",
+    "Stase",
+    "Filobscur"
+   ],
+   "armes": [
+    "Lance-roquettes",
+    "Lance-grenades"
+   ],
+   "actif": false,
+   "colonnes": [
     {
-     "nom": "Impact, choc, pesanteur",
-     "description": "Donne accès aux mods de casque : Siphon cinétique/abyssal et Siphon cinétique/cryo-électrique. Ces mods associent deux siphons élémentaires pour un coût réduit.",
-     "icon": "/images/artefact/impact-choc-pesanteur.png",
-     "elements": [
-      "Cryo-électrique",
-      "Abyssal",
-      "Cinétique"
-     ],
-     "armes": [],
-     "champion": false
+     "titre": "Colonne 1 : utilisable dans les 7 emplacements",
+     "mods": [
+      {
+       "nom": "Fièvre et frisson",
+       "nomEn": "Fever and Chill",
+       "description": "Les tirs de précision rapides avec des armes solaires confèrent Radiance. Les tirs de précision rapides avec des armesstasiques confèrent Armure de givre.",
+       "icon": "/images/artefact/fever-and-chill.png",
+       "elements": [
+        "Solaire",
+        "Stase"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Torche",
+       "nomEn": "Torch",
+       "description": "Lorsque Radiance est actif, les dégâts d'arme infligés aux combattants victimes de malus filobscurs et stasiques augmentent.",
+       "icon": "/images/artefact/torch.png",
+       "elements": [
+        "Solaire",
+        "Stase",
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Cœur de flamme",
+       "nomEn": "Heart of the Flame",
+       "description": "Lancer votre Super solaire propage Radiance aux alliés et les dégâts du Super augmentent en fonction des alliés proches.",
+       "icon": "/images/artefact/heart-of-the-flame.png",
+       "elements": [
+        "Solaire"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Spécialiste des armures",
+       "nomEn": "Armorsmith",
+       "description": "Briser le bouclier d'un combattant vous confère temporairement de la résistance aux dégâts et des dégâts de mêlée augmentés.",
+       "icon": "/images/artefact/armorsmith.png",
+       "elements": [],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Vœu d'existence",
+       "nomEn": "Wished Into Being",
+       "description": "Quand votre Super est presque entièrement chargé, les frags de compétence font apparaître des orbes de puissance.",
+       "icon": "/images/artefact/wished-into-being.png",
+       "elements": [],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Allume-feu",
+       "nomEn": "Kindling Trigger",
+       "description": "Lorsque Radiance est actif, les armes solaires infligent des Blessures solaires aux cibles qui n'en sont pas encore victimes.",
+       "icon": "/images/artefact/kindling-trigger.png",
+       "elements": [
+        "Solaire"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Rayon du souffle",
+       "nomEn": "Blast Radius",
+       "description": "Les frags rapides par lance-roquettes et lance-grenades confèrent de la charge d'armure.",
+       "icon": "/images/artefact/blast-radius.png",
+       "elements": [],
+       "armes": [
+        "Lance-roquettes",
+        "Lance-grenades"
+       ],
+       "champion": false
+      }
+     ]
     },
     {
-     "nom": "Charge gravitovoltaïque",
-     "description": "Quand vous avez un Super cryo-électrique ou abyssal équipé, augmente de 1 le maximum de cumuls de charge d'armure que vous pouvez porter.",
-     "icon": "/images/artefact/charge-gravitovoltaique.png",
-     "elements": [
-      "Cryo-électrique",
-      "Abyssal"
-     ],
-     "armes": [],
-     "champion": false
+     "titre": "Colonne 2 : seulement dans les 5 derniers emplacements",
+     "mods": [
+      {
+       "nom": "Orbes effilochants",
+       "nomEn": "Unraveling Orbs",
+       "description": "Ramasser un orbe de puissance ou un Enchevêtrement confère des munitions effilochantes aux armes filobscures.",
+       "icon": "/images/artefact/unraveling-orbs.png",
+       "elements": [
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Pilier de glace",
+       "nomEn": "Pillar of Ice",
+       "description": "Éliminer une cible gelée fait apparaître des cristaux de stase.",
+       "icon": "/images/artefact/pillar-of-ice.png",
+       "elements": [
+        "Stase"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Explosion revitalisante",
+       "nomEn": "Revitalizing Blast",
+       "description": "Étourdir un Champion provoque un Embrasement et annule l'étourdissement de votre bouclier.",
+       "icon": "/images/artefact/revitalizing-blast.png",
+       "elements": [
+        "Solaire"
+       ],
+       "armes": [],
+       "champion": true
+      },
+      {
+       "nom": "Coiffe anti-champions",
+       "nomEn": "Anti-Champion Nosecone",
+       "description": "Les lance-roquettes infligent plus de dégâts aux Champions.",
+       "icon": "/images/artefact/anti-champion-nosecone.png",
+       "elements": [],
+       "armes": [
+        "Lance-roquettes"
+       ],
+       "champion": true
+      },
+      {
+       "nom": "Morsure du dragon",
+       "nomEn": "Dragon's Bite",
+       "description": "Briser le bouclier d'un combattant avec une arme filobscure ou stasique offre une chance de suspendre ou geler ce combattant.",
+       "icon": "/images/artefact/dragon-s-bite.png",
+       "elements": [
+        "Stase",
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Frisson insidieux",
+       "nomEn": "Creeping Chill",
+       "description": "Les frags stasiques face aux cibles ralenties ou gelées relâchent une explosion qui ralentit les combattants et confère Armure de givre aux alliés pris dans l'explosion.",
+       "icon": "/images/artefact/creeping-chill.png",
+       "elements": [
+        "Stase"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Destruction perpétuelle",
+       "nomEn": "Perpetual Destruction",
+       "description": "Les frags rapides avec des lance-roquettes non exotiques rechargent les munitions et augmentent la vitesse de rechargement pendant une courte durée.",
+       "icon": "/images/artefact/perpetual-destruction.png",
+       "elements": [],
+       "armes": [
+        "Lance-roquettes"
+       ],
+       "champion": false
+      }
+     ]
     },
     {
-     "nom": "Maniement d'expert",
-     "description": "Les frags à l'arme confèrent un bonus cumulé à la stabilité qui se réinitialise quand vous rechargez ou rangez l'arme. Les épées gagnent de la résistance de la garde.",
-     "icon": "/images/artefact/maniement-d-expert.png",
-     "elements": [],
-     "armes": [
-      "Épée"
-     ],
-     "champion": false
-    },
-    {
-     "nom": "Gâchette la plus rapide",
-     "description": "Si le premier tir peu après avoir rechargé ou dégainé votre arme est un tir de précision, vous gagnez de la résistance au sursaut.",
-     "icon": "/images/artefact/gachette-la-plus-rapide.png",
-     "elements": [],
-     "armes": [],
-     "champion": false
-    },
-    {
-     "nom": "Siphon élémentaire",
-     "description": "Les frags rapides à l'aide d'une arme cinétique ou d'une arme correspondant à votre Super équipé créent un objet élémentaire à ramasser qui correspond à votre Super équipé.",
-     "icon": "/images/artefact/siphon-elementaire.png",
-     "elements": [
-      "Cinétique"
-     ],
-     "armes": [],
-     "champion": false
-    },
-    {
-     "nom": "Puissance de feu avant concentrée",
-     "description": "Les dégâts continus infligés par les fusils à fusion, les fusils à fusion linéaire et les mitrailleuses octroient un bonus de stabilité, de portée et d'aide à la visée à ces armes pendant un court moment.",
-     "icon": "/images/artefact/puissance-de-feu-avant-concentree.png",
-     "elements": [],
-     "armes": [
-      "Fusil à fusion",
-      "Fusil à fusion linéaire",
-      "Mitrailleuse"
-     ],
-     "champion": false
-    },
-    {
-     "nom": "Surplus à rabais de l'Avant-garde",
-     "description": "Tous les mods détecteurs de munitions ont un coût réduit.",
-     "icon": "/images/artefact/surplus-a-rabais-de-l-avant-garde.png",
-     "elements": [],
-     "armes": [],
-     "champion": false
+     "titre": "Colonne 3 : 2 emplacements au maximum",
+     "mods": [
+      {
+       "nom": "Transport de horde",
+       "nomEn": "Horde Shuttle",
+       "description": "Les dégâts d'arme infligés aux cibles effilochées font parfois apparaître une Brindille. Les Brindilles sectionnent les cibles à qui elles infligent des dégâts.",
+       "icon": "/images/artefact/horde-shuttle.png",
+       "elements": [
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Appel de tempête",
+       "nomEn": "Hail the Storm",
+       "description": "Briser des cibles gelées et des cristaux de stase augmente les dégâts. Briser des cristaux de stase libère des éclats de glace qui infligent des dégâts aux cibles et les ralentissent.",
+       "icon": "/images/artefact/hail-the-storm.png",
+       "elements": [
+        "Stase",
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Rayons de précision",
+       "nomEn": "Rays of Precision",
+       "description": "Lorsque Radiance est activée, les frags de précision solaires embrasent les combattants.",
+       "icon": "/images/artefact/rays-of-precision.png",
+       "elements": [
+        "Solaire"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Opérateur solitaire",
+       "nomEn": "Solo Operative",
+       "description": "Lorsque vous êtes l'unique membre de votre escouade, les frags à l'arme de précision augmentent les dégâts d'arme jusqu'à ce que vous soyez éliminé.",
+       "icon": "/images/artefact/solo-operative.png",
+       "elements": [],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Artillerie d'argent",
+       "nomEn": "Argent Ordnance",
+       "description": "Les tirs au lance-roquettes consomment un cumul de charge d'armure, augmentant les dégâts et la vitesse de rechargement jusqu'à ce que vous rechargiez ou rangiez votre lance-roquettes.",
+       "icon": "/images/artefact/argent-ordnance.png",
+       "elements": [],
+       "armes": [
+        "Lance-roquettes"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Regard glacial",
+       "nomEn": "Frigid Glare",
+       "description": "Quand Armure de givre est active, les frags de précision stasiques poussent les combattants à libérer une rafale de gel.",
+       "icon": "/images/artefact/frigid-glare.png",
+       "elements": [
+        "Stase"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "En lambeaux",
+       "nomEn": "To Shreds",
+       "description": "Infliger des dégâts continus à des cibles victimes de Sectionnement les effiloche. Éliminer une cible sectionnée crée un point d'énergie filobscure et confère Maille tissée aux alliés proches pendant une courte durée.",
+       "icon": "/images/artefact/to-shreds.png",
+       "elements": [
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      }
+     ]
     }
    ]
   },
   {
-   "titre": "Palier 3",
-   "points": 5,
-   "mods": [
+   "slug": "journal-du-chasseur",
+   "nom": "Journal du Chasseur",
+   "nomEn": "Hunter's Journal",
+   "origine": "Épisode Échos",
+   "description": "Un ensemble de souvenirs rendus réels par la Lumière du Voyageur.",
+   "icon": "/images/artefact/artefact-hunter-s-journal.jpg",
+   "elements": [
+    "Prismatique",
+    "Solaire",
+    "Cryo-électrique",
+    "Abyssal"
+   ],
+   "armes": [
+    "Épée",
+    "Fusil de précision",
+    "Fusil automatique"
+   ],
+   "actif": false,
+   "colonnes": [
     {
-     "nom": "Profiter de l'avantage",
-     "description": "Briser le bouclier d'un combattant augmente la stabilité, le maniement et la vitesse de rechargement d'arme. Les épées obtiennent une résistance de garde améliorée.",
-     "icon": "/images/artefact/profiter-de-l-avantage.png",
-     "elements": [],
-     "armes": [
-      "Épée"
-     ],
-     "champion": false
+     "titre": "Colonne 1 : utilisable dans les 7 emplacements",
+     "mods": [
+      {
+       "nom": "Siphon élémentaire",
+       "nomEn": "Elemental Siphon",
+       "description": "Les frags rapides à l'aide d'une arme cinétique ou d'une arme correspondant à votre Super équipé créent un objet élémentaire à ramasser qui correspond à votre Super équipé.",
+       "icon": "/images/artefact/elemental-siphon.png",
+       "elements": [
+        "Cinétique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Substrat de diffusion énergétique",
+       "nomEn": "Energy Diffusion Substrate",
+       "description": "Augmente légèrement votre résistance à tous les dégâts infligés par des combattants.",
+       "icon": "/images/artefact/energy-diffusion-substrate.png",
+       "elements": [],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Frisson insidieux",
+       "nomEn": "Creeping Chill",
+       "description": "Les frags stasiques face aux cibles ralenties ou gelées relâchent une explosion qui ralentit les combattants et confère Armure de givre aux alliés pris dans l'explosion.",
+       "icon": "/images/artefact/creeping-chill.png",
+       "elements": [
+        "Stase"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Profiter de l'avantage",
+       "nomEn": "Press the Advantage",
+       "description": "Briser le bouclier d'un combattant augmente la stabilité, le maniement et la vitesse de rechargement d'arme. Les épées obtiennent une résistance de garde améliorée.",
+       "icon": "/images/artefact/press-the-advantage.png",
+       "elements": [],
+       "armes": [
+        "Épée"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Explosion entrelacée",
+       "nomEn": "Threaded Blast",
+       "description": "Détruire un Enchevêtrement avec des dégâts filobscurs augmente le rayon de l'explosion et ses dégâts.",
+       "icon": "/images/artefact/threaded-blast.png",
+       "elements": [
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Munitions incendiaires pour fusil",
+       "nomEn": "Incendiary Rifle Rounds",
+       "description": "Les tirs de précisions réalisés avec un fusil de précision solaire infligent des Blessures solaires aux cibles.",
+       "icon": "/images/artefact/incendiary-rifle-rounds.png",
+       "elements": [
+        "Solaire"
+       ],
+       "armes": [
+        "Fusil de précision"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Tir soutenu",
+       "nomEn": "Sustained Fire",
+       "description": "Infliger des dégâts à des combattants ou soigner des alliés en continu avec un fusil automatique vous confère une résistance aux dégâts.",
+       "icon": "/images/artefact/sustained-fire.png",
+       "elements": [],
+       "armes": [
+        "Fusil automatique"
+       ],
+       "champion": false
+      }
+     ]
     },
     {
-     "nom": "Synthèse cinétique",
-     "description": "Les dégâts d'arme cinétique continus et les frags rapides ont une chance de générer une seule brique de munitions. Ramasser cette brique vous donne des munitions pour les armes à dégâts cinétiques équipées et octroie de la progression de munitions lourdes et spéciales.",
-     "icon": "/images/artefact/synthese-cinetique.png",
-     "elements": [
-      "Cinétique"
-     ],
-     "armes": [],
-     "champion": false
+     "titre": "Colonne 2 : seulement dans les 5 derniers emplacements",
+     "mods": [
+      {
+       "nom": "Énergie de contre",
+       "nomEn": "Counter Energy",
+       "description": "Quand vous ou un membre de votre escouade étourdissez un Champion, vous gagnez de l'énergie pour votre compétence la moins chargée.",
+       "icon": "/images/artefact/counter-energy.png",
+       "elements": [],
+       "armes": [],
+       "champion": true
+      },
+      {
+       "nom": "Endurance de lame",
+       "nomEn": "Blade Stamina",
+       "description": "Éliminer rapidement des combattants avec une épée recharge quelques munitions.",
+       "icon": "/images/artefact/blade-stamina.png",
+       "elements": [],
+       "armes": [
+        "Épée"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Hégémonie abyssale",
+       "nomEn": "Void Hegemony",
+       "description": "Lorsque vous avez une doctrine abyssale ou prismatique équipée, éliminer les cibles affaiblies fournit un petit surbouclier abyssal.",
+       "icon": "/images/artefact/void-hegemony.png",
+       "elements": [
+        "Abyssal",
+        "Prismatique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Orbes radieux",
+       "nomEn": "Radiant Orbs",
+       "description": "Lorsque vous avez une doctrine solaire ou prismatique équipée, ramasser un orbe de puissance vous octroie Radiance.",
+       "icon": "/images/artefact/radiant-orbs.png",
+       "elements": [
+        "Solaire",
+        "Prismatique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Mauvaise amplitude",
+       "nomEn": "Bad Amplitude",
+       "description": "Blesser un Champion avec une compétence cryo-électrique lui inflige une secousse.",
+       "icon": "/images/artefact/bad-amplitude.png",
+       "elements": [
+        "Cryo-électrique"
+       ],
+       "armes": [],
+       "champion": true
+      },
+      {
+       "nom": "Fulmination solaire",
+       "nomEn": "Solar Fulmination",
+       "description": "Vos Embrasements infligent plus de dégâts dans un rayon plus large.",
+       "icon": "/images/artefact/solar-fulmination.png",
+       "elements": [
+        "Solaire"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Recharge automatique du ciblage",
+       "nomEn": "Targeting Autoloader",
+       "description": "Lorsqu'un fusil automatique est équipé, éliminer des combattants recharge votre arme équipée et augmente temporairement les dégâts d'arme. Les frags quand vous êtes encerclé octroient un bonus de progression.",
+       "icon": "/images/artefact/targeting-autoloader.png",
+       "elements": [],
+       "armes": [
+        "Fusil automatique"
+       ],
+       "champion": false
+      }
+     ]
     },
     {
-     "nom": "Rechargement à distance",
-     "description": "Les tirs de précision avec des arcs et des fusils de précision confèrent un bonus cumulé à leur vitesse de rechargement.",
-     "icon": "/images/artefact/rechargement-a-distance.png",
-     "elements": [],
-     "armes": [
-      "Fusil de précision",
-      "Arc de combat"
-     ],
-     "champion": false
-    },
-    {
-     "nom": "Riposte",
-     "description": "Peu après avoir paré avec une épée, vos attaques lourdes et légères étourdissent les combattants sans bouclier. Efficace contre les Champions implacables.",
-     "icon": "/images/artefact/riposte.png",
-     "elements": [],
-     "armes": [
-      "Épée"
-     ],
-     "champion": true
-    },
-    {
-     "nom": "Douleur contre puissance",
-     "description": "Les frags rapides contre des combattants affaiblis vous confèrent Dévoration.",
-     "icon": "/images/artefact/douleur-contre-puissance.png",
-     "elements": [
-      "Abyssal"
-     ],
-     "armes": [],
-     "champion": false
-    },
-    {
-     "nom": "Proxémie féroce",
-     "description": "Les frags par coup de grâce confèrent de l'énergie de grenades et de mêlée.",
-     "icon": "/images/artefact/proxemie-feroce.png",
-     "elements": [],
-     "armes": [],
-     "champion": false
-    },
-    {
-     "nom": "Remède rapide",
-     "description": "Les frags rapides à la mitrailleuse vous soignent.",
-     "icon": "/images/artefact/remede-rapide.png",
-     "elements": [],
-     "armes": [
-      "Mitrailleuse"
-     ],
-     "champion": false
+     "titre": "Colonne 3 : 2 emplacements au maximum",
+     "mods": [
+      {
+       "nom": "Transfert prismatique",
+       "nomEn": "Prismatic Transfer",
+       "description": "Quand vous utilisez votre Super, chaque membre de votre escouade avec un type de Super différent du vôtre gagne un bonus de dégâts d'arme.",
+       "icon": "/images/artefact/prismatic-transfer.png",
+       "elements": [
+        "Prismatique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Lame d'argent",
+       "nomEn": "Argent Blade",
+       "description": "Lorsque vous avez de la charge d'armure, infliger des dégâts avec une épée consomme un cumul de charge d'armure et renforce votre épée pendant un court moment, lui octroyant des dégâts bonus et de l'énergie de vitesse de charge.",
+       "icon": "/images/artefact/argent-blade.png",
+       "elements": [],
+       "armes": [
+        "Épée"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Abîme déployé",
+       "nomEn": "Expanding Abyss",
+       "description": "Les sources abyssales infligent des dégâts aux cibles affaiblies.",
+       "icon": "/images/artefact/expanding-abyss.png",
+       "elements": [
+        "Abyssal"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Broyeur de bouclier",
+       "nomEn": "Shieldcrush",
+       "description": "Lorsque vous avez Maille tissée, Armure de givre ou un surbouclier abyssal, votre mêlée se recharge plus vite et inflige plus de dégâts. Lorsque vous êtes sous l'effet d'Amplificateur ou de Radiance, votre grenade se recharge plus vite et inflige plus de dégâts.",
+       "icon": "/images/artefact/shieldcrush.png",
+       "elements": [
+        "Cryo-électrique",
+        "Abyssal",
+        "Solaire",
+        "Stase",
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Transfert",
+       "nomEn": "Transference",
+       "description": "Les dégâts de grenade et de mêlée augmentent lorsque vous êtes sous l'effet de Transcendance. Les frags avec une arme en étant sous l'effet deTranscendance rechargent votre énergie deLumière et de Ténèbres une fois la Transcendance terminée.",
+       "icon": "/images/artefact/transference.png",
+       "elements": [
+        "Prismatique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Méditation du tireur",
+       "nomEn": "Sniper's Meditation",
+       "description": "Les tirs au fusil de précision octroient un cumul de dégâts de fusil de précision, de stabilité et de bonus de rechargement pendant un court moment. Les tirs au fusil de précision avec des munitions lourdes comptent pour plus d'un tir.",
+       "icon": "/images/artefact/sniper-s-meditation.png",
+       "elements": [],
+       "armes": [
+        "Fusil de précision"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Choc et effroi",
+       "nomEn": "Shock and Awe",
+       "description": "Les frags cryo-électriques sous l'effet d'Amplificateur attirent un éclair qui inflige des dégâts ainsi que des Secousses aux cibles.",
+       "icon": "/images/artefact/shock-and-awe.png",
+       "elements": [
+        "Cryo-électrique"
+       ],
+       "armes": [],
+       "champion": false
+      }
+     ]
     }
    ]
   },
   {
-   "titre": "Palier 4",
-   "points": 7,
-   "mods": [
+   "slug": "sacoche-d-apothicaire-de-baron-bourreau",
+   "nom": "Sacoche d'apothicaire de Baron-Bourreau",
+   "nomEn": "Slayer Baron Apothecary Satchel",
+   "origine": "Épisode Revenant",
+   "description": "Un porte-tonifiants de facture éliksni, traditionnellement réservé aux officiers de haut rang.\n\nEido de la Maison de la Lumière vous en a fait cadeau pour célébrer votre titre de Baron-Bourreau.",
+   "icon": "/images/artefact/artefact-slayer-baron-apothecary-satchel.jpg",
+   "elements": [
+    "Stase",
+    "Abyssal",
+    "Cryo-électrique"
+   ],
+   "armes": [
+    "Lance-grenades",
+    "Fusil à pompe"
+   ],
+   "actif": false,
+   "colonnes": [
     {
-     "nom": "Diélectrique",
-     "description": "Éliminer des cibles souffrant de malus cryo-électriques confère Charge éclair. Éliminer rapidement des cibles souffrant de malus cryo-électriques fait apparaître un orbe de puissance et restaure une petite portion de santé.",
-     "icon": "/images/artefact/dielectrique.png",
-     "elements": [
-      "Cryo-électrique"
-     ],
-     "armes": [],
-     "champion": false
+     "titre": "Colonne 1 : utilisable dans les 7 emplacements",
+     "mods": [
+      {
+       "nom": "Vent glacé",
+       "nomEn": "Wind Chill",
+       "description": "Les tirs de précision rapides avec une arme stasique vous confèrent un cumul d'Armure de givre ; les touches sur des cibles ralenties ou gelées créent également un éclat stasique.",
+       "icon": "/images/artefact/wind-chill.png",
+       "elements": [
+        "Stase"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Convertisseur cristallin",
+       "nomEn": "Crystalline Converter",
+       "description": "Après avoir activé votre compétence de classe, votre prochain frag avec une arme stasique crée un éclat stasique. Récupérez des éclats stasiques pour obtenir des cumuls de Convertisseur cristallin, qui permettent à votre prochaine attaque de mêlée stasique chargée de créer des cristaux de stase égaux au nombre de cumuls que vous avez.",
+       "icon": "/images/artefact/crystalline-converter.png",
+       "elements": [
+        "Stase",
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Carnage total",
+       "nomEn": "Total Carnage",
+       "description": "Après un coup de grâce sur un combattant coriace, vous gagnez de la résistance aux dégâts temporaire et restaurez votre santé.",
+       "icon": "/images/artefact/total-carnage.png",
+       "elements": [],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Douleur contre puissance",
+       "nomEn": "Power from Pain",
+       "description": "Les frags rapides contre des combattants affaiblis vous confèrent Dévoration et créent une Brèche abyssale.",
+       "icon": "/images/artefact/power-from-pain.png",
+       "elements": [
+        "Abyssal"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Jeu de piste",
+       "nomEn": "Trace Evidence",
+       "description": "Les tirs de précision rapides ou les frags rapides sur des cibles affectées par Secousse ou Cécité génèrent des Pistes ioniques. Ramasser une Piste ionique confère une charge d'armure.",
+       "icon": "/images/artefact/trace-evidence.png",
+       "elements": [
+        "Cryo-électrique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Au cœur de l'action",
+       "nomEn": "The Thick of It",
+       "description": "Lorsque l'ennemi vous encercle, les frags rapides vous confèrent une charge d'armure. Quand vous êtes encerclé, le maniement de vos armes est amélioré ; les épées ont une meilleure vitesse de charge.",
+       "icon": "/images/artefact/the-thick-of-it.png",
+       "elements": [],
+       "armes": [
+        "Épée"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Brise mortelle",
+       "nomEn": "Killing Breeze",
+       "description": "Les frags rapides avec une arme vous confèrent un bonus de mobilité.",
+       "icon": "/images/artefact/killing-breeze.png",
+       "elements": [],
+       "armes": [],
+       "champion": false
+      }
+     ]
     },
     {
-     "nom": "Spécialiste des armures",
-     "description": "Briser le bouclier d'un combattant vous confère temporairement de la résistance aux dégâts et des dégâts de mêlée augmentés.",
-     "icon": "/images/artefact/specialiste-des-armures.png",
-     "elements": [],
-     "armes": [],
-     "champion": false
+     "titre": "Colonne 2 : seulement dans les 5 derniers emplacements",
+     "mods": [
+      {
+       "nom": "Renouveau glacé",
+       "nomEn": "Frost Renewal",
+       "description": "Quand vous avez Armure de givre, subir des dégâts critiques libère une rafale qui gèle les combattants proches et vous confère Armure de givre, ainsi qu'à vos alliés.",
+       "icon": "/images/artefact/frost-renewal.png",
+       "elements": [
+        "Stase"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Appel de tempête",
+       "nomEn": "Hail the Storm",
+       "description": "Briser des cibles gelées et des cristaux de stase augmente les dégâts. Briser des cristaux de stase libère des éclats de glace qui infligent des dégâts aux cibles et les ralentissent.",
+       "icon": "/images/artefact/hail-the-storm.png",
+       "elements": [
+        "Stase",
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Vague affaiblissante",
+       "nomEn": "Debilitating Wave",
+       "description": "Les coups de grâce émettent une onde à dégâts correspondant à l'élément de votre Super équipé. Les ondes cryo-électriques, abyssales ou stasiques appliquent respectivement Cécité, Affaiblissement et Ralentissement.",
+       "icon": "/images/artefact/debilitating-wave.png",
+       "elements": [
+        "Cryo-électrique",
+        "Abyssal",
+        "Stase",
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Affaiblissement clair",
+       "nomEn": "Weakened Clear",
+       "description": "Utiliser un lance-grenades, blesser un boss, blesser un Champion ou briser le bouclier d'un combattant recharge vos armes rangées et affaiblit votre cible.",
+       "icon": "/images/artefact/weakened-clear.png",
+       "elements": [
+        "Abyssal"
+       ],
+       "armes": [
+        "Lance-grenades"
+       ],
+       "champion": true
+      },
+      {
+       "nom": "Brûlure rétinienne",
+       "nomEn": "Retinal Burn",
+       "description": "Les frags rapides par tir de précision avec une arme cryo-électrique utilisent une charge d'armure pour envoyer une rafale de Cécité à l'emplacement de la cible.",
+       "icon": "/images/artefact/retinal-burn.png",
+       "elements": [
+        "Cryo-électrique",
+        "Solaire"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Orbes curatifs",
+       "nomEn": "Curative Orbs",
+       "description": "La première fois que vous brisez le bouclier d'une cible ou celui d'un Gardien utilisant son Super, vous créez un orbe de puissance. Ramasser un objet élémentaire, ramasser un orbe de puissance ou détruire un Enchevêtrement vous confère une petite quantité de santé.",
+       "icon": "/images/artefact/curative-orbs.png",
+       "elements": [
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Renouveau abyssal",
+       "nomEn": "Void Renewal",
+       "description": "Lorsque Dévoration est activée, les frags à l'arme abyssale ont une chance de créer une Brèche abyssale. Ramasser une Brèche abyssale augmente le rechargement et le maniement des armes ; les fusils à pompe et les lance-grenades sont aussi rechargés depuis les réserves.",
+       "icon": "/images/artefact/void-renewal.png",
+       "elements": [
+        "Abyssal"
+       ],
+       "armes": [
+        "Fusil à pompe",
+        "Lance-grenades"
+       ],
+       "champion": false
+      }
+     ]
     },
     {
-     "nom": "Énergie de contre",
-     "description": "Quand vous ou un membre de votre escouade étourdissez un Champion, vous gagnez de l'énergie pour votre compétence la moins chargée.",
-     "icon": "/images/artefact/energie-de-contre.png",
-     "elements": [],
-     "armes": [],
-     "champion": false
-    },
-    {
-     "nom": "Combo Lame d'argent",
-     "description": "Faites une courte pause après une attaque légère, puis réalisez un combo attaque légère et attaque lourde pour énergiser votre épée pendant un court moment, ce qui lui confère un bonus de dégâts et de vitesse de charge.",
-     "icon": "/images/artefact/combo-lame-d-argent.png",
-     "elements": [],
-     "armes": [
-      "Épée"
-     ],
-     "champion": false
-    },
-    {
-     "nom": "Lame de singularité",
-     "description": "Quand vous bénéficiez d'un bonus élémentaire abyssal, les coups de mêlée et d'épée affaiblissent les cibles, et les frags à l'épée et en mêlée créent une rafale affaiblissante.",
-     "icon": "/images/artefact/lame-de-singularite.png",
-     "elements": [
-      "Abyssal"
-     ],
-     "armes": [
-      "Épée"
-     ],
-     "champion": false
-    },
-    {
-     "nom": "Secousses aveuglantes",
-     "description": "Les frags de combattants affectés par une Secousse infligent Cécité aux combattants avoisinants.",
-     "icon": "/images/artefact/secousses-aveuglantes.png",
-     "elements": [
-      "Cryo-électrique"
-     ],
-     "armes": [],
-     "champion": false
-    },
-    {
-     "nom": "Équité de précision",
-     "description": "Les frags de précision font progresser un gros orbe de puissance, qui augmente les dégâts d'arme lorsqu'il est ramassé. Les cibles de rang élevé font progresser plus vite.",
-     "icon": "/images/artefact/equite-de-precision.png",
-     "elements": [],
-     "armes": [],
-     "champion": false
+     "titre": "Colonne 3 : 2 emplacements au maximum",
+     "mods": [
+      {
+       "nom": "Gel cérébral",
+       "nomEn": "Brain Freeze",
+       "description": "Les combattants gelés sont entourés d'un brouillard glacial, qui ralentit ceux qui ne le sont pas encore.",
+       "icon": "/images/artefact/brain-freeze.png",
+       "elements": [
+        "Stase"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Supernova",
+       "nomEn": "Supernova",
+       "description": "Ramasser une Brèche abyssale permet à votre prochaine source de dégâts abyssaux de créer un grand rayon affaiblissant.",
+       "icon": "/images/artefact/supernova.png",
+       "elements": [
+        "Abyssal"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Cristal cosmique conducteur",
+       "nomEn": "Conductive Cosmic Crystal",
+       "description": "Vos compétences cryo-électriques et abyssales infligent des dégâts bonus aux cibles affectées par un malus stasique.",
+       "icon": "/images/artefact/conductive-cosmic-crystal.png",
+       "elements": [
+        "Cryo-électrique",
+        "Abyssal",
+        "Stase"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Se mange froid",
+       "nomEn": "Served Cold",
+       "description": "Ramasser un éclat stasique vous confère de l'énergie de compétence de classe. Ramasser une Brèche abyssale vous confère de l'énergie de mêlée.",
+       "icon": "/images/artefact/served-cold.png",
+       "elements": [
+        "Abyssal",
+        "Stase"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Impacts cinétiques",
+       "nomEn": "Kinetic Impacts",
+       "description": "Infliger des dégâts continus avec un lance-grenades augmente temporairement la vitesse de rechargement des lance-grenades et déclenche une onde de choc cinétique. Cette onde de choc peut étourdir les Champions implacables.",
+       "icon": "/images/artefact/kinetic-impacts.png",
+       "elements": [
+        "Cinétique"
+       ],
+       "armes": [
+        "Lance-grenades"
+       ],
+       "champion": true
+      },
+      {
+       "nom": "Combinaison cryo-électrique",
+       "nomEn": "Arc Compounding",
+       "description": "Les sources cryo-électriques infligent plus de dégâts aux cibles souffrant de Cécité.",
+       "icon": "/images/artefact/arc-compounding.png",
+       "elements": [
+        "Cryo-électrique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Rite des dieux anciens",
+       "nomEn": "Old God's Rite",
+       "description": "Après avoir ramassé une Brèche abyssale, infliger des dégâts à l'aide d'une arme abyssale crée une pluie de projectiles traqueurs.",
+       "icon": "/images/artefact/old-god-s-rite.png",
+       "elements": [
+        "Abyssal"
+       ],
+       "armes": [],
+       "champion": false
+      }
+     ]
     }
    ]
   },
   {
-   "titre": "Palier 5",
-   "points": 10,
-   "mods": [
+   "slug": "tablette-de-la-ruine",
+   "nom": "Tablette de la ruine",
+   "nomEn": "Tablet of Ruin",
+   "origine": "Épisode Hérésie",
+   "description": "Particulièrement compatible avec :\nÉléments : [Cryo-électrique] [Filobscur] [Abyssal] \nArmes : [Fusil à fusion] [Glaive] [Fusil à rayon]",
+   "icon": "/images/artefact/artefact-tablet-of-ruin.jpg",
+   "elements": [
+    "Cryo-électrique",
+    "Filobscur",
+    "Abyssal",
+    "Prismatique"
+   ],
+   "armes": [
+    "Fusil à fusion",
+    "Glaive",
+    "Fusil à rayon"
+   ],
+   "actif": false,
+   "colonnes": [
     {
-     "nom": "Orbes élémentaires : cryo-électriques",
-     "description": "Les frags à l'arme cryo-électrique ont une chance de faire apparaître un orbe élémentaire cryo-électrique. Les orbes cryo-électriques peuvent être lancés ou tirés pour créer une explosion cryo-électrique qui inflige Secousse aux ennemis touchés.",
-     "icon": "/images/artefact/orbes-elementaires-cryo-electriques.png",
-     "elements": [
-      "Cryo-électrique"
-     ],
-     "armes": [],
-     "champion": false
+     "titre": "Colonne 1 : utilisable dans les 7 emplacements",
+     "mods": [
+      {
+       "nom": "Tenir bon",
+       "nomEn": "Hold the Line",
+       "description": "Quand vous êtes encerclé, les mitrailleuses et les glaives ont une meilleure vitesse de rechargement et stabilité ; les frags vous soignent.",
+       "icon": "/images/artefact/hold-the-line.png",
+       "elements": [],
+       "armes": [
+        "Mitrailleuse",
+        "Glaive"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Diélectrique",
+       "nomEn": "Dielectric",
+       "description": "Éliminer des cibles souffrant de malus cryo-électriques confère Charge éclair. Éliminer rapidement des cibles souffrant de malus cryo-électriques fait apparaître un orbe de puissance et restaure une petite portion de santé.",
+       "icon": "/images/artefact/dielectric.png",
+       "elements": [
+        "Cryo-électrique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Tir d'élite volatil",
+       "nomEn": "Volatile Marksman",
+       "description": "Les tirs de précision rapides par arme abyssale et les frags rapides par arme abyssale confèrent des munitions volatiles. Les explosions volatiles confèrent de l'énergie de compétence de classe.",
+       "icon": "/images/artefact/volatile-marksman.png",
+       "elements": [
+        "Abyssal"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Orbes effilochants",
+       "nomEn": "Unraveling Orbs",
+       "description": "Ramasser un orbe de puissance ou un Enchevêtrement confère des munitions effilochantes aux armes filobscures.",
+       "icon": "/images/artefact/unraveling-orbs.png",
+       "elements": [
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Éclat photonique",
+       "nomEn": "Photonic Flare",
+       "description": "Éliminer une cible épuisée ou sectionnée avec des dégâts cryo-électriques libère une rafale qui inflige Cécité. Les cibles épuisées infligent des dégâts réduits.",
+       "icon": "/images/artefact/photonic-flare.png",
+       "elements": [
+        "Cryo-électrique",
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Siphon élémentaire",
+       "nomEn": "Elemental Siphon",
+       "description": "Les frags rapides à l'aide d'une arme cinétique ou d'une arme correspondant à votre Super équipé créent un objet élémentaire à ramasser qui correspond à votre Super équipé.",
+       "icon": "/images/artefact/elemental-siphon.png",
+       "elements": [
+        "Cinétique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Destruction perpétuelle",
+       "nomEn": "Perpetual Destruction",
+       "description": "Les frags rapides avec des lance-roquettes non exotiques rechargent les munitions et augmentent la vitesse de rechargement pendant une courte durée.",
+       "icon": "/images/artefact/perpetual-destruction.png",
+       "elements": [],
+       "armes": [
+        "Lance-roquettes"
+       ],
+       "champion": false
+      }
+     ]
     },
     {
-     "nom": "Rupture cinétique",
-     "description": "Les dégâts d'arme cinétique sur un combattant puissant ont une chance de créer une rupture cinétique. Cibler cette rupture crée une explosion qui inflige des dégâts et fait chanceler les combattants. Efficace contre les Champions implacables.",
-     "icon": "/images/artefact/rupture-cinetique.png",
-     "elements": [
-      "Cinétique"
-     ],
-     "armes": [],
-     "champion": true
+     "titre": "Colonne 2 : seulement dans les 5 derniers emplacements",
+     "mods": [
+      {
+       "nom": "Tissage ignoble",
+       "nomEn": "Vile Weave",
+       "description": "Les cibles touchées par vos Enchevêtrements sont victimes de Sectionnement. Ramasser un Enchevêtrement réduit leur temps de récupération.",
+       "icon": "/images/artefact/vile-weave.png",
+       "elements": [
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Récolte ignoble",
+       "nomEn": "Maligned Harvest",
+       "description": "En appliquant rapidement Volatil, votre prochaine occurrence de dégâts d'arme abyssale crée une rafale affaiblissante. Appliquer cet affaiblissement confère un petit surbouclier abyssal.",
+       "icon": "/images/artefact/maligned-harvest.png",
+       "elements": [
+        "Abyssal"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Électrification",
+       "nomEn": "Flashover",
+       "description": "Quand vous obtenez le maximum de Charge éclair, vous recevez aussi Amplificateur. Les éclairs infligent plus de dégâts.",
+       "icon": "/images/artefact/flashover.png",
+       "elements": [
+        "Cryo-électrique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Transport de horde",
+       "nomEn": "Horde Shuttle",
+       "description": "Les dégâts d'arme infligés aux cibles effilochées font parfois apparaître une Brindille. Les Brindilles sectionnent les cibles à qui elles infligent des dégâts.",
+       "icon": "/images/artefact/horde-shuttle.png",
+       "elements": [
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Pas de cloche",
+       "nomEn": "No Bell",
+       "description": "Les frags de mêlée rapides à l'aide de Glaives font apparaître des munitions spéciales de glaive supplémentaires. Bloquer des dégâts avec des glaives augmente les dégâts de mêlée qu'ils infligent aux cibles.",
+       "icon": "/images/artefact/no-bell.png",
+       "elements": [],
+       "armes": [
+        "Glaive"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Réfraction cruelle",
+       "nomEn": "Harsh Refraction",
+       "description": "Les fusils à rayon infligent plus de dégâts aux cibles qui subissent des malus élémentaires correspondant à leur type d'élément.",
+       "icon": "/images/artefact/harsh-refraction.png",
+       "elements": [],
+       "armes": [
+        "Fusil à rayon"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Plomb en or",
+       "nomEn": "Gold From Lead",
+       "description": "Ramasser des munitions spéciales a une chance d'octroyer des munitions lourdes.",
+       "icon": "/images/artefact/gold-from-lead.png",
+       "elements": [],
+       "armes": [],
+       "champion": false
+      }
+     ]
     },
     {
-     "nom": "Méditation du tireur",
-     "description": "Les tirs au fusil de précision octroient un cumul de dégâts de fusil de précision, de stabilité et de bonus de rechargement pendant un court moment. Les tirs au fusil de précision avec des munitions lourdes comptent pour plus d'un tir.",
-     "icon": "/images/artefact/meditation-du-tireur.png",
-     "elements": [],
-     "armes": [
-      "Fusil de précision"
-     ],
-     "champion": false
+     "titre": "Colonne 3 : 2 emplacements au maximum",
+     "mods": [
+      {
+       "nom": "Reconstruction de particules",
+       "nomEn": "Particle Reconstruction",
+       "description": "Infliger des dégâts continus avec des fusils à fusion ou des fusils à fusion linéaire recharge partiellement le chargeur à partir des réserves et leur confère un bonus de dégâts pendant une courte durée contre cette cible.",
+       "icon": "/images/artefact/particle-reconstruction.png",
+       "elements": [],
+       "armes": [
+        "Fusil à fusion",
+        "Fusil à fusion linéaire"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Superchargeur élémentaire",
+       "nomEn": "Elemental Supercharger",
+       "description": "Éliminer des cibles épuisées ou sectionnées avec des armes correspondant à votre élément de Super confère de l'énergie de Super. Les cibles épuisées infligent des dégâts réduits.",
+       "icon": "/images/artefact/elemental-supercharger.png",
+       "elements": [
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Régénération d'artillerie lourde",
+       "nomEn": "Heavy Ordnance Regeneration",
+       "description": "Infliger des dégâts continus avec des mitrailleuses lourdes ou des lance-roquettes confère de la résistance aux dégâts et améliore la régénération d'énergie de grenade et de mêlée pendant une courte durée. Avec ce mod activé, éliminer des combattants puissants désoriente les combattants de base proches.",
+       "icon": "/images/artefact/heavy-ordnance-regeneration.png",
+       "elements": [],
+       "armes": [
+        "Mitrailleuse",
+        "Lance-roquettes"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Explosion défibrillatrice",
+       "nomEn": "Defibrillating Blast",
+       "description": "Étourdir un Champion confère le cumul maximum de Charges éclair. Toucher des cibles avec ces charges leur inflige Secousse et vous soigne.",
+       "icon": "/images/artefact/defibrillating-blast.png",
+       "elements": [
+        "Cryo-électrique"
+       ],
+       "armes": [],
+       "champion": true
+      },
+      {
+       "nom": "Flux abyssal",
+       "nomEn": "Void Flux",
+       "description": "Éliminer des cibles affaiblies avec une arme abyssale applique Volatil aux cibles proches. Les cibles puissantes augmentent le rayon de l'explosion",
+       "icon": "/images/artefact/void-flux.png",
+       "elements": [
+        "Abyssal"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Plus de limite",
+       "nomEn": "Limit Break",
+       "description": "Lancer un Super lorsque vous êtes en état critique ou que vous bénéficiez d'un bonus élémentaire correspondant à votre élément de Super augmente temporairement vos dégâts de Super.",
+       "icon": "/images/artefact/limit-break.png",
+       "elements": [],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "En lambeaux",
+       "nomEn": "To Shreds",
+       "description": "Infliger des dégâts continus à des cibles victimes de Sectionnement les effiloche. Éliminer une cible sectionnée crée un point d'énergie filobscure et confère Maille tissée aux alliés proches pendant une courte durée.",
+       "icon": "/images/artefact/to-shreds.png",
+       "elements": [
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "outillage-de-curiosite",
+   "nom": "Outillage de curiosité",
+   "nomEn": "Implement of Curiosity",
+   "origine": "Les Confins du Destin",
+   "description": "Les choses sont seulement devenues intéressantes après la première excuse.",
+   "icon": "/images/artefact/artefact-implement-of-curiosity.jpg",
+   "elements": [
+    "Solaire",
+    "Stase",
+    "Filobscur",
+    "Cinétique"
+   ],
+   "armes": [
+    "Arc de combat",
+    "Épée",
+    "Lance-micro-missiles"
+   ],
+   "actif": true,
+   "colonnes": [
+    {
+     "titre": "Colonne 1 : utilisable dans les 7 emplacements",
+     "mods": [
+      {
+       "nom": "Fièvre et frisson",
+       "nomEn": "Fever and Chill",
+       "description": "Les tirs de précision rapides avec des armes solaires confèrent Radiance. Les tirs de précision rapides avec des armesstasiques confèrent Armure de givre.",
+       "icon": "/images/artefact/fever-and-chill.png",
+       "elements": [
+        "Solaire",
+        "Stase"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Bienveillance élémentaire",
+       "nomEn": "Elemental Benevolence",
+       "description": "Donner un bonus élémentaire aux alliés confère de l'énergie de compétence de classe.",
+       "icon": "/images/artefact/elemental-benevolence.png",
+       "elements": [],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Renouveau glacé",
+       "nomEn": "Frost Renewal",
+       "description": "Quand vous avez Armure de givre, subir des dégâts critiques libère une rafale qui gèle les combattants proches et vous confère Armure de givre, ainsi qu'à vos alliés.",
+       "icon": "/images/artefact/frost-renewal.png",
+       "elements": [
+        "Stase"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Transport de horde",
+       "nomEn": "Horde Shuttle",
+       "description": "Les dégâts d'arme infligés aux cibles effilochées font parfois apparaître une Brindille. Les Brindilles sectionnent les cibles à qui elles infligent des dégâts.",
+       "icon": "/images/artefact/horde-shuttle.png",
+       "elements": [
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Fils rafraîchis",
+       "nomEn": "Refresh Threads",
+       "description": "Ramasser un objet élémentaire qui correspond à votre doctrine ou un Enchevêtrement quand vous avez un Super filobscur équipé confère de l'énergie à votre compétence la moins chargée.",
+       "icon": "/images/artefact/refresh-threads.png",
+       "elements": [
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Tactiques de meute",
+       "nomEn": "Pack Tactics",
+       "description": "Infliger des dégâts avec des Brindilles augmente les dégâts des Brindilles. Lorsque les cumuls sont au maximum, les Brindilles étourdissent les Champions implacables.",
+       "icon": "/images/artefact/pack-tactics.png",
+       "elements": [],
+       "armes": [],
+       "champion": true
+      },
+      {
+       "nom": "Assaillant semi-automatique",
+       "nomEn": "Semi-Auto Striker",
+       "description": "Si vous avez moins de 2 unités de charge d'armure, les tirs de précision rapides avec les arcs, les fusils de précision et les fusils d'éclaireur génèrent une charge d'armure.",
+       "icon": "/images/artefact/semi-auto-striker.png",
+       "elements": [
+        "Cryo-électrique"
+       ],
+       "armes": [
+        "Fusil de précision",
+        "Fusil d'éclaireur"
+       ],
+       "champion": false
+      }
+     ]
     },
     {
-     "nom": "Combo Tempête de lames",
-     "description": "Réaliser trois attaques légères à l'épée suivies d'une attaque lourde invoque des lames ténébreuses qui vous entourent afin d'infliger des dégâts et de désorienter les combattants. Les frags à l'épée allongent la durée de ces lames ténébreuses.",
-     "icon": "/images/artefact/combo-tempete-de-lames.png",
-     "elements": [],
-     "armes": [
-      "Épée"
-     ],
-     "champion": false
+     "titre": "Colonne 2 : seulement dans les 5 derniers emplacements",
+     "mods": [
+      {
+       "nom": "Explosion entrelacée",
+       "nomEn": "Threaded Blast",
+       "description": "Détruire un Enchevêtrement avec des dégâts filobscurs augmente le rayon de l'explosion et ses dégâts.",
+       "icon": "/images/artefact/threaded-blast.png",
+       "elements": [
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Ténèbres cautérisées",
+       "nomEn": "Cauterized Darkness",
+       "description": "Les combattants non boss avec des malus stasiques ou filobscurs subissent plus de dégâts solaires de toutes les sources.",
+       "icon": "/images/artefact/cauterized-darkness.png",
+       "elements": [
+        "Solaire",
+        "Stase",
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Confusion élémentaire",
+       "nomEn": "Elemental Daze",
+       "description": "Étourdir un Champion avec une arme élémentaire crée une explosion élémentairement alignée, qui applique un malus élémentaire correspondant au Champion et aux cibles proches.",
+       "icon": "/images/artefact/elemental-daze.png",
+       "elements": [],
+       "armes": [],
+       "champion": true
+      },
+      {
+       "nom": "Soutien mutuel",
+       "nomEn": "Shoulder to Shoulder",
+       "description": "Infliger des dégâts de précision continus contre des combattants quand vous êtes près d'au moins deux alliés vous confère de la résistance aux dégâts.",
+       "icon": "/images/artefact/shoulder-to-shoulder.png",
+       "elements": [],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Coalescence élémentaire",
+       "nomEn": "Elemental Coalescence",
+       "description": "Éliminer des cibles confère une chance de créer un objet élémentaire qui correspond à votre élément de Super équipé.",
+       "icon": "/images/artefact/elemental-coalescence.png",
+       "elements": [],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "L'arôme des balles neuves",
+       "nomEn": "That Fresh Bullets Smell",
+       "description": "Ramasser une brique de munitions augmente les dégâts de vos armes cinétiques pendant une courte durée.",
+       "icon": "/images/artefact/that-fresh-bullets-smell.png",
+       "elements": [
+        "Cinétique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Accélération énergétique",
+       "nomEn": "Energy Acceleration",
+       "description": "Des dégâts continus avec des micro-missiles font émettre au combattant une onde de choc cinétique qui inflige des dégâts aux combattants proches. Efficace contre les Champions implacables.",
+       "icon": "/images/artefact/energy-acceleration.png",
+       "elements": [
+        "Cinétique"
+       ],
+       "armes": [],
+       "champion": true
+      }
+     ]
     },
     {
-     "nom": "Infestation abyssale",
-     "description": "Éliminer une cible affaiblie fait apparaître un projectile traqueur qui affaiblit d'autres cibles.",
-     "icon": "/images/artefact/infestation-abyssale.png",
-     "elements": [
-      "Abyssal"
-     ],
-     "armes": [],
-     "champion": false
+     "titre": "Colonne 3 : 2 emplacements au maximum",
+     "mods": [
+      {
+       "nom": "Mitraille rayonnante",
+       "nomEn": "Radiant Shrapnel",
+       "description": "Infliger des dégâts continus sous l'effet de Radiance ou éliminer un combattant souffrant de Blessures solaires avec une arme pousse la cible à libérer des projectiles solaires qui infligent des dégâts et des Blessures solaires à l'impact.",
+       "icon": "/images/artefact/radiant-shrapnel.png",
+       "elements": [
+        "Solaire"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Broyeur de bouclier",
+       "nomEn": "Shieldcrush",
+       "description": "Lorsque vous avez Maille tissée, Armure de givre ou un surbouclier abyssal, votre mêlée se recharge plus vite et inflige plus de dégâts. Lorsque vous êtes sous l'effet d'Amplificateur ou de Radiance, votre grenade se recharge plus vite et inflige plus de dégâts.",
+       "icon": "/images/artefact/shieldcrush.png",
+       "elements": [
+        "Cryo-électrique",
+        "Abyssal",
+        "Solaire",
+        "Stase",
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Suralimentation élémentaire",
+       "nomEn": "Elemental Overdrive",
+       "description": "Ramasser un objet élémentaire ou un Enchevêtrement confère des dégâts accrus aux armes du même élément.",
+       "icon": "/images/artefact/elemental-overdrive.png",
+       "elements": [
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Toile enchevêtrée",
+       "nomEn": "Tangled Web",
+       "description": "Créer un Enchevêtrement en éliminant une cible ayant un malus filobscur suspend les combattants proches.",
+       "icon": "/images/artefact/tangled-web.png",
+       "elements": [
+        "Filobscur"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Regard glacial",
+       "nomEn": "Frigid Glare",
+       "description": "Quand Armure de givre est active, les frags de précision stasiques poussent les combattants à libérer une rafale de gel.",
+       "icon": "/images/artefact/frigid-glare.png",
+       "elements": [
+        "Stase"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Vigueur du Seigneur de Fer",
+       "nomEn": "Iron Lord's Vigor",
+       "description": "Quand vous portez une épée, vous subissez moins de dégâts ; les frags rapides octroient des munitions au porteur.",
+       "icon": "/images/artefact/iron-lord-s-vigor.png",
+       "elements": [],
+       "armes": [
+        "Épée"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Carquois argenté",
+       "nomEn": "Argent Quiver",
+       "description": "Recharger un arc consomme un cumul de charge d'armure, augmentant les dégâts et la vitesse de rechargement de vos 3 prochains tirs ou jusqu'à ce que vous rangiez votre arc.",
+       "icon": "/images/artefact/argent-quiver.png",
+       "elements": [],
+       "armes": [
+        "Arc de combat"
+       ],
+       "champion": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "disque-de-donnees-cryptees",
+   "nom": "Disque de données cryptées",
+   "nomEn": "Encrypted Data Disk",
+   "origine": "Renégats",
+   "description": "Le Vagabond a volé ce disque crypté à l'Imperium de Barant.",
+   "icon": "/images/artefact/artefact-encrypted-data-disk.jpg",
+   "elements": [
+    "Cinétique",
+    "Abyssal",
+    "Cryo-électrique"
+   ],
+   "armes": [
+    "Épée",
+    "Fusil de précision",
+    "Mitrailleuse"
+   ],
+   "actif": false,
+   "colonnes": [
+    {
+     "titre": "Colonne 1 : utilisable dans les 7 emplacements",
+     "mods": [
+      {
+       "nom": "Profiter de l'avantage",
+       "nomEn": "Press the Advantage",
+       "description": "Briser le bouclier d'un combattant augmente la stabilité, le maniement et la vitesse de rechargement d'arme. Les épées obtiennent une résistance de garde améliorée.",
+       "icon": "/images/artefact/press-the-advantage.png",
+       "elements": [],
+       "armes": [
+        "Épée"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Synthèse cinétique",
+       "nomEn": "Kinetic Synthesis",
+       "description": "Les dégâts d'arme cinétique continus et les frags rapides ont une chance de générer une seule brique de munitions. Ramasser cette brique vous donne des munitions pour les armes à dégâts cinétiques équipées et octroie de la progression de munitions lourdes et spéciales.",
+       "icon": "/images/artefact/kinetic-synthesis.png",
+       "elements": [
+        "Cinétique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Rechargement à distance",
+       "nomEn": "Reload at Range",
+       "description": "Les tirs de précision avec des arcs et des fusils de précision confèrent un bonus cumulé à leur vitesse de rechargement.",
+       "icon": "/images/artefact/reload-at-range.png",
+       "elements": [],
+       "armes": [
+        "Fusil de précision",
+        "Arc de combat"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Riposte",
+       "nomEn": "Riposte",
+       "description": "Peu après avoir paré avec une épée, vos attaques lourdes et légères étourdissent les combattants sans bouclier. Efficace contre les Champions implacables.",
+       "icon": "/images/artefact/riposte.png",
+       "elements": [],
+       "armes": [
+        "Épée"
+       ],
+       "champion": true
+      },
+      {
+       "nom": "Douleur contre puissance",
+       "nomEn": "Power from Pain",
+       "description": "Les frags rapides contre des combattants affaiblis vous confèrent Dévoration et créent une Brèche abyssale.",
+       "icon": "/images/artefact/power-from-pain.png",
+       "elements": [
+        "Abyssal"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Proxémie féroce",
+       "nomEn": "Fierce Proxemics",
+       "description": "Les frags par coup de grâce confèrent de l'énergie de grenades et de mêlée.",
+       "icon": "/images/artefact/fierce-proxemics.png",
+       "elements": [],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Remède rapide",
+       "nomEn": "Rapid Remedy",
+       "description": "Les frags rapides à la mitrailleuse vous soignent.",
+       "icon": "/images/artefact/rapid-remedy.png",
+       "elements": [],
+       "armes": [
+        "Mitrailleuse"
+       ],
+       "champion": false
+      }
+     ]
     },
     {
-     "nom": "Tazer Tag",
-     "description": "Les coups de mêlée cryo-électriques infligent une Secousse aux combattants et augmentent les dégâts pendant un court moment.",
-     "icon": "/images/artefact/tazer-tag.png",
-     "elements": [
-      "Cryo-électrique"
-     ],
-     "armes": [],
-     "champion": false
+     "titre": "Colonne 2 : seulement dans les 5 derniers emplacements",
+     "mods": [
+      {
+       "nom": "Diélectrique",
+       "nomEn": "Dielectric",
+       "description": "Éliminer des cibles souffrant de malus cryo-électriques confère Charge éclair. Éliminer rapidement des cibles souffrant de malus cryo-électriques fait apparaître un orbe de puissance et restaure une petite portion de santé.",
+       "icon": "/images/artefact/dielectric.png",
+       "elements": [
+        "Cryo-électrique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Spécialiste des armures",
+       "nomEn": "Armorsmith",
+       "description": "Briser le bouclier d'un combattant vous confère temporairement de la résistance aux dégâts et des dégâts de mêlée augmentés.",
+       "icon": "/images/artefact/armorsmith.png",
+       "elements": [],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Énergie de contre",
+       "nomEn": "Counter Energy",
+       "description": "Quand vous ou un membre de votre escouade étourdissez un Champion, vous gagnez de l'énergie pour votre compétence la moins chargée.",
+       "icon": "/images/artefact/counter-energy.png",
+       "elements": [],
+       "armes": [],
+       "champion": true
+      },
+      {
+       "nom": "Combo Lame d'argent",
+       "nomEn": "Combination Argent Blade",
+       "description": "Faites une courte pause après une attaque légère, puis réalisez un combo attaque légère et attaque lourde pour énergiser votre épée pendant un court moment, ce qui lui confère un bonus de dégâts et de vitesse de charge.",
+       "icon": "/images/artefact/combination-argent-blade.png",
+       "elements": [],
+       "armes": [
+        "Épée"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Lame de singularité",
+       "nomEn": "Singularity Blade",
+       "description": "Quand vous bénéficiez d'un bonus élémentaire abyssal, les coups de mêlée et d'épée affaiblissent les cibles, et les frags à l'épée et en mêlée créent une rafale affaiblissante.",
+       "icon": "/images/artefact/singularity-blade.png",
+       "elements": [
+        "Abyssal"
+       ],
+       "armes": [
+        "Épée"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Secousses aveuglantes",
+       "nomEn": "Blinding Jolts",
+       "description": "Les frags de combattants affectés par une Secousse infligent Cécité aux combattants avoisinants.",
+       "icon": "/images/artefact/blinding-jolts.png",
+       "elements": [
+        "Cryo-électrique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Équité de précision",
+       "nomEn": "Precision Equity",
+       "description": "Les frags de précision font progresser un gros orbe de puissance, qui augmente les dégâts d'arme lorsqu'il est ramassé. Les cibles de rang élevé font progresser plus vite.",
+       "icon": "/images/artefact/precision-equity.png",
+       "elements": [],
+       "armes": [],
+       "champion": false
+      }
+     ]
     },
     {
-     "nom": "Électroadhésion",
-     "description": "Les grenades fluctuantes cryo-électriques, magnétiques et à fusion infligent plus de dégâts lorsqu'elles sont attachées aux combattants. En cas de frag, elles libèrent des micro-missiles qui traquent les combattants avoisinants.",
-     "icon": "/images/artefact/electroadhesion.png",
-     "elements": [
-      "Cryo-électrique"
-     ],
-     "armes": [],
-     "champion": false
+     "titre": "Colonne 3 : 2 emplacements au maximum",
+     "mods": [
+      {
+       "nom": "Orbes élémentaires : cryo-électriques",
+       "nomEn": "Elemental Orbs: Arc",
+       "description": "Les frags à l'arme cryo-électrique ont une chance de faire apparaître un orbe élémentaire cryo-électrique. Les orbes cryo-électriques peuvent être lancés ou tirés pour créer une explosion cryo-électrique qui inflige Secousse aux ennemis touchés.",
+       "icon": "/images/artefact/elemental-orbs-arc.png",
+       "elements": [
+        "Cryo-électrique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Rupture cinétique",
+       "nomEn": "Kinetic Rupture",
+       "description": "Les dégâts d'arme cinétique sur un combattant puissant ont une chance de créer une rupture cinétique. Cibler cette rupture crée une explosion qui inflige des dégâts et fait chanceler les combattants. Efficace contre les Champions implacables.",
+       "icon": "/images/artefact/kinetic-rupture.png",
+       "elements": [
+        "Cinétique"
+       ],
+       "armes": [],
+       "champion": true
+      },
+      {
+       "nom": "Méditation du tireur",
+       "nomEn": "Sniper's Meditation",
+       "description": "Les tirs au fusil de précision octroient un cumul de dégâts de fusil de précision, de stabilité et de bonus de rechargement pendant un court moment. Les tirs au fusil de précision avec des munitions lourdes comptent pour plus d'un tir.",
+       "icon": "/images/artefact/sniper-s-meditation.png",
+       "elements": [],
+       "armes": [
+        "Fusil de précision"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Combo Tempête de lames",
+       "nomEn": "Sword Storm Combo",
+       "description": "Réaliser trois attaques légères à l'épée suivies d'une attaque lourde invoque des lames ténébreuses qui vous entourent afin d'infliger des dégâts et de désorienter les combattants. Les frags à l'épée allongent la durée de ces lames ténébreuses.",
+       "icon": "/images/artefact/sword-storm-combo.png",
+       "elements": [],
+       "armes": [
+        "Épée"
+       ],
+       "champion": false
+      },
+      {
+       "nom": "Infestation abyssale",
+       "nomEn": "Void Infestation",
+       "description": "Éliminer une cible affaiblie fait apparaître un projectile traqueur qui affaiblit d'autres cibles.",
+       "icon": "/images/artefact/void-infestation.png",
+       "elements": [
+        "Abyssal"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Tazer Tag",
+       "nomEn": "Tazer Tag",
+       "description": "Les coups de mêlée cryo-électriques infligent une Secousse aux combattants et augmentent les dégâts pendant un court moment.",
+       "icon": "/images/artefact/tazer-tag.png",
+       "elements": [
+        "Cryo-électrique"
+       ],
+       "armes": [],
+       "champion": false
+      },
+      {
+       "nom": "Électroadhésion",
+       "nomEn": "Sticker Shock",
+       "description": "Les grenades fluctuantes cryo-électriques, magnétiques et à fusion infligent plus de dégâts lorsqu'elles sont attachées aux combattants. En cas de frag, elles libèrent des micro-missiles qui traquent les combattants avoisinants.",
+       "icon": "/images/artefact/sticker-shock.png",
+       "elements": [
+        "Cryo-électrique"
+       ],
+       "armes": [],
+       "champion": false
+      }
+     ]
     }
    ]
   }

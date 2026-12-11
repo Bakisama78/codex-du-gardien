@@ -1,50 +1,66 @@
 import raw from '../data/artefact.json';
 import { asset } from './data';
 
-/** Artefact saisonnier actuel (généré par `npm run artefact` depuis le manifest Bungie). */
+/** Les 7 artefacts du « Monument des Triomphes » (généré par `npm run artefact`). */
 export interface ArtifactMod {
   nom: string;
+  nomEn: string;
   description: string;
   icon: string | null;
   /** Éléments liés à l'attribut (lus dans son texte). */
   elements: string[];
   /** Types d'armes nommés dans son texte. */
   armes: string[];
-  /** Attribut anti-champion. */
+  /** L'attribut parle des champions. */
   champion: boolean;
 }
-export interface ArtifactTier { titre: string; points: number; mods: ArtifactMod[] }
-
-const data = raw as unknown as { verifie: string; nom: string; description: string; icon: string | null; depuisProfil: boolean; paliers: ArtifactTier[] };
-
-export const ARTIFACT = {
-  ...data,
-  icon: asset(data.icon),
-  verifie: new Date(data.verifie).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }),
-  paliers: data.paliers.map((p) => ({ ...p, mods: p.mods.map((m) => ({ ...m, icon: asset(m.icon) })) })),
-};
-
-export interface ArtifactPick { mod: ArtifactMod; palier: string; raisons: string[] }
-
-/**
- * Attributs conseillés pour une arme : ceux liés à son élément puis ceux qui nomment son type d'arme.
- * Classés par pertinence (élément et type > élément > type), puis par palier.
- */
-export function artifactPicksFor(weapon: { element: string | null; type: string }): ArtifactPick[] {
-  const picks: (ArtifactPick & { score: number; ordre: number })[] = [];
-  ARTIFACT.paliers.forEach((p, ordre) => {
-    for (const mod of p.mods) {
-      // L'anti-champion est intégré aux armes depuis le 9 juin 2026 : pas besoin de le prendre sur l'artefact.
-      if (mod.champion) continue;
-      const raisons: string[] = [];
-      let score = 0;
-      if (weapon.element && mod.elements.includes(weapon.element)) { raisons.push(`élément ${weapon.element}`); score += 2; }
-      if (mod.armes.includes(weapon.type)) { raisons.push(weapon.type.toLowerCase()); score += 2; }
-      if (score) picks.push({ mod, palier: p.titre, raisons, score: score + (weapon.element && mod.elements.includes(weapon.element) ? 1 : 0), ordre });
-    }
-  });
-  return picks.sort((a, b) => b.score - a.score || a.ordre - b.ordre);
+export interface ArtifactColumn { titre: string; mods: ArtifactMod[] }
+export interface Artifact {
+  slug: string;
+  nom: string;
+  nomEn: string;
+  origine: string;
+  description: string;
+  icon: string | null;
+  /** Éléments et armes mis en avant par l'artefact. */
+  elements: string[];
+  armes: string[];
+  /** Artefact actif sur le compte lu au moment de la génération. */
+  actif: boolean;
+  colonnes: ArtifactColumn[];
 }
 
-/** Attributs sans élément ni type d'arme : utiles quelle que soit l'arme. */
-export const GENERIC_MODS = ARTIFACT.paliers.flatMap((p) => p.mods.filter((m) => !m.elements.length && !m.armes.length && !m.champion).map((mod) => ({ mod, palier: p.titre })));
+const data = raw as unknown as { verifie: string; source: string; artefacts: Artifact[] };
+
+export const ARTIFACTS_VERIFIED = new Date(data.verifie).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+export const ARTIFACTS_SOURCE = data.source;
+export const ARTIFACTS: Artifact[] = data.artefacts.map((a) => ({
+  ...a,
+  icon: asset(a.icon),
+  colonnes: a.colonnes.map((c) => ({ ...c, mods: c.mods.map((m) => ({ ...m, icon: asset(m.icon) })) })),
+}));
+
+export interface ArtifactPick { mod: ArtifactMod; colonne: number; raisons: string[] }
+export interface ArtifactAdvice { artifact: Artifact; score: number; picks: ArtifactPick[] }
+
+/**
+ * Artefacts classés pour une arme : un artefact gagne des points s'il met en avant l'élément ou le type
+ * de l'arme, et pour chaque attribut lié à cet élément ou à ce type.
+ */
+export function artifactAdviceFor(weapon: { element: string | null; type: string }): ArtifactAdvice[] {
+  return ARTIFACTS.map((artifact) => {
+    const picks: (ArtifactPick & { score: number })[] = [];
+    artifact.colonnes.forEach((c, colonne) => {
+      for (const mod of c.mods) {
+        const raisons: string[] = [];
+        let score = 0;
+        if (weapon.element && mod.elements.includes(weapon.element)) { raisons.push(`élément ${weapon.element}`); score += 3; }
+        if (mod.armes.includes(weapon.type)) { raisons.push(weapon.type.toLowerCase()); score += 2; }
+        if (score) picks.push({ mod, colonne, raisons, score });
+      }
+    });
+    picks.sort((a, b) => b.score - a.score || a.colonne - b.colonne);
+    const bonus = (weapon.element && artifact.elements.includes(weapon.element) ? 4 : 0) + (artifact.armes.includes(weapon.type) ? 4 : 0);
+    return { artifact, picks, score: bonus + picks.slice(0, 7).reduce((n, p) => n + p.score, 0) };
+  }).sort((a, b) => b.score - a.score);
+}

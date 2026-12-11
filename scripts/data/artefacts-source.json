@@ -1,0 +1,48 @@
+{
+  "source": "https://gamerant.com/destiny-2-all-artifacts-best-perks-monument-of-triumph/",
+  "publie": "2026-06-19",
+  "artefacts": [
+    { "en": "NPA Repulsor Regulator", "origine": "Saison des Profondeurs", "elements": ["Cryo-électrique", "Abyssal", "Filobscur"], "armes": ["Glaive", "Fusil automatique"],
+      "colonnes": [
+        ["Improved Unraveling", "Volatile Flow", "Unto the Breach", "Amped Up", "Thunderous Retort", "Sustained Fire", "Shatter Orbs"],
+        ["Strand Soldier", "Suppressing Glaive", "Protective Breach", "Counter Charge", "Bricks From Beyond", "Overload Grenades", "Targeting Autoloader"],
+        ["Conductive Cosmic Needle", "Shock and Awe", "Supernova", "Squad Goals", "Lightning Strikes Twice", "Passive Aggressive Guard", "Void Weapon Channeling"]
+      ] },
+    { "en": "Queensfoil Censer", "origine": "Saison du Souhait", "elements": ["Solaire", "Stase", "Filobscur"], "armes": ["Lance-roquettes", "Lance-grenades"],
+      "colonnes": [
+        ["Fever and Chill", "Torch", "Heart of the Flame", "Armorsmith", "Wished Into Being", "Kindling Trigger", "Blast Radius"],
+        ["Unraveling Orbs", "Pillar of Ice", "Revitalizing Blast", "Anti-Champion Nosecone", "Dragon's Bite", "Creeping Chill", "Perpetual Destruction"],
+        ["Horde Shuttle", "Hail the Storm", "Rays of Precision", "Solo Operative", "Argent Ordnance", "Frigid Glare", "To Shreds"]
+      ] },
+    { "en": "Hunter's Journal", "origine": "Épisode Échos", "elements": ["Prismatique", "Solaire", "Cryo-électrique", "Abyssal"], "armes": ["Épée", "Fusil de précision", "Fusil automatique"],
+      "colonnes": [
+        ["Elemental Siphon", "Energy Diffusion Substrate", "Creeping Chill", "Press the Advantage", "Threaded Blast", "Incendiary Rifle Rounds", "Sustained Fire"],
+        ["Counter Energy", "Blade Stamina", "Void Hegemony", "Radiant Orbs", "Bad Amplitude", "Solar Fulmination", "Targeting Autoloader"],
+        ["Prismatic Transfer", "Argent Blade", "Expanding Abyss", "Shieldcrush", "Transference", "Sniper's Meditation", "Shock and Awe"]
+      ] },
+    { "en": "Slayer Baron Apothecary Satchel", "origine": "Épisode Revenant", "elements": ["Stase", "Abyssal", "Cryo-électrique"], "armes": ["Lance-grenades", "Fusil à pompe"],
+      "colonnes": [
+        ["Wind Chill", "Crystalline Converter", "Total Carnage", "Power from Pain", "Trace Evidence", "The Thick of It", "Killing Breeze"],
+        ["Frost Renewal", "Hail the Storm", "Debilitating Wave", "Weakened Clear", "Retinal Burn", "Curative Orbs", "Void Renewal"],
+        ["Brain Freeze", "Supernova", "Conductive Cosmic Crystal", "Served Cold", "Kinetic Impacts", "Arc Compounding", "Old God's Rite"]
+      ] },
+    { "en": "Tablet of Ruin", "origine": "Épisode Hérésie", "elements": ["Cryo-électrique", "Filobscur", "Abyssal", "Prismatique"], "armes": ["Fusil à fusion", "Glaive", "Fusil à rayon"],
+      "colonnes": [
+        ["Hold the Line", "Dielectric", "Volatile Marksman", "Unraveling Orbs", "Photonic Flare", "Elemental Siphon", "Perpetual Destruction"],
+        ["Vile Weave", "Maligned Harvest", "Flashover", "Horde Shuttle", "No Bell", "Harsh Refraction", "Gold From Lead"],
+        ["Particle Reconstruction", "Elemental Supercharger", "Heavy Ordnance Regeneration", "Defibrillating Blast", "Void Flux", "Limit Break", "To Shreds"]
+      ] },
+    { "en": "Implement of Curiosity", "origine": "Les Confins du Destin", "elements": ["Solaire", "Stase", "Filobscur", "Cinétique"], "armes": ["Arc de combat", "Épée", "Lance-micro-missiles"],
+      "colonnes": [
+        ["Fever and Chill", "Elemental Benevolence", "Frost Renewal", "Horde Shuttle", "Refresh Threads", "Pack Tactics", "Semi-Auto Striker"],
+        ["Threaded Blast", "Cauterized Darkness", "Elemental Daze", "Shoulder to Shoulder", "Elemental Coalescence", "That Fresh Bullets Smell", "Energy Acceleration"],
+        ["Radiant Shrapnel", "Shieldcrush", "Elemental Overdrive", "Tangled Web", "Frigid Glare", "Iron Lord's Vigor", "Argent Quiver"]
+      ] },
+    { "en": "Encrypted Data Disk", "origine": "Renégats", "elements": ["Cinétique", "Abyssal", "Cryo-électrique"], "armes": ["Épée", "Fusil de précision", "Mitrailleuse"],
+      "colonnes": [
+        ["Press the Advantage", "Kinetic Synthesis", "Reload at Range", "Riposte", "Power from Pain", "Fierce Proxemics", "Rapid Remedy"],
+        ["Dielectric", "Armorsmith", "Counter Energy", "Combination Argent Blade", "Singularity Blade", "Blinding Jolts", "Precision Equity"],
+        ["Elemental Orbs: Arc", "Kinetic Rupture", "Sniper's Meditation", "Sword Storm Combo", "Void Infestation", "Tazer Tag", "Sticker Shock"]
+      ] }
+  ]
+}
