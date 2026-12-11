@@ -106,9 +106,9 @@ async function icon(url, slug) {
 }
 
 const COLUMN_RULES = [
-  'Colonne 1 : utilisable dans les 7 emplacements',
-  'Colonne 2 : seulement dans les 5 derniers emplacements',
-  'Colonne 3 : 2 emplacements au maximum',
+  'Palier ★ : 2 attributs actifs',
+  'Palier ★★ : 3 attributs actifs',
+  'Palier ★★★ : 2 attributs actifs',
 ];
 
 const artefacts = [];

@@ -1,5 +1,5 @@
 import { Link } from 'react-router';
-import { artifactAdviceFor } from '../lib/artifact';
+import { artifactAdviceFor, loadoutFor } from '../lib/artifact';
 
 /** Artefact conseillé pour une arme (selon son élément et son type) et ses meilleurs attributs. */
 export function ArtifactPicks({ weapon }: { weapon: { element: string | null; type: string } }) {
@@ -18,19 +18,25 @@ export function ArtifactPicks({ weapon }: { weapon: { element: string | null; ty
           <p className="text-xs text-ink-3">{best.artifact.origine} · {best.artifact.elements.join(', ')} · {best.artifact.armes.join(', ')}</p>
         </div>
       </div>
-      {best.picks.length > 0 && (
-        <ul className="flex flex-col gap-2">
-          {best.picks.slice(0, 5).map(({ mod, colonne, raisons }) => (
-            <li key={mod.nomEn} className="flex gap-2.5">
-              {mod.icon && <img src={mod.icon} alt="" className="h-9 w-9 shrink-0 rounded border border-line bg-surface" />}
-              <div className="min-w-0">
-                <p className="font-semibold text-ink">{mod.nom} <span className="text-xs font-normal text-ink-3">· colonne {colonne + 1} · pour {raisons.join(' et ')}</span></p>
-                <p className="text-xs text-ink-2">{mod.description}</p>
-              </div>
-            </li>
-          ))}
-        </ul>
-      )}
+      <p className="text-xs text-ink-3">Sélection de 7 attributs, placés comme en jeu : emplacements 1-2 ★, 3-5 ★ ou ★★, 6-7 tous paliers.</p>
+      <ol className="flex flex-col gap-3">
+        {loadoutFor(best).map((slots, n) => slots.length > 0 && (
+          <li key={n}>
+            <p className="mb-1 text-xs font-semibold text-ink-3">Palier {'★'.repeat(n + 1)} · {slots.length}</p>
+            <ul className="flex flex-col gap-2">
+              {slots.map(({ mod, raisons }) => (
+                <li key={mod.nomEn} className="flex gap-2.5">
+                  {mod.icon && <img src={mod.icon} alt="" className="h-9 w-9 shrink-0 rounded border border-line bg-surface" />}
+                  <div className="min-w-0">
+                    <p className="font-semibold text-ink">{mod.nom} <span className="text-xs font-normal text-ink-3">· {raisons.length ? `pour ${raisons.join(' et ')}` : 'polyvalent'}</span></p>
+                    <p className="text-xs text-ink-2">{mod.description}</p>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </li>
+        ))}
+      </ol>
       {second && second.score > 0 && (
         <p className="text-xs text-ink-3">
           Autre bon choix : <Link to={`/artefact?a=${second.artifact.slug}`} className="underline underline-offset-2 hover:text-gold">{second.artifact.nom}</Link>.

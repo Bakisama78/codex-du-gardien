@@ -21,7 +21,7 @@
    "actif": false,
    "colonnes": [
     {
-     "titre": "Colonne 1 : utilisable dans les 7 emplacements",
+     "titre": "Palier ★ : 2 attributs actifs",
      "mods": [
       {
        "nom": "Effilochage amélioré",
@@ -101,7 +101,7 @@
      ]
     },
     {
-     "titre": "Colonne 2 : seulement dans les 5 derniers emplacements",
+     "titre": "Palier ★★ : 3 attributs actifs",
      "mods": [
       {
        "nom": "Soldat de filobscur",
@@ -182,7 +182,7 @@
      ]
     },
     {
-     "titre": "Colonne 3 : 2 emplacements au maximum",
+     "titre": "Palier ★★★ : 2 attributs actifs",
      "mods": [
       {
        "nom": "Aiguille cosmique conductrice",
@@ -288,7 +288,7 @@
    "actif": false,
    "colonnes": [
     {
-     "titre": "Colonne 1 : utilisable dans les 7 emplacements",
+     "titre": "Palier ★ : 2 attributs actifs",
      "mods": [
       {
        "nom": "Fièvre et frisson",
@@ -370,7 +370,7 @@
      ]
     },
     {
-     "titre": "Colonne 2 : seulement dans les 5 derniers emplacements",
+     "titre": "Palier ★★ : 3 attributs actifs",
      "mods": [
       {
        "nom": "Orbes effilochants",
@@ -453,7 +453,7 @@
      ]
     },
     {
-     "titre": "Colonne 3 : 2 emplacements au maximum",
+     "titre": "Palier ★★★ : 2 attributs actifs",
      "mods": [
       {
        "nom": "Transport de horde",
@@ -556,7 +556,7 @@
    "actif": false,
    "colonnes": [
     {
-     "titre": "Colonne 1 : utilisable dans les 7 emplacements",
+     "titre": "Palier ★ : 2 attributs actifs",
      "mods": [
       {
        "nom": "Siphon élémentaire",
@@ -638,7 +638,7 @@
      ]
     },
     {
-     "titre": "Colonne 2 : seulement dans les 5 derniers emplacements",
+     "titre": "Palier ★★ : 3 attributs actifs",
      "mods": [
       {
        "nom": "Énergie de contre",
@@ -720,7 +720,7 @@
      ]
     },
     {
-     "titre": "Colonne 3 : 2 emplacements au maximum",
+     "titre": "Palier ★★★ : 2 attributs actifs",
      "mods": [
       {
        "nom": "Transfert prismatique",
@@ -826,7 +826,7 @@
    "actif": false,
    "colonnes": [
     {
-     "titre": "Colonne 1 : utilisable dans les 7 emplacements",
+     "titre": "Palier ★ : 2 attributs actifs",
      "mods": [
       {
        "nom": "Vent glacé",
@@ -905,7 +905,7 @@
      ]
     },
     {
-     "titre": "Colonne 2 : seulement dans les 5 derniers emplacements",
+     "titre": "Palier ★★ : 3 attributs actifs",
      "mods": [
       {
        "nom": "Renouveau glacé",
@@ -997,7 +997,7 @@
      ]
     },
     {
-     "titre": "Colonne 3 : 2 emplacements au maximum",
+     "titre": "Palier ★★★ : 2 attributs actifs",
      "mods": [
       {
        "nom": "Gel cérébral",
@@ -1106,7 +1106,7 @@
    "actif": false,
    "colonnes": [
     {
-     "titre": "Colonne 1 : utilisable dans les 7 emplacements",
+     "titre": "Palier ★ : 2 attributs actifs",
      "mods": [
       {
        "nom": "Tenir bon",
@@ -1190,7 +1190,7 @@
      ]
     },
     {
-     "titre": "Colonne 2 : seulement dans les 5 derniers emplacements",
+     "titre": "Palier ★★ : 3 attributs actifs",
      "mods": [
       {
        "nom": "Tissage ignoble",
@@ -1270,7 +1270,7 @@
      ]
     },
     {
-     "titre": "Colonne 3 : 2 emplacements au maximum",
+     "titre": "Palier ★★★ : 2 attributs actifs",
      "mods": [
       {
        "nom": "Reconstruction de particules",
@@ -1374,7 +1374,7 @@
    "actif": true,
    "colonnes": [
     {
-     "titre": "Colonne 1 : utilisable dans les 7 emplacements",
+     "titre": "Palier ★ : 2 attributs actifs",
      "mods": [
       {
        "nom": "Fièvre et frisson",
@@ -1456,7 +1456,7 @@
      ]
     },
     {
-     "titre": "Colonne 2 : seulement dans les 5 derniers emplacements",
+     "titre": "Palier ★★ : 3 attributs actifs",
      "mods": [
       {
        "nom": "Explosion entrelacée",
@@ -1534,7 +1534,7 @@
      ]
     },
     {
-     "titre": "Colonne 3 : 2 emplacements au maximum",
+     "titre": "Palier ★★★ : 2 attributs actifs",
      "mods": [
       {
        "nom": "Mitraille rayonnante",
@@ -1641,7 +1641,7 @@
    "actif": false,
    "colonnes": [
     {
-     "titre": "Colonne 1 : utilisable dans les 7 emplacements",
+     "titre": "Palier ★ : 2 attributs actifs",
      "mods": [
       {
        "nom": "Profiter de l'avantage",
@@ -1722,7 +1722,7 @@
      ]
     },
     {
-     "titre": "Colonne 2 : seulement dans les 5 derniers emplacements",
+     "titre": "Palier ★★ : 3 attributs actifs",
      "mods": [
       {
        "nom": "Diélectrique",
@@ -1800,7 +1800,7 @@
      ]
     },
     {
-     "titre": "Colonne 3 : 2 emplacements au maximum",
+     "titre": "Palier ★★★ : 2 attributs actifs",
      "mods": [
       {
        "nom": "Orbes élémentaires : cryo-électriques",

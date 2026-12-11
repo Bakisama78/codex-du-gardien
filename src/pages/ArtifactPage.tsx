@@ -1,7 +1,8 @@
 import { useSearchParams } from 'react-router';
-import { ARTIFACTS, ARTIFACTS_SOURCE, ARTIFACTS_VERIFIED, type ArtifactMod } from '../lib/artifact';
+import { ARTIFACTS, ARTIFACTS_SOURCE, ARTIFACTS_VERIFIED } from '../lib/artifact';
 import { ELEMENT_COLORS, ELEMENTS } from '../lib/exotics';
 import { PageHeader } from '../components/Layout';
+import { ArtifactGrid } from '../components/ArtifactGrid';
 
 const color = (e: string) => ELEMENT_COLORS[e] ?? '#C9B8FF';
 
@@ -15,12 +16,11 @@ export function ArtifactPage() {
     for (const [k, v] of Object.entries(patch)) (v ? next.set(k, v) : next.delete(k));
     setParams(next, { replace: true });
   };
-  const match = (m: ArtifactMod) => !element || m.elements.includes(element);
 
   return (
     <div className="mx-auto max-w-[1400px] px-4 py-8 sm:px-6 sm:py-10">
       <PageHeader eyebrow="Artefact" title="Les 7 artefacts">
-        Depuis la mise à jour « Monument des Triomphes » (9 juin 2026), 7 artefacts sont disponibles en même temps. Choisis-en un, puis un élément pour voir les attributs qui vont avec.
+        Depuis la mise à jour « Monument des Triomphes » (9 juin 2026), 7 artefacts sont disponibles en même temps. Chacun a 3 paliers de 7 attributs et 7 emplacements : les 2 premiers acceptent les attributs ★, les 3 suivants ★ ou ★★, les 2 derniers tous les paliers. Choisis un artefact, puis un élément pour faire ressortir les attributs qui vont avec.
       </PageHeader>
 
       <ul className="mb-6 grid gap-2 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-7" aria-label="Artefacts">
@@ -63,38 +63,7 @@ export function ArtifactPage() {
         ))}
       </div>
 
-      <div className="grid gap-6 lg:grid-cols-3">
-        {current.colonnes.map((c, n) => {
-          const mods = c.mods.filter(match);
-          return (
-            <section key={n} aria-labelledby={`col-${n}`}>
-              <h3 id={`col-${n}`} className="mb-1 text-xl font-bold">Colonne {n + 1}</h3>
-              <p className="mb-3 text-xs text-ink-3">{c.titre.replace(/^Colonne \d : /, '')}</p>
-              {mods.length ? (
-                <ul className="flex flex-col gap-2">
-                  {mods.map((m) => (
-                    <li key={m.nomEn} className="panel flex gap-3 p-3">
-                      {m.icon && <img src={m.icon} alt="" className="h-11 w-11 shrink-0 rounded border border-line bg-bg" />}
-                      <div className="min-w-0">
-                        <p className="font-display text-base leading-tight font-bold">{m.nom}</p>
-                        <p className="mt-1 text-sm text-ink-2">{m.description}</p>
-                        {(m.elements.length > 0 || m.armes.length > 0) && (
-                          <p className="mt-1.5 flex flex-wrap gap-1.5 text-xs">
-                            {m.elements.map((e) => <span key={e} className="rounded-full border px-1.5" style={{ borderColor: `${color(e)}80`, color: color(e) }}>{e}</span>)}
-                            {m.armes.map((w) => <span key={w} className="rounded-full border border-line px-1.5 text-ink-3">{w}</span>)}
-                          </p>
-                        )}
-                      </div>
-                    </li>
-                  ))}
-                </ul>
-              ) : (
-                <p className="text-sm text-ink-3">Aucun attribut lié à cet élément dans cette colonne.</p>
-              )}
-            </section>
-          );
-        })}
-      </div>
+      <ArtifactGrid key={current.slug} artifact={current} element={element} />
 
       <p className="mt-8 text-xs text-ink-3">
         Composition des artefacts : <a href={ARTIFACTS_SOURCE} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-gold">GameRant (19 juin 2026)</a>.

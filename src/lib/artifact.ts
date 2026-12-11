@@ -64,3 +64,54 @@ export function artifactAdviceFor(weapon: { element: string | null; type: string
     return { artifact, picks, score: bonus + picks.slice(0, 7).reduce((n, p) => n + p.score, 0) };
   }).sort((a, b) => b.score - a.score);
 }
+
+/**
+ * Emplacements de l'artefact (comme en jeu) : 7 au total. Les emplacements 1 et 2 n'acceptent que des
+ * attributs ★, les 3 à 5 ★ ou ★★, les 6 et 7 tous les paliers. D'où : 2 attributs ★★★ au plus et
+ * 5 attributs ★★ ou ★★★ au plus.
+ */
+export const SLOT_MAX_TIER = [0, 0, 1, 1, 1, 2, 2] as const;
+export const MAX_TOTAL = 7;
+
+/** Vrai si l'on peut ajouter un attribut de ce palier (0 = ★, 1 = ★★, 2 = ★★★) à ceux déjà choisis. */
+export function canAdd(tiers: number[], tier: number): boolean {
+  const all = [...tiers, tier];
+  if (all.length > MAX_TOTAL) return false;
+  for (let p = 1; p <= 2; p++) {
+    if (all.filter((t) => t >= p).length > SLOT_MAX_TIER.filter((m) => m >= p).length) return false;
+  }
+  return true;
+}
+
+/** Place les attributs choisis dans les 7 emplacements : les plus hauts paliers dans les derniers. */
+export function placeInSlots<T extends { tier: number }>(items: T[]): (T | null)[] {
+  const slots: (T | null)[] = Array(MAX_TOTAL).fill(null);
+  for (const it of [...items].sort((a, b) => b.tier - a.tier)) {
+    for (let i = MAX_TOTAL - 1; i >= 0; i--) {
+      if (!slots[i] && SLOT_MAX_TIER[i] >= it.tier) { slots[i] = it; break; }
+    }
+  }
+  return slots;
+}
+
+export interface LoadoutSlot { mod: ArtifactMod; raisons: string[] }
+
+/**
+ * Sélection de 7 attributs pour une arme dans un artefact, en respectant les emplacements :
+ * d'abord les attributs liés à l'élément ou au type de l'arme (les mieux notés), puis des attributs
+ * polyvalents (sans élément), des paliers hauts vers les bas. Renvoie la sélection par palier.
+ */
+export function loadoutFor(advice: ArtifactAdvice): LoadoutSlot[][] {
+  const tiers: number[] = [];
+  const byTier: LoadoutSlot[][] = [[], [], []];
+  const add = (tier: number, slot: LoadoutSlot) => {
+    if (byTier[tier].some((s) => s.mod.nomEn === slot.mod.nomEn) || !canAdd(tiers, tier)) return;
+    tiers.push(tier);
+    byTier[tier].push(slot);
+  };
+  for (const p of advice.picks) add(p.colonne, { mod: p.mod, raisons: p.raisons });
+  for (let tier = 2; tier >= 0; tier--) {
+    for (const mod of advice.artifact.colonnes[tier]?.mods ?? []) if (!mod.elements.length) add(tier, { mod, raisons: [] });
+  }
+  return byTier;
+}
