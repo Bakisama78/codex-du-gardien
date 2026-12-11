@@ -1,6 +1,6 @@
 // Armes et armures exotiques (noms et perks en français, nom anglais en rappel), tirées du manifest.
 // Arme : itemType 3, tierType 6 ; perks = plugs « intrinsics » et « frames » de ses sockets.
-// Armure : itemType 2, tierType 6 ; perk = plug « intrinsics » exotique.
+// Armure : itemType 2, tierType 6 ; perk = plug « intrinsics » exotique (ou « enhancements.exotic.* » pour les Éons).
 // Source de l'arme : DestinyCollectibleDefinition.sourceString.
 // Catalyseur : objet « Catalyseur de <arme> » (effet = ses perks visibles) et triomphe du même nom
 // (stateInfo.obscuredDescription = où l'obtenir, description = comment le débloquer).
@@ -70,7 +70,7 @@ export async function buildExotics({ ROOT, itemsFr, itemsEn, collectibles, sandb
   const plugsOf = (i, cats) =>
     (i.sockets?.socketEntries ?? [])
       .map((s) => itemsFr[s.singleInitialItemHash])
-      .filter((p) => p?.displayProperties?.name && cats.includes(p.plug?.plugCategoryIdentifier))
+      .filter((p) => p?.displayProperties?.name && cats.some((c) => (c.endsWith('.') ? p.plug?.plugCategoryIdentifier?.startsWith(c) : p.plug?.plugCategoryIdentifier === c)))
       .map((p) => ({ nom: clean(p.displayProperties.name), description: clean(p.displayProperties.description) }))
       .filter((p, idx, arr) => p.description && arr.findIndex((q) => q.nom === p.nom) === idx);
 
@@ -111,7 +111,8 @@ export async function buildExotics({ ROOT, itemsFr, itemsEn, collectibles, sandb
   const armors = [];
   for (const [h, i] of dedupe(all.filter(([, i]) => i.itemType === 2 && CLASSES[i.classType] && PIECES[i.itemSubType]))) {
     const slug = slugify(i.displayProperties.name);
-    const perk = plugsOf(i, ['intrinsics'])[0] ?? null;
+    // Gants des Éons : leur atout est un plug « enhancements.exotic.aeon_* » et non « intrinsics ».
+    const perk = plugsOf(i, ['intrinsics'])[0] ?? plugsOf(i, ['enhancements.exotic.'])[0] ?? null;
     if (!perk) continue;
     armors.push({
       hash: Number(h),

@@ -5463,6 +5463,20 @@
    "screenshot": "/images/exotiques/armures/equilibre-des-forces.jpg"
   },
   {
+   "hash": 859709617,
+   "slug": "esprit-des-eons",
+   "nom": "Esprit des Éons",
+   "nomEn": "Aeon Soul",
+   "classe": "arcaniste",
+   "piece": "gants",
+   "perk": {
+    "nom": "Culte de la force",
+    "description": "Vous vous spécialisez dans le châtiment de combattants puissants afin qu'ils ne puissent pas blesser vos alliés."
+   },
+   "icon": "/images/exotiques/armures/esprit-des-eons-icon.jpg",
+   "screenshot": "/images/exotiques/armures/esprit-des-eons.jpg"
+  },
+  {
    "hash": 2100136540,
    "slug": "essaimeurs",
    "nom": "Essaimeurs",
@@ -6485,6 +6499,20 @@
    "screenshot": "/images/exotiques/armures/renfort-de-canon-a-contact-ponctuel.jpg"
   },
   {
+   "hash": 796577360,
+   "slug": "resilience-des-eons",
+   "nom": "Résilience des éons",
+   "nomEn": "Aeon Safe",
+   "classe": "titan",
+   "piece": "gants",
+   "perk": {
+    "nom": "Culte de la force",
+    "description": "Vous vous spécialisez dans le châtiment de combattants puissants afin qu'ils ne puissent pas blesser vos alliés."
+   },
+   "icon": "/images/exotiques/armures/resilience-des-eons-icon.jpg",
+   "screenshot": "/images/exotiques/armures/resilience-des-eons.jpg"
+  },
+  {
    "hash": 3960926756,
    "slug": "rodeur-nocturne",
    "nom": "Rôdeur nocturne",
@@ -6679,6 +6707,20 @@
    },
    "icon": "/images/exotiques/armures/veillee-de-cendre-icon.jpg",
    "screenshot": "/images/exotiques/armures/veillee-de-cendre.jpg"
+  },
+  {
+   "hash": 2615220262,
+   "slug": "velocite-des-eons",
+   "nom": "Vélocité des Éons",
+   "nomEn": "Aeon Swift",
+   "classe": "chasseur",
+   "piece": "gants",
+   "perk": {
+    "nom": "Culte de la force",
+    "description": "Vous vous spécialisez dans le châtiment de combattants puissants afin qu'ils ne puissent pas blesser vos alliés."
+   },
+   "icon": "/images/exotiques/armures/velocite-des-eons-icon.jpg",
+   "screenshot": "/images/exotiques/armures/velocite-des-eons.jpg"
   },
   {
    "hash": 4035625646,
