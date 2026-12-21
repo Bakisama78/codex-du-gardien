@@ -266,7 +266,7 @@
   {
     "set": "Wildwood",
     "famille": "Planète / événement",
-    "source": "ZME (EDZ)",
+    "source": "ZME (EDZ) · secteurs oubliés et événements publics",
     "bonus2_nom": "Watchtower",
     "bonus2_effet": "Les kills de précision en visée donnent de la résistance aux dégâts tant que tu restes en visée.",
     "bonus4_nom": "Field Expertise",
@@ -277,7 +277,7 @@
   {
     "set": "Exodus Down",
     "famille": "Planète / événement",
-    "source": "Nessus",
+    "source": "Nessus · secteurs oubliés et événements publics",
     "bonus2_nom": "Emergency Electromagnet",
     "bonus2_effet": "Quand ton bouclier casse, tu aspires les orbes et munitions proches.",
     "bonus4_nom": "Repurposed Charge",
@@ -288,7 +288,7 @@
   {
     "set": "Dreambane",
     "famille": "Planète / événement",
-    "source": "Lune",
+    "source": "Lune · secteurs oubliés et événements publics",
     "bonus2_nom": "Nightmarish Power",
     "bonus2_effet": "Tuer des cibles coriaces donne de l'Essence instable, qui booste grenade et mêlée.",
     "bonus4_nom": "Nightmarish Resilience",
@@ -299,7 +299,7 @@
   {
     "set": "Crystocrene",
     "famille": "Planète / événement",
-    "source": "Europe",
+    "source": "Europe · secteurs oubliés et événements publics",
     "bonus2_nom": "Resupply",
     "bonus2_effet": "Après une pause hors combat, ton prochain kill donne des munitions et un Orbe.",
     "bonus4_nom": "From the Storm",
@@ -310,7 +310,7 @@
   {
     "set": "Reverie Dawn",
     "famille": "Planète / événement",
-    "source": "Cité des Rêves",
+    "source": "Cité des Rêves · secteurs oubliés et événements publics",
     "bonus2_nom": "A Wish for Protection",
     "bonus2_effet": "Un gros coup reçu crée un Vœu protecteur : moins de dégâts, meilleur rechargement et stabilité.",
     "bonus4_nom": "A Wish Fulfilled",
@@ -321,7 +321,7 @@
   {
     "set": "Veritas",
     "famille": "Planète / événement",
-    "source": "Monde du Trône",
+    "source": "Monde du Trône · secteurs oubliés et événements publics",
     "bonus2_nom": "Lucent Transmutation",
     "bonus2_effet": "Exécutions ou kills de mêlée enchaînés créent un pickup élémentaire de ta sous-classe.",
     "bonus4_nom": "Lucent Tithes",
@@ -332,7 +332,7 @@
   {
     "set": "Thunderhead",
     "famille": "Planète / événement",
-    "source": "Néomuna",
+    "source": "Néomuna · secteurs oubliés et événements publics",
     "bonus2_nom": "License to Thrill",
     "bonus2_effet": "Grenades ou missiles Nanotech : résistance cumulable aux dégâts à bout portant.",
     "bonus4_nom": "Lethal Weave",
@@ -343,7 +343,7 @@
   {
     "set": "First Ascent",
     "famille": "Planète / événement",
-    "source": "Cœur pâle",
+    "source": "Cœur pâle · secteurs oubliés et événements publics",
     "bonus2_nom": "Stack 'Em Up",
     "bonus2_effet": "Tuer avec des éléments variés accélère le gain d'énergie de Transcendance.",
     "bonus4_nom": "Burn 'Em Down",
