@@ -11,6 +11,8 @@ import { ArmorImage } from './ArmorImage';
 import { ClassToggle } from './ClassToggle';
 import { FamilyBadge, MetaBadge } from './Badges';
 import { Icon } from './Icon';
+import { DoctrinePlan } from './DoctrinePlan';
+import { DOCTRINE_COLORS, planDoctrine } from '../lib/doctrines';
 
 export function ElementBadge({ element }: { element: string | null }) {
   if (!element) return null;
@@ -34,6 +36,9 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
   const exotic: ScoredArmor | undefined = exotics[Math.min(pick, exotics.length - 1)];
   const combo = suggestCombo(reco.sets, exotic);
   const subclass = weapon.element && weapon.element !== 'Cinétique' ? weapon.element : exotic?.element ?? null;
+  const docText = [...weapon.perks.map((p) => `${p.nom} ${p.description}`), exotic ? `${exotic.armor.perk.nom} ${exotic.armor.perk.description}` : ''].join(' ');
+  const docWhy = subclass ? (weapon.element === subclass ? "même élément que l'arme" : "élément de l'armure exotique") : undefined;
+  const plan = planDoctrine(cls, subclass, docText, docWhy);
   const [, setDraft] = useDraft();
   const navigate = useNavigate();
   // Armes légendaires pour les deux autres emplacements : on évite celui de l'exotique.
@@ -86,7 +91,7 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
         <div className="panel flex flex-col gap-4 border-gold/40 p-5">
           <p className="label text-gold">Combinaison proposée · {classLabel(cls)}</p>
           <ul className="grid gap-3 sm:grid-cols-3">
-            <ComboItem label="Sous-classe" value={subclass ?? 'Au choix'} hint={subclass ? (weapon.element === subclass ? "même élément que l'arme" : "élément de l'armure exotique") : "arme cinétique : choisis selon l'exotique"} color={subclass ? ELEMENT_COLORS[subclass] : undefined} />
+            <ComboItem label="Doctrine" value={plan ? `${plan.doctrine.element} · ${plan.doctrine.nom}` : 'Au choix'} hint={plan ? `Super : ${plan.super.item.nom} ; aspects : ${plan.aspects.map((a) => a.item.nom).join(' + ')}` : "arme cinétique : choisis selon l'exotique"} color={plan ? DOCTRINE_COLORS[plan.doctrine.element] : undefined} />
             <ComboItem label={`Exotique${exotic ? ` · ${pieceLabel(exotic.armor.piece)}` : ''}`} value={exotic?.armor.nom ?? 'Aucune trouvée'} hint={exotic ? exotic.reasons.map((r) => r.text).join(', ') : 'aucune armure exotique ne cite cette arme'} />
             <ComboItem
               label={combo.mix ? 'Sets · mix 2 + 2' : 'Set · 4 pièces'}
@@ -101,6 +106,8 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
       )}
 
       {/* Armures exotiques */}
+      <DoctrinePlan classe={cls} element={subclass} text={docText} why={docWhy} id="arme-doctrine" />
+
       <section aria-labelledby="exo-armures">
         <h3 id="exo-armures" className="mb-3 text-2xl font-bold">Armures exotiques qui vont avec · {classLabel(cls)}</h3>
         {exotics.length === 0 ? (

@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { altText, classLabel, coverPiece, pieceLabel } from '../lib/data';
-import { ELEMENT_COLORS, recommendForArmor, suggestCombo, type ExoticArmor } from '../lib/exotics';
+import { recommendForArmor, suggestCombo, type ExoticArmor } from '../lib/exotics';
 import { legendaryWeapons } from '../lib/legendaries';
 import { EMPTY_SLOTS, useDraft } from '../hooks/useStore';
 import { ArmorImage } from './ArmorImage';
@@ -11,6 +11,8 @@ import { Icon } from './Icon';
 import { ElementBadge } from './WeaponBuild';
 import { LegendaryList, ObtainInfo } from './BuildBits';
 import { ChampionBadge } from './ChampionBadge';
+import { DoctrinePlan } from './DoctrinePlan';
+import { DOCTRINE_COLORS, planDoctrine } from '../lib/doctrines';
 
 /** Build proposé autour d'une armure exotique : arme exotique, armes légendaires, artefact, sets, doctrine. */
 export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
@@ -22,6 +24,9 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
   const legendaries = useMemo(() => legendaryWeapons({ types, element: doctrine, limit: 6 }), [types.join(), doctrine]); // eslint-disable-line react-hooks/exhaustive-deps
   const combo = suggestCombo(reco.sets, { armor, score: 1, reasons: [], element: reco.element });
   const cls = armor.classe;
+  const docText = `${armor.perk.nom} ${armor.perk.description}`;
+  const docWhy = reco.element ? "élément cité par l'armure" : doctrine ? "élément de l'arme exotique conseillée" : undefined;
+  const plan = planDoctrine(cls, doctrine, docText, docWhy);
   const [, setDraft] = useDraft();
   const navigate = useNavigate();
 
@@ -57,7 +62,7 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
       <div className="panel flex flex-col gap-4 border-gold/40 p-5">
         <p className="label text-gold">En bref, pour être opérationnel</p>
         <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          <Item label="Doctrine" value={doctrine ?? 'Au choix'} hint={reco.element ? "élément cité par l'armure" : doctrine ? "élément de l'arme exotique" : "l'armure ne cite pas d'élément"} color={doctrine ? ELEMENT_COLORS[doctrine] : undefined} />
+          <Item label="Doctrine" value={plan ? `${plan.doctrine.element} · ${plan.doctrine.nom}` : 'Au choix'} hint={plan ? `Super : ${plan.super.item.nom} ; aspects : ${plan.aspects.map((a) => a.item.nom).join(' + ')}` : "l'armure ne cite pas d'élément"} color={plan ? DOCTRINE_COLORS[plan.doctrine.element] : undefined} />
           <Item label="Arme exotique" value={weapon?.weapon.nom ?? 'Au choix'} hint={weapon ? weapon.reasons.map((r) => r.text).join(', ') : "aucune arme exotique n'est citée"} />
           <Item label="Arme légendaire" value={legendaries[0]?.nom ?? 'Au choix'} hint={legendaries[0] ? `${legendaries[0].type} · ${legendaries[0].activites[0] ? legendaries[0].activites[0].nom : ''}` : 'aucune arme de raid ou donjon de ce type'} />
           <Item label={combo?.mix ? 'Sets · 2 + 2' : 'Set · 4 pièces'} value={combo ? (combo.mix && combo.second ? `${combo.main.set.nom} + ${combo.second.set.nom}` : combo.main.set.nom) : 'Au choix'} hint={combo ? combo.main.reasons.map((r) => r.text).join(', ') : "aucun set n'a d'effet lié"} />
@@ -71,6 +76,8 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
 
       {/* Artefact */}
       {(doctrine || types.length > 0) && <ArtifactPicks weapon={{ element: doctrine, type: types[0] ?? '' }} />}
+
+      <DoctrinePlan classe={cls} element={doctrine} text={docText} why={docWhy} id="armure-doctrine" />
 
       {/* Armes exotiques */}
       <section aria-labelledby="armure-armes">

@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { getApiKey } from './env.mjs';
 import { buildFrenchData } from './french-data.mjs';
 import { buildExotics } from './exotics-data.mjs';
+import { buildDoctrines } from './doctrines-data.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CACHE = path.join(ROOT, '.cache', 'manifest');
@@ -15,6 +16,7 @@ const OUT_IMG = path.join(ROOT, 'public', 'images');
 const OUT_JSON = path.join(ROOT, 'src', 'data', 'images.json');
 const OUT_FR = path.join(ROOT, 'src', 'data', 'fr.json');
 const OUT_EXO = path.join(ROOT, 'src', 'data', 'exotiques.json');
+const OUT_DOC = path.join(ROOT, 'src', 'data', 'doctrines.json');
 const BASE = 'https://www.bungie.net';
 const PAUSE_MS = 80;
 
@@ -205,6 +207,17 @@ async function main() {
     seasons: await loadTable(frPaths, version, 'DestinySeasonDefinition', 'fr'),
   });
   fs.writeFileSync(OUT_EXO, JSON.stringify(exo, null, 1));
+
+  console.log('6. Doctrines (super, aspects, fragments)…');
+  const docErrors = [];
+  const doctrines = await buildDoctrines({
+    ROOT, download, report: docErrors, itemsEn: items,
+    itemsFr: await loadTable(frPaths, version, 'DestinyInventoryItemDefinition', 'fr'),
+    sandboxPerks: await loadTable(frPaths, version, 'DestinySandboxPerkDefinition', 'fr'),
+    plugSets: await loadTable(manifest.jsonWorldComponentContentPaths.en, version, 'DestinyPlugSetDefinition'),
+  });
+  fs.writeFileSync(OUT_DOC, JSON.stringify(doctrines, null, 1));
+  console.log(`Doctrines : ${doctrines.length}${docErrors.length ? ' ; erreurs : ' + docErrors.join(', ') : ''}`);
 
   console.log('\n===== RAPPORT =====');
   console.log(`Manifest              : ${version}`);

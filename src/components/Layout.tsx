@@ -13,6 +13,7 @@ const NAV: NavItem[] = [
   ] },
   { to: '/sets', label: 'Catalogue' },
   { to: '/exotiques', label: 'Exotiques' },
+  { to: '/doctrines', label: 'Doctrine' },
   { to: '/artefact', label: 'Artefact' },
   { to: '/envie', label: 'Trouve ton set' },
   { to: '/builder', label: 'Builds', children: [
