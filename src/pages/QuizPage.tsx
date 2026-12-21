@@ -1,7 +1,7 @@
 import { useMemo, useRef, useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router';
-import { altText, CLASSES, classLabel, coverPiece, fold, pieceLabel, type ClassKey } from '../lib/data';
-import { ARMORS, ELEMENT_COLORS, sortieLabel, suggestCombo, WEAPON_TYPES, WEAPONS, type ExoticArmor, type ExoticWeapon } from '../lib/exotics';
+import { altText, CLASSES, classLabel, coverPiece, fold, PIECES, pieceLabel, type ClassKey } from '../lib/data';
+import { ARMORS, ELEMENT_COLORS, ELEMENTS, elementIn, WEAPON_SLOTS, sortieLabel, suggestCombo, WEAPON_TYPES, WEAPONS, type ExoticArmor, type ExoticWeapon } from '../lib/exotics';
 import { ACTIVITIES, DOCTRINES, quizResult, STYLES, type ActivityKey, type Doctrine, type Pick, type QuizAnswers, type StyleKey } from '../lib/quiz';
 import { loadoutFor } from '../lib/artifact';
 import { availabilityOf, STATUS_COLOR } from '../lib/availability';
@@ -18,7 +18,7 @@ const EMPTY: Draft = { classe: null, doctrine: null, activite: null, style: null
 const STEPS = ['Classe', 'Doctrine', 'Activité', 'Style', "Type d'arme", 'Tes exotiques'] as const;
 const DOCTRINE_COLOR: Record<string, string> = { ...ELEMENT_COLORS, Prismatique: '#F2A6E8' };
 
-/** Questionnaire « Où trouver » : quelques questions, puis un build complet et où trouver chaque pièce. */
+/** Questionnaire « Guide pour les nuls » : quelques questions, puis un build complet et où trouver chaque pièce. */
 export function QuizPage() {
   const { guardian } = useGuardian();
   const [draft, setDraft] = useLocalStorage<Draft>('d2a:questionnaire', { ...EMPTY, classe: guardian });
@@ -41,7 +41,7 @@ export function QuizPage() {
 
   return (
     <div className="mx-auto max-w-[900px] px-4 py-8 sm:px-6 sm:py-10">
-      <PageHeader eyebrow="Où trouver" title="Ton build en 6 questions">
+      <PageHeader eyebrow="Guide pour les nuls" title="Ton build en 6 questions">
         Réponds à quelques questions : on te propose les exotiques, les armes et armures légendaires et l'artefact qui vont ensemble, et surtout où les trouver.
       </PageHeader>
 
@@ -120,18 +120,60 @@ function OwnedPicker({ classe }: { classe: ClassKey }) {
   const [q, setQ] = useState('');
   const [kind, setKind] = useState<'armures' | 'armes'>('armures');
   const list: (ExoticArmor | ExoticWeapon)[] = kind === 'armures' ? ARMORS.filter((a) => a.classe === classe) : WEAPONS;
-  const shown = list.filter((x) => !q || fold(`${x.nom} ${x.nomEn ?? ''}`).includes(fold(q)));
+  // Filtres faciles : doctrine, emplacement et type (armes) ; doctrine et pièce (armures). Plusieurs choix par ligne.
+  const [sel, setSel] = useState<Record<string, string[]>>({});
+  const facets: Record<string, (x: ExoticArmor | ExoticWeapon) => string | null> = kind === 'armes'
+    ? { doctrine: (x) => (x as ExoticWeapon).element ?? null, emplacement: (x) => (x as ExoticWeapon).emplacement ?? null, type: (x) => (x as ExoticWeapon).type }
+    : { doctrine: (x) => elementIn(`${(x as ExoticArmor).perk.nom} ${(x as ExoticArmor).perk.description}`), piece: (x) => (x as ExoticArmor).piece };
+  const keys = Object.keys(facets);
+  const okFor = (x: ExoticArmor | ExoticWeapon, k: string) => !sel[k]?.length || sel[k].includes(facets[k](x) ?? '');
+  const byText = list.filter((x) => !q || fold(`${x.nom} ${x.nomEn ?? ''}`).includes(fold(q)));
+  const shown = byText.filter((x) => keys.every((k) => okFor(x, k)));
+  const count = (k: string, v: string) => byText.filter((x) => facets[k](x) === v && keys.every((o) => o === k || okFor(x, o))).length;
+  const flip = (k: string, v: string) => setSel((s) => ({ ...s, [k]: s[k]?.includes(v) ? s[k].filter((x) => x !== v) : [...(s[k] ?? []), v] }));
+  const nSel = keys.reduce((n, k) => n + (sel[k]?.length ?? 0), 0);
+  const rows: { key: string; label: string; options: { v: string; label: string; color?: string }[] }[] = [
+    { key: 'doctrine', label: 'Doctrine', options: ELEMENTS.filter((e) => kind === 'armes' || e !== 'Cinétique').map((e) => ({ v: e, label: e, color: ELEMENT_COLORS[e] })) },
+    ...(kind === 'armes'
+      ? [{ key: 'emplacement', label: 'Emplacement', options: WEAPON_SLOTS.map((v) => ({ v, label: v })) }, { key: 'type', label: "Type d'arme", options: WEAPON_TYPES.map((v) => ({ v, label: v })) }]
+      : [{ key: 'piece', label: 'Pièce', options: PIECES.map((p) => ({ v: p.key as string, label: p.label })) }]),
+  ];
   const mine = list.filter((x) => owned.includes(x.slug)).length;
   return (
     <div className="flex flex-col gap-3">
       <p className="text-sm text-ink-2">Facultatif : coche ceux que tu as déjà (regarde tes Collections en jeu). Le build les utilisera en priorité, et te dira lesquels aller chercher. Tu peux passer cette étape.</p>
       <div className="flex flex-wrap items-center gap-2">
         {(['armures', 'armes'] as const).map((k) => (
-          <button key={k} type="button" className="chip" aria-pressed={kind === k} onClick={() => setKind(k)}>{k === 'armures' ? `Armures (${classLabel(classe)})` : 'Armes'}</button>
+          <button key={k} type="button" className="chip" aria-pressed={kind === k} onClick={() => { setKind(k); setSel({}); }}>{k === 'armures' ? `Armures (${classLabel(classe)})` : 'Armes'}</button>
         ))}
         <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Chercher un exotique…" aria-label="Chercher un exotique" className="input h-9 min-w-0 flex-1 basis-48" />
         <span className="text-xs text-ink-3">{mine} coché{mine > 1 ? 's' : ''}</span>
         {mine > 0 && <button type="button" className="text-xs text-ink-3 underline" onClick={() => setOwned(owned.filter((s) => !list.some((x) => x.slug === s)))}>Tout décocher</button>}
+      </div>
+      <div className="flex flex-col gap-2 rounded-lg border border-line bg-bg/40 p-3">
+        {rows.map((r) => (
+          <div key={r.key} className="grid gap-1.5 sm:grid-cols-[7rem_minmax(0,1fr)] sm:items-start">
+            <p className="label pt-1.5">{r.label}</p>
+            <div className="flex flex-wrap gap-1.5" role="group" aria-label={r.label}>
+              {r.options.map((o) => {
+                const on = !!sel[r.key]?.includes(o.v);
+                const n = count(r.key, o.v);
+                if (!on && !n) return null;
+                return (
+                  <button key={o.v} type="button" className="chip" aria-pressed={on} onClick={() => flip(r.key, o.v)}
+                    style={on && o.color ? { borderColor: o.color, color: o.color, background: `${o.color}1a` } : undefined}>
+                    {o.color && <span className="h-2 w-2 rotate-45" style={{ background: o.color }} aria-hidden="true" />}{o.label}
+                    <span className="ml-0.5 text-[11px] font-normal text-ink-3 tabular-nums">{n}</span>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        ))}
+        <div className="flex items-center justify-between gap-2 border-t border-line pt-2 text-xs text-ink-3">
+          <span>{shown.length} {kind === 'armes' ? 'arme' : 'armure'}{shown.length > 1 ? 's' : ''} affichée{shown.length > 1 ? 's' : ''}{kind === 'armures' ? ' · doctrine devinée d\'après le perk' : ''}</span>
+          <button type="button" className="underline underline-offset-2 hover:text-gold disabled:opacity-40 disabled:no-underline" disabled={!nSel} onClick={() => setSel({})}>Réinitialiser les filtres</button>
+        </div>
       </div>
       <ul className="grid max-h-[420px] grid-cols-1 gap-1.5 overflow-y-auto pr-1 sm:grid-cols-2 md:grid-cols-3">
         {shown.map((x) => {
@@ -172,7 +214,7 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
   return (
     <div className="flex flex-col gap-8">
       <div className="flex flex-col gap-2">
-        <p className="label text-gold">Où trouver · ton build</p>
+        <p className="label text-gold">Guide pour les nuls · ton build</p>
         <h1 ref={headingRef} tabIndex={-1} className="text-4xl leading-none font-bold outline-none sm:text-5xl">{classLabel(cls)} {ans.doctrine}</h1>
         <p className="flex flex-wrap gap-2 text-sm text-ink-2">
           {[

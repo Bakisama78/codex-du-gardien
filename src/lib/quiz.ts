@@ -6,7 +6,7 @@ import { artifactAdviceFor, type ArtifactAdvice } from './artifact';
 import type { LootCategory } from './loot';
 import { availabilityOf } from './availability';
 
-/* Questionnaire « Où trouver » : réponses -> build complet (exotiques, légendaires, sets, artefact). */
+/* Questionnaire « Guide pour les nuls » : réponses -> build complet (exotiques, légendaires, sets, artefact). */
 
 export const DOCTRINES = ['Solaire', 'Cryo-électrique', 'Abyssal', 'Stase', 'Filobscur', 'Prismatique'] as const;
 export type Doctrine = (typeof DOCTRINES)[number];
