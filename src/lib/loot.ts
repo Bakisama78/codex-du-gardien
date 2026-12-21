@@ -1,8 +1,9 @@
 import raw from '../data/butin.json';
+import monde from '../data/monde.json';
 import { asset } from './data';
 
 /** Données générées par `npm run butin` (scripts/loot-data.mjs) depuis le manifest Bungie. */
-export type LootCategory = 'raid' | 'donjon' | 'conquete';
+export type LootCategory = 'raid' | 'donjon' | 'conquete' | 'monde' | 'vendeur';
 export interface LootWeapon { type: string; element: string | null; exotique: boolean; icon: string | null }
 export interface LootActivity {
   slug: string;
@@ -31,9 +32,36 @@ const data = raw as unknown as {
 
 export const LOOT_VERIFIED = new Date(data.verifie).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
 export const LOOT: LootActivity[] = data.activites.map((a) => ({ ...a, image: asset(a.image) }));
-export const LOOT_WEAPONS: Record<string, LootWeapon> = Object.fromEntries(
-  Object.entries(data.armes).map(([k, w]) => [k, { ...w, icon: asset(w.icon) }]),
-);
+/** Armes légendaires du monde (engrammes) et des vendeurs : type, élément, emplacement et anti-champion. */
+export interface WorldWeapon { type: string; element: string | null; emplacement: string | null; champions: string[]; armature: string | null; icon: string | null }
+const world = monde as unknown as {
+  verifie: string;
+  sources: { slug: string; categorie: 'monde' | 'vendeur'; nom: string; sousTitre: string; lieu: string | null; armes: string[] }[];
+  armes: Record<string, WorldWeapon>;
+};
+export const WORLD_WEAPONS = world.armes;
+/** Butin du monde et vendeurs, sous la même forme que les activités. */
+export const WORLD_SOURCES: LootActivity[] = world.sources.map((s, i) => ({
+  slug: s.slug,
+  categorie: s.categorie,
+  nom: s.nom,
+  niveau: null,
+  ordre: i,
+  type: s.categorie === 'monde' ? 'Butin du monde' : 'Vendeur',
+  description: [s.sousTitre, s.lieu && `Où : ${s.lieu.replace('La dernière Cité', 'la Tour (la dernière Cité)').replace(/\.$/, '')}.`].filter(Boolean).join(' · '),
+  recompense: [],
+  image: null,
+  sets: [],
+  armes: s.armes,
+  partages: 0,
+}));
+export const LOOT_WEAPONS: Record<string, LootWeapon> = Object.fromEntries([
+  ...Object.entries(world.armes).map(([k, w]) => [k, { type: w.type, element: w.element, exotique: false, icon: asset(w.icon) }] as const),
+  ...Object.entries(data.armes).map(([k, w]) => [k, { ...w, icon: asset(w.icon) }] as const),
+]);
+/** Lien vers l'onglet de la page Butin qui montre cette source. */
+export const lootHref = (a: LootActivity) =>
+  `/butin${a.categorie === 'donjon' ? '?vue=donjons' : a.categorie === 'conquete' ? '?vue=conquetes' : a.categorie === 'monde' || a.categorie === 'vendeur' ? '?vue=monde' : ''}`;
 /** Récompense de fin commune à toutes les Conquêtes. */
 export const CONQUEST_COMMON = data.communConquetes;
 export const LEVELS = ['Expert', 'Maîtrise', 'Grand-maître', 'Ultime'] as const;

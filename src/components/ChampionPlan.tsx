@@ -2,6 +2,7 @@ import { Link } from 'react-router';
 import { CHAMPIONS, championByKey, type ChampionKey } from '../lib/champions';
 import type { ChampionPlan as Plan, ChampionWeapon } from '../lib/championPlan';
 import { activityLabel } from '../lib/legendaries';
+import { lootHref } from '../lib/loot';
 import { ElementBadge } from './WeaponBuild';
 import { ChampionBadge } from './ChampionBadge';
 
@@ -16,7 +17,7 @@ function KeyBadge({ k }: { k: ChampionKey }) {
 }
 
 const where = (w: ChampionWeapon) => w.activites[0] ? activityLabel(w.activites[0]) : '';
-const lootLink = (w: ChampionWeapon) => `/butin${w.activites[0]?.categorie === 'donjon' ? '?vue=donjons' : w.activites[0]?.categorie === 'conquete' ? '?vue=conquetes' : ''}`;
+const lootLink = (w: ChampionWeapon) => (w.activites[0] ? lootHref(w.activites[0]) : '/butin');
 
 /** Trois armes (une par emplacement) pour étourdir les trois types de Champion, avec d'autres choix. */
 export function ChampionPlan({ plan, id }: { plan: Plan; id: string }) {
@@ -26,7 +27,7 @@ export function ChampionPlan({ plan, id }: { plan: Plan; id: string }) {
       <div>
         <h3 id={id} className="text-2xl font-bold">Anti-champions · {full ? 'les 3 types couverts' : `${3 - plan.missing.length} types sur 3`}</h3>
         <p className="text-sm text-ink-3">
-          Depuis la mise à jour du 9 juin 2026, chaque arme légendaire étourdit un type de Champion selon son armature.
+          Depuis la mise à jour du 9 juin 2026, chaque arme légendaire étourdit un type de Champion selon son armature. Les armes viennent des raids, donjons, Conquêtes, du butin du monde et des vendeurs.
           Avec ces trois armes, tu réponds à la Barrière, au Surchargé et à l'Implacable, quelle que soit l'activité.
         </p>
       </div>

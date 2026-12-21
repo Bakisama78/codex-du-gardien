@@ -40,7 +40,7 @@ const SECTIONS = [
   { to: '/doctrines', titre: 'Doctrine', texte: `${DOCTRINES.length} doctrines : super, aspects, fragments`, color: '#C58BFF' },
   { to: '/artefact', titre: 'Artefact', texte: `${ARTIFACTS.length} artefacts et leurs attributs`, color: '#5FD3A6' },
   { to: '/destinations', titre: 'Armures par destination', texte: 'Où farmer chaque set d\'armure', color: '#7FC4FF' },
-  { to: '/butin', titre: 'Butin des activités', texte: `${LOOT.length} raids, donjons et Conquêtes`, color: '#FF9B5E' },
+  { to: '/butin', titre: 'Butin des activités', texte: `${LOOT.length} raids, donjons et Conquêtes, plus le monde et les vendeurs`, color: '#FF9B5E' },
   { to: '/sets', titre: 'Catalogue des sets', texte: `${SETS.length} sets, bonus 2 et 4 pièces`, color: '#E8C15A' },
   { to: '/builder', titre: 'Constructeur', texte: 'Compose ta combinaison de pièces', color: '#C3CAD6' },
   { to: '/mes-builds', titre: 'Mes builds', texte: 'Tes builds enregistrés sur cet appareil', color: '#C3CAD6' },

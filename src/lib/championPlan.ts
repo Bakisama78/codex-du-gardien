@@ -30,7 +30,9 @@ export function championPlan(o: { exotic: ExoticWeapon | null; element: string |
   const free = WEAPON_SLOTS.filter((s) => s !== exoSlot);
   const exoChamps = o.exotic ? championsOf(o.exotic.slug).map((c) => c.key) : [];
   const pre = (w: ChampionWeapon) =>
-    (el && w.element === el ? 3 : 0) + (o.types?.includes(w.type) ? 2 : 0) + (w.type === o.exotic?.type ? -2 : 0) + (w.champions.length > 1 ? 1 : 0);
+    (el && w.element === el ? 3 : 0) + (o.types?.includes(w.type) ? 2 : 0) + (w.type === o.exotic?.type ? -2 : 0) + (w.champions.length > 1 ? 1 : 0)
+    // Xûr change de stock chaque semaine : moins sûr qu'un drop d'activité ou un vendeur fixe.
+    - (w.activites.every((a) => a.slug === 'vendeur-xur') ? 2 : 0);
   const bySlot = free.map((s) => POOL.filter((w) => w.emplacement === s).sort((a, b) => pre(b) - pre(a) || a.nom.localeCompare(b.nom, 'fr')).slice(0, 40));
   let best: { picks: ChampionWeapon[]; score: number } = { picks: [], score: -1 };
   const tryPicks = (picks: ChampionWeapon[]) => {

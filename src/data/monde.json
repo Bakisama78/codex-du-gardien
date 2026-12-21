@@ -1,0 +1,2863 @@
+{
+ "verifie": "2026-12-21",
+ "version": "245114.26.10.13.2000-1-bnet.66137",
+ "sources": [
+  {
+   "slug": "monde",
+   "categorie": "monde",
+   "nom": "Butin du monde",
+   "sousTitre": "Engrammes légendaires",
+   "lieu": "Partout : activités, événements publics, ennemis puissants. Décrypte les engrammes chez le Maître des engrammes, à la Tour.",
+   "armes": [
+    "Mauvais présages",
+    "Morsure d'arsenic-4b",
+    "Sybille d'acier Z-14",
+    "Plat principal",
+    "Chance incroyable",
+    "Travail et tracas",
+    "Dernière danse",
+    "Ombre longue",
+    "Souhait exaucé",
+    "Faim qui ronge",
+    "Garde de nuit",
+    "Solitaire",
+    "Perdition finale",
+    "Cadeau d'Uriel",
+    "Elatha FR4",
+    "Vieux jeu",
+    "Mos Epoch III",
+    "Fusil à pompe éprouvé de Hawthorne",
+    "Dernier espoir",
+    "Apogée temporelle",
+    "Interférence VI",
+    "Promesse sombre",
+    "Véritable prophétie",
+    "Fusil Jian 7",
+    "Attrait de l'énigme",
+    "Tumulus lointain",
+    "Vélocité d'évasion",
+    "Tranchant de l'honneur",
+    "Diseur de vérité",
+    "Nature de la bête"
+   ]
+  },
+  {
+   "slug": "vendeur-commandant-zavala",
+   "categorie": "vendeur",
+   "nom": "Commandant Zavala",
+   "sousTitre": "Avant-garde des Titans",
+   "lieu": "La dernière Cité",
+   "armes": [
+    "Question piège",
+    "Belladone",
+    "Oxygène SR3",
+    "Calcination d'Achab"
+   ]
+  },
+  {
+   "slug": "vendeur-avant-garde",
+   "categorie": "vendeur",
+   "nom": "Avant-garde",
+   "sousTitre": "Récompenses d'armes de la semaine (Zavala)",
+   "lieu": "La dernière Cité",
+   "armes": [
+    "Surveillance entrante",
+    "Rétroneuf",
+    "Soir SI4",
+    "Le Précurseur",
+    "Outil polyvalent MIDA",
+    "Charme particulier",
+    "Machin-bidule",
+    "Contre-courant",
+    "Moteur à expulsion",
+    "Nox Sidereal IV",
+    "Outil macro MIDA",
+    "Mos Athanor IV",
+    "Invocation recourbée",
+    "Je-ne-sais-quoi",
+    "Théodolite",
+    "Cri libérateur",
+    "Le Timonier",
+    "Psi Aeterna IV",
+    "Brume séraphique",
+    "Quatre-vingt-six",
+    "Mémoire retrouvée",
+    "Devoir avant tout",
+    "Fusil à pompe éprouvé de Hawthorne",
+    "Drang",
+    "Motif-41",
+    "Chance incroyable",
+    "Monodie-44",
+    "Souvenir pur",
+    "Oxygène SR3",
+    "Pterois-4fr",
+    "Dernière des horreurs",
+    "Imprévu",
+    "Sarpédon-D",
+    "Qua Vinctus IV"
+   ]
+  },
+  {
+   "slug": "vendeur-le-vagabond",
+   "categorie": "vendeur",
+   "nom": "Le Vagabond",
+   "sousTitre": "Porteur de lumière dévoyé",
+   "lieu": "La dernière Cité",
+   "armes": [
+    "Tête brûlée",
+    "21 % Delirium"
+   ]
+  },
+  {
+   "slug": "vendeur-devrim-kay",
+   "categorie": "vendeur",
+   "nom": "Devrim Kay",
+   "sousTitre": "Éclaireur de la Zone morte",
+   "lieu": "Zone morte européenne",
+   "armes": [
+    "Ragnhild-D"
+   ]
+  },
+  {
+   "slug": "vendeur-banshee-44",
+   "categorie": "vendeur",
+   "nom": "Banshee-44",
+   "sousTitre": "Armurier",
+   "lieu": "La dernière Cité",
+   "armes": [
+    "Drang",
+    "Outil polyvalent MIDA",
+    "Rose",
+    "Multimach CCX",
+    "Rose des vents",
+    "Tête brûlée (expert)",
+    "Bonté redevable",
+    "Inhibiteur refroidissant SV",
+    "Cri de mutinerie",
+    "Action combinée",
+    "Attitude positive"
+   ]
+  },
+  {
+   "slug": "vendeur-saint-14",
+   "categorie": "vendeur",
+   "nom": "Saint-14",
+   "sousTitre": "Titan légendaire",
+   "lieu": "La dernière Cité",
+   "armes": [
+    "Horizon astral"
+   ]
+  },
+  {
+   "slug": "vendeur-nimbus",
+   "categorie": "vendeur",
+   "nom": "Nimbus",
+   "sousTitre": "Foule-nuages",
+   "lieu": "Néomuna",
+   "armes": [
+    "Hypotrochoïde dimensionnelle",
+    "Spirale phyllotaxique",
+    "Leitmotiv",
+    "Boucle itérative",
+    "Tournoi"
+   ]
+  },
+  {
+   "slug": "vendeur-l-araignee",
+   "categorie": "vendeur",
+   "nom": "L'Araignée",
+   "sousTitre": "Votre vieil ami",
+   "lieu": "Étendue de Tharsis",
+   "armes": [
+    "Échange impoli",
+    "Tout ou rien"
+   ]
+  },
+  {
+   "slug": "vendeur-archives-de-la-tour",
+   "categorie": "vendeur",
+   "nom": "Archives de la Tour",
+   "sousTitre": "Anciennes armes à racheter",
+   "lieu": "La dernière Cité",
+   "armes": [
+    "Hurlement de Luna",
+    "Jamais oubliée",
+    "Broadsword de Redrix",
+    "Le Sommet",
+    "La Recluse",
+    "Révocateur",
+    "Komodo-4FR",
+    "21 % Delirium",
+    "Stratégie de retrait",
+    "Python",
+    "Oxygène SR3",
+    "Mot juste",
+    "Mensonge de Felwinter",
+    "Adoration",
+    "Salve de ferrailleur",
+    "Calme du néant",
+    "Ascendance",
+    "Risque audacieux",
+    "Chaîne de commandement",
+    "Cri de mutinerie",
+    "Veles-X",
+    "Quenouille écliptique",
+    "Dernier rite",
+    "Malédiction",
+    "Feu chevaleresque",
+    "Tonalité parfaite",
+    "Jugement légitime",
+    "Retentissant"
+   ]
+  },
+  {
+   "slug": "vendeur-bassin-des-poukas",
+   "categorie": "vendeur",
+   "nom": "Bassin des Poukas",
+   "sousTitre": "Point de méditation central",
+   "lieu": "Néomuna",
+   "armes": [
+    "Intégration marquante"
+   ]
+  },
+  {
+   "slug": "vendeur-autel-de-la-relativite",
+   "categorie": "vendeur",
+   "nom": "Autel de la relativité",
+   "sousTitre": "Un espace liminaire sacré",
+   "lieu": "Kepler",
+   "armes": [
+    "Agapé",
+    "Observation ultérieure",
+    "Précipité",
+    "Bénédiction du Donneur"
+   ]
+  },
+  {
+   "slug": "vendeur-shaw-han",
+   "categorie": "vendeur",
+   "nom": "Shaw Han",
+   "sousTitre": "Agent de l'Avant-garde",
+   "lieu": "Le Cosmodrome",
+   "armes": [
+    "Carabine de septième Séraphin"
+   ]
+  },
+  {
+   "slug": "vendeur-petra-venj",
+   "categorie": "vendeur",
+   "nom": "Pétra Venj",
+   "sousTitre": "Ire de la Reine",
+   "lieu": "La Cité des rêves",
+   "armes": [
+    "Demi-tour impossible",
+    "Dynastie de Vesta"
+   ]
+  },
+  {
+   "slug": "vendeur-ada-1",
+   "categorie": "vendeur",
+   "nom": "Ada-1",
+   "sousTitre": "Synthèse d'armure",
+   "lieu": "La dernière Cité",
+   "armes": [
+    "Trachinus",
+    "L'Inquisiteur",
+    "Décret impérial",
+    "Marcheur de Riis",
+    "Superamas",
+    "Sans sursis",
+    "Paradoxe parfait",
+    "Ded Gramarye IV",
+    "ICÉLOS_FÀP_V1.0.3",
+    "Raconteur",
+    "Lubie du siffleur",
+    "Lunulata-4b",
+    "Anamnèse",
+    "Chut",
+    "Léthophobie",
+    "Filetage canari",
+    "Dans la peau",
+    "Roi Orféo"
+   ]
+  },
+  {
+   "slug": "vendeur-fynch",
+   "categorie": "vendeur",
+   "nom": "Fynch",
+   "sousTitre": "Objecteur de conscience",
+   "lieu": "Monde du trône de Savathûn",
+   "armes": [
+    "Question pointue",
+    "Suspect plausible",
+    "Cauchemar forensique"
+   ]
+  },
+  {
+   "slug": "vendeur-conduit-de-micah",
+   "categorie": "vendeur",
+   "nom": "Conduit de Micah",
+   "sousTitre": "Analyse de Spectres perdus",
+   "lieu": "Le Cœur pâle",
+   "armes": [
+    "Un jour",
+    "Pro Memoria",
+    "Identité adoptée",
+    "Départ grandiose",
+    "Lacune axiale",
+    "Fausses idoles"
+   ]
+  },
+  {
+   "slug": "vendeur-seigneur-shaxx",
+   "categorie": "vendeur",
+   "nom": "Seigneur Shaxx",
+   "sousTitre": "Responsable de l'Épreuve",
+   "lieu": "La dernière Cité",
+   "armes": [
+    "Le Serment",
+    "La Recluse",
+    "Rose",
+    "Dépassement mercurien",
+    "Bélisaire-D"
+   ]
+  },
+  {
+   "slug": "vendeur-xur",
+   "categorie": "vendeur",
+   "nom": "Xûr",
+   "sousTitre": "Agent des Neuf · stock de la semaine",
+   "lieu": "La dernière Cité",
+   "armes": [
+    "Morsure d'arsenic-4b",
+    "Apogée temporelle",
+    "Interférence VI",
+    "Promesse sombre",
+    "Fusil Jian 7",
+    "Attrait de l'énigme",
+    "Tumulus lointain",
+    "Vélocité d'évasion",
+    "Tranchant de l'honneur",
+    "Diseur de vérité",
+    "Nature de la bête",
+    "Mémoire de Bérenger",
+    "Morsure de la veuve",
+    "Taule",
+    "Premier entré dernier sorti",
+    "Espace négatif",
+    "Battue brutale",
+    "Poursuite royale",
+    "Murmure assourdissant",
+    "Ire de Corsaire",
+    "Tir de friction",
+    "Aiguille enfilée",
+    "Aiguille impériale",
+    "Code de duel",
+    "Avenir lointain",
+    "Ceste sanguin",
+    "Tarentule",
+    "Chiffrage brisé",
+    "Les Adieux",
+    "Croc rapide",
+    "Lame de l'éternité",
+    "Fendeur de couronnes",
+    "Le Nombre",
+    "Souvenirs interdits",
+    "Correcteur des pléiades",
+    "La Vision",
+    "Variable stochastique",
+    "Tire-loup",
+    "Iota Draconis",
+    "Glisse hivernale",
+    "Veille du berger",
+    "Plan d'urgence",
+    "Action en justice II",
+    "Foulée de Planck",
+    "Loi du brigand",
+    "Longue-vue maritime",
+    "Courage terni",
+    "Sans sursis",
+    "Querelle sanglante",
+    "Survie",
+    "Au cas où",
+    "Rédaction ciblée",
+    "Autre époque",
+    "Jusqu'à son retour",
+    "Une attraction distante",
+    "Appétit rapace",
+    "Précipice effilé",
+    "L'ermite",
+    "Amour de Brya",
+    "Confiance maintenue",
+    "Principe éléatique",
+    "Sémioticien",
+    "Locus Locutus",
+    "Livraison mortelle",
+    "Persuadeur",
+    "L'Indispensable",
+    "Menace voilée",
+    "Signal perdu",
+    "Mire sondée",
+    "Spéléologue",
+    "Corrasion",
+    "Garde-foi",
+    "Voyageur abîmé",
+    "Action aberrante",
+    "Sinistre présage",
+    "Chronophage",
+    "Représailles du martyr",
+    "Ligne dans le sable",
+    "Brèche-lumière",
+    "Légende du Visiteur",
+    "Vétiver toxique",
+    "Souveraineté",
+    "Position privilégiée",
+    "Exuvie",
+    "Doux-amer",
+    "Destin du charognard",
+    "Ferveur de l'hérétique",
+    "Code d'allumage",
+    "Division",
+    "Division (expert)",
+    "Anamnèse",
+    "Anamnèse (expert)",
+    "Adamantite",
+    "Adamantite (expert)",
+    "Miroir imaginal",
+    "Miroir imaginal (expert)",
+    "Lueur crépusculaire",
+    "Lueur crépusculaire (expert)",
+    "Fausses promesses",
+    "Mots creux",
+    "Bloc murmurant",
+    "Défense dorée",
+    "Rasoir de la mort",
+    "Fendoir de trône",
+    "Décret impérial"
+   ]
+  },
+  {
+   "slug": "vendeur-ikora-rey",
+   "categorie": "vendeur",
+   "nom": "Ikora Rey",
+   "sousTitre": "Avant-garde des Arcanistes",
+   "lieu": "Mars",
+   "armes": [
+    "Preuve empirique",
+    "Fausse piste"
+   ]
+  }
+ ],
+ "armes": {
+  "Mauvais présages": {
+   "type": "Lance-roquettes",
+   "element": "Abyssal",
+   "emplacement": "Puissante",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/mauvais-presages.jpg"
+  },
+  "Morsure d'arsenic-4b": {
+   "type": "Arc de combat",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/morsure-d-arsenic-4b.jpg"
+  },
+  "Sybille d'acier Z-14": {
+   "type": "Épée",
+   "element": "Abyssal",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/sybille-d-acier-z-14.jpg"
+  },
+  "Plat principal": {
+   "type": "Fusil à fusion",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/plat-principal.jpg"
+  },
+  "Chance incroyable": {
+   "type": "Lance-grenades",
+   "element": "Solaire",
+   "emplacement": "Puissante",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/chance-incroyable.jpg"
+  },
+  "Travail et tracas": {
+   "type": "Fusil à pompe",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/travail-et-tracas.jpg"
+  },
+  "Dernière danse": {
+   "type": "Pistolet",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Rafale adaptative",
+   "icon": "/images/butin/armes/derniere-danse.jpg"
+  },
+  "Ombre longue": {
+   "type": "Fusil de précision",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/ombre-longue.jpg"
+  },
+  "Souhait exaucé": {
+   "type": "Fusil à pompe",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/souhait-exauce.jpg"
+  },
+  "Faim qui ronge": {
+   "type": "Fusil automatique",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/faim-qui-ronge.jpg"
+  },
+  "Garde de nuit": {
+   "type": "Fusil d'éclaireur",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/garde-de-nuit.jpg"
+  },
+  "Solitaire": {
+   "type": "Pistolet",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/solitaire.jpg"
+  },
+  "Perdition finale": {
+   "type": "Fusil à impulsion",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/perdition-finale.jpg"
+  },
+  "Cadeau d'Uriel": {
+   "type": "Fusil automatique",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/cadeau-d-uriel.jpg"
+  },
+  "Elatha FR4": {
+   "type": "Fusil à fusion",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "icon": "/images/butin/armes/elatha-fr4.jpg"
+  },
+  "Vieux jeu": {
+   "type": "Revolver",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/vieux-jeu.jpg"
+  },
+  "Mos Epoch III": {
+   "type": "Lance-roquettes",
+   "element": "Cryo-électrique",
+   "emplacement": "Puissante",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/mos-epoch-iii.jpg"
+  },
+  "Fusil à pompe éprouvé de Hawthorne": {
+   "type": "Fusil à pompe",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/fusil-a-pompe-eprouve-de-hawthorne.jpg"
+  },
+  "Dernier espoir": {
+   "type": "Pistolet",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Rafale adaptative",
+   "icon": "/images/butin/armes/dernier-espoir.jpg"
+  },
+  "Apogée temporelle": {
+   "type": "Fusil à fusion",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/apogee-temporelle.jpg"
+  },
+  "Interférence VI": {
+   "type": "Lance-grenades",
+   "element": "Cryo-électrique",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/interference-vi.jpg"
+  },
+  "Promesse sombre": {
+   "type": "Revolver",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/promesse-sombre.jpg"
+  },
+  "Véritable prophétie": {
+   "type": "Revolver",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/veritable-prophetie.jpg"
+  },
+  "Fusil Jian 7": {
+   "type": "Fusil à impulsion",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/fusil-jian-7.jpg"
+  },
+  "Attrait de l'énigme": {
+   "type": "Pistolet",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/attrait-de-l-enigme.jpg"
+  },
+  "Tumulus lointain": {
+   "type": "Fusil de précision",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/tumulus-lointain.jpg"
+  },
+  "Vélocité d'évasion": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/velocite-d-evasion.jpg"
+  },
+  "Tranchant de l'honneur": {
+   "type": "Épée",
+   "element": "Cryo-électrique",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/tranchant-de-l-honneur.jpg"
+  },
+  "Diseur de vérité": {
+   "type": "Lance-grenades",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/diseur-de-verite.jpg"
+  },
+  "Nature de la bête": {
+   "type": "Revolver",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/nature-de-la-bete.jpg"
+  },
+  "Question piège": {
+   "type": "Fusil à fusion",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "icon": "/images/butin/armes/question-piege.jpg"
+  },
+  "Belladone": {
+   "type": "Fusil à impulsion",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/belladone.jpg"
+  },
+  "Oxygène SR3": {
+   "type": "Fusil d'éclaireur",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/oxygene-sr3.jpg"
+  },
+  "Calcination d'Achab": {
+   "type": "Fusil automatique",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/calcination-d-achab.jpg"
+  },
+  "Surveillance entrante": {
+   "type": "Fusil d'éclaireur",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "icon": "/images/butin/armes/surveillance-entrante.jpg"
+  },
+  "Rétroneuf": {
+   "type": "Fusil à impulsion",
+   "element": "Filobscur",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature Micro-missile",
+   "icon": "/images/butin/armes/retroneuf.jpg"
+  },
+  "Soir SI4": {
+   "type": "Pistolet",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Rafale adaptative",
+   "icon": "/images/butin/armes/soir-si4.jpg"
+  },
+  "Le Précurseur": {
+   "type": "Fusil automatique",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/le-precurseur.jpg"
+  },
+  "Outil polyvalent MIDA": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Synergie MIDA",
+   "icon": "/images/butin/armes/outil-polyvalent-mida.jpg"
+  },
+  "Charme particulier": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Salve agressive",
+   "icon": "/images/butin/armes/charme-particulier.jpg"
+  },
+  "Machin-bidule": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Salve agressive",
+   "icon": "/images/butin/armes/machin-bidule.jpg"
+  },
+  "Contre-courant": {
+   "type": "Fusil à fusion",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/contre-courant.jpg"
+  },
+  "Moteur à expulsion": {
+   "type": "Lance-grenades",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de déni de zone",
+   "icon": "/images/butin/armes/moteur-a-expulsion.jpg"
+  },
+  "Nox Sidereal IV": {
+   "type": "Fusil à fusion",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/nox-sidereal-iv.jpg"
+  },
+  "Outil macro MIDA": {
+   "type": "Fusil à pompe",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Synergie MIDA",
+   "icon": "/images/butin/armes/outil-macro-mida.jpg"
+  },
+  "Mos Athanor IV": {
+   "type": "Revolver",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/mos-athanor-iv.jpg"
+  },
+  "Invocation recourbée": {
+   "type": "Arc de combat",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Œil d'archer à impact élevé",
+   "icon": "/images/butin/armes/invocation-recourbee.jpg"
+  },
+  "Je-ne-sais-quoi": {
+   "type": "Fusil de précision",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/je-ne-sais-quoi.jpg"
+  },
+  "Théodolite": {
+   "type": "Lance-grenades",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature Micro-missile",
+   "icon": "/images/butin/armes/theodolite.jpg"
+  },
+  "Cri libérateur": {
+   "type": "Arc de combat",
+   "element": "Abyssal",
+   "emplacement": "Puissante",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "icon": "/images/butin/armes/cri-liberateur.jpg"
+  },
+  "Le Timonier": {
+   "type": "Fusil de précision",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "icon": "/images/butin/armes/le-timonier.jpg"
+  },
+  "Psi Aeterna IV": {
+   "type": "Fusil à impulsion",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature Micro-missile",
+   "icon": "/images/butin/armes/psi-aeterna-iv.jpg"
+  },
+  "Brume séraphique": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/brume-seraphique.jpg"
+  },
+  "Quatre-vingt-six": {
+   "type": "Épée",
+   "element": "Filobscur",
+   "emplacement": "Puissante",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature à vortex",
+   "icon": "/images/butin/armes/quatre-vingt-six.jpg"
+  },
+  "Mémoire retrouvée": {
+   "type": "Pistolet",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature Micro-missile",
+   "icon": "/images/butin/armes/memoire-retrouvee.jpg"
+  },
+  "Devoir avant tout": {
+   "type": "Fusil automatique",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/devoir-avant-tout.jpg"
+  },
+  "Drang": {
+   "type": "Pistolet",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Ensemble à jamais",
+   "icon": "/images/butin/armes/drang.jpg"
+  },
+  "Motif-41": {
+   "type": "Lance-grenades",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de déni de zone",
+   "icon": "/images/butin/armes/motif-41.jpg"
+  },
+  "Monodie-44": {
+   "type": "Fusil à fusion",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "icon": "/images/butin/armes/monodie-44.jpg"
+  },
+  "Souvenir pur": {
+   "type": "Fusil à pompe",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Rafale lourde",
+   "icon": "/images/butin/armes/souvenir-pur.jpg"
+  },
+  "Pterois-4fr": {
+   "type": "Fusil à fusion",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/pterois-4fr.jpg"
+  },
+  "Dernière des horreurs": {
+   "type": "Fusil à impulsion",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/derniere-des-horreurs.jpg"
+  },
+  "Imprévu": {
+   "type": "Pistolet",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Ensemble à jamais",
+   "icon": "/images/butin/armes/imprevu.jpg"
+  },
+  "Sarpédon-D": {
+   "type": "Revolver",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Tir dispersé",
+   "icon": "/images/butin/armes/sarpedon-d.jpg"
+  },
+  "Qua Vinctus IV": {
+   "type": "Mitrailleuse",
+   "element": "Filobscur",
+   "emplacement": "Puissante",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "icon": "/images/butin/armes/qua-vinctus-iv.jpg"
+  },
+  "Tête brûlée": {
+   "type": "Fusil automatique",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/tete-brulee.jpg"
+  },
+  "21 % Delirium": {
+   "type": "Mitrailleuse",
+   "element": "Cryo-électrique",
+   "emplacement": "Puissante",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/21-delirium.jpg"
+  },
+  "Ragnhild-D": {
+   "type": "Fusil à pompe",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/ragnhild-d.jpg"
+  },
+  "Rose": {
+   "type": "Revolver",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/rose.jpg"
+  },
+  "Multimach CCX": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/multimach-ccx.jpg"
+  },
+  "Rose des vents": {
+   "type": "Fusil à pompe",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/rose-des-vents.jpg"
+  },
+  "Tête brûlée (expert)": {
+   "type": "Lance-roquettes",
+   "element": "Cryo-électrique",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/tete-brulee-expert.jpg"
+  },
+  "Bonté redevable": {
+   "type": "Pistolet",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature Micro-missile",
+   "icon": "/images/butin/armes/bonte-redevable.jpg"
+  },
+  "Inhibiteur refroidissant SV": {
+   "type": "Lance-grenades",
+   "element": "Stase",
+   "emplacement": "Puissante",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/inhibiteur-refroidissant-sv.jpg"
+  },
+  "Cri de mutinerie": {
+   "type": "Lance-grenades",
+   "element": "Solaire",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/cri-de-mutinerie.jpg"
+  },
+  "Action combinée": {
+   "type": "Revolver",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/action-combinee.jpg"
+  },
+  "Attitude positive": {
+   "type": "Fusil automatique",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/attitude-positive.jpg"
+  },
+  "Horizon astral": {
+   "type": "Fusil à pompe",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/horizon-astral.jpg"
+  },
+  "Hypotrochoïde dimensionnelle": {
+   "type": "Lance-grenades",
+   "element": "Stase",
+   "emplacement": "Puissante",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à onde compressée",
+   "icon": "/images/butin/armes/hypotrochoide-dimensionnelle.jpg"
+  },
+  "Spirale phyllotaxique": {
+   "type": "Fusil à impulsion",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "icon": "/images/butin/armes/spirale-phyllotaxique.jpg"
+  },
+  "Leitmotiv": {
+   "type": "Fusil de précision",
+   "element": "Filobscur",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/leitmotiv.jpg"
+  },
+  "Boucle itérative": {
+   "type": "Fusil à fusion",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/boucle-iterative.jpg"
+  },
+  "Tournoi": {
+   "type": "Revolver",
+   "element": "Filobscur",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/tournoi.jpg"
+  },
+  "Échange impoli": {
+   "type": "Revolver",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Arme calorifique dynamique",
+   "icon": "/images/butin/armes/echange-impoli.jpg"
+  },
+  "Tout ou rien": {
+   "type": "Fusil à impulsion",
+   "element": "Filobscur",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Arme calorifique dynamique",
+   "icon": "/images/butin/armes/tout-ou-rien.jpg"
+  },
+  "Hurlement de Luna": {
+   "type": "Revolver",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/hurlement-de-luna.jpg"
+  },
+  "Jamais oubliée": {
+   "type": "Revolver",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/jamais-oubliee.jpg"
+  },
+  "Broadsword de Redrix": {
+   "type": "Fusil à impulsion",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "icon": "/images/butin/armes/broadsword-de-redrix.jpg"
+  },
+  "Le Sommet": {
+   "type": "Lance-grenades",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature Micro-missile",
+   "icon": "/images/butin/armes/le-sommet.jpg"
+  },
+  "La Recluse": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/la-recluse.jpg"
+  },
+  "Révocateur": {
+   "type": "Fusil de précision",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/revocateur.jpg"
+  },
+  "Komodo-4FR": {
+   "type": "Fusil à fusion linéaire",
+   "element": "Solaire",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/komodo-4fr.jpg"
+  },
+  "Stratégie de retrait": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/strategie-de-retrait.jpg"
+  },
+  "Python": {
+   "type": "Fusil à pompe",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/python.jpg"
+  },
+  "Mot juste": {
+   "type": "Mitrailleuse",
+   "element": "Solaire",
+   "emplacement": "Puissante",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/mot-juste.jpg"
+  },
+  "Mensonge de Felwinter": {
+   "type": "Fusil à pompe",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Tir d'ensemble",
+   "icon": "/images/butin/armes/mensonge-de-felwinter.jpg"
+  },
+  "Adoration": {
+   "type": "Fusil de précision",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/adoration.jpg"
+  },
+  "Salve de ferrailleur": {
+   "type": "Lance-grenades",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/salve-de-ferrailleur.jpg"
+  },
+  "Calme du néant": {
+   "type": "Fusil à fusion",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/calme-du-neant.jpg"
+  },
+  "Ascendance": {
+   "type": "Lance-roquettes",
+   "element": "Solaire",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/ascendance.jpg"
+  },
+  "Risque audacieux": {
+   "type": "Fusil à pompe",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/risque-audacieux.jpg"
+  },
+  "Chaîne de commandement": {
+   "type": "Mitrailleuse",
+   "element": "Stase",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/chaine-de-commandement.jpg"
+  },
+  "Veles-X": {
+   "type": "Fusil à impulsion",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Salve agressive",
+   "icon": "/images/butin/armes/veles-x.jpg"
+  },
+  "Quenouille écliptique": {
+   "type": "Glaive",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Glaive adaptatif",
+   "icon": "/images/butin/armes/quenouille-ecliptique.jpg"
+  },
+  "Dernier rite": {
+   "type": "Fusil d'éclaireur",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/dernier-rite.jpg"
+  },
+  "Malédiction": {
+   "type": "Revolver",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/malediction.jpg"
+  },
+  "Feu chevaleresque": {
+   "type": "Épée",
+   "element": "Abyssal",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de lanceur",
+   "icon": "/images/butin/armes/feu-chevaleresque.jpg"
+  },
+  "Tonalité parfaite": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/tonalite-parfaite.jpg"
+  },
+  "Jugement légitime": {
+   "type": "Fusil automatique",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/jugement-legitime.jpg"
+  },
+  "Retentissant": {
+   "type": "Fusil à fusion",
+   "element": "Filobscur",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/retentissant.jpg"
+  },
+  "Intégration marquante": {
+   "type": "Revolver",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/integration-marquante.jpg"
+  },
+  "Agapé": {
+   "type": "Revolver",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Rafale lourde",
+   "icon": "/images/butin/armes/agape.jpg"
+  },
+  "Observation ultérieure": {
+   "type": "Mitrailleuse",
+   "element": "Stase",
+   "emplacement": "Puissante",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/observation-ulterieure.jpg"
+  },
+  "Précipité": {
+   "type": "Fusil à pompe",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/precipite.jpg"
+  },
+  "Bénédiction du Donneur": {
+   "type": "Fusil automatique",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/benediction-du-donneur.jpg"
+  },
+  "Carabine de septième Séraphin": {
+   "type": "Fusil automatique",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/carabine-de-septieme-seraphin.jpg"
+  },
+  "Demi-tour impossible": {
+   "type": "Arc de combat",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/demi-tour-impossible.jpg"
+  },
+  "Dynastie de Vesta": {
+   "type": "Pistolet",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/dynastie-de-vesta.jpg"
+  },
+  "Trachinus": {
+   "type": "Fusil à pompe",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Cartouche de tir rapide",
+   "icon": "/images/butin/armes/trachinus.jpg"
+  },
+  "L'Inquisiteur": {
+   "type": "Fusil à pompe",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Cadre de munition précis",
+   "icon": "/images/butin/armes/l-inquisiteur.jpg"
+  },
+  "Décret impérial": {
+   "type": "Fusil à pompe",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/decret-imperial.jpg"
+  },
+  "Marcheur de Riis": {
+   "type": "Fusil à pompe",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/marcheur-de-riis.jpg"
+  },
+  "Superamas": {
+   "type": "Fusil à pompe",
+   "element": "Filobscur",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Cadre de munition précis",
+   "icon": "/images/butin/armes/superamas.jpg"
+  },
+  "Sans sursis": {
+   "type": "Fusil à pompe",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Cadre de munition précis",
+   "icon": "/images/butin/armes/sans-sursis.jpg"
+  },
+  "Paradoxe parfait": {
+   "type": "Fusil à pompe",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/paradoxe-parfait.jpg"
+  },
+  "Ded Gramarye IV": {
+   "type": "Fusil à pompe",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/ded-gramarye-iv.jpg"
+  },
+  "ICÉLOS_FÀP_V1.0.3": {
+   "type": "Fusil à pompe",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/icelos-fap-v1-0-3.jpg"
+  },
+  "Raconteur": {
+   "type": "Arc de combat",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/raconteur.jpg"
+  },
+  "Lubie du siffleur": {
+   "type": "Arc de combat",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/lubie-du-siffleur.jpg"
+  },
+  "Lunulata-4b": {
+   "type": "Arc de combat",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/lunulata-4b.jpg"
+  },
+  "Anamnèse": {
+   "type": "Arc de combat",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/anamnese.jpg"
+  },
+  "Chut": {
+   "type": "Arc de combat",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/chut.jpg"
+  },
+  "Léthophobie": {
+   "type": "Arc de combat",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/lethophobie.jpg"
+  },
+  "Filetage canari": {
+   "type": "Arc de combat",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/filetage-canari.jpg"
+  },
+  "Dans la peau": {
+   "type": "Arc de combat",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/dans-la-peau.jpg"
+  },
+  "Roi Orféo": {
+   "type": "Arc de combat",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/roi-orfeo.jpg"
+  },
+  "Question pointue": {
+   "type": "Fusil d'éclaireur",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "icon": "/images/butin/armes/question-pointue.jpg"
+  },
+  "Suspect plausible": {
+   "type": "Fusil à fusion",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/suspect-plausible.jpg"
+  },
+  "Cauchemar forensique": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/cauchemar-forensique.jpg"
+  },
+  "Un jour": {
+   "type": "Fusil à pompe",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/un-jour.jpg"
+  },
+  "Pro Memoria": {
+   "type": "Mitrailleuse",
+   "element": "Filobscur",
+   "emplacement": "Puissante",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/pro-memoria.jpg"
+  },
+  "Identité adoptée": {
+   "type": "Fusil de précision",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/identite-adoptee.jpg"
+  },
+  "Départ grandiose": {
+   "type": "Revolver",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Rafale lourde",
+   "icon": "/images/butin/armes/depart-grandiose.jpg"
+  },
+  "Lacune axiale": {
+   "type": "Fusil à fusion",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/lacune-axiale.jpg"
+  },
+  "Fausses idoles": {
+   "type": "Épée",
+   "element": "Solaire",
+   "emplacement": "Puissante",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature à vortex",
+   "icon": "/images/butin/armes/fausses-idoles.jpg"
+  },
+  "Le Serment": {
+   "type": "Arc de combat",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/le-serment.jpg"
+  },
+  "Dépassement mercurien": {
+   "type": "Fusil de précision",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/depassement-mercurien.jpg"
+  },
+  "Bélisaire-D": {
+   "type": "Fusil à impulsion",
+   "element": "Filobscur",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Salve agressive",
+   "icon": "/images/butin/armes/belisaire-d.jpg"
+  },
+  "Mémoire de Bérenger": {
+   "type": "Lance-grenades",
+   "element": "Abyssal",
+   "emplacement": "Puissante",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/memoire-de-berenger.jpg"
+  },
+  "Morsure de la veuve": {
+   "type": "Fusil de précision",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/morsure-de-la-veuve.jpg"
+  },
+  "Taule": {
+   "type": "Lance-roquettes",
+   "element": "Cryo-électrique",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/taule.jpg"
+  },
+  "Premier entré dernier sorti": {
+   "type": "Fusil à pompe",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Cadre de munition précis",
+   "icon": "/images/butin/armes/premier-entre-dernier-sorti.jpg"
+  },
+  "Espace négatif": {
+   "type": "Épée",
+   "element": "Solaire",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/espace-negatif.jpg"
+  },
+  "Battue brutale": {
+   "type": "Lance-grenades",
+   "element": "Cryo-électrique",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/battue-brutale.jpg"
+  },
+  "Poursuite royale": {
+   "type": "Fusil d'éclaireur",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/poursuite-royale.jpg"
+  },
+  "Murmure assourdissant": {
+   "type": "Lance-grenades",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à onde",
+   "icon": "/images/butin/armes/murmure-assourdissant.jpg"
+  },
+  "Ire de Corsaire": {
+   "type": "Fusil à fusion linéaire",
+   "element": "Solaire",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/ire-de-corsaire.jpg"
+  },
+  "Tir de friction": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/tir-de-friction.jpg"
+  },
+  "Aiguille enfilée": {
+   "type": "Fusil à fusion linéaire",
+   "element": "Abyssal",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/aiguille-enfilee.jpg"
+  },
+  "Aiguille impériale": {
+   "type": "Arc de combat",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/aiguille-imperiale.jpg"
+  },
+  "Code de duel": {
+   "type": "Lance-roquettes",
+   "element": "Solaire",
+   "emplacement": "Puissante",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "icon": "/images/butin/armes/code-de-duel.jpg"
+  },
+  "Avenir lointain": {
+   "type": "Fusil de précision",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/avenir-lointain.jpg"
+  },
+  "Ceste sanguin": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/ceste-sanguin.jpg"
+  },
+  "Tarentule": {
+   "type": "Fusil à fusion linéaire",
+   "element": "Cryo-électrique",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/tarentule.jpg"
+  },
+  "Chiffrage brisé": {
+   "type": "Mitrailleuse",
+   "element": "Abyssal",
+   "emplacement": "Puissante",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/chiffrage-brise.jpg"
+  },
+  "Les Adieux": {
+   "type": "Pistolet",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/les-adieux.jpg"
+  },
+  "Croc rapide": {
+   "type": "Épée",
+   "element": "Abyssal",
+   "emplacement": "Puissante",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/croc-rapide.jpg"
+  },
+  "Lame de l'éternité": {
+   "type": "Épée",
+   "element": "Solaire",
+   "emplacement": "Puissante",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature à vortex",
+   "icon": "/images/butin/armes/lame-de-l-eternite.jpg"
+  },
+  "Fendeur de couronnes": {
+   "type": "Épée",
+   "element": "Abyssal",
+   "emplacement": "Puissante",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/fendeur-de-couronnes.jpg"
+  },
+  "Le Nombre": {
+   "type": "Fusil automatique",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/le-nombre.jpg"
+  },
+  "Souvenirs interdits": {
+   "type": "Lance-grenades",
+   "element": "Abyssal",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/souvenirs-interdits.jpg"
+  },
+  "Correcteur des pléiades": {
+   "type": "Fusil d'éclaireur",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/correcteur-des-pleiades.jpg"
+  },
+  "La Vision": {
+   "type": "Pistolet",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Rafale adaptative",
+   "icon": "/images/butin/armes/la-vision.jpg"
+  },
+  "Variable stochastique": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/variable-stochastique.jpg"
+  },
+  "Tire-loup": {
+   "type": "Arc de combat",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/tire-loup.jpg"
+  },
+  "Iota Draconis": {
+   "type": "Fusil à fusion",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "icon": "/images/butin/armes/iota-draconis.jpg"
+  },
+  "Glisse hivernale": {
+   "type": "Revolver",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/glisse-hivernale.jpg"
+  },
+  "Veille du berger": {
+   "type": "Fusil de précision",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/veille-du-berger.jpg"
+  },
+  "Plan d'urgence": {
+   "type": "Fusil d'éclaireur",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/plan-d-urgence.jpg"
+  },
+  "Action en justice II": {
+   "type": "Fusil à impulsion",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "icon": "/images/butin/armes/action-en-justice-ii.jpg"
+  },
+  "Foulée de Planck": {
+   "type": "Mitrailleuse",
+   "element": "Cryo-électrique",
+   "emplacement": "Puissante",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/foulee-de-planck.jpg"
+  },
+  "Loi du brigand": {
+   "type": "Pistolet",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/loi-du-brigand.jpg"
+  },
+  "Longue-vue maritime": {
+   "type": "Fusil à fusion linéaire",
+   "element": "Cryo-électrique",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/longue-vue-maritime.jpg"
+  },
+  "Courage terni": {
+   "type": "Fusil d'éclaireur",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/courage-terni.jpg"
+  },
+  "Querelle sanglante": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/querelle-sanglante.jpg"
+  },
+  "Survie": {
+   "type": "Fusil à impulsion",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/survie.jpg"
+  },
+  "Au cas où": {
+   "type": "Épée",
+   "element": "Solaire",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/au-cas-ou.jpg"
+  },
+  "Rédaction ciblée": {
+   "type": "Revolver",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/redaction-ciblee.jpg"
+  },
+  "Autre époque": {
+   "type": "Fusil à impulsion",
+   "element": "Filobscur",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/autre-epoque.jpg"
+  },
+  "Jusqu'à son retour": {
+   "type": "Fusil à pompe",
+   "element": "Filobscur",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/jusqu-a-son-retour.jpg"
+  },
+  "Une attraction distante": {
+   "type": "Fusil de précision",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/une-attraction-distante.jpg"
+  },
+  "Appétit rapace": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/appetit-rapace.jpg"
+  },
+  "Précipice effilé": {
+   "type": "Épée",
+   "element": "Filobscur",
+   "emplacement": "Puissante",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature à vortex",
+   "icon": "/images/butin/armes/precipice-effile.jpg"
+  },
+  "L'ermite": {
+   "type": "Fusil à fusion",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "icon": "/images/butin/armes/l-ermite.jpg"
+  },
+  "Amour de Brya": {
+   "type": "Fusil d'éclaireur",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/amour-de-brya.jpg"
+  },
+  "Confiance maintenue": {
+   "type": "Revolver",
+   "element": "Filobscur",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/confiance-maintenue.jpg"
+  },
+  "Principe éléatique": {
+   "type": "Mitrailleuse",
+   "element": "Cryo-électrique",
+   "emplacement": "Puissante",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/principe-eleatique.jpg"
+  },
+  "Sémioticien": {
+   "type": "Lance-roquettes",
+   "element": "Filobscur",
+   "emplacement": "Puissante",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "icon": "/images/butin/armes/semioticien.jpg"
+  },
+  "Locus Locutus": {
+   "type": "Fusil de précision",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/locus-locutus.jpg"
+  },
+  "Livraison mortelle": {
+   "type": "Fusil à pompe",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/livraison-mortelle.jpg"
+  },
+  "Persuadeur": {
+   "type": "Fusil de précision",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/persuadeur.jpg"
+  },
+  "L'Indispensable": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/l-indispensable.jpg"
+  },
+  "Menace voilée": {
+   "type": "Fusil automatique",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/menace-voilee.jpg"
+  },
+  "Signal perdu": {
+   "type": "Lance-grenades",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de déni de zone",
+   "icon": "/images/butin/armes/signal-perdu.jpg"
+  },
+  "Mire sondée": {
+   "type": "Revolver",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/mire-sondee.jpg"
+  },
+  "Spéléologue": {
+   "type": "Mitrailleuse",
+   "element": "Solaire",
+   "emplacement": "Puissante",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "icon": "/images/butin/armes/speleologue.jpg"
+  },
+  "Corrasion": {
+   "type": "Fusil à impulsion",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Rafale lourde",
+   "icon": "/images/butin/armes/corrasion.jpg"
+  },
+  "Garde-foi": {
+   "type": "Lance-roquettes",
+   "element": "Abyssal",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/garde-foi.jpg"
+  },
+  "Voyageur abîmé": {
+   "type": "Fusil d'éclaireur",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/voyageur-abime.jpg"
+  },
+  "Action aberrante": {
+   "type": "Pistolet",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature Micro-missile",
+   "icon": "/images/butin/armes/action-aberrante.jpg"
+  },
+  "Sinistre présage": {
+   "type": "Épée",
+   "element": "Stase",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de lanceur",
+   "icon": "/images/butin/armes/sinistre-presage.jpg"
+  },
+  "Chronophage": {
+   "type": "Fusil à rayon",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/chronophage.jpg"
+  },
+  "Représailles du martyr": {
+   "type": "Lance-grenades",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à onde",
+   "icon": "/images/butin/armes/represailles-du-martyr.jpg"
+  },
+  "Ligne dans le sable": {
+   "type": "Fusil à fusion linéaire",
+   "element": "Cryo-électrique",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/ligne-dans-le-sable.jpg"
+  },
+  "Brèche-lumière": {
+   "type": "Pistolet",
+   "element": "Filobscur",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Rafale lourde",
+   "icon": "/images/butin/armes/breche-lumiere.jpg"
+  },
+  "Légende du Visiteur": {
+   "type": "Fusil à pompe",
+   "element": "Solaire",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Cadre de munition précis",
+   "icon": "/images/butin/armes/legende-du-visiteur.jpg"
+  },
+  "Vétiver toxique": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/vetiver-toxique.jpg"
+  },
+  "Souveraineté": {
+   "type": "Fusil de précision",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/souverainete.jpg"
+  },
+  "Position privilégiée": {
+   "type": "Fusil à impulsion",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/position-privilegiee.jpg"
+  },
+  "Exuvie": {
+   "type": "Revolver",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/exuvie.jpg"
+  },
+  "Doux-amer": {
+   "type": "Lance-grenades",
+   "element": "Cryo-électrique",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/doux-amer.jpg"
+  },
+  "Destin du charognard": {
+   "type": "Fusil à pompe",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/destin-du-charognard.jpg"
+  },
+  "Ferveur de l'hérétique": {
+   "type": "Lance-roquettes",
+   "element": "Stase",
+   "emplacement": "Puissante",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/ferveur-de-l-heretique.jpg"
+  },
+  "Code d'allumage": {
+   "type": "Lance-grenades",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/code-d-allumage.jpg"
+  },
+  "Division": {
+   "type": "Pistolet",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Rafale lourde",
+   "icon": "/images/butin/armes/division.jpg"
+  },
+  "Division (expert)": {
+   "type": "Pistolet",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Rafale lourde",
+   "icon": "/images/butin/armes/division-expert.jpg"
+  },
+  "Anamnèse (expert)": {
+   "type": "Arc de combat",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/anamnese-expert.jpg"
+  },
+  "Adamantite": {
+   "type": "Fusil automatique",
+   "element": "Filobscur",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de soutien",
+   "icon": "/images/butin/armes/adamantite.jpg"
+  },
+  "Adamantite (expert)": {
+   "type": "Fusil automatique",
+   "element": "Filobscur",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de soutien",
+   "icon": "/images/butin/armes/adamantite-expert.jpg"
+  },
+  "Miroir imaginal": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Filobscur",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/miroir-imaginal.jpg"
+  },
+  "Miroir imaginal (expert)": {
+   "type": "Pistolet-mitrailleur",
+   "element": "Filobscur",
+   "emplacement": "Cinétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/miroir-imaginal-expert.jpg"
+  },
+  "Lueur crépusculaire": {
+   "type": "Fusil à fusion",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/lueur-crepusculaire.jpg"
+  },
+  "Lueur crépusculaire (expert)": {
+   "type": "Fusil à fusion",
+   "element": "Abyssal",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/lueur-crepusculaire-expert.jpg"
+  },
+  "Fausses promesses": {
+   "type": "Fusil automatique",
+   "element": "Stase",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "icon": "/images/butin/armes/fausses-promesses.jpg"
+  },
+  "Mots creux": {
+   "type": "Fusil à fusion",
+   "element": "Cryo-électrique",
+   "emplacement": "Énergétique",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "icon": "/images/butin/armes/mots-creux.jpg"
+  },
+  "Bloc murmurant": {
+   "type": "Arc de combat",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/bloc-murmurant.jpg"
+  },
+  "Défense dorée": {
+   "type": "Épée",
+   "element": "Cryo-électrique",
+   "emplacement": "Puissante",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "icon": "/images/butin/armes/defense-doree.jpg"
+  },
+  "Rasoir de la mort": {
+   "type": "Épée",
+   "element": "Abyssal",
+   "emplacement": "Puissante",
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature à vortex",
+   "icon": "/images/butin/armes/rasoir-de-la-mort.jpg"
+  },
+  "Fendoir de trône": {
+   "type": "Épée",
+   "element": "Solaire",
+   "emplacement": "Puissante",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "icon": "/images/butin/armes/fendoir-de-trone.jpg"
+  },
+  "Preuve empirique": {
+   "type": "Pistolet",
+   "element": "Cinétique",
+   "emplacement": "Cinétique",
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Rafale lourde",
+   "icon": "/images/butin/armes/preuve-empirique.jpg"
+  },
+  "Fausse piste": {
+   "type": "Lance-roquettes",
+   "element": "Abyssal",
+   "emplacement": "Puissante",
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "icon": "/images/butin/armes/fausse-piste.jpg"
+  }
+ }
+}

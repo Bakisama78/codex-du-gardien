@@ -1,4 +1,5 @@
 import raw from '../data/champions.json';
+import monde from '../data/monde.json';
 import { asset } from './data';
 
 /** Capacités anti-champion intrinsèques des exotiques (généré par `npm run champions`). */
@@ -22,5 +23,7 @@ export const isChampionKey = (v: string | null): v is ChampionKey => v === 'barr
 export const championsOf = (slug: string) => CHAMPIONS.filter((c) => data.armes[slug]?.includes(c.key));
 
 /** Anti-champion d'une arme légendaire d'activité (par son armature, depuis le 9 juin 2026), et son emplacement. */
-export const legendaryChampion = (nom: string): LegendaryChampion | null => data.legendaires?.[nom] ?? data.legendaires?.[nom.replace(/\s*\(.*\)$/, '')] ?? null;
+const worldArmes = (monde as unknown as { armes: Record<string, LegendaryChampion> }).armes;
+export const legendaryChampion = (nom: string): LegendaryChampion | null =>
+  data.legendaires?.[nom] ?? data.legendaires?.[nom.replace(/\s*\(.*\)$/, '')] ?? (worldArmes[nom]?.champions.length ? worldArmes[nom] : null);
 export const championByKey = (k: ChampionKey) => CHAMPIONS.find((c) => c.key === k)!;

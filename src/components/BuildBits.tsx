@@ -1,6 +1,7 @@
 import { Link } from 'react-router';
 import { OBTAIN, obtainKey, sortieLabel, type Sortie } from '../lib/exotics';
 import { activityLabel, type Legendary } from '../lib/legendaries';
+import { lootHref } from '../lib/loot';
 import { ElementBadge } from './WeaponBuild';
 
 /** Comment obtenir un exotique : catégorie, texte du jeu et extension de sortie. */
@@ -36,7 +37,7 @@ export function LegendaryList({ weapons, empty }: { weapons: Legendary[]; empty:
             <p className="mt-0.5 flex flex-wrap items-center gap-1.5 text-xs text-ink-3">{w.type} <ElementBadge element={w.element} /></p>
             <p className="mt-1 text-xs text-ink-2">
               Où : {w.activites.slice(0, 2).map((a, i) => (
-                <span key={a.slug}>{i > 0 && ' ou '}<Link to={`/butin${a.categorie === 'raid' ? '' : a.categorie === 'donjon' ? '?vue=donjons' : '?vue=conquetes'}`} className="underline underline-offset-2 hover:text-gold">{activityLabel(a)}</Link></span>
+                <span key={a.slug}>{i > 0 && ' ou '}<Link to={lootHref(a)} className="underline underline-offset-2 hover:text-gold">{activityLabel(a)}</Link></span>
               ))}{w.activites.length > 2 ? ` et ${w.activites.length - 2} autre${w.activites.length > 3 ? 's' : ''}` : ''}
             </p>
           </div>

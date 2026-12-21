@@ -1,19 +1,22 @@
 import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { altText, coverPiece, SET_BY_SLUG, type ClassKey } from '../lib/data';
-import { CONQUEST_COMMON, LEVELS, LOOT, LOOT_VERIFIED, LOOT_WEAPONS, tierOf, type LootActivity, type LootCategory } from '../lib/loot';
+import { CONQUEST_COMMON, LEVELS, LOOT, LOOT_VERIFIED, LOOT_WEAPONS, WORLD_SOURCES, WORLD_WEAPONS, tierOf, type LootActivity, type LootCategory } from '../lib/loot';
 import { useGuardian } from '../hooks/useStore';
 import { PageHeader } from '../components/Layout';
 import { ArmorImage } from '../components/ArmorImage';
 import { ClassToggle } from '../components/ClassToggle';
 import { AvailabilityBadge } from '../components/Badges';
 import { ElementBadge } from '../components/WeaponBuild';
+import { CHAMPIONS } from '../lib/champions';
 
 const TABS: { key: LootCategory; label: string; param: string }[] = [
   { key: 'raid', label: 'Raids', param: 'raids' },
   { key: 'donjon', label: 'Donjons', param: 'donjons' },
   { key: 'conquete', label: 'Conquêtes', param: 'conquetes' },
+  { key: 'monde', label: 'Monde et vendeurs', param: 'monde' },
 ];
+const inTab = (key: LootCategory) => (key === 'monde' ? WORLD_SOURCES : LOOT.filter((a) => a.categorie === key));
 const LEVEL_COLORS: Record<string, string> = { Expert: '#5FD3A6', Maîtrise: '#7FA8FF', 'Grand-maître': '#C58BFF', Ultime: '#E0B44C' };
 
 /** Butin propre à chaque raid, donjon et Conquête (ce qu'on ne trouve nulle part ailleurs parmi ces activités). */
@@ -23,12 +26,12 @@ export function LootPage() {
   const { defaultClass } = useGuardian();
   const [picked, setCls] = useState<ClassKey | null>(null);
   const cls = picked ?? defaultClass;
-  const list = LOOT.filter((a) => a.categorie === tab.key);
+  const list = inTab(tab.key);
 
   return (
     <div className="mx-auto max-w-[1400px] px-4 py-8 sm:px-6 sm:py-10">
       <PageHeader eyebrow="Butin" title="Le butin de chaque activité">
-        Les sets d'armure et les armes propres à chaque raid, donjon et Conquête. Un objet que d'autres activités donnent aussi n'est pas affiché : il n'a rien d'exceptionnel. Données du jeu au {LOOT_VERIFIED}.
+        Les sets d'armure et les armes propres à chaque raid, donjon et Conquête, puis les armes légendaires du monde et des vendeurs. Pour les activités, un objet que d'autres activités donnent aussi n'est pas affiché : il n'a rien d'exceptionnel. Données du jeu au {LOOT_VERIFIED}.
       </PageHeader>
 
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
@@ -36,7 +39,7 @@ export function LootPage() {
           {TABS.map((t) => (
             <button key={t.key} type="button" role="tab" aria-selected={tab.key === t.key} onClick={() => setParams(t.key === 'raid' ? {} : { vue: t.param })}
               className={`rounded-md px-4 py-1.5 font-display text-sm font-semibold ${tab.key === t.key ? 'bg-surface-2 text-ink' : 'text-ink-3 hover:text-ink'}`}>
-              {t.label} <span className="text-ink-3">{LOOT.filter((a) => a.categorie === t.key).length}</span>
+              {t.label} <span className="text-ink-3">{inTab(t.key).length}</span>
             </button>
           ))}
         </div>
@@ -72,7 +75,7 @@ export function LootPage() {
 
       <p className="mt-8 text-xs text-ink-3">
         Sources : Collections (« Source : Raid… », « Source : Donjon… ») pour les raids et donjons ; récompenses de fin et tables de butin des missions pour les Conquêtes, dans le manifest Bungie en français.
-        Les taux de drop ne sont pas publiés. Données régénérables avec <code>npm run butin</code>.
+        Monde et vendeurs : aperçu de l'engramme légendaire actuel et stock des vendeurs actifs dans le manifest (Xûr change chaque semaine). Les taux de drop ne sont pas publiés. Données régénérables avec <code>npm run butin</code>.
       </p>
     </div>
   );
@@ -82,9 +85,15 @@ function ActivityCard({ a, cls }: { a: LootActivity; cls: ClassKey }) {
   const tier = tierOf(a);
   const empty = !a.sets.length && !a.armes.length;
   const weapons = [...a.armes].sort((x, y) => Number(!!LOOT_WEAPONS[y]?.exotique) - Number(!!LOOT_WEAPONS[x]?.exotique) || x.localeCompare(y, 'fr'));
-  const color = a.niveau ? LEVEL_COLORS[a.niveau] : a.categorie === 'raid' ? '#E0B44C' : '#7FA8FF';
+  const color = a.niveau ? LEVEL_COLORS[a.niveau] : a.categorie === 'raid' ? '#E0B44C' : a.categorie === 'monde' ? '#5FD3A6' : a.categorie === 'vendeur' ? '#FF9B5E' : '#7FA8FF';
   return (
     <li className="panel flex flex-col overflow-hidden">
+      {a.image === null && (a.categorie === 'monde' || a.categorie === 'vendeur') ? (
+        <div className="border-b border-line p-4" style={{ borderTop: `3px solid ${color}` }}>
+          <p className="label" style={{ color }}>{a.type}</p>
+          <h3 className="text-2xl leading-tight font-bold">{a.nom}</h3>
+        </div>
+      ) : (
       <div className="relative">
         <ArmorImage src={a.image} alt="" ratio={empty ? 'aspect-[16/4]' : 'aspect-[16/6]'} imgClassName="object-center! opacity-70" />
         <div className="absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-surface via-surface/40 to-transparent p-4">
@@ -94,6 +103,7 @@ function ActivityCard({ a, cls }: { a: LootActivity; cls: ClassKey }) {
           <h3 className="text-2xl leading-tight font-bold">{a.nom}</h3>
         </div>
       </div>
+      )}
       <div className="flex flex-1 flex-col gap-4 p-4">
         {a.description && <p className="text-sm text-ink-2">{a.description}</p>}
         {empty ? (
@@ -150,6 +160,12 @@ function SetList({ slugs, cls }: { slugs: string[]; cls: ClassKey }) {
   );
 }
 
+function ChampTag({ k }: { k: string }) {
+  const c = CHAMPIONS.find((x) => x.key === k);
+  if (!c) return null;
+  return <span className="inline-flex items-center gap-0.5 font-semibold" style={{ color: c.color }} title={`Étourdit les champions ${c.label}`}>{c.type.icon && <img src={c.type.icon} alt="" className="h-3.5 w-3.5" />}{c.label}</span>;
+}
+
 function WeaponGrid({ names }: { names: string[] }) {
   return (
     <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
@@ -160,7 +176,7 @@ function WeaponGrid({ names }: { names: string[] }) {
             <ArmorImage src={w?.icon} alt="" ratio="aspect-square" className="w-10 shrink-0 rounded" />
             <div className="min-w-0">
               <p className={`truncate text-sm font-semibold ${w?.exotique ? 'text-gold' : 'text-ink'}`}>{n}{w?.exotique ? ' · exotique' : ''}</p>
-              <p className="flex items-center gap-1.5 truncate text-xs text-ink-3">{w?.type}{w?.element && <ElementBadge element={w.element} />}</p>
+              <p className="flex flex-wrap items-center gap-1.5 text-xs text-ink-3">{w?.type}{w?.element && <ElementBadge element={w.element} />}{WORLD_WEAPONS[n]?.champions.map((k) => <ChampTag key={k} k={k} />)}</p>
             </div>
           </li>
         );

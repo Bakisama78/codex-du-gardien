@@ -1,11 +1,11 @@
-import { LOOT, LOOT_WEAPONS, type LootActivity, type LootCategory } from './loot';
+import { LOOT, LOOT_WEAPONS, WORLD_SOURCES, type LootActivity, type LootCategory } from './loot';
 
 /** Arme légendaire propre à une activité (raid, donjon, Conquête), avec l'endroit où la trouver. */
 export interface Legendary { nom: string; type: string; element: string | null; icon: string | null; activites: LootActivity[] }
 
 const ALL: Legendary[] = Object.entries(LOOT_WEAPONS)
   .filter(([, w]) => !w.exotique)
-  .map(([nom, w]) => ({ nom, type: w.type, element: w.element, icon: w.icon, activites: LOOT.filter((a) => a.armes.includes(nom)) }))
+  .map(([nom, w]) => ({ nom, type: w.type, element: w.element, icon: w.icon, activites: [...LOOT, ...WORLD_SOURCES].filter((a) => a.armes.includes(nom)) }))
   .filter((w) => w.activites.length > 0);
 
 // Les versions « (Tourmenté) », « (temps perdu) »… doublonnent l'arme de base : on garde la base quand elle existe.
@@ -32,4 +32,4 @@ export function legendaryWeapons({ types, element, categories, limit = 6 }: { ty
 }
 
 /** « Raid Dernier vœu », « Donjon Dualité », « Conquête … (Maîtrise) ». */
-export const activityLabel = (a: LootActivity) => `${a.categorie === 'conquete' ? 'Conquête' : a.type} ${a.nom}${a.niveau ? ` (${a.niveau})` : ''}`;
+export const activityLabel = (a: LootActivity) => a.categorie === 'monde' ? 'Butin du monde (engrammes légendaires)' : a.categorie === 'vendeur' ? `Vendeur ${a.nom}` : `${a.categorie === 'conquete' ? 'Conquête' : a.type} ${a.nom}${a.niveau ? ` (${a.niveau})` : ''}`;
