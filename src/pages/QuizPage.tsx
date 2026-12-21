@@ -12,6 +12,7 @@ import { ArmorImage } from '../components/ArmorImage';
 import { LegendaryList } from '../components/BuildBits';
 import { FamilyBadge } from '../components/Badges';
 import { Icon } from '../components/Icon';
+import { DoctrinePlan } from '../components/DoctrinePlan';
 
 interface Draft { classe: ClassKey | null; doctrine: Doctrine | null; activite: ActivityKey | null; style: StyleKey | null; arme: string | null | undefined }
 const EMPTY: Draft = { classe: null, doctrine: null, activite: null, style: null, arme: undefined };
@@ -244,16 +245,29 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
         )}
       </section>
 
+      {/* Doctrine */}
+      <section aria-labelledby="res-doc" className="flex flex-col gap-2">
+        <h2 id="res-doc" className="text-3xl font-bold">2. Ta doctrine</h2>
+        <p className="text-sm text-ink-3">Ce qu'il faut équiper dans ta doctrine {ans.doctrine} : choisi d'après ton style ({style.label.toLowerCase()}) et ce que disent tes exotiques.</p>
+        <DoctrinePlan
+          classe={cls}
+          element={ans.doctrine}
+          text={[style.label, style.hint, r.armure ? `${r.armure.item.perk.nom} ${r.armure.item.perk.description}` : '', ...(r.armeExo?.item.perks ?? []).map((p) => `${p.nom} ${p.description}`)].join(' ')}
+          why="la doctrine que tu as choisie"
+          id="res-doc-plan"
+        />
+      </section>
+
       {/* Armes légendaires */}
       <section aria-labelledby="res-leg">
-        <h2 id="res-leg" className="mb-1 text-3xl font-bold">2. Armes légendaires et où les trouver</h2>
+        <h2 id="res-leg" className="mb-1 text-3xl font-bold">3. Armes légendaires et où les trouver</h2>
         <p className="mb-3 text-sm text-ink-3">Armes propres à un raid, un donjon ou une Conquête{r.legendairesType ? ` (${r.legendairesType.toLowerCase()})` : ", d'autres types que ton arme exotique pour compléter"}{r.element ? `, de préférence ${r.element}` : ''}.</p>
         <LegendaryList weapons={r.legendaires} empty={ans.activite === 'pvp' ? "Pour le JcJ, les armes de la Bannière de Fer et du Jugement d'Osiris ne sont pas encore répertoriées ici : regarde les vendeurs à la Tour." : 'Aucune arme de raid, donjon ou Conquête ne correspond à ces réponses.'} />
       </section>
 
       {/* Sets */}
       <section aria-labelledby="res-sets">
-        <h2 id="res-sets" className="mb-3 text-3xl font-bold">3. Armures légendaires et où les trouver</h2>
+        <h2 id="res-sets" className="mb-3 text-3xl font-bold">4. Armures légendaires et où les trouver</h2>
         <ol className="grid gap-3 md:grid-cols-2">
           {r.sets.map(({ set: s, reasons }) => {
             const { piece, img } = coverPiece(s.slug, cls);
@@ -280,7 +294,7 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
       {/* Artefact */}
       {r.artefact && (
         <section aria-labelledby="res-art" className="panel flex flex-col gap-3 p-5">
-          <h2 id="res-art" className="text-3xl font-bold">4. Artefact</h2>
+          <h2 id="res-art" className="text-3xl font-bold">5. Artefact</h2>
           <div className="flex items-center gap-3">
             {r.artefact.artifact.icon && <img src={r.artefact.artifact.icon} alt="" className="h-12 w-12 rounded border border-line" />}
             <div>
