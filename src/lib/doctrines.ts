@@ -92,6 +92,7 @@ const WORDS: { label: string; re: RegExp; weight: number }[] = [
   { label: 'cibles puissantes', re: /puissant|champion|boss/, weight: 1 },
 ];
 
+export const WORD_BY_LABEL = new Map(WORDS.map((w) => [w.label, w]));
 export const wordsIn = (text: string) => { const f = fold(text); return WORDS.filter((w) => w.re.test(f)); };
 
 /** Le texte de l'exotique cite-t-il ce pouvoir par son nom (« Coup de tonnerre », « Grenade de soin »…) ? */
@@ -108,18 +109,18 @@ const namedIn = (d: Doctrine, f: string) => KINDS_ALL.flatMap((k) => d[k]).filte
  * Note d'un élément de doctrine par rapport à l'exotique. Un pouvoir cité par son nom passe avant tout
  * (une armure qui renforce le Coup de tonnerre veut le Coup de tonnerre) ; sinon, on compte les thèmes en commun.
  */
-function scoreItem(item: DoctrineItem, words: typeof WORDS, f: string) {
+function scoreItem(item: DoctrineItem, words: typeof WORDS, f: string, art: typeof WORDS = []) {
   const own = fold(`${item.nom} ${item.description}`);
   const hits = words.filter((w) => w.re.test(own));
+  // Effets que l'artefact conseillé renforce : petit bonus, pour départager.
+  const artHits = art.filter((w) => w.re.test(own) && !hits.includes(w));
   const named = names(item, f);
   return {
     item,
-    hits: [...(named ? [`cité par l'exotique`] : []), ...hits.map((w) => w.label)],
-    score: (named ? 100 : 0) + hits.reduce((n, w) => n + w.weight, 0),
+    hits: [...(named ? [`cité par l'exotique`] : []), ...hits.map((w) => w.label), ...artHits.map((w) => `${w.label} (artefact)`)],
+    score: (named ? 100 : 0) + hits.reduce((n, w) => n + w.weight, 0) + artHits.length + hits.filter((w) => art.includes(w)).length,
   };
 }
-const best = (list: DoctrineItem[], words: typeof WORDS, f: string, n = 1) =>
-  list.map((i) => scoreItem(i, words, f)).sort((a, b) => b.score - a.score).slice(0, n);
 
 export interface DoctrinePlan {
   doctrine: Doctrine;
@@ -140,8 +141,10 @@ export interface DoctrinePlan {
  * Doctrine proposée pour un exotique : la doctrine de l'élément voulu (sinon Prismatique, qui mélange tout),
  * puis la Super, les capacités, deux aspects et les fragments qui reprennent les mots du perk de l'exotique.
  */
-export function planDoctrine(classe: ClassKey, element: string | null, text: string, why?: string): DoctrinePlan | null {
+export function planDoctrine(classe: ClassKey, element: string | null, text: string, why?: string, artifactText = ''): DoctrinePlan | null {
   const f = fold(text);
+  const art = artifactText ? wordsIn(artifactText) : [];
+  const best = (list: DoctrineItem[], n = 1) => list.map((i) => scoreItem(i, words, f, art)).sort((a, b) => b.score - a.score).slice(0, n);
   let el = element && element !== 'Cinétique' && DOCTRINE_ELEMENTS.includes(element) ? element : 'Prismatique';
   let reason = why;
   // Si l'exotique cite un pouvoir qui n'existe pas dans cette doctrine, on prend la doctrine où il existe.
@@ -154,10 +157,10 @@ export function planDoctrine(classe: ClassKey, element: string | null, text: str
   if (!doctrine) return null;
   const words = wordsIn(text);
   const named = namedIn(doctrine, f).map((i) => i.nom);
-  const aspects = best(doctrine.aspects, words, f, 2);
+  const aspects = best(doctrine.aspects, 2);
   const slots = aspects.reduce((n, a) => n + (a.item.fragments ?? 0), 0);
   // Fragments : les plus liés d'abord, en respectant les emplacements ouverts par les aspects.
-  const ranked = doctrine.fragments.map((i) => scoreItem(i, words, f)).sort((a, b) => b.score - a.score);
+  const ranked = doctrine.fragments.map((i) => scoreItem(i, words, f, art)).sort((a, b) => b.score - a.score);
   const fragments: ReturnType<typeof scoreItem>[] = [];
   let used = 0;
   for (const fr of ranked) {
@@ -169,10 +172,10 @@ export function planDoctrine(classe: ClassKey, element: string | null, text: str
   return {
     doctrine,
     why: reason ?? (element && element === el ? `élément ${el}` : "aucun élément imposé : Prismatique mélange les pouvoirs de la Lumière et des Ténèbres"),
-    super: best(doctrine.supers, words, f)[0],
-    grenade: best(doctrine.grenades, words, f)[0] ?? null,
-    melee: best(doctrine.melees, words, f)[0] ?? null,
-    classe: best(doctrine.capaciteClasse, words, f)[0] ?? null,
+    super: best(doctrine.supers)[0],
+    grenade: best(doctrine.grenades)[0] ?? null,
+    melee: best(doctrine.melees)[0] ?? null,
+    classe: best(doctrine.capaciteClasse)[0] ?? null,
     aspects,
     fragments,
     slots,

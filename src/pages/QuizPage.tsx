@@ -13,6 +13,7 @@ import { LegendaryList } from '../components/BuildBits';
 import { FamilyBadge } from '../components/Badges';
 import { Icon } from '../components/Icon';
 import { DoctrinePlan } from '../components/DoctrinePlan';
+import { buildSynergy } from '../lib/synergy';
 
 interface Draft { classe: ClassKey | null; doctrine: Doctrine | null; activite: ActivityKey | null; style: StyleKey | null; arme: string | null | undefined }
 const EMPTY: Draft = { classe: null, doctrine: null, activite: null, style: null, arme: undefined };
@@ -205,6 +206,10 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
   const cls = ans.classe;
   const style = STYLES.find((s) => s.key === ans.style)!;
   const act = ACTIVITIES.find((a) => a.key === ans.activite)!;
+  // Doctrine et artefact choisis ensemble (cohérents l'un avec l'autre).
+  const docText = [style.label, style.hint, r.armure ? `${r.armure.item.perk.nom} ${r.armure.item.perk.description}` : '', ...(r.armeExo?.item.perks ?? []).map((p) => `${p.nom} ${p.description}`)].join(' ');
+  const syn = buildSynergy({ classe: cls, element: ans.doctrine, text: docText, why: 'la doctrine que tu as choisie', weapon: { element: r.armeExo?.item.element ?? null, type: ans.arme ?? r.armeExo?.item.type ?? '' } });
+  const artefact = syn.advice[0]?.score ? syn.advice[0] : r.artefact;
 
   const openBuilder = () => {
     if (!combo) return;
@@ -262,7 +267,9 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
         <DoctrinePlan
           classe={cls}
           element={ans.doctrine}
-          text={[style.label, style.hint, r.armure ? `${r.armure.item.perk.nom} ${r.armure.item.perk.description}` : '', ...(r.armeExo?.item.perks ?? []).map((p) => `${p.nom} ${p.description}`)].join(' ')}
+          text={docText}
+          plan={syn.plan}
+          artifactName={artefact?.artifact.nom}
           why="la doctrine que tu as choisie"
           source="ton style de jeu et tes exotiques"
           id="res-doc-plan"
@@ -303,18 +310,19 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
       </section>
 
       {/* Artefact */}
-      {r.artefact && (
+      {artefact && (
         <section aria-labelledby="res-art" className="panel flex flex-col gap-3 p-5">
           <h2 id="res-art" className="text-3xl font-bold">5. Artefact</h2>
           <div className="flex items-center gap-3">
-            {r.artefact.artifact.icon && <img src={r.artefact.artifact.icon} alt="" className="h-12 w-12 rounded border border-line" />}
+            {artefact.artifact.icon && <img src={artefact.artifact.icon} alt="" className="h-12 w-12 rounded border border-line" />}
             <div>
-              <p className="font-display text-xl font-bold">{r.artefact.artifact.nom}{r.artefact.artifact.actif && <span className="ml-2 text-xs text-gold">actif sur ton compte</span>}</p>
-              <p className="text-xs text-ink-3">{r.artefact.artifact.origine}</p>
+              <p className="font-display text-xl font-bold">{artefact.artifact.nom}{artefact.artifact.actif && <span className="ml-2 text-xs text-gold">actif sur ton compte</span>}</p>
+              <p className="text-xs text-ink-3">{artefact.artifact.origine}</p>
             </div>
           </div>
-          <p className="text-sm text-ink-2">Attributs à activer : {loadoutFor(r.artefact).flat().map((s) => s.mod.nom).join(', ')}.</p>
-          <Link to={`/artefact?a=${r.artefact.artifact.slug}${r.element ? `&element=${encodeURIComponent(r.element)}` : ''}`} className="text-sm font-semibold text-gold underline-offset-2 hover:underline">Voir la grille de l'artefact</Link>
+          <p className="text-sm text-ink-2">Attributs à activer : {loadoutFor(artefact).flat().map((s) => s.mod.nom).join(', ')}.</p>
+          {syn.plan && <p className="text-xs text-[#5FD3A6]">Choisi pour aller avec ta doctrine {syn.plan.doctrine.nom} et ses aspects et fragments (section 2).</p>}
+          <Link to={`/artefact?a=${artefact.artifact.slug}${r.element ? `&element=${encodeURIComponent(r.element)}` : ''}`} className="text-sm font-semibold text-gold underline-offset-2 hover:underline">Voir la grille de l'artefact</Link>
         </section>
       )}
 

@@ -1,5 +1,6 @@
 import raw from '../data/artefact.json';
-import { asset } from './data';
+import { asset, fold } from './data';
+import { WORD_BY_LABEL } from './doctrines';
 
 /** Les 7 artefacts du « Monument des Triomphes » (généré par `npm run artefact`). */
 export interface ArtifactMod {
@@ -47,7 +48,9 @@ export interface ArtifactAdvice { artifact: Artifact; score: number; picks: Arti
  * Artefacts classés pour une arme : un artefact gagne des points s'il met en avant l'élément ou le type
  * de l'arme, et pour chaque attribut lié à cet élément ou à ce type.
  */
-export function artifactAdviceFor(weapon: { element: string | null; type: string }): ArtifactAdvice[] {
+export function artifactAdviceFor(weapon: { element: string | null; type: string; doctrine?: string | null; words?: string[] }): ArtifactAdvice[] {
+  const doctrine = weapon.doctrine && weapon.doctrine !== weapon.element ? weapon.doctrine : null;
+  const words = (weapon.words ?? []).map((label) => WORD_BY_LABEL.get(label)).filter((w): w is NonNullable<typeof w> => !!w);
   return ARTIFACTS.map((artifact) => {
     const picks: (ArtifactPick & { score: number })[] = [];
     artifact.colonnes.forEach((c, colonne) => {
@@ -55,12 +58,18 @@ export function artifactAdviceFor(weapon: { element: string | null; type: string
         const raisons: string[] = [];
         let score = 0;
         if (weapon.element && mod.elements.includes(weapon.element)) { raisons.push(`élément ${weapon.element}`); score += 3; }
+        // La doctrine compte aussi : un attribut « quand vous avez votre doctrine abyssale équipée »…
+        if (doctrine && mod.elements.includes(doctrine)) { raisons.push(`doctrine ${doctrine}`); score += 3; }
         if (mod.armes.includes(weapon.type)) { raisons.push(weapon.type.toLowerCase()); score += 2; }
+        // …et les effets que la doctrine conseillée utilise (Volatile, Amplifié, gel, grenades…).
+        const f = fold(mod.description);
+        const shared = words.filter((w) => w.re.test(f));
+        if (shared.length) { raisons.push(shared.map((w) => w.label).join(', ')); score += shared.reduce((n, w) => n + Math.min(w.weight, 2), 0); }
         if (score) picks.push({ mod, colonne, raisons, score });
       }
     });
     picks.sort((a, b) => b.score - a.score || a.colonne - b.colonne);
-    const bonus = (weapon.element && artifact.elements.includes(weapon.element) ? 4 : 0) + (artifact.armes.includes(weapon.type) ? 4 : 0);
+    const bonus = (weapon.element && artifact.elements.includes(weapon.element) ? 4 : 0) + (doctrine && artifact.elements.includes(doctrine) ? 3 : 0) + (artifact.armes.includes(weapon.type) ? 4 : 0);
     return { artifact, picks, score: bonus + picks.slice(0, 7).reduce((n, p) => n + p.score, 0) };
   }).sort((a, b) => b.score - a.score);
 }

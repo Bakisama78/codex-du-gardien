@@ -5,6 +5,9 @@ import { useGuardian } from '../hooks/useStore';
 import { PageHeader } from '../components/Layout';
 import { ClassToggle } from '../components/ClassToggle';
 import { Icon } from '../components/Icon';
+import { ArtifactPicks } from '../components/ArtifactPicks';
+import { artifactAdviceFor } from '../lib/artifact';
+import { wordsIn } from '../lib/doctrines';
 
 /** Onglet « Doctrine » : chaque sous-classe de chaque classe, avec sa Super, ses capacités, aspects et fragments. */
 export function DoctrinesPage() {
@@ -22,6 +25,11 @@ export function DoctrinesPage() {
   };
   const doctrine = doctrineOf(cls, element);
   const color = DOCTRINE_COLORS[element];
+  // Artefact qui renforce cette doctrine : élément, attributs « doctrine … » et effets de ses aspects et fragments.
+  const advice = doctrine ? artifactAdviceFor({
+    element: element === 'Prismatique' ? null : element, type: '', doctrine: element,
+    words: [...new Set(wordsIn([...doctrine.aspects, ...doctrine.fragments].map((i) => i.description).join(' ')).map((w) => w.label))],
+  }) : [];
   const match = (i: DoctrineItem) => !q || fold(`${i.nom} ${i.nomEn} ${i.description}`).includes(fold(q));
 
   return (
@@ -69,6 +77,8 @@ export function DoctrinesPage() {
               {doctrine.nomEn !== doctrine.nom && <p className="text-sm text-ink-3" lang="en">{doctrine.nomEn}</p>}
             </div>
           </div>
+
+          {!q && advice[0]?.score > 0 && <ArtifactPicks weapon={{ element, type: '' }} advice={advice} doctrineName={doctrine.nom} />}
 
           {KIND_LABELS.map(({ key, label, hint }) => {
             const items = doctrine[key].filter(match);

@@ -1,9 +1,9 @@
 import { Link } from 'react-router';
-import { artifactAdviceFor, loadoutFor } from '../lib/artifact';
+import { artifactAdviceFor, loadoutFor, type ArtifactAdvice } from '../lib/artifact';
 
 /** Artefact conseillé pour une arme (selon son élément et son type) et ses meilleurs attributs. */
-export function ArtifactPicks({ weapon }: { weapon: { element: string | null; type: string } }) {
-  const [best, second] = artifactAdviceFor(weapon);
+export function ArtifactPicks({ weapon, advice, doctrineName }: { weapon: { element: string | null; type: string }; /** Conseil déjà calculé avec la doctrine (buildSynergy). */ advice?: ArtifactAdvice[]; doctrineName?: string }) {
+  const [best, second] = advice ?? artifactAdviceFor(weapon);
   if (!best || !best.score) return null;
   return (
     <section aria-labelledby="artefact-conseil" className="flex flex-col gap-2 rounded-lg border border-line bg-bg/60 p-3 text-sm">
@@ -18,6 +18,7 @@ export function ArtifactPicks({ weapon }: { weapon: { element: string | null; ty
           <p className="text-xs text-ink-3">{best.artifact.origine} · {best.artifact.elements.join(', ')} · {best.artifact.armes.join(', ')}</p>
         </div>
       </div>
+      {doctrineName && <p className="text-xs text-[#5FD3A6]">Choisi pour aller avec la doctrine {doctrineName} et ses aspects et fragments.</p>}
       <p className="text-xs text-ink-3">Sélection de 7 attributs, placés comme en jeu : emplacements 1-2 ★, 3-5 ★ ou ★★, 6-7 tous paliers.</p>
       <ol className="flex flex-col gap-3">
         {loadoutFor(best).map((slots, n) => slots.length > 0 && (

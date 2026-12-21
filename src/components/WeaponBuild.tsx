@@ -12,7 +12,8 @@ import { ClassToggle } from './ClassToggle';
 import { FamilyBadge, MetaBadge } from './Badges';
 import { Icon } from './Icon';
 import { DoctrinePlan } from './DoctrinePlan';
-import { DOCTRINE_COLORS, planDoctrine } from '../lib/doctrines';
+import { DOCTRINE_COLORS } from '../lib/doctrines';
+import { buildSynergy } from '../lib/synergy';
 
 export function ElementBadge({ element }: { element: string | null }) {
   if (!element) return null;
@@ -38,7 +39,8 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
   const subclass = weapon.element && weapon.element !== 'Cinétique' ? weapon.element : exotic?.element ?? null;
   const docText = [...weapon.perks.map((p) => `${p.nom} ${p.description}`), exotic ? `${exotic.armor.perk.nom} ${exotic.armor.perk.description}` : ''].join(' ');
   const docWhy = subclass ? (weapon.element === subclass ? "même élément que l'arme" : "élément de l'armure exotique") : undefined;
-  const plan = planDoctrine(cls, subclass, docText, docWhy);
+  const { plan, advice } = buildSynergy({ classe: cls, element: subclass, text: docText, why: docWhy, weapon: { element: weapon.element, type: weapon.type } });
+  const artifactName = advice[0]?.score ? advice[0].artifact.nom : undefined;
   const [, setDraft] = useDraft();
   const navigate = useNavigate();
   // Armes légendaires pour les deux autres emplacements : on évite celui de l'exotique.
@@ -73,7 +75,7 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
               ))}
             </ul>
             <WeaponObtain weapon={weapon} />
-            <ArtifactPicks weapon={weapon} />
+            <ArtifactPicks weapon={weapon} advice={advice} doctrineName={plan?.doctrine.nom} />
             {reco.profile.themes.length > 0 && (
               <p className="text-sm text-[#5FD3A6]">Ce que l'arme appelle : {reco.profile.themes.map((t) => t.theme.label).join(', ')}.</p>
             )}
@@ -106,7 +108,7 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
       )}
 
       {/* Armures exotiques */}
-      <DoctrinePlan classe={cls} element={subclass} text={docText} why={docWhy} id="arme-doctrine" />
+      <DoctrinePlan classe={cls} element={subclass} text={docText} why={docWhy} plan={plan} artifactName={artifactName} id="arme-doctrine" />
 
       <section aria-labelledby="exo-armures">
         <h3 id="exo-armures" className="mb-3 text-2xl font-bold">Armures exotiques qui vont avec · {classLabel(cls)}</h3>

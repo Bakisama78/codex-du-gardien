@@ -12,7 +12,8 @@ import { ElementBadge } from './WeaponBuild';
 import { LegendaryList, ObtainInfo } from './BuildBits';
 import { ChampionBadge } from './ChampionBadge';
 import { DoctrinePlan } from './DoctrinePlan';
-import { DOCTRINE_COLORS, planDoctrine } from '../lib/doctrines';
+import { DOCTRINE_COLORS } from '../lib/doctrines';
+import { buildSynergy } from '../lib/synergy';
 
 /** Build proposé autour d'une armure exotique : arme exotique, armes légendaires, artefact, sets, doctrine. */
 export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
@@ -26,7 +27,8 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
   const cls = armor.classe;
   const docText = `${armor.perk.nom} ${armor.perk.description}`;
   const docWhy = reco.element ? "élément cité par l'armure" : doctrine ? "élément de l'arme exotique conseillée" : undefined;
-  const plan = planDoctrine(cls, doctrine, docText, docWhy);
+  const { plan, advice } = buildSynergy({ classe: cls, element: doctrine, text: docText, why: docWhy, weapon: { element: weapon?.weapon.element ?? null, type: types[0] ?? '' } });
+  const artifactName = advice[0]?.score ? advice[0].artifact.nom : undefined;
   const [, setDraft] = useDraft();
   const navigate = useNavigate();
 
@@ -75,9 +77,9 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
       </div>
 
       {/* Artefact */}
-      {(doctrine || types.length > 0) && <ArtifactPicks weapon={{ element: doctrine, type: types[0] ?? '' }} />}
+      <ArtifactPicks weapon={{ element: doctrine, type: types[0] ?? '' }} advice={advice} doctrineName={plan?.doctrine.nom} />
 
-      <DoctrinePlan classe={cls} element={doctrine} text={docText} why={docWhy} id="armure-doctrine" />
+      <DoctrinePlan classe={cls} element={doctrine} text={docText} why={docWhy} plan={plan} artifactName={artifactName} id="armure-doctrine" />
 
       {/* Armes exotiques */}
       <section aria-labelledby="armure-armes">
