@@ -163,11 +163,11 @@ export function availabilityOf(set: ArmorSet, now = new Date()): Availability {
         note: "Une pièce aléatoire, toutes classes confondues : à confirmer dans le stock du vendeur.",
       };
     case 'seventh-seraph':
-      return {
-        status: 'indisponible', short: 'Pass terminé', now: false,
-        where: 'Récompense du pass saisonnier, qui est terminé.',
-        note: "Aucune autre source connue à ce jour.",
-      };
+      // Source : GameRant, « How to get Seventh Seraph armor », 20 juin 2026 (mise à jour Monument des Triomphes).
+      return ok(
+        "Au Cosmodrome : tout ce qui donne des engrammes légendaires là-bas peut donner une pièce. Le plus efficace : les secteurs oubliés (jusqu'à 2 pièces en fin de secteur en Maîtrise, parfois de palier 5) et les événements publics.",
+        "Astuce : quand le Cosmodrome est « Distordu » (1 h, en rotation entre les destinations), les pièces ont plus de chances d'être de palier 5. Source : GameRant, 20 juin 2026.",
+      );
     case 'pantheos-resplendent':
       return {
         status: 'indisponible', short: 'Activité terminée', now: false,
