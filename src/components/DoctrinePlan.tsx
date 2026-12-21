@@ -4,7 +4,7 @@ import { DOCTRINE_COLORS, planDoctrine } from '../lib/doctrines';
 import { PowerCard } from '../pages/DoctrinesPage';
 
 /** Doctrine conseillée pour un build : Super, capacités, deux aspects et fragments liés au perk de l'exotique. */
-export function DoctrinePlan({ classe, element, text, why, id }: { classe: ClassKey; element: string | null; text: string; why?: string; id: string }) {
+export function DoctrinePlan({ classe, element, text, why, id, source = "ce que dit l'exotique" }: { classe: ClassKey; element: string | null; text: string; why?: string; id: string; /** D'où viennent les mots du choix (« ce que dit l'exotique »…). */ source?: string }) {
   const plan = planDoctrine(classe, element, text, why);
   if (!plan) return null;
   const { doctrine } = plan;
@@ -25,7 +25,7 @@ export function DoctrinePlan({ classe, element, text, why, id }: { classe: Class
             Doctrine conseillée · <span style={{ color }}>{doctrine.nom}</span>
           </h3>
           <p className="text-sm text-ink-3">
-            {doctrine.element} : {plan.why}.{plan.words.length ? ` Choix guidés par ce que dit l'exotique : ${plan.words.join(', ')}.` : " L'exotique ne cite aucun pouvoir précis : choix de base de la doctrine."}
+            {doctrine.element} : {plan.why}.{plan.words.length ? ` Choix guidés par ${source} : ${plan.words.join(', ')}.` : ` Rien de précis dans ${source} : choix de base de la doctrine.`}
           </p>
         </div>
         <Link to={`/doctrines?classe=${classe}&doctrine=${encodeURIComponent(doctrine.element)}`} className="btn btn-ghost h-9 text-sm">Voir toute la doctrine</Link>

@@ -47,6 +47,9 @@ export interface QuizResult {
   armureAObtenir: Pick<ExoticArmor> | null;
   armeExo: Pick<ExoticWeapon> | null;
   armeExoAObtenir: Pick<ExoticWeapon> | null;
+  /** Autres exotiques qui vont avec les réponses (3 de chaque), hors ceux déjà proposés. */
+  autresArmures: Pick<ExoticArmor>[];
+  autresArmes: Pick<ExoticWeapon>[];
   sets: { set: ArmorSet; reasons: string[] }[];
   legendaires: Legendary[];
   /** Type des armes légendaires proposées, ou null (types variés pour compléter l'exotique). */
@@ -88,7 +91,10 @@ function scoreWeapon(w: ExoticWeapon, ans: QuizAnswers, armor: ExoticArmor | nul
   return { item: w, score, reasons, possede: ans.possedes.includes(w.slug) };
 }
 
-const best = <T,>(list: Pick<T>[]) => list.filter((p) => p.score > 0).sort((a, b) => b.score - a.score)[0] ?? null;
+const ranked = <T,>(list: Pick<T>[]) => list.filter((p) => p.score > 0).sort((a, b) => b.score - a.score);
+const best = <T,>(list: Pick<T>[]) => ranked(list)[0] ?? null;
+const others = <T extends { slug: string }>(list: Pick<T>[], skip: (Pick<T> | null)[], n = 3) =>
+  ranked(list).filter((p) => !skip.some((x) => x?.item.slug === p.item.slug)).slice(0, n);
 
 export function quizResult(ans: QuizAnswers): QuizResult {
   const armors = ARMORS.filter((a) => a.classe === ans.classe).map((a) => scoreArmor(a, ans));
@@ -124,7 +130,10 @@ export function quizResult(ans: QuizAnswers): QuizResult {
   const legendairesType = ans.arme && ans.arme !== exoType ? ans.arme : null;
   const artefact = artifactAdviceFor({ element, type: ans.arme ?? exoType ?? '' })[0] ?? null;
 
-  return { armure, armureAObtenir, armeExo, armeExoAObtenir, sets: fallback.map(({ set, reasons }) => ({ set, reasons })), legendaires, legendairesType, artefact, element };
+  const autresArmures = others(armors, [armure, armureAObtenir]);
+  const autresArmes = others(weapons, [armeExo, armeExoAObtenir]);
+
+  return { armure, armureAObtenir, armeExo, armeExoAObtenir, autresArmures, autresArmes, sets: fallback.map(({ set, reasons }) => ({ set, reasons })), legendaires, legendairesType, artefact, element };
 }
 
 /** Élément du texte d'une armure, pour l'afficher. */

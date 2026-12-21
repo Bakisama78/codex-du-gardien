@@ -234,6 +234,16 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
           <ExoCard title="Armure exotique" pick={r.armure} kind="armure" />
           <ExoCard title="Arme exotique" pick={r.armeExo} kind="arme" />
         </div>
+        {owned.length === 0 && (r.autresArmures.length > 0 || r.autresArmes.length > 0) && (
+          <>
+            <h3 className="mt-2 text-xl font-bold">D'autres choix possibles</h3>
+            <p className="-mt-2 text-sm text-ink-3">Tu n'as coché aucun exotique : voici d'autres options qui vont avec tes réponses. Prends celles que tu as déjà, ou coche-les à l'étape 6 pour que le build les utilise.</p>
+            <div className="grid gap-3 md:grid-cols-2">
+              <div className="flex flex-col gap-3">{r.autresArmures.map((p) => <ExoCard key={p.item.slug} title="Autre armure exotique" pick={p} kind="armure" />)}</div>
+              <div className="flex flex-col gap-3">{r.autresArmes.map((p) => <ExoCard key={p.item.slug} title="Autre arme exotique" pick={p} kind="arme" />)}</div>
+            </div>
+          </>
+        )}
         {(r.armureAObtenir || r.armeExoAObtenir) && (
           <>
             <h3 className="mt-2 text-xl font-bold">À aller chercher ensuite</h3>
@@ -254,6 +264,7 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
           element={ans.doctrine}
           text={[style.label, style.hint, r.armure ? `${r.armure.item.perk.nom} ${r.armure.item.perk.description}` : '', ...(r.armeExo?.item.perks ?? []).map((p) => `${p.nom} ${p.description}`)].join(' ')}
           why="la doctrine que tu as choisie"
+          source="ton style de jeu et tes exotiques"
           id="res-doc-plan"
         />
       </section>
