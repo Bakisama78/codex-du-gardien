@@ -14,7 +14,7 @@ import { FamilyBadge } from '../components/Badges';
 import { Icon } from '../components/Icon';
 import { DoctrinePlan } from '../components/DoctrinePlan';
 import { buildSynergy } from '../lib/synergy';
-import { ChampionPlan } from '../components/ChampionPlan';
+import { ChampionPlan, FarmFilter } from '../components/ChampionPlan';
 import { FARM_FILTERS, type FarmKey } from '../lib/championPlan';
 import { legendaryWeapons } from '../lib/legendaries';
 
@@ -291,7 +291,7 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
         <h2 id="res-leg" className="mb-1 text-3xl font-bold">3. Armes légendaires et où les trouver</h2>
         <p className="mb-3 text-sm text-ink-3">Armes de raid, de donjon, de Conquête, du butin du monde ou des vendeurs{r.legendairesType ? ` (${r.legendairesType.toLowerCase()})` : ", d'autres types que ton arme exotique pour compléter"}{r.element ? `, de préférence ${r.element}` : ''}.</p>
         {ans.activite !== 'pvp' && <div className="mb-4"><ChampionPlan plan={syn.champions} id="res-champions" farm={farm} onFarm={setFarm} /></div>}
-        {ans.activite === 'pvp' && <div role="group" aria-label="Provenance des armes" className="mb-3 flex flex-wrap gap-2">{FARM_FILTERS.map((f) => <button key={f.key} type="button" aria-pressed={farm === f.key} onClick={() => setFarm(f.key)} className={`rounded-full border px-2.5 py-1 text-xs font-semibold ${farm === f.key ? 'border-gold bg-gold/15 text-gold' : 'border-line text-ink-2'}`}>{f.label}</button>)}</div>}
+        <div className="mb-3"><FarmFilter farm={farm} onFarm={setFarm} /></div>
         <LegendaryList weapons={legendaires} empty={ans.activite === 'pvp' ? "Pour le JcJ, regarde aussi Seigneur Shaxx et Saint-14 à la Tour." : 'Aucune arme de cette provenance ne correspond à ces réponses : choisis « Toutes ».'} />
       </section>
 

@@ -19,6 +19,22 @@ function KeyBadge({ k }: { k: ChampionKey }) {
 const where = (w: ChampionWeapon) => w.activites[0] ? activityLabel(w.activites[0]) : '';
 const lootLink = (w: ChampionWeapon) => (w.activites[0] ? lootHref(w.activites[0]) : '/butin');
 
+/** Filtre de provenance des armes légendaires (monde et vendeurs, Conquêtes, raids et donjons). */
+export function FarmFilter({ farm, onFarm }: { farm: FarmKey; onFarm: (k: FarmKey) => void }) {
+  return (
+    <div role="group" aria-label="Provenance des armes légendaires" className="flex flex-wrap items-center gap-2">
+      <span className="text-sm text-ink-3">Armes :</span>
+      {FARM_FILTERS.map((f) => (
+        <button key={f.key} type="button" aria-pressed={farm === f.key} title={f.hint} onClick={() => onFarm(f.key)}
+          className={`rounded-full border px-2.5 py-1 text-xs font-semibold transition-colors ${farm === f.key ? 'border-gold bg-gold/15 text-gold' : 'border-line text-ink-2 hover:border-ink-3/60'}`}>
+          {f.label}
+        </button>
+      ))}
+      <span className="text-xs text-ink-3">{FARM_FILTERS.find((f) => f.key === farm)?.hint}</span>
+    </div>
+  );
+}
+
 /** Trois armes (une par emplacement) pour étourdir les trois types de Champion, avec d'autres choix. */
 export function ChampionPlan({ plan, id, farm, onFarm }: { plan: Plan; id: string; /** Provenance des armes, et son changement. */ farm?: FarmKey; onFarm?: (k: FarmKey) => void }) {
   const full = plan.missing.length === 0;
@@ -31,18 +47,7 @@ export function ChampionPlan({ plan, id, farm, onFarm }: { plan: Plan; id: strin
           Avec ces trois armes, tu réponds à la Barrière, au Surchargé et à l'Implacable, quelle que soit l'activité.
         </p>
       </div>
-      {onFarm && (
-        <div role="group" aria-label="Provenance des armes légendaires" className="flex flex-wrap items-center gap-2">
-          <span className="text-sm text-ink-3">Armes :</span>
-          {FARM_FILTERS.map((f) => (
-            <button key={f.key} type="button" aria-pressed={(farm ?? 'tout') === f.key} title={f.hint} onClick={() => onFarm(f.key)}
-              className={`rounded-full border px-2.5 py-1 text-xs font-semibold transition-colors ${(farm ?? 'tout') === f.key ? 'border-gold bg-gold/15 text-gold' : 'border-line text-ink-2 hover:border-ink-3/60'}`}>
-              {f.label}
-            </button>
-          ))}
-          <span className="text-xs text-ink-3">{FARM_FILTERS.find((f) => f.key === (farm ?? 'tout'))?.hint}</span>
-        </div>
-      )}
+      {onFarm && <FarmFilter farm={farm ?? 'tout'} onFarm={onFarm} />}
       <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
         {CHAMPIONS.map((c) => (
           <li key={c.key} className="flex items-center gap-2">

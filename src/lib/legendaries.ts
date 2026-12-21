@@ -24,6 +24,8 @@ export function legendaryWeapons({ types, element, categories, only, limit = 6 }
       if (el && w.element === el) score += 3;
       if (categories?.length && w.activites.some((a) => categories.includes(a.categorie))) score += 2;
       if (types[0] === w.type) score += 1;
+      // Plus facile à obtenir : butin du monde et vendeurs fixes (pas Xûr, qui change chaque semaine).
+      if (w.activites.some((x) => x.categorie === 'monde' || (x.categorie === 'vendeur' && x.slug !== 'vendeur-xur'))) score += 1;
       return { w, score };
     })
     .sort((a, b) => b.score - a.score || a.w.nom.localeCompare(b.w.nom, 'fr'))

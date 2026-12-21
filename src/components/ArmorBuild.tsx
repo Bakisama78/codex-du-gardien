@@ -11,7 +11,7 @@ import { Icon } from './Icon';
 import { ElementBadge } from './WeaponBuild';
 import { LegendaryList, ObtainInfo } from './BuildBits';
 import { ChampionBadge } from './ChampionBadge';
-import { ChampionPlan } from './ChampionPlan';
+import { ChampionPlan, FarmFilter } from './ChampionPlan';
 import { FARM_FILTERS, type FarmKey } from '../lib/championPlan';
 import { DoctrinePlan } from './DoctrinePlan';
 import { DOCTRINE_COLORS } from '../lib/doctrines';
@@ -123,8 +123,9 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
       {/* Armes légendaires */}
       <section aria-labelledby="armure-legendaires">
         <h3 id="armure-legendaires" className="mb-1 text-2xl font-bold">Armes légendaires conseillées</h3>
-        <p className="mb-3 text-sm text-ink-3">Armes de raid, de donjon ou de Conquête{types.length ? ` du type ${types.map((t) => t.toLowerCase()).join(' ou ')}` : ''}{doctrine && doctrine !== 'Prismatique' ? `, de préférence ${doctrine}` : ''}.</p>
-        <LegendaryList weapons={legendaries} empty="Aucune arme de raid, donjon ou Conquête ne correspond : garde tes armes préférées." />
+        <p className="mb-3 text-sm text-ink-3">Armes de raid, de donjon, de Conquête, du butin du monde ou des vendeurs{types.length ? ` du type ${types.map((t) => t.toLowerCase()).join(' ou ')}` : ''}{doctrine && doctrine !== 'Prismatique' ? `, de préférence ${doctrine}` : ''}.</p>
+        <div className="mb-3"><FarmFilter farm={farm} onFarm={setFarm} /></div>
+        <LegendaryList weapons={legendaries} empty="Aucune arme de cette provenance ne correspond : choisis « Toutes » ou garde tes armes préférées." />
       </section>
 
       {/* Sets */}
