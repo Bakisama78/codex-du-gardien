@@ -3,22 +3,31 @@ import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from 'react-rou
 import { Icon } from './Icon';
 import { GuardianPicker } from './GuardianPicker';
 
-const NAV = [
-  { to: '/ou-trouver', label: 'Guide pour les nuls' },
+interface NavItem { to: string; label: string; children?: { to: string; label: string }[] }
+/** Onglets du menu ; ceux qui ont des sous-onglets les affichent dans une barre sous l'en-tête. */
+const NAV: NavItem[] = [
+  { to: '/guide', label: 'Guide pour les nuls' },
+  { to: '/destinations', label: 'Où trouver', children: [
+    { to: '/destinations', label: 'Armures par destination' },
+    { to: '/butin', label: 'Armes et butin des activités' },
+  ] },
   { to: '/sets', label: 'Catalogue' },
-  { to: '/destinations', label: 'Destinations' },
   { to: '/exotiques', label: 'Exotiques' },
-  { to: '/butin', label: 'Butin' },
   { to: '/artefact', label: 'Artefact' },
   { to: '/envie', label: 'Trouve ton set' },
-  { to: '/builder', label: 'Constructeur' },
-  { to: '/mes-builds', label: 'Mes builds' },
+  { to: '/builder', label: 'Builds', children: [
+    { to: '/builder', label: 'Constructeur' },
+    { to: '/mes-builds', label: 'Mes builds' },
+  ] },
 ];
+const groupOf = (pathname: string) => NAV.find((n) => n.children?.some((c) => pathname.startsWith(c.to)));
 
 export function Layout() {
   const [open, setOpen] = useState(false);
   const { pathname } = useLocation();
   useEffect(() => { setOpen(false); }, [pathname]);
+  const group = groupOf(pathname);
+  const navClass = (n: NavItem) => ({ isActive }: { isActive: boolean }) => (isActive || group === n);
 
   return (
     <div className="flex min-h-dvh flex-col">
@@ -40,7 +49,7 @@ export function Layout() {
                 <li key={n.to}>
                   <NavLink
                     to={n.to}
-                    className={({ isActive }) => `relative rounded-md px-2.5 py-2 font-display text-[15px] font-semibold tracking-wide whitespace-nowrap transition-colors duration-150 ${isActive ? 'text-ink after:absolute after:inset-x-2.5 after:-bottom-[9px] after:h-0.5 after:bg-gold' : 'text-ink-3 hover:text-ink'}`}
+                    className={(a) => `relative rounded-md px-2.5 py-2 font-display text-[15px] font-semibold tracking-wide whitespace-nowrap transition-colors duration-150 ${navClass(n)(a) ? 'text-ink after:absolute after:inset-x-2.5 after:-bottom-[9px] after:h-0.5 after:bg-gold' : 'text-ink-3 hover:text-ink'}`}
                   >
                     {n.label}
                   </NavLink>
@@ -58,9 +67,22 @@ export function Layout() {
             <ul className="flex flex-col p-2">
               {NAV.map((n) => (
                 <li key={n.to}>
-                  <NavLink to={n.to} className={({ isActive }) => `block rounded-md px-3 py-3 font-display text-lg font-semibold ${isActive ? 'bg-surface text-ink' : 'text-ink-2'}`}>
-                    {n.label}
-                  </NavLink>
+                  {n.children ? (
+                    <>
+                      <p className="px-3 pt-3 pb-1 font-display text-lg font-semibold text-ink-3">{n.label}</p>
+                      <ul className="pl-3">
+                        {n.children.map((c) => (
+                          <li key={c.to}>
+                            <NavLink to={c.to} className={({ isActive }) => `block rounded-md px-3 py-2.5 font-display text-base font-semibold ${isActive ? 'bg-surface text-ink' : 'text-ink-2'}`}>{c.label}</NavLink>
+                          </li>
+                        ))}
+                      </ul>
+                    </>
+                  ) : (
+                    <NavLink to={n.to} className={({ isActive }) => `block rounded-md px-3 py-3 font-display text-lg font-semibold ${isActive ? 'bg-surface text-ink' : 'text-ink-2'}`}>
+                      {n.label}
+                    </NavLink>
+                  )}
                 </li>
               ))}
             </ul>
@@ -70,6 +92,18 @@ export function Layout() {
       </header>
       <ScrollRestoration />
       <main id="contenu" className="flex-1">
+        {group && (
+          <nav aria-label={`Sous-onglets : ${group.label}`} className="border-b border-line bg-surface/40">
+            <ul className="mx-auto flex max-w-[1400px] gap-1 overflow-x-auto px-4 sm:px-6">
+              <li className="flex items-center pr-3 font-display text-xs font-semibold tracking-[0.2em] text-gold uppercase whitespace-nowrap">{group.label}</li>
+              {group.children!.map((c) => (
+                <li key={c.to}>
+                  <NavLink to={c.to} className={({ isActive }) => `relative block px-3 py-3 font-display text-sm font-semibold whitespace-nowrap ${isActive ? 'text-ink after:absolute after:inset-x-3 after:bottom-0 after:h-0.5 after:bg-gold' : 'text-ink-3 hover:text-ink'}`}>{c.label}</NavLink>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
         <Outlet />
       </main>
       <footer className="border-t border-line py-6 text-center text-xs text-ink-3">
