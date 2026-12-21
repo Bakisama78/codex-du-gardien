@@ -5,6 +5,7 @@ import { ELEMENT_COLORS, recommendFor, suggestCombo, type ExoticWeapon, type Sco
 import { WeaponObtain } from './WeaponObtain';
 import { ArtifactPicks } from './ArtifactPicks';
 import { ChampionPlan } from './ChampionPlan';
+import type { FarmKey } from '../lib/championPlan';
 import { EMPTY_SLOTS, useDraft, useGuardian } from '../hooks/useStore';
 import { ArmorImage } from './ArmorImage';
 import { ClassToggle } from './ClassToggle';
@@ -40,9 +41,10 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
   const docWhy = subclass ? (weapon.element === subclass ? "même élément que l'arme" : "élément de l'armure exotique") : undefined;
   // Doctrine choisie par le joueur (sinon, la conseillée) : vaut pour cette arme et cette classe.
   const [choice, setChoice] = useState<{ key: string; el: string | null }>({ key: '', el: null });
+  const [farm, setFarm] = useState<FarmKey>('tout');
   const choiceKey = `${weapon.slug}:${cls}`;
   const forced = choice.key === choiceKey ? choice.el : null;
-  const { plan, advice, champions, recommended } = buildSynergy({ classe: cls, element: subclass, force: forced, text: docText, why: docWhy, weapon: { element: weapon.element, type: weapon.type }, exotic: weapon });
+  const { plan, advice, champions, recommended } = buildSynergy({ classe: cls, element: subclass, force: forced, text: docText, why: docWhy, farm, weapon: { element: weapon.element, type: weapon.type }, exotic: weapon });
   const artifactName = advice[0]?.score ? advice[0].artifact.nom : undefined;
   const [, setDraft] = useDraft();
   const navigate = useNavigate();
@@ -109,7 +111,7 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
       {/* Armures exotiques */}
       <DoctrinePlan classe={cls} element={subclass} text={docText} why={docWhy} plan={plan} artifactName={artifactName} recommended={recommended} chosen={forced} onChoose={(el) => setChoice({ key: choiceKey, el })} id="arme-doctrine" />
 
-      <ChampionPlan plan={champions} id="arme-champions" />
+      <ChampionPlan plan={champions} id="arme-champions" farm={farm} onFarm={setFarm} />
 
       <section aria-labelledby="exo-armures">
         <h3 id="exo-armures" className="mb-3 text-2xl font-bold">Armures exotiques qui vont avec · {classLabel(cls)}</h3>

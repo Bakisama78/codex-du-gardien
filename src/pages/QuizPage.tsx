@@ -15,6 +15,8 @@ import { Icon } from '../components/Icon';
 import { DoctrinePlan } from '../components/DoctrinePlan';
 import { buildSynergy } from '../lib/synergy';
 import { ChampionPlan } from '../components/ChampionPlan';
+import { FARM_FILTERS, type FarmKey } from '../lib/championPlan';
+import { legendaryWeapons } from '../lib/legendaries';
 
 interface Draft { classe: ClassKey | null; doctrine: Doctrine | null; activite: ActivityKey | null; style: StyleKey | null; arme: string | null | undefined }
 const EMPTY: Draft = { classe: null, doctrine: null, activite: null, style: null, arme: undefined };
@@ -207,9 +209,16 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
   const cls = ans.classe;
   const style = STYLES.find((s) => s.key === ans.style)!;
   const act = ACTIVITIES.find((a) => a.key === ans.activite)!;
+  // Provenance des armes légendaires : par défaut selon l'activité choisie.
+  const [farm, setFarm] = useState<FarmKey>(ans.activite === 'raid' ? 'fin' : ans.activite === 'pve' ? 'tout' : 'facile');
+  const farmCats = FARM_FILTERS.find((f) => f.key === farm)?.cats ?? null;
+  const exoType = r.armeExo?.item.type;
+  const legendaires = farm === 'tout' ? r.legendaires : (ans.arme && ans.arme !== exoType
+    ? legendaryWeapons({ types: [ans.arme], element: r.element, only: farmCats, limit: 6 })
+    : legendaryWeapons({ types: [], element: r.element, only: farmCats, limit: 40 }).filter((l) => l.type !== exoType).slice(0, 6));
   // Doctrine et artefact choisis ensemble (cohérents l'un avec l'autre).
   const docText = [style.label, style.hint, r.armure ? `${r.armure.item.perk.nom} ${r.armure.item.perk.description}` : '', ...(r.armeExo?.item.perks ?? []).map((p) => `${p.nom} ${p.description}`)].join(' ');
-  const syn = buildSynergy({ classe: cls, element: ans.doctrine, text: docText, why: 'la doctrine que tu as choisie', weapon: { element: r.armeExo?.item.element ?? null, type: ans.arme ?? r.armeExo?.item.type ?? '' }, exotic: r.armeExo?.item ?? null, types: ans.arme ? [ans.arme] : [] });
+  const syn = buildSynergy({ classe: cls, element: ans.doctrine, text: docText, why: 'la doctrine que tu as choisie', weapon: { element: r.armeExo?.item.element ?? null, type: ans.arme ?? r.armeExo?.item.type ?? '' }, exotic: r.armeExo?.item ?? null, types: ans.arme ? [ans.arme] : [], farm });
   const artefact = syn.advice[0]?.score ? syn.advice[0] : r.artefact;
 
   const openBuilder = () => {
@@ -280,9 +289,10 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
       {/* Armes légendaires */}
       <section aria-labelledby="res-leg">
         <h2 id="res-leg" className="mb-1 text-3xl font-bold">3. Armes légendaires et où les trouver</h2>
-        <p className="mb-3 text-sm text-ink-3">Armes propres à un raid, un donjon ou une Conquête{r.legendairesType ? ` (${r.legendairesType.toLowerCase()})` : ", d'autres types que ton arme exotique pour compléter"}{r.element ? `, de préférence ${r.element}` : ''}.</p>
-        {ans.activite !== 'pvp' && <div className="mb-4"><ChampionPlan plan={syn.champions} id="res-champions" /></div>}
-        <LegendaryList weapons={r.legendaires} empty={ans.activite === 'pvp' ? "Pour le JcJ, les armes de la Bannière de Fer et du Jugement d'Osiris ne sont pas encore répertoriées ici : regarde les vendeurs à la Tour." : 'Aucune arme de raid, donjon ou Conquête ne correspond à ces réponses.'} />
+        <p className="mb-3 text-sm text-ink-3">Armes de raid, de donjon, de Conquête, du butin du monde ou des vendeurs{r.legendairesType ? ` (${r.legendairesType.toLowerCase()})` : ", d'autres types que ton arme exotique pour compléter"}{r.element ? `, de préférence ${r.element}` : ''}.</p>
+        {ans.activite !== 'pvp' && <div className="mb-4"><ChampionPlan plan={syn.champions} id="res-champions" farm={farm} onFarm={setFarm} /></div>}
+        {ans.activite === 'pvp' && <div role="group" aria-label="Provenance des armes" className="mb-3 flex flex-wrap gap-2">{FARM_FILTERS.map((f) => <button key={f.key} type="button" aria-pressed={farm === f.key} onClick={() => setFarm(f.key)} className={`rounded-full border px-2.5 py-1 text-xs font-semibold ${farm === f.key ? 'border-gold bg-gold/15 text-gold' : 'border-line text-ink-2'}`}>{f.label}</button>)}</div>}
+        <LegendaryList weapons={legendaires} empty={ans.activite === 'pvp' ? "Pour le JcJ, regarde aussi Seigneur Shaxx et Saint-14 à la Tour." : 'Aucune arme de cette provenance ne correspond à ces réponses : choisis « Toutes ».'} />
       </section>
 
       {/* Sets */}

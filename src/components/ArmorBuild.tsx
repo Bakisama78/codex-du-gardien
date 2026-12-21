@@ -12,6 +12,7 @@ import { ElementBadge } from './WeaponBuild';
 import { LegendaryList, ObtainInfo } from './BuildBits';
 import { ChampionBadge } from './ChampionBadge';
 import { ChampionPlan } from './ChampionPlan';
+import { FARM_FILTERS, type FarmKey } from '../lib/championPlan';
 import { DoctrinePlan } from './DoctrinePlan';
 import { DOCTRINE_COLORS } from '../lib/doctrines';
 import { buildSynergy } from '../lib/synergy';
@@ -28,10 +29,11 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
   const docText = `${armor.perk.nom} ${armor.perk.description}`;
   const docWhy = reco.element ? "élément cité par l'armure" : doctrine ? "élément de l'arme exotique conseillée" : undefined;
   const [choice, setChoice] = useState<{ key: string; el: string | null }>({ key: '', el: null });
+  const [farm, setFarm] = useState<FarmKey>('tout');
   const choiceKey = armor.slug;
   const forced = choice.key === choiceKey ? choice.el : null;
-  const { plan, advice, champions, recommended } = buildSynergy({ classe: cls, element: doctrine, force: forced, text: docText, why: docWhy, weapon: { element: weapon?.weapon.element ?? null, type: types[0] ?? '' }, exotic: weapon?.weapon ?? null, types });
-  const legendaries = useMemo(() => legendaryWeapons({ types, element: forced ?? doctrine, limit: 6 }), [types.join(), doctrine, forced]); // eslint-disable-line react-hooks/exhaustive-deps
+  const { plan, advice, champions, recommended } = buildSynergy({ classe: cls, element: doctrine, force: forced, text: docText, why: docWhy, farm, weapon: { element: weapon?.weapon.element ?? null, type: types[0] ?? '' }, exotic: weapon?.weapon ?? null, types });
+  const legendaries = useMemo(() => legendaryWeapons({ types, element: forced ?? doctrine, only: FARM_FILTERS.find((f) => f.key === farm)?.cats ?? null, limit: 6 }), [types.join(), doctrine, forced, farm]); // eslint-disable-line react-hooks/exhaustive-deps
   const legNames = champions.slots.flatMap((s) => (s.legendary ? [s.legendary] : []));
   const artifactName = advice[0]?.score ? advice[0].artifact.nom : undefined;
   const [, setDraft] = useDraft();
@@ -86,7 +88,7 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
 
       <DoctrinePlan classe={cls} element={doctrine} text={docText} why={docWhy} plan={plan} artifactName={artifactName} recommended={recommended} chosen={forced} onChoose={(el) => setChoice({ key: choiceKey, el })} id="armure-doctrine" />
 
-      <ChampionPlan plan={champions} id="armure-champions" />
+      <ChampionPlan plan={champions} id="armure-champions" farm={farm} onFarm={setFarm} />
 
       {/* Armes exotiques */}
       <section aria-labelledby="armure-armes">

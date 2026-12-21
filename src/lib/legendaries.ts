@@ -16,9 +16,9 @@ export const UNIQUE_LEGENDARIES = ALL.filter((w) => { const base = w.nom.replace
  * Armes légendaires d'un type (et si possible d'un élément), venant de préférence des catégories d'activité voulues.
  * L'élément « Prismatique » ou absent n'est pas un critère.
  */
-export function legendaryWeapons({ types, element, categories, limit = 6 }: { types: string[]; element?: string | null; categories?: LootCategory[]; limit?: number }): Legendary[] {
+export function legendaryWeapons({ types, element, categories, only, limit = 6 }: { types: string[]; element?: string | null; categories?: LootCategory[]; /** Seulement ces provenances (null : toutes). */ only?: LootCategory[] | null; limit?: number }): Legendary[] {
   const el = element && element !== 'Prismatique' ? element : null;
-  return UNIQUE_LEGENDARIES.filter((w) => !types.length || types.includes(w.type))
+  return UNIQUE_LEGENDARIES.filter((w) => (!types.length || types.includes(w.type)) && (!only || w.activites.some((a) => only.includes(a.categorie))))
     .map((w) => {
       let score = 0;
       if (el && w.element === el) score += 3;

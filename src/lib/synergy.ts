@@ -1,5 +1,5 @@
 import { artifactAdviceFor, loadoutFor, type ArtifactAdvice } from './artifact';
-import { championPlan, type ChampionPlan } from './championPlan';
+import { championPlan, type ChampionPlan, type FarmKey } from './championPlan';
 import type { ClassKey } from './data';
 import { planDoctrine, wordsIn, type DoctrinePlan } from './doctrines';
 import type { ExoticWeapon } from './exotics';
@@ -26,11 +26,13 @@ export function buildSynergy(o: {
   /** Arme exotique du build (pour compléter les Champions), et types d'arme voulus. */
   exotic?: ExoticWeapon | null;
   types?: string[];
+  /** Provenance voulue des armes légendaires. */
+  farm?: FarmKey;
 }): { plan: DoctrinePlan | null; advice: ArtifactAdvice[]; champions: ChampionPlan; recommended: string | null } {
   const auto = planDoctrine(o.classe, o.element, o.text, o.why);
   const first = o.force ? planDoctrine(o.classe, o.force, o.text, 'la doctrine que tu as choisie', '', true) : auto;
   const docEl = first?.doctrine.element ?? null;
-  const champions = championPlan({ exotic: o.exotic ?? null, element: docEl, types: o.types });
+  const champions = championPlan({ exotic: o.exotic ?? null, element: docEl, types: o.types, farm: o.farm });
   const legTypes = champions.slots.flatMap((s) => (s.legendary ? [s.legendary.type] : []));
   const chosen = first ? [first.super, first.grenade, first.melee, first.classe, ...first.aspects, ...first.fragments].filter(Boolean).map((p) => p!.item.description).join(' ') : '';
   const words = [...new Set([...wordsIn(o.text), ...wordsIn(chosen)].map((w) => w.label))];

@@ -12,10 +12,10 @@ export const DOCTRINES = ['Solaire', 'Cryo-électrique', 'Abyssal', 'Stase', 'Fi
 export type Doctrine = (typeof DOCTRINES)[number];
 
 export const ACTIVITIES = [
-  { key: 'decouverte', label: "Je découvre le jeu", hint: 'Campagnes, destinations, premières activités', families: ['planete', 'portail'] as FamilyKey[], loot: ['conquete'] as LootCategory[] },
-  { key: 'pve', label: 'PvE difficile', hint: 'Conquêtes, Grand-maître, contenu exigeant', families: ['planete', 'portail', 'donjon'] as FamilyKey[], loot: ['conquete', 'donjon'] as LootCategory[] },
+  { key: 'decouverte', label: "Je découvre le jeu", hint: 'Campagnes, destinations, premières activités', families: ['planete', 'portail'] as FamilyKey[], loot: ['monde', 'vendeur', 'conquete'] as LootCategory[] },
+  { key: 'pve', label: 'PvE difficile', hint: 'Conquêtes, Grand-maître, contenu exigeant', families: ['planete', 'portail', 'donjon'] as FamilyKey[], loot: ['conquete', 'donjon', 'monde', 'vendeur'] as LootCategory[] },
   { key: 'raid', label: 'Raids et donjons', hint: 'Activités en équipe et leur butin', families: ['raid', 'donjon'] as FamilyKey[], loot: ['raid', 'donjon'] as LootCategory[] },
-  { key: 'pvp', label: 'JcJ (PvP)', hint: 'Creuset, Bannière de Fer, Jugement d’Osiris', families: ['pvp'] as FamilyKey[], loot: [] as LootCategory[] },
+  { key: 'pvp', label: 'JcJ (PvP)', hint: 'Creuset, Bannière de Fer, Jugement d’Osiris', families: ['pvp'] as FamilyKey[], loot: ['vendeur'] as LootCategory[] },
 ] as const;
 export type ActivityKey = (typeof ACTIVITIES)[number]['key'];
 

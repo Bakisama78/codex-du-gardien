@@ -1,6 +1,6 @@
 import { Link } from 'react-router';
 import { CHAMPIONS, championByKey, type ChampionKey } from '../lib/champions';
-import type { ChampionPlan as Plan, ChampionWeapon } from '../lib/championPlan';
+import { FARM_FILTERS, type ChampionPlan as Plan, type ChampionWeapon, type FarmKey } from '../lib/championPlan';
 import { activityLabel } from '../lib/legendaries';
 import { lootHref } from '../lib/loot';
 import { ElementBadge } from './WeaponBuild';
@@ -20,7 +20,7 @@ const where = (w: ChampionWeapon) => w.activites[0] ? activityLabel(w.activites[
 const lootLink = (w: ChampionWeapon) => (w.activites[0] ? lootHref(w.activites[0]) : '/butin');
 
 /** Trois armes (une par emplacement) pour étourdir les trois types de Champion, avec d'autres choix. */
-export function ChampionPlan({ plan, id }: { plan: Plan; id: string }) {
+export function ChampionPlan({ plan, id, farm, onFarm }: { plan: Plan; id: string; /** Provenance des armes, et son changement. */ farm?: FarmKey; onFarm?: (k: FarmKey) => void }) {
   const full = plan.missing.length === 0;
   return (
     <section aria-labelledby={id} className="panel flex flex-col gap-4 p-5">
@@ -31,6 +31,18 @@ export function ChampionPlan({ plan, id }: { plan: Plan; id: string }) {
           Avec ces trois armes, tu réponds à la Barrière, au Surchargé et à l'Implacable, quelle que soit l'activité.
         </p>
       </div>
+      {onFarm && (
+        <div role="group" aria-label="Provenance des armes légendaires" className="flex flex-wrap items-center gap-2">
+          <span className="text-sm text-ink-3">Armes :</span>
+          {FARM_FILTERS.map((f) => (
+            <button key={f.key} type="button" aria-pressed={(farm ?? 'tout') === f.key} title={f.hint} onClick={() => onFarm(f.key)}
+              className={`rounded-full border px-2.5 py-1 text-xs font-semibold transition-colors ${(farm ?? 'tout') === f.key ? 'border-gold bg-gold/15 text-gold' : 'border-line text-ink-2 hover:border-ink-3/60'}`}>
+              {f.label}
+            </button>
+          ))}
+          <span className="text-xs text-ink-3">{FARM_FILTERS.find((f) => f.key === (farm ?? 'tout'))?.hint}</span>
+        </div>
+      )}
       <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
         {CHAMPIONS.map((c) => (
           <li key={c.key} className="flex items-center gap-2">
@@ -68,7 +80,7 @@ export function ChampionPlan({ plan, id }: { plan: Plan; id: string }) {
           {CHAMPIONS.map((c) => (
             <div key={c.key}>
               <p className="mb-1"><KeyBadge k={c.key} /></p>
-              {plan.others[c.key].length === 0 ? <p className="text-xs text-ink-3">Pas d'autre arme d'activité pour ces emplacements.</p> : (
+              {plan.others[c.key].length === 0 ? <p className="text-xs text-ink-3">Pas d'autre arme de cette provenance pour ces emplacements.</p> : (
                 <ul className="flex flex-col gap-1.5 text-sm">
                   {plan.others[c.key].map((w) => (
                     <li key={w.nom}>
