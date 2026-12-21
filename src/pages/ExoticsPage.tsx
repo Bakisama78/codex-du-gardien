@@ -1,12 +1,12 @@
 import { useEffect, useMemo } from 'react';
 import { Link, useSearchParams } from 'react-router';
-import { CLASSES, classLabel, fold, isClassKey, PIECES, pieceLabel, type ClassKey, type PieceKey } from '../lib/data';
+import { CLASSES, classLabel, fold, isClassKey, PIECES, pieceLabel, type ClassKey } from '../lib/data';
 import {
   AMMOS, ARMORS, ELEMENT_COLORS, ELEMENTS, EXTENSIONS, OBTAIN, obtainKey, sortieLabel, WEAPON_SLOTS, WEAPON_TYPES, WEAPONS,
   type ExoticArmor, type ExoticWeapon, type ObtainKey,
 } from '../lib/exotics';
 import { guideFor } from '../lib/guides';
-import { CHAMPIONS, championsOf, isChampionKey } from '../lib/champions';
+import { CHAMPIONS, championsOf } from '../lib/champions';
 import { ChampionBadge } from '../components/ChampionBadge';
 import { PageHeader } from '../components/Layout';
 import { useGuardian } from '../hooks/useStore';
@@ -38,18 +38,10 @@ export function ExoticsPage() {
   const tab: Tab = v === 'armures' || v === 'obtenir' ? v : 'armes';
   const q = params.get('q') ?? '';
   const list = (k: string) => (params.get(k) ?? '').split(',').filter(Boolean);
-  const elements = list('element');
-  const ammos = list('munition');
-  const types = list('type');
-  const slots = list('emplacement');
-  const exts = list('extension');
-  const champions = list('champion').filter(isChampionKey);
   const c = params.get('classe');
   const { defaultClass } = useGuardian();
   const cls: ClassKey = isClassKey(c) ? c : defaultClass;
-  const pieces = list('piece') as PieceKey[];
   const genre = params.get('genre') === 'armures' ? 'armures' : params.get('genre') === 'armes' ? 'armes' : null;
-  const hows = list('comment') as ObtainKey[];
 
   const set = (patch: Record<string, string | null>, replace = false) => {
     const next = new URLSearchParams(window.location.search);
@@ -68,33 +60,37 @@ export function ExoticsPage() {
   };
   const active = FILTER_KEYS[tab].reduce((n, k) => n + (k === 'genre' ? (genre ? 1 : 0) : list(k).length), 0) + (q ? 1 : 0);
   const reset = () => set(Object.fromEntries([...FILTER_KEYS[tab], 'q'].map((k) => [k, null])));
-  const any = <T,>(sel: T[], v: T) => !sel.length || sel.includes(v);
-  const extOk = (x: { sortie: ExoticWeapon['sortie'] }) => !exts.length || (!!x.sortie && exts.includes(x.sortie.extension));
+  const sel: Record<string, string[]> = Object.fromEntries(['element', 'munition', 'type', 'emplacement', 'extension', 'champion', 'piece', 'comment'].map((k) => [k, list(k)]));
+  const w = fold(q);
 
-  const weapons = useMemo(() => {
-    const w = fold(q);
-    return WEAPONS.filter((x) =>
-      any(elements, x.element ?? '') && any(ammos, x.munition ?? '') && any(types, x.type) && any(slots, x.emplacement ?? '') && extOk(x) &&
-      (!champions.length || championsOf(x.slug).some((k) => champions.includes(k.key))) &&
-      (!w || fold([x.nom, x.nomEn ?? '', x.type, x.source ?? '', x.catalyseur?.obtention ?? '', ...x.perks.map((p) => `${p.nom} ${p.description}`)].join(' ')).includes(w)));
-  }, [params]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Filtres « à facettes » : un choix n'est proposé que s'il reste des exotiques avec lui, compte tenu des autres lignes.
+  const weaponsF = useMemo(() => facetFilter(WEAPONS, WEAPON_FACETS, sel,
+    (x) => !w || fold([x.nom, x.nomEn ?? '', x.type, x.source ?? '', x.catalyseur?.obtention ?? '', ...x.perks.map((p) => `${p.nom} ${p.description}`)].join(' ')).includes(w)),
+  [params]); // eslint-disable-line react-hooks/exhaustive-deps
+  const weapons = weaponsF.result;
 
-  const armors = useMemo(() => {
-    const w = fold(q);
-    return ARMORS.filter((a) => a.classe === cls && any(pieces, a.piece) && extOk(a) &&
-      (!w || fold([a.nom, a.nomEn ?? '', a.perk.nom, a.perk.description, a.source ?? ''].join(' ')).includes(w)));
-  }, [params, cls]); // eslint-disable-line react-hooks/exhaustive-deps
+  const armorsF = useMemo(() => facetFilter(ARMORS.filter((a) => a.classe === cls), ARMOR_FACETS, sel,
+    (a) => !w || fold([a.nom, a.nomEn ?? '', a.perk.nom, a.perk.description, a.source ?? ''].join(' ')).includes(w)),
+  [params, cls]); // eslint-disable-line react-hooks/exhaustive-deps
+  const armors = armorsF.result;
 
   /** Sous-onglet « Comment obtenir » : armes et armures mélangées, groupées par manière de les obtenir. */
-  const obtain = useMemo(() => {
-    const w = fold(q);
-    const rows: { kind: 'arme' | 'armure'; item: ExoticWeapon | ExoticArmor; key: ObtainKey }[] = [
+  const obtainF = useMemo(() => {
+    const rows: ObtainRow[] = [
       ...(genre === 'armures' ? [] : WEAPONS.map((x) => ({ kind: 'arme' as const, item: x, key: obtainKey(x.source) }))),
       ...(genre === 'armes' ? [] : ARMORS.filter((a) => a.classe === cls).map((x) => ({ kind: 'armure' as const, item: x, key: obtainKey(x.source) }))),
-    ].filter((r) => extOk(r.item) && any(hows, r.key) && (!w || fold(`${r.item.nom} ${r.item.nomEn ?? ''} ${r.item.source ?? ''}`).includes(w)));
-    return OBTAIN.map((o) => ({ ...o, rows: rows.filter((r) => r.key === o.key).sort((a, b) => a.item.nom.localeCompare(b.item.nom, 'fr')) })).filter((g) => g.rows.length);
+    ];
+    return facetFilter(rows, OBTAIN_FACETS, sel, (r) => !w || fold(`${r.item.nom} ${r.item.nomEn ?? ''} ${r.item.source ?? ''}`).includes(w));
   }, [params, cls]); // eslint-disable-line react-hooks/exhaustive-deps
-  const obtainCount = obtain.reduce((n, g) => n + g.rows.length, 0);
+  const obtain = OBTAIN.map((o) => ({ ...o, rows: obtainF.result.filter((r) => r.key === o.key).sort((a, b) => a.item.nom.localeCompare(b.item.nom, 'fr')) })).filter((g) => g.rows.length);
+  const obtainCount = obtainF.result.length;
+
+  /** Nombre d'exotiques pour un choix d'une ligne (onglet courant). */
+  const counts = tab === 'armes' ? weaponsF.counts : tab === 'armures' ? armorsF.counts : obtainF.counts;
+  const n = (k: string, v: string) => counts[k]?.get(v) ?? 0;
+  const show = (k: string, v: string) => sel[k]?.includes(v) || n(k, v) > 0;
+  const chip = (k: string, v: string, children: React.ReactNode, extra: { color?: string; title?: string } = {}) =>
+    show(k, v) ? <Chip key={v} on={!!sel[k]?.includes(v)} count={n(k, v)} onClick={() => toggle(k, v)} {...extra}>{children}</Chip> : null;
 
   return (
     <div className="mx-auto max-w-[1400px] px-4 py-8 sm:px-6 sm:py-10">
@@ -133,34 +129,26 @@ export function ExoticsPage() {
           {tab === 'armes' && (
             <>
               <Row label="Élément">
-                {ELEMENTS.map((el) => (
-                  <Chip key={el} on={elements.includes(el)} color={ELEMENT_COLORS[el]} onClick={() => toggle('element', el)}>
-                    <span className="h-2 w-2 rotate-45" style={{ background: ELEMENT_COLORS[el] }} aria-hidden="true" />{el}
-                  </Chip>
-                ))}
+                {ELEMENTS.map((el) => chip('element', el, <><span className="h-2 w-2 rotate-45" style={{ background: ELEMENT_COLORS[el] }} aria-hidden="true" />{el}</>, { color: ELEMENT_COLORS[el] }))}
               </Row>
               <Row label="Emplacement">
-                {WEAPON_SLOTS.map((x) => <Chip key={x} on={slots.includes(x)} onClick={() => toggle('emplacement', x)}>{x}</Chip>)}
+                {WEAPON_SLOTS.map((x) => chip('emplacement', x, x))}
               </Row>
               <Row label="Munitions">
-                {AMMOS.map((m) => <Chip key={m} on={ammos.includes(m)} onClick={() => toggle('munition', m)}>{m}</Chip>)}
+                {AMMOS.map((m) => chip('munition', m, m))}
               </Row>
               <Row label="Type d'arme">
                 <div className="flex w-full flex-col gap-2">
-                  {TYPE_GROUPS.map((g) => (
+                  {TYPE_GROUPS.filter((g) => g.types.some((t) => show('type', t))).map((g) => (
                     <div key={g.label} className="flex flex-wrap items-center gap-1.5">
                       <span className="w-20 shrink-0 text-xs text-ink-3">{g.label}</span>
-                      {g.types.map((t) => <Chip key={t} on={types.includes(t)} onClick={() => toggle('type', t)}>{t}</Chip>)}
+                      {g.types.map((t) => chip('type', t, t))}
                     </div>
                   ))}
                 </div>
               </Row>
               <Row label="Anti-champion">
-                {CHAMPIONS.map((k) => (
-                  <Chip key={k.key} on={champions.includes(k.key)} color={k.color} title={`Armes avec ${k.type.nom} (anti-${k.label})`} onClick={() => toggle('champion', k.key)}>
-                    {k.type.icon && <img src={k.type.icon} alt="" className="h-4 w-4" />}{k.label}
-                  </Chip>
-                ))}
+                {CHAMPIONS.map((k) => chip('champion', k.key, <>{k.type.icon && <img src={k.type.icon} alt="" className="h-4 w-4" />}{k.label}</>, { color: k.color, title: `Armes avec ${k.type.nom} (anti-${k.label})` }))}
               </Row>
             </>
           )}
@@ -168,7 +156,7 @@ export function ExoticsPage() {
             <>
               <Row label="Classe"><ClassToggle value={cls} onChange={(k) => set({ classe: k === defaultClass ? null : k }, true)} label="Classe" /></Row>
               <Row label="Pièce">
-                {PIECES.map((p) => <Chip key={p.key} on={pieces.includes(p.key)} onClick={() => toggle('piece', p.key)}>{p.label}</Chip>)}
+                {PIECES.map((p) => chip('piece', p.key, p.label))}
               </Row>
             </>
           )}
@@ -181,12 +169,12 @@ export function ExoticsPage() {
                 {genre !== 'armes' && <ClassToggle value={cls} onChange={(k) => set({ classe: k === defaultClass ? null : k }, true)} label="Classe des armures" className="ml-2" />}
               </Row>
               <Row label="Comment">
-                {OBTAIN.map((o) => <Chip key={o.key} on={hows.includes(o.key)} onClick={() => toggle('comment', o.key)}>{o.label}</Chip>)}
+                {OBTAIN.map((o) => chip('comment', o.key, o.label))}
               </Row>
             </>
           )}
           <Row label="Extension">
-            {EXTENSIONS.map((x) => <Chip key={x} on={exts.includes(x)} onClick={() => toggle('extension', x)}>{x}</Chip>)}
+            {EXTENSIONS.map((x) => chip('extension', x, x))}
           </Row>
         </section>
       </div>
@@ -306,11 +294,46 @@ function Row({ label, children }: { label: string; children: React.ReactNode }) 
   );
 }
 
-function Chip({ on, onClick, color, title, children }: { on: boolean; onClick: () => void; color?: string; title?: string; children: React.ReactNode }) {
+function Chip({ on, onClick, color, title, count, children }: { on: boolean; onClick: () => void; color?: string; title?: string; count?: number; children: React.ReactNode }) {
   return (
-    <button type="button" className="chip" aria-pressed={on} onClick={onClick} title={title}
+    <button type="button" className="chip animate-fade-up" aria-pressed={on} onClick={onClick} title={title}
       style={on && color ? { borderColor: color, color, background: `${color}1a` } : undefined}>
       {children}
+      {count !== undefined && <span className="ml-0.5 text-[11px] font-normal text-ink-3 tabular-nums">{count}</span>}
     </button>
   );
+}
+
+type ObtainRow = { kind: 'arme' | 'armure'; item: ExoticWeapon | ExoticArmor; key: ObtainKey };
+type Facets<T> = Record<string, (x: T) => (string | null | undefined)[]>;
+const WEAPON_FACETS: Facets<ExoticWeapon> = {
+  element: (x) => [x.element],
+  emplacement: (x) => [x.emplacement],
+  munition: (x) => [x.munition],
+  type: (x) => [x.type],
+  champion: (x) => championsOf(x.slug).map((k) => k.key),
+  extension: (x) => [x.sortie?.extension],
+};
+const ARMOR_FACETS: Facets<ExoticArmor> = { piece: (x) => [x.piece], extension: (x) => [x.sortie?.extension] };
+const OBTAIN_FACETS: Facets<ObtainRow> = { comment: (r) => [r.key], extension: (r) => [r.item.sortie?.extension] };
+
+/**
+ * Filtre à facettes : « ou » dans une ligne, « et » entre les lignes. Pour chaque ligne, compte les exotiques
+ * qu'on aurait avec chaque choix en tenant compte des autres lignes (pas de la sienne).
+ */
+function facetFilter<T>(items: T[], facets: Facets<T>, sel: Record<string, string[]>, text: (x: T) => boolean) {
+  const keys = Object.keys(facets);
+  const ok = (x: T, k: string) => !sel[k]?.length || facets[k](x).some((v) => !!v && sel[k].includes(v));
+  const base = items.filter(text);
+  const result = base.filter((x) => keys.every((k) => ok(x, k)));
+  const counts: Record<string, Map<string, number>> = {};
+  for (const k of keys) {
+    const m = new Map<string, number>();
+    for (const x of base) {
+      if (!keys.every((o) => o === k || ok(x, o))) continue;
+      for (const v of new Set(facets[k](x))) if (v) m.set(v, (m.get(v) ?? 0) + 1);
+    }
+    counts[k] = m;
+  }
+  return { result, counts };
 }
