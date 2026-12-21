@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useEffect, useMemo } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { CLASSES, classLabel, fold, isClassKey, PIECES, pieceLabel, type ClassKey, type PieceKey } from '../lib/data';
 import {
@@ -16,6 +16,7 @@ import { ElementBadge } from '../components/WeaponBuild';
 import { Icon } from '../components/Icon';
 
 type Tab = 'armes' | 'armures' | 'obtenir';
+const SAVED_KEY = 'd2a:exotiques-filtres';
 const TABS: { key: Tab; label: string }[] = [
   { key: 'armes', label: `Armes ${WEAPONS.length}` },
   { key: 'armures', label: `Armures ${ARMORS.length}` },
@@ -25,43 +26,64 @@ const TABS: { key: Tab; label: string }[] = [
 /** Section « Exotiques » : armes et armures (avec leur build) et sous-onglet « Comment obtenir ». */
 export function ExoticsPage() {
   const [params, setParams] = useSearchParams();
+  // Les filtres sont mémorisés : en revenant sur la page sans filtre dans l'adresse, on retrouve les derniers choisis.
+  useEffect(() => {
+    if (!window.location.search) {
+      const saved = localStorage.getItem(SAVED_KEY);
+      if (saved) setParams(new URLSearchParams(saved), { replace: true });
+    }
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { localStorage.setItem(SAVED_KEY, params.toString()); }, [params]);
   const v = params.get('vue');
   const tab: Tab = v === 'armures' || v === 'obtenir' ? v : 'armes';
   const q = params.get('q') ?? '';
-  const element = params.get('element');
-  const ammo = params.get('munition');
-  const type = params.get('type');
-  const slot = params.get('emplacement');
-  const ext = params.get('extension');
-  const champ = params.get('champion');
-  const champion = isChampionKey(champ) ? champ : null;
+  const list = (k: string) => (params.get(k) ?? '').split(',').filter(Boolean);
+  const elements = list('element');
+  const ammos = list('munition');
+  const types = list('type');
+  const slots = list('emplacement');
+  const exts = list('extension');
+  const champions = list('champion').filter(isChampionKey);
   const c = params.get('classe');
   const { defaultClass } = useGuardian();
   const cls: ClassKey = isClassKey(c) ? c : defaultClass;
-  const piece = params.get('piece') as PieceKey | null;
+  const pieces = list('piece') as PieceKey[];
   const genre = params.get('genre') === 'armures' ? 'armures' : params.get('genre') === 'armes' ? 'armes' : null;
-  const how = params.get('comment') as ObtainKey | null;
+  const hows = list('comment') as ObtainKey[];
 
   const set = (patch: Record<string, string | null>, replace = false) => {
     const next = new URLSearchParams(window.location.search);
     for (const [k, val] of Object.entries(patch)) (val ? next.set(k, val) : next.delete(k));
     setParams(next, { replace });
   };
-  const extOk = (x: { sortie: ExoticWeapon['sortie'] }) => !ext || x.sortie?.extension === ext;
+  /** Ajoute ou retire une valeur d'un filtre à choix multiples. */
+  const toggle = (k: string, val: string) => {
+    const cur = list(k);
+    set({ [k]: (cur.includes(val) ? cur.filter((x) => x !== val) : [...cur, val]).join(',') || null });
+  };
+  const FILTER_KEYS: Record<Tab, string[]> = {
+    armes: ['element', 'munition', 'champion', 'emplacement', 'type', 'extension'],
+    armures: ['piece', 'extension'],
+    obtenir: ['genre', 'comment', 'extension'],
+  };
+  const active = FILTER_KEYS[tab].reduce((n, k) => n + (k === 'genre' ? (genre ? 1 : 0) : list(k).length), 0) + (q ? 1 : 0);
+  const reset = () => set(Object.fromEntries([...FILTER_KEYS[tab], 'q'].map((k) => [k, null])));
+  const any = <T,>(sel: T[], v: T) => !sel.length || sel.includes(v);
+  const extOk = (x: { sortie: ExoticWeapon['sortie'] }) => !exts.length || (!!x.sortie && exts.includes(x.sortie.extension));
 
   const weapons = useMemo(() => {
     const w = fold(q);
     return WEAPONS.filter((x) =>
-      (!element || x.element === element) && (!ammo || x.munition === ammo) && (!type || x.type === type) && (!slot || x.emplacement === slot) && extOk(x) &&
-      (!champion || championsOf(x.slug).some((k) => k.key === champion)) &&
+      any(elements, x.element ?? '') && any(ammos, x.munition ?? '') && any(types, x.type) && any(slots, x.emplacement ?? '') && extOk(x) &&
+      (!champions.length || championsOf(x.slug).some((k) => champions.includes(k.key))) &&
       (!w || fold([x.nom, x.nomEn ?? '', x.type, x.source ?? '', x.catalyseur?.obtention ?? '', ...x.perks.map((p) => `${p.nom} ${p.description}`)].join(' ')).includes(w)));
-  }, [q, element, ammo, type, slot, champion, ext]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [params]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const armors = useMemo(() => {
     const w = fold(q);
-    return ARMORS.filter((a) => a.classe === cls && (!piece || a.piece === piece) && extOk(a) &&
+    return ARMORS.filter((a) => a.classe === cls && any(pieces, a.piece) && extOk(a) &&
       (!w || fold([a.nom, a.nomEn ?? '', a.perk.nom, a.perk.description, a.source ?? ''].join(' ')).includes(w)));
-  }, [q, cls, piece, ext]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [params, cls]); // eslint-disable-line react-hooks/exhaustive-deps
 
   /** Sous-onglet « Comment obtenir » : armes et armures mélangées, groupées par manière de les obtenir. */
   const obtain = useMemo(() => {
@@ -69,20 +91,10 @@ export function ExoticsPage() {
     const rows: { kind: 'arme' | 'armure'; item: ExoticWeapon | ExoticArmor; key: ObtainKey }[] = [
       ...(genre === 'armures' ? [] : WEAPONS.map((x) => ({ kind: 'arme' as const, item: x, key: obtainKey(x.source) }))),
       ...(genre === 'armes' ? [] : ARMORS.filter((a) => a.classe === cls).map((x) => ({ kind: 'armure' as const, item: x, key: obtainKey(x.source) }))),
-    ].filter((r) => extOk(r.item) && (!how || r.key === how) && (!w || fold(`${r.item.nom} ${r.item.nomEn ?? ''} ${r.item.source ?? ''}`).includes(w)));
+    ].filter((r) => extOk(r.item) && any(hows, r.key) && (!w || fold(`${r.item.nom} ${r.item.nomEn ?? ''} ${r.item.source ?? ''}`).includes(w)));
     return OBTAIN.map((o) => ({ ...o, rows: rows.filter((r) => r.key === o.key).sort((a, b) => a.item.nom.localeCompare(b.item.nom, 'fr')) })).filter((g) => g.rows.length);
-  }, [q, genre, cls, how, ext]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [params, cls]); // eslint-disable-line react-hooks/exhaustive-deps
   const obtainCount = obtain.reduce((n, g) => n + g.rows.length, 0);
-
-  const extensionChips = (
-    <label className="flex items-center gap-2 text-sm text-ink-3">
-      Extension
-      <select className="input h-9 w-auto py-0" value={ext ?? ''} onChange={(e) => set({ extension: e.target.value || null })}>
-        <option value="">Toutes</option>
-        {EXTENSIONS.map((x) => <option key={x} value={x}>{x}</option>)}
-      </select>
-    </label>
-  );
 
   return (
     <div className="mx-auto max-w-[1400px] px-4 py-8 sm:px-6 sm:py-10">
@@ -107,70 +119,76 @@ export function ExoticsPage() {
           </div>
         </div>
 
-        {tab === 'armes' && (
-          <>
-            <div className="flex flex-wrap gap-2">
-              {ELEMENTS.map((el) => (
-                <button key={el} type="button" className="chip" aria-pressed={element === el} onClick={() => set({ element: element === el ? null : el })}
-                  style={element === el ? { borderColor: ELEMENT_COLORS[el], color: ELEMENT_COLORS[el] } : undefined}>
-                  <span className="h-2 w-2 rotate-45" style={{ background: ELEMENT_COLORS[el] }} aria-hidden="true" />{el}
-                </button>
-              ))}
-              <span className="mx-1 h-5 w-px self-center bg-line" aria-hidden="true" />
-              {AMMOS.map((m) => (
-                <button key={m} type="button" className="chip" aria-pressed={ammo === m} onClick={() => set({ munition: ammo === m ? null : m })}>{m}</button>
-              ))}
-              <span className="mx-1 h-5 w-px self-center bg-line" aria-hidden="true" />
-              {CHAMPIONS.map((k) => (
-                <button key={k.key} type="button" className="chip" aria-pressed={champion === k.key} onClick={() => set({ champion: champion === k.key ? null : k.key })}
-                  title={`Armes avec ${k.type.nom} (anti-${k.label})`} style={champion === k.key ? { borderColor: k.color, color: k.color } : undefined}>
-                  {k.type.icon && <img src={k.type.icon} alt="" className="h-4 w-4" />}{k.label}
-                </button>
-              ))}
-            </div>
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="text-sm text-ink-3">Emplacement</span>
-              {WEAPON_SLOTS.map((s) => (
-                <button key={s} type="button" className="chip" aria-pressed={slot === s} onClick={() => set({ emplacement: slot === s ? null : s })}>{s}</button>
-              ))}
-              <span className="mx-1 h-5 w-px self-center bg-line" aria-hidden="true" />
-              {extensionChips}
-            </div>
-            <div className="flex flex-wrap items-center gap-2" aria-label="Types d'armes">
-              <span className="text-sm text-ink-3">Type</span>
-              {WEAPON_TYPES.map((t) => (
-                <button key={t} type="button" className="chip text-xs" aria-pressed={type === t} onClick={() => set({ type: type === t ? null : t })}>{t}</button>
-              ))}
-            </div>
-          </>
-        )}
-        {tab === 'armures' && (
-          <div className="flex flex-wrap items-center gap-2">
-            <ClassToggle value={cls} onChange={(k) => set({ classe: k === defaultClass ? null : k }, true)} label="Classe" />
-            {PIECES.map((p) => (
-              <button key={p.key} type="button" className="chip" aria-pressed={piece === p.key} onClick={() => set({ piece: piece === p.key ? null : p.key })}>{p.label}</button>
-            ))}
-            <span className="mx-1 h-5 w-px self-center bg-line" aria-hidden="true" />
-            {extensionChips}
+        <section aria-label="Filtres" className="panel flex flex-col gap-3 p-4">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line pb-3">
+            <p className="text-sm text-ink-3">
+              <span className="font-display font-semibold text-ink">Filtres</span> · plusieurs choix possibles par ligne
+              {active > 0 && <span className="ml-2 rounded-full bg-gold/15 px-2 py-0.5 text-xs font-semibold text-gold">{active} actif{active > 1 ? 's' : ''}</span>}
+            </p>
+            <button type="button" className="btn btn-ghost h-8 px-3 text-sm" onClick={reset} disabled={!active}>
+              <Icon name="close" size={14} /> Réinitialiser
+            </button>
           </div>
-        )}
-        {tab === 'obtenir' && (
-          <div className="flex flex-col gap-2">
-            <div className="flex flex-wrap items-center gap-2">
-              {(['armes', 'armures'] as const).map((g) => (
-                <button key={g} type="button" className="chip" aria-pressed={genre === g} onClick={() => set({ genre: genre === g ? null : g })}>{g === 'armes' ? 'Armes seulement' : 'Armures seulement'}</button>
-              ))}
-              {genre !== 'armes' && <ClassToggle value={cls} onChange={(k) => set({ classe: k === defaultClass ? null : k }, true)} label="Classe des armures" />}
-              <span className="mx-1 h-5 w-px self-center bg-line" aria-hidden="true" />
-              {extensionChips}
-            </div>
-            <div className="flex flex-wrap gap-2">
-              {OBTAIN.map((o) => (
-                <button key={o.key} type="button" className="chip" aria-pressed={how === o.key} onClick={() => set({ comment: how === o.key ? null : o.key })}>{o.label}</button>
-              ))}
-            </div>
-          </div>
-        )}
+
+          {tab === 'armes' && (
+            <>
+              <Row label="Élément">
+                {ELEMENTS.map((el) => (
+                  <Chip key={el} on={elements.includes(el)} color={ELEMENT_COLORS[el]} onClick={() => toggle('element', el)}>
+                    <span className="h-2 w-2 rotate-45" style={{ background: ELEMENT_COLORS[el] }} aria-hidden="true" />{el}
+                  </Chip>
+                ))}
+              </Row>
+              <Row label="Emplacement">
+                {WEAPON_SLOTS.map((x) => <Chip key={x} on={slots.includes(x)} onClick={() => toggle('emplacement', x)}>{x}</Chip>)}
+              </Row>
+              <Row label="Munitions">
+                {AMMOS.map((m) => <Chip key={m} on={ammos.includes(m)} onClick={() => toggle('munition', m)}>{m}</Chip>)}
+              </Row>
+              <Row label="Type d'arme">
+                <div className="flex w-full flex-col gap-2">
+                  {TYPE_GROUPS.map((g) => (
+                    <div key={g.label} className="flex flex-wrap items-center gap-1.5">
+                      <span className="w-20 shrink-0 text-xs text-ink-3">{g.label}</span>
+                      {g.types.map((t) => <Chip key={t} on={types.includes(t)} onClick={() => toggle('type', t)}>{t}</Chip>)}
+                    </div>
+                  ))}
+                </div>
+              </Row>
+              <Row label="Anti-champion">
+                {CHAMPIONS.map((k) => (
+                  <Chip key={k.key} on={champions.includes(k.key)} color={k.color} title={`Armes avec ${k.type.nom} (anti-${k.label})`} onClick={() => toggle('champion', k.key)}>
+                    {k.type.icon && <img src={k.type.icon} alt="" className="h-4 w-4" />}{k.label}
+                  </Chip>
+                ))}
+              </Row>
+            </>
+          )}
+          {tab === 'armures' && (
+            <>
+              <Row label="Classe"><ClassToggle value={cls} onChange={(k) => set({ classe: k === defaultClass ? null : k }, true)} label="Classe" /></Row>
+              <Row label="Pièce">
+                {PIECES.map((p) => <Chip key={p.key} on={pieces.includes(p.key)} onClick={() => toggle('piece', p.key)}>{p.label}</Chip>)}
+              </Row>
+            </>
+          )}
+          {tab === 'obtenir' && (
+            <>
+              <Row label="Afficher">
+                {(['armes', 'armures'] as const).map((g) => (
+                  <Chip key={g} on={genre === g} onClick={() => set({ genre: genre === g ? null : g })}>{g === 'armes' ? 'Armes seulement' : 'Armures seulement'}</Chip>
+                ))}
+                {genre !== 'armes' && <ClassToggle value={cls} onChange={(k) => set({ classe: k === defaultClass ? null : k }, true)} label="Classe des armures" className="ml-2" />}
+              </Row>
+              <Row label="Comment">
+                {OBTAIN.map((o) => <Chip key={o.key} on={hows.includes(o.key)} onClick={() => toggle('comment', o.key)}>{o.label}</Chip>)}
+              </Row>
+            </>
+          )}
+          <Row label="Extension">
+            {EXTENSIONS.map((x) => <Chip key={x} on={exts.includes(x)} onClick={() => toggle('extension', x)}>{x}</Chip>)}
+          </Row>
+        </section>
       </div>
 
       <p className="mb-4 text-sm text-ink-3" aria-live="polite">
@@ -265,5 +283,34 @@ export function ExoticsPage() {
         </div>
       )}
     </div>
+  );
+}
+
+/** Types d'armes groupés par munitions (celles de la majorité des exotiques de ce type). */
+const TYPE_GROUPS = (() => {
+  const ammoOf = (t: string) => {
+    const n: Record<string, number> = {};
+    for (const w of WEAPONS) if (w.type === t && w.munition) n[w.munition] = (n[w.munition] ?? 0) + 1;
+    return Object.entries(n).sort((a, b) => b[1] - a[1])[0]?.[0] ?? 'Principale';
+  };
+  return [['Principale', 'Principales'], ['Spéciale', 'Spéciales'], ['Lourde', 'Lourdes']].map(([k, label]) => ({ label, types: WEAPON_TYPES.filter((t) => ammoOf(t) === k) }));
+})();
+
+/** Une ligne du panneau de filtres : libellé à gauche, choix à droite. */
+function Row({ label, children }: { label: string; children: React.ReactNode }) {
+  return (
+    <div className="grid gap-2 sm:grid-cols-[8.5rem_minmax(0,1fr)] sm:items-start">
+      <p className="label pt-2">{label}</p>
+      <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label={label}>{children}</div>
+    </div>
+  );
+}
+
+function Chip({ on, onClick, color, title, children }: { on: boolean; onClick: () => void; color?: string; title?: string; children: React.ReactNode }) {
+  return (
+    <button type="button" className="chip" aria-pressed={on} onClick={onClick} title={title}
+      style={on && color ? { borderColor: color, color, background: `${color}1a` } : undefined}>
+      {children}
+    </button>
   );
 }
