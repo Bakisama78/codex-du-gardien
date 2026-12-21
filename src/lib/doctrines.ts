@@ -141,7 +141,7 @@ export interface DoctrinePlan {
  * Doctrine proposée pour un exotique : la doctrine de l'élément voulu (sinon Prismatique, qui mélange tout),
  * puis la Super, les capacités, deux aspects et les fragments qui reprennent les mots du perk de l'exotique.
  */
-export function planDoctrine(classe: ClassKey, element: string | null, text: string, why?: string, artifactText = ''): DoctrinePlan | null {
+export function planDoctrine(classe: ClassKey, element: string | null, text: string, why?: string, artifactText = '', force = false): DoctrinePlan | null {
   const f = fold(text);
   const art = artifactText ? wordsIn(artifactText) : [];
   const best = (list: DoctrineItem[], n = 1) => list.map((i) => scoreItem(i, words, f, art)).sort((a, b) => b.score - a.score).slice(0, n);
@@ -149,7 +149,7 @@ export function planDoctrine(classe: ClassKey, element: string | null, text: str
   let reason = why;
   // Si l'exotique cite un pouvoir qui n'existe pas dans cette doctrine, on prend la doctrine où il existe.
   const current = doctrineOf(classe, el);
-  if (current && !namedIn(current, f).length) {
+  if (current && !force && !namedIn(current, f).length) {
     const other = DOCTRINES.filter((d) => d.classe === classe && d.element !== 'Prismatique').find((d) => namedIn(d, f).length);
     if (other) { el = other.element; reason = `l'exotique cite « ${namedIn(other, f)[0].nom} »`; }
   }

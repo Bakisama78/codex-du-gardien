@@ -11,6 +11,7 @@ import { Icon } from './Icon';
 import { ElementBadge } from './WeaponBuild';
 import { LegendaryList, ObtainInfo } from './BuildBits';
 import { ChampionBadge } from './ChampionBadge';
+import { ChampionPlan } from './ChampionPlan';
 import { DoctrinePlan } from './DoctrinePlan';
 import { DOCTRINE_COLORS } from '../lib/doctrines';
 import { buildSynergy } from '../lib/synergy';
@@ -22,12 +23,16 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
   const weapon = reco.weapons[Math.min(pick, reco.weapons.length - 1)];
   const doctrine = reco.element ?? (weapon?.weapon.element && weapon.weapon.element !== 'Cinétique' ? weapon.weapon.element : null);
   const types = reco.types.length ? reco.types : weapon ? [weapon.weapon.type] : [];
-  const legendaries = useMemo(() => legendaryWeapons({ types, element: doctrine, limit: 6 }), [types.join(), doctrine]); // eslint-disable-line react-hooks/exhaustive-deps
   const combo = suggestCombo(reco.sets, { armor, score: 1, reasons: [], element: reco.element });
   const cls = armor.classe;
   const docText = `${armor.perk.nom} ${armor.perk.description}`;
   const docWhy = reco.element ? "élément cité par l'armure" : doctrine ? "élément de l'arme exotique conseillée" : undefined;
-  const { plan, advice } = buildSynergy({ classe: cls, element: doctrine, text: docText, why: docWhy, weapon: { element: weapon?.weapon.element ?? null, type: types[0] ?? '' } });
+  const [choice, setChoice] = useState<{ key: string; el: string | null }>({ key: '', el: null });
+  const choiceKey = armor.slug;
+  const forced = choice.key === choiceKey ? choice.el : null;
+  const { plan, advice, champions, recommended } = buildSynergy({ classe: cls, element: doctrine, force: forced, text: docText, why: docWhy, weapon: { element: weapon?.weapon.element ?? null, type: types[0] ?? '' }, exotic: weapon?.weapon ?? null, types });
+  const legendaries = useMemo(() => legendaryWeapons({ types, element: forced ?? doctrine, limit: 6 }), [types.join(), doctrine, forced]); // eslint-disable-line react-hooks/exhaustive-deps
+  const legNames = champions.slots.flatMap((s) => (s.legendary ? [s.legendary] : []));
   const artifactName = advice[0]?.score ? advice[0].artifact.nom : undefined;
   const [, setDraft] = useDraft();
   const navigate = useNavigate();
@@ -66,7 +71,7 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
         <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <Item label="Doctrine" value={plan ? `${plan.doctrine.element} · ${plan.doctrine.nom}` : 'Au choix'} hint={plan ? `Super : ${plan.super.item.nom} ; aspects : ${plan.aspects.map((a) => a.item.nom).join(' + ')}` : "l'armure ne cite pas d'élément"} color={plan ? DOCTRINE_COLORS[plan.doctrine.element] : undefined} />
           <Item label="Arme exotique" value={weapon?.weapon.nom ?? 'Au choix'} hint={weapon ? weapon.reasons.map((r) => r.text).join(', ') : "aucune arme exotique n'est citée"} />
-          <Item label="Arme légendaire" value={legendaries[0]?.nom ?? 'Au choix'} hint={legendaries[0] ? `${legendaries[0].type} · ${legendaries[0].activites[0] ? legendaries[0].activites[0].nom : ''}` : 'aucune arme de raid ou donjon de ce type'} />
+          <Item label="Armes légendaires" value={legNames.length ? legNames.map((l) => l.nom).join(' + ') : 'Au choix'} hint={champions.missing.length ? 'complète selon les champions de l’activité' : 'avec l’exotique : Barrière, Surchargé et Implacable couverts'} />
           <Item label={combo?.mix ? 'Sets · 2 + 2' : 'Set · 4 pièces'} value={combo ? (combo.mix && combo.second ? `${combo.main.set.nom} + ${combo.second.set.nom}` : combo.main.set.nom) : 'Au choix'} hint={combo ? combo.main.reasons.map((r) => r.text).join(', ') : "aucun set n'a d'effet lié"} />
         </ul>
         {combo && (
@@ -77,9 +82,11 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
       </div>
 
       {/* Artefact */}
-      <ArtifactPicks weapon={{ element: doctrine, type: types[0] ?? '' }} advice={advice} doctrineName={plan?.doctrine.nom} />
+      <ArtifactPicks weapon={{ element: plan?.doctrine.element ?? doctrine, type: types[0] ?? '' }} advice={advice} doctrineName={plan?.doctrine.nom} />
 
-      <DoctrinePlan classe={cls} element={doctrine} text={docText} why={docWhy} plan={plan} artifactName={artifactName} id="armure-doctrine" />
+      <DoctrinePlan classe={cls} element={doctrine} text={docText} why={docWhy} plan={plan} artifactName={artifactName} recommended={recommended} chosen={forced} onChoose={(el) => setChoice({ key: choiceKey, el })} id="armure-doctrine" />
+
+      <ChampionPlan plan={champions} id="armure-champions" />
 
       {/* Armes exotiques */}
       <section aria-labelledby="armure-armes">

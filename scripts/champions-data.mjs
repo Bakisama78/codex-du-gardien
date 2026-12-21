@@ -83,8 +83,40 @@ for (const w of weapons) {
   if (keys.length) armes[w.slug] = keys;
 }
 
+// Armes légendaires des activités (butin.json) : depuis le 9 juin 2026, chaque armature (atout intrinsèque)
+// étourdit un type de Champion. On garde aussi l'emplacement (cinétique, énergétique, puissante).
+const SLOTS = { 1498876634: 'Cinétique', 2465295065: 'Énergétique', 953998645: 'Puissante' };
+const butin = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'data', 'butin.json'), 'utf8'));
+const byName = {};
+for (const i of Object.values(items)) {
+  if (i.itemType !== 3 || i.inventory?.tierType !== 5) continue;
+  (byName[i.displayProperties.name] ??= []).push(i);
+}
+const legendaires = {};
+let sansChampion = [];
+for (const [nom, w] of Object.entries(butin.armes)) {
+  if (w.exotique) continue;
+  const list = byName[nom] ?? byName[nom.replace(/\s*\(.*\)$/, '')] ?? [];
+  let best = null;
+  for (const i of list) {
+    const keys = new Set();
+    let armature = null;
+    for (const s of i.sockets?.socketEntries ?? []) {
+      const plug = items[s.singleInitialItemHash];
+      if (plug?.plug?.plugCategoryIdentifier !== 'intrinsics') continue;
+      armature ??= plug.displayProperties.name;
+      for (const p of plug.perks ?? []) if (PERK_TYPE[p.perkHash]) keys.add(PERK_TYPE[p.perkHash]);
+    }
+    const emplacement = SLOTS[i.inventory?.bucketTypeHash] ?? null;
+    // La version la plus récente (index le plus haut) l'emporte quand plusieurs ont un anti-champion.
+    if (keys.size && (!best || (i.index ?? 0) > best.index)) best = { index: i.index ?? 0, champions: [...keys], armature, emplacement };
+  }
+  if (best) legendaires[nom] = { champions: best.champions, armature: best.armature, emplacement: best.emplacement };
+  else sansChampion.push(nom);
+}
+console.log(`Légendaires : ${Object.keys(legendaires).length} avec anti-champion${sansChampion.length ? `, sans : ${sansChampion.join(', ')}` : ''}`);
 console.log(`Armes : ${Object.keys(armes).length}/${weapons.length} (atout intrinsèque ${sources.intrinseque}, texte ${sources.texte}, ancien champ ${sources.ancien})`);
 const sans = weapons.filter((w) => !armes[w.slug]).map((w) => w.nom);
 if (sans.length) console.log(`Sans donnée : ${sans.join(', ')}`);
-fs.writeFileSync(path.join(ROOT, 'src', 'data', 'champions.json'), JSON.stringify({ types, armes }, null, 1));
+fs.writeFileSync(path.join(ROOT, 'src', 'data', 'champions.json'), JSON.stringify({ types, armes, legendaires }, null, 1));
 for (const [k, t] of Object.entries(types)) console.log(`${k.padEnd(11)} ${t.nom.padEnd(16)} icône:${t.icon ? 'oui' : 'NON'} | ${Object.entries(armes).filter(([, v]) => v.includes(k)).map(([s]) => s).join(', ')}`);

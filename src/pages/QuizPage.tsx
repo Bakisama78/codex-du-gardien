@@ -14,6 +14,7 @@ import { FamilyBadge } from '../components/Badges';
 import { Icon } from '../components/Icon';
 import { DoctrinePlan } from '../components/DoctrinePlan';
 import { buildSynergy } from '../lib/synergy';
+import { ChampionPlan } from '../components/ChampionPlan';
 
 interface Draft { classe: ClassKey | null; doctrine: Doctrine | null; activite: ActivityKey | null; style: StyleKey | null; arme: string | null | undefined }
 const EMPTY: Draft = { classe: null, doctrine: null, activite: null, style: null, arme: undefined };
@@ -208,7 +209,7 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
   const act = ACTIVITIES.find((a) => a.key === ans.activite)!;
   // Doctrine et artefact choisis ensemble (cohérents l'un avec l'autre).
   const docText = [style.label, style.hint, r.armure ? `${r.armure.item.perk.nom} ${r.armure.item.perk.description}` : '', ...(r.armeExo?.item.perks ?? []).map((p) => `${p.nom} ${p.description}`)].join(' ');
-  const syn = buildSynergy({ classe: cls, element: ans.doctrine, text: docText, why: 'la doctrine que tu as choisie', weapon: { element: r.armeExo?.item.element ?? null, type: ans.arme ?? r.armeExo?.item.type ?? '' } });
+  const syn = buildSynergy({ classe: cls, element: ans.doctrine, text: docText, why: 'la doctrine que tu as choisie', weapon: { element: r.armeExo?.item.element ?? null, type: ans.arme ?? r.armeExo?.item.type ?? '' }, exotic: r.armeExo?.item ?? null, types: ans.arme ? [ans.arme] : [] });
   const artefact = syn.advice[0]?.score ? syn.advice[0] : r.artefact;
 
   const openBuilder = () => {
@@ -280,6 +281,7 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
       <section aria-labelledby="res-leg">
         <h2 id="res-leg" className="mb-1 text-3xl font-bold">3. Armes légendaires et où les trouver</h2>
         <p className="mb-3 text-sm text-ink-3">Armes propres à un raid, un donjon ou une Conquête{r.legendairesType ? ` (${r.legendairesType.toLowerCase()})` : ", d'autres types que ton arme exotique pour compléter"}{r.element ? `, de préférence ${r.element}` : ''}.</p>
+        {ans.activite !== 'pvp' && <div className="mb-4"><ChampionPlan plan={syn.champions} id="res-champions" /></div>}
         <LegendaryList weapons={r.legendaires} empty={ans.activite === 'pvp' ? "Pour le JcJ, les armes de la Bannière de Fer et du Jugement d'Osiris ne sont pas encore répertoriées ici : regarde les vendeurs à la Tour." : 'Aucune arme de raid, donjon ou Conquête ne correspond à ces réponses.'} />
       </section>
 

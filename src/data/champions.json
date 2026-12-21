@@ -444,5 +444,1379 @@
   "xenophage": [
    "implacable"
   ]
+ },
+ "legendaires": {
+  "Force Tékienne": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Énergétique"
+  },
+  "La Suprématie": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Cinétique"
+  },
+  "Lien séculaire": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "emplacement": "Énergétique"
+  },
+  "Nation des bêtes": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Énergétique"
+  },
+  "Os bavard": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "emplacement": "Cinétique"
+  },
+  "Prédateur du zénith": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Puissante"
+  },
+  "Transfiguration": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "emplacement": "Cinétique"
+  },
+  "Œil omniscient": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Énergétique"
+  },
+  "Oracle téméraire": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Énergétique"
+  },
+  "Prophète de l'apocalypse": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Énergétique"
+  },
+  "Provenance sacrée": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Salve agressive",
+   "emplacement": "Cinétique"
+  },
+  "Récompense de zélote": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Énergétique"
+  },
+  "Rédemption accumulée": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Cinétique"
+  },
+  "Tyrannie des cieux": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "emplacement": "Énergétique"
+  },
+  "Vérité antique": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Énergétique"
+  },
+  "Administration": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Énergétique"
+  },
+  "Commémoration": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Puissante"
+  },
+  "Héritage": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Cadre de munition précis",
+   "emplacement": "Cinétique"
+  },
+  "Legs": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Puissante"
+  },
+  "Postérité": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Énergétique"
+  },
+  "Succession": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Cinétique"
+  },
+  "Grande Faucheuse": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Cinétique"
+  },
+  "Grande Faucheuse (temps perdu)": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Cinétique"
+  },
+  "Mesure corrective": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Puissante"
+  },
+  "Mesure corrective (temps perdu)": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Puissante"
+  },
+  "Vengeance de Heze": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Puissante"
+  },
+  "Vengeance de Heze (temps perdu)": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Puissante"
+  },
+  "Vengeance de Praedyth": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Cinétique"
+  },
+  "Vengeance de Praedyth (temps perdu)": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Cinétique"
+  },
+  "Verdict rendu": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Énergétique"
+  },
+  "Verdict rendu (temps perdu)": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Énergétique"
+  },
+  "Vision des confluences": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Énergétique"
+  },
+  "Vision des confluences (temps perdu)": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Énergétique"
+  },
+  "Cataclysmique": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Puissante"
+  },
+  "Cataclysmique (expert)": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Puissante"
+  },
+  "Délivrance": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Cinétique"
+  },
+  "Délivrance (expert)": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Cinétique"
+  },
+  "Insidieuse": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Salve agressive",
+   "emplacement": "Énergétique"
+  },
+  "Insidieuse (expert)": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Salve agressive",
+   "emplacement": "Énergétique"
+  },
+  "Ruine de Lubrae": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Glaive adaptatif",
+   "emplacement": "Énergétique"
+  },
+  "Ruine de Lubrae (expert)": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Glaive adaptatif",
+   "emplacement": "Énergétique"
+  },
+  "Soumission": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "emplacement": "Cinétique"
+  },
+  "Soumission (expert)": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "emplacement": "Cinétique"
+  },
+  "Tolérance": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à onde",
+   "emplacement": "Énergétique"
+  },
+  "Tolérance (expert)": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à onde",
+   "emplacement": "Énergétique"
+  },
+  "Arrêt de Qullim": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "emplacement": "Puissante"
+  },
+  "Arrêt de Qullim (Tourmenté)": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "emplacement": "Puissante"
+  },
+  "Châtiment de Merain": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Cinétique"
+  },
+  "Châtiment de Merain (Tourmenté)": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Cinétique"
+  },
+  "Défi de Yasmin": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Cinétique"
+  },
+  "Défi de Yasmin (Tourmenté)": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Cinétique"
+  },
+  "Fin de Chelchis": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Énergétique"
+  },
+  "Fin de Chelchis (Tourmenté)": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Énergétique"
+  },
+  "Fléau de Zaouli": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Énergétique"
+  },
+  "Fléau de Zaouli (Tourmenté)": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Énergétique"
+  },
+  "Jugement dernier de Midha": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "emplacement": "Énergétique"
+  },
+  "Jugement dernier de Midha (Tourmenté)": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "emplacement": "Énergétique"
+  },
+  "Détresse de Koraxis": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Puissante"
+  },
+  "Détresse de Koraxis (expert)": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Puissante"
+  },
+  "Fureur de Rufus": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Cinétique"
+  },
+  "Fureur de Rufus (expert)": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Cinétique"
+  },
+  "Mépris de Briar": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Rafale adaptative",
+   "emplacement": "Puissante"
+  },
+  "Mépris de Briar (expert)": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Rafale adaptative",
+   "emplacement": "Puissante"
+  },
+  "Oblation de Nessa": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Cadre de munition précis",
+   "emplacement": "Énergétique"
+  },
+  "Oblation de Nessa (expert)": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Cadre de munition précis",
+   "emplacement": "Énergétique"
+  },
+  "Révérence de Mykel": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Cinétique"
+  },
+  "Révérence de Mykel (expert)": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Cinétique"
+  },
+  "Tristesse d'Acasia": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Énergétique"
+  },
+  "Tristesse d'Acasia (expert)": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Énergétique"
+  },
+  "Apparition alliée": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Cinétique"
+  },
+  "Destructeur d'épées": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "emplacement": "Cinétique"
+  },
+  "Destructeur d'épées (expert)": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "emplacement": "Cinétique"
+  },
+  "La Parole de Cropta": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Énergétique"
+  },
+  "La Parole de Cropta (expert)": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Énergétique"
+  },
+  "La rébellion de l'Abysse": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "emplacement": "Énergétique"
+  },
+  "La rébellion de l'Abysse (expert)": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "emplacement": "Énergétique"
+  },
+  "Le Chant d'Ir Yût": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Puissante"
+  },
+  "Le Chant d'Ir Yût (expert)": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Puissante"
+  },
+  "Le décret de l'Âme suprême": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Énergétique"
+  },
+  "Le décret de l'Âme suprême (expert)": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Énergétique"
+  },
+  "Les Crocs d'Ir Yût": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Cinétique"
+  },
+  "Les Crocs d'Ir Yût (expert)": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Cinétique"
+  },
+  "Anomalie critique": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Cinétique"
+  },
+  "Anomalie critique (expert)": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Cinétique"
+  },
+  "Déviance imminente": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Glaive à tir rapide",
+   "emplacement": "Énergétique"
+  },
+  "Déviance imminente (expert)": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Glaive à tir rapide",
+   "emplacement": "Énergétique"
+  },
+  "Imminence": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "emplacement": "Cinétique"
+  },
+  "Imminence (expert)": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "emplacement": "Cinétique"
+  },
+  "Invalidation": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Rafale lourde",
+   "emplacement": "Énergétique"
+  },
+  "Invalidation (expert)": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Rafale lourde",
+   "emplacement": "Énergétique"
+  },
+  "Non-dénouement": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Énergétique"
+  },
+  "Non-dénouement (expert)": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Énergétique"
+  },
+  "Summum bonum": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'épée à onde",
+   "emplacement": "Puissante"
+  },
+  "Summum bonum (expert)": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'épée à onde",
+   "emplacement": "Puissante"
+  },
+  "Antériorité": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Énergétique"
+  },
+  "Intercalaire": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Cinétique"
+  },
+  "Lance fugace": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Cinétique"
+  },
+  "Néant cosmique": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "emplacement": "Énergétique"
+  },
+  "Omniprésence": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Puissante"
+  },
+  "Où et quand": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Puissante"
+  },
+  "Pointe sempiternelle": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de soutien",
+   "emplacement": "Énergétique"
+  },
+  "Possible limite": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Énergétique"
+  },
+  "Sablier opaque": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "emplacement": "Puissante"
+  },
+  "Prémonition": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "emplacement": "Énergétique"
+  },
+  "Décideur": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Cinétique"
+  },
+  "Dernier souffle": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Cinétique"
+  },
+  "Espace négatif": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Puissante"
+  },
+  "Heure la plus sombre": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Énergétique"
+  },
+  "ICÉLOS_FàP_v1.0.2": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Énergétique"
+  },
+  "ICÉLOS_R_v1.0.2": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Énergétique"
+  },
+  "Implacable": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "emplacement": "Cinétique"
+  },
+  "Jugement": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Cinétique"
+  },
+  "Longue marche": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Énergétique"
+  },
+  "Morsure de la veuve": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Énergétique"
+  },
+  "Mort subite": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Énergétique"
+  },
+  "Procureur": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Énergétique"
+  },
+  "Taule": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Puissante"
+  },
+  "Verdict expéditif": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Énergétique"
+  },
+  "Vipère de la mort": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "emplacement": "Énergétique"
+  },
+  "Eyasluna": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Cinétique"
+  },
+  "Héros des âges": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Puissante"
+  },
+  "Matador 64": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Énergétique"
+  },
+  "Vue d'aigle": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Énergétique"
+  },
+  "Chasse-tempête": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Rafale adaptative",
+   "emplacement": "Puissante"
+  },
+  "Dé pipé": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "emplacement": "Puissante"
+  },
+  "Effroi sans fin": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "emplacement": "Cinétique"
+  },
+  "Impardonnable": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Énergétique"
+  },
+  "L'Épicurien": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Énergétique"
+  },
+  "Nouveau but": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "emplacement": "Cinétique"
+  },
+  "Bras long": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Énergétique"
+  },
+  "Carabine de septième Séraphin": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Cinétique"
+  },
+  "Revolver d'officier de septième Séraphin": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Cinétique"
+  },
+  "Terminus : Horizon": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "emplacement": "Puissante"
+  },
+  "Vigile liminaire": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Rafale lourde",
+   "emplacement": "Cinétique"
+  },
+  "Vol violent": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Tir double",
+   "emplacement": "Énergétique"
+  },
+  "Appétit rapace": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Cinétique"
+  },
+  "Chance obséquieuse": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Glaive à tir rapide",
+   "emplacement": "Énergétique"
+  },
+  "De glace": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Puissante"
+  },
+  "Épitaphe du Nouveau-Pacifique": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à onde",
+   "emplacement": "Cinétique"
+  },
+  "Pas de quartier": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Énergétique"
+  },
+  "Bonté redevable": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature Micro-missile",
+   "emplacement": "Énergétique"
+  },
+  "Faucille du Culte draconique": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de lanceur",
+   "emplacement": "Puissante"
+  },
+  "Lance de Naeem": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Cinétique"
+  },
+  "Murmure vengeur": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Cinétique"
+  },
+  "Arrêt gravitationnel SV": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Énergétique"
+  },
+  "Bâton de vitesse SV": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de déni de zone",
+   "emplacement": "Énergétique"
+  },
+  "Inhibiteur refroidissant SV": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Puissante"
+  },
+  "Propulseur pyroélectrique SV": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Énergétique"
+  },
+  "Sans amour": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Rafale lourde",
+   "emplacement": "Cinétique"
+  },
+  "Sans mérite": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Énergétique"
+  },
+  "Sans voix": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Cadre de munition précis",
+   "emplacement": "Énergétique"
+  },
+  "Acharnement": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Arme calorifique équilibrée",
+   "emplacement": "Puissante"
+  },
+  "Complot raffiné": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Arme calorifique dynamique",
+   "emplacement": "Cinétique"
+  },
+  "Griffe renfrognée": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "emplacement": "Puissante"
+  },
+  "Haut Tyran": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Arme calorifique équilibrée",
+   "emplacement": "Énergétique"
+  },
+  "Idéal zélé": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Arme calorifique équilibrée",
+   "emplacement": "Énergétique"
+  },
+  "Le Précurseur": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Énergétique"
+  },
+  "Ombre voltaïque": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Arme calorifique équilibrée",
+   "emplacement": "Énergétique"
+  },
+  "Fusil à pompe éprouvé de Hawthorne": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "emplacement": "Cinétique"
+  },
+  "Je-ne-sais-quoi": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Cinétique"
+  },
+  "Keraunios": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Énergétique"
+  },
+  "Le Flambeau": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Énergétique"
+  },
+  "Monodie-44": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "emplacement": "Énergétique"
+  },
+  "Motif-41": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de déni de zone",
+   "emplacement": "Énergétique"
+  },
+  "Nox Sidereal IV": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Cinétique"
+  },
+  "Psi Aeterna IV": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature Micro-missile",
+   "emplacement": "Énergétique"
+  },
+  "Quatre-vingt-six": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature à vortex",
+   "emplacement": "Puissante"
+  },
+  "Soir SI4": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Rafale adaptative",
+   "emplacement": "Énergétique"
+  },
+  "Triple lauréat": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Tir dispersé",
+   "emplacement": "Cinétique"
+  },
+  "Brume séraphique": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Cinétique"
+  },
+  "Chance incroyable": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Puissante"
+  },
+  "Le Héron": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Glaive agressif",
+   "emplacement": "Énergétique"
+  },
+  "Mémorisateur forcé": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Cinétique"
+  },
+  "Micromort": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Puissante"
+  },
+  "Mort romantique": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à onde",
+   "emplacement": "Énergétique"
+  },
+  "Phoneutria Fera": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Tir dispersé",
+   "emplacement": "Énergétique"
+  },
+  "Pré-Astyanax IV": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Énergétique"
+  },
+  "Pterois-4fr": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Cinétique"
+  },
+  "Racine repliée": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Puissante"
+  },
+  "Roi Orféo": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature de précision",
+   "emplacement": "Énergétique"
+  },
+  "Sixième sens": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'attaque",
+   "emplacement": "Cinétique"
+  },
+  "Submersion": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "emplacement": "Puissante"
+  },
+  "Synanceia": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'épée à onde",
+   "emplacement": "Puissante"
+  },
+  "Tâche à accomplir": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Cinétique"
+  },
+  "Taeniura": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Cinétique"
+  },
+  "Théodolite": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature Micro-missile",
+   "emplacement": "Énergétique"
+  },
+  "Trachinus": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Cartouche de tir rapide",
+   "emplacement": "Cinétique"
+  },
+  "Tranchant inflexible": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Puissante"
+  },
+  "Mercure-A": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Œil d'archer à impact élevé",
+   "emplacement": "Cinétique"
+  },
+  "Dispholidus-4fr": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Rafale adaptative",
+   "emplacement": "Puissante"
+  },
+  "Qua Nilus II": {
+   "champions": [
+    "barriere"
+   ],
+   "armature": "Armature adaptative",
+   "emplacement": "Cinétique"
+  },
+  "Aube de l'aurore": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature d'épée à onde",
+   "emplacement": "Puissante"
+  },
+  "Calcination d'Achab": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Énergétique"
+  },
+  "Jurisprudent": {
+   "champions": [
+    "implacable"
+   ],
+   "armature": "Armature à impact élevé",
+   "emplacement": "Cinétique"
+  },
+  "Déclin faustien": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature légère",
+   "emplacement": "Cinétique"
+  },
+  "Dissident littoral": {
+   "champions": [
+    "surcharge"
+   ],
+   "armature": "Armature de tir rapide",
+   "emplacement": "Énergétique"
+  }
  }
 }

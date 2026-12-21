@@ -1,10 +1,10 @@
 import { Link } from 'react-router';
 import type { ClassKey } from '../lib/data';
-import { DOCTRINE_COLORS, planDoctrine, type DoctrinePlan as Plan } from '../lib/doctrines';
+import { DOCTRINE_COLORS, DOCTRINES, planDoctrine, type DoctrinePlan as Plan } from '../lib/doctrines';
 import { PowerCard } from '../pages/DoctrinesPage';
 
 /** Doctrine conseillée pour un build : Super, capacités, deux aspects et fragments liés au perk de l'exotique. */
-export function DoctrinePlan({ classe, element, text, why, id, source = "ce que dit l'exotique", plan: given, artifactName }: { classe: ClassKey; element: string | null; text: string; why?: string; id: string; /** D'où viennent les mots du choix (« ce que dit l'exotique »…). */ source?: string; /** Plan déjà calculé avec l'artefact (buildSynergy). */ plan?: Plan | null; artifactName?: string }) {
+export function DoctrinePlan({ classe, element, text, why, id, source = "ce que dit l'exotique", plan: given, artifactName, recommended, chosen, onChoose }: { classe: ClassKey; element: string | null; text: string; why?: string; id: string; /** D'où viennent les mots du choix (« ce que dit l'exotique »…). */ source?: string; /** Plan déjà calculé avec l'artefact (buildSynergy). */ plan?: Plan | null; artifactName?: string; /** Doctrine conseillée, et choix d'une autre doctrine par le joueur. */ recommended?: string | null; chosen?: string | null; onChoose?: (element: string | null) => void }) {
   const plan = given !== undefined ? given : planDoctrine(classe, element, text, why);
   if (!plan) return null;
   const { doctrine } = plan;
@@ -22,7 +22,7 @@ export function DoctrinePlan({ classe, element, text, why, id, source = "ce que 
         <div>
           <h3 id={id} className="flex items-center gap-2 text-2xl font-bold">
             {doctrine.icon && <img src={doctrine.icon} alt="" className="h-8 w-8" />}
-            Doctrine conseillée · <span style={{ color }}>{doctrine.nom}</span>
+            {chosen ? 'Doctrine choisie' : 'Doctrine conseillée'} · <span style={{ color }}>{doctrine.nom}</span>
           </h3>
           <p className="text-sm text-ink-3">
             {doctrine.element} : {plan.why}.{plan.words.length ? ` Choix guidés par ${source} : ${plan.words.join(', ')}.` : ` Rien de précis dans ${source} : choix de base de la doctrine.`}{artifactName ? ` Aspects et fragments départagés pour aller avec l'artefact ${artifactName}.` : ''}
@@ -30,6 +30,24 @@ export function DoctrinePlan({ classe, element, text, why, id, source = "ce que 
         </div>
         <Link to={`/doctrines?classe=${classe}&doctrine=${encodeURIComponent(doctrine.element)}`} className="btn btn-ghost h-9 text-sm">Voir toute la doctrine</Link>
       </div>
+      {onChoose && (
+        <div role="group" aria-label="Changer de doctrine" className="flex flex-wrap items-center gap-2">
+          <span className="text-sm text-ink-3">Ta doctrine préférée :</span>
+          {DOCTRINES.filter((d) => d.classe === classe).map((d) => {
+            const active = d.element === doctrine.element;
+            const c = DOCTRINE_COLORS[d.element];
+            return (
+              <button key={d.slug} type="button" aria-pressed={active}
+                onClick={() => onChoose(d.element === recommended ? null : d.element)}
+                className="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-semibold transition-colors"
+                style={active ? { borderColor: c, background: `${c}26`, color: c } : { borderColor: 'var(--color-line, #2a3140)', color: '#C3CAD6' }}>
+                {d.icon && <img src={d.icon} alt="" className="h-4 w-4" />}
+                {d.element}{d.element === recommended ? ' · conseillée' : ''}
+              </button>
+            );
+          })}
+        </div>
+      )}
       <ul className="grid gap-3 md:grid-cols-2">
         {abilities.map((a) => (
           <li key={a.label} className="flex flex-col gap-1">

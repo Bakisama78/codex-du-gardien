@@ -10,7 +10,7 @@ const ALL: Legendary[] = Object.entries(LOOT_WEAPONS)
 
 // Les versions « (Tourmenté) », « (temps perdu) »… doublonnent l'arme de base : on garde la base quand elle existe.
 const BASE = new Set(ALL.map((w) => w.nom));
-const UNIQUE = ALL.filter((w) => { const base = w.nom.replace(/\s*\(.*\)$/, ''); return base === w.nom || !BASE.has(base); });
+export const UNIQUE_LEGENDARIES = ALL.filter((w) => { const base = w.nom.replace(/\s*\(.*\)$/, ''); return base === w.nom || !BASE.has(base); });
 
 /**
  * Armes légendaires d'un type (et si possible d'un élément), venant de préférence des catégories d'activité voulues.
@@ -18,7 +18,7 @@ const UNIQUE = ALL.filter((w) => { const base = w.nom.replace(/\s*\(.*\)$/, '');
  */
 export function legendaryWeapons({ types, element, categories, limit = 6 }: { types: string[]; element?: string | null; categories?: LootCategory[]; limit?: number }): Legendary[] {
   const el = element && element !== 'Prismatique' ? element : null;
-  return UNIQUE.filter((w) => !types.length || types.includes(w.type))
+  return UNIQUE_LEGENDARIES.filter((w) => !types.length || types.includes(w.type))
     .map((w) => {
       let score = 0;
       if (el && w.element === el) score += 3;
