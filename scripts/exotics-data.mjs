@@ -4,10 +4,32 @@
 // Source de l'arme : DestinyCollectibleDefinition.sourceString.
 // Catalyseur : objet « Catalyseur de <arme> » (effet = ses perks visibles) et triomphe du même nom
 // (stateInfo.obscuredDescription = où l'obtenir, description = comment le débloquer).
+import fs from 'node:fs';
 import path from 'node:path';
+
+// Extension de sortie : le jeu ne la donne pas, mais le filigrane de l'icône (iconWatermark) identifie la saison
+// de sortie. Table filigrane -> numéro de saison : projet DIM « d2-additional-info »
+// (github.com/DestinyItemManager/d2-additional-info, output/watermark-to-season.json), copiée dans scripts/data.
+const WATERMARK_TO_SEASON = JSON.parse(fs.readFileSync(new URL('./data/watermark-to-season.json', import.meta.url), 'utf8'));
+/** Numéro de saison -> extension de l'année (noms français du jeu). */
+function extensionOf(season) {
+  if (season <= 1) return 'La Guerre rouge';
+  if (season === 2) return "La Malédiction d'Osiris";
+  if (season === 3) return "L'Esprit tutélaire";
+  if (season <= 7) return 'Renégats';
+  if (season <= 11) return 'Bastion des Ombres';
+  if (season <= 15) return 'Au-delà de la Lumière';
+  if (season <= 19) return 'La Reine Sorcière';
+  if (season <= 23) return 'Éclipse';
+  if (season <= 26) return 'La Forme Finale';
+  if (season === 27) return 'Les Confins du Destin';
+  return 'Rebelles';
+}
 
 const ELEMENTS = { 1: 'Cinétique', 2: 'Cryo-électrique', 3: 'Solaire', 4: 'Abyssal', 6: 'Stase', 7: 'Filobscur' };
 const AMMO = { 1: 'Principale', 2: 'Spéciale', 3: 'Lourde' };
+/** Emplacement d'arme (seau d'inventaire) : noms du jeu. */
+const SLOTS = { 1498876634: 'Cinétique', 2465295065: 'Énergétique', 953998645: 'Puissante' };
 const CLASSES = { 0: 'titan', 1: 'chasseur', 2: 'arcaniste' };
 const PIECES = { 26: 'casque', 27: 'gants', 28: 'torse', 29: 'jambes', 30: 'objet-de-classe' };
 
@@ -29,7 +51,15 @@ function dedupe(entries) {
   return [...best.values()];
 }
 
-export async function buildExotics({ ROOT, itemsFr, itemsEn, collectibles, sandboxPerks, records, slugify, download, report }) {
+export async function buildExotics({ ROOT, itemsFr, itemsEn, collectibles, sandboxPerks, records, seasons, slugify, download, report }) {
+  const seasonByNumber = new Map(Object.values(seasons ?? {}).map((s) => [s.seasonNumber, s.displayProperties?.name ?? '']));
+  /** Saison et extension de sortie, d'après le filigrane de l'icône. */
+  const sortieOf = (i) => {
+    const n = WATERMARK_TO_SEASON[i.iconWatermark] ?? WATERMARK_TO_SEASON[i.iconWatermarkShelved];
+    if (!n) return null;
+    const saison = (seasonByNumber.get(n) || '').replace(/^Saison\s*:\s*/, 'Saison ');
+    return { saison: n, saisonNom: n === 1 ? 'Lancement de Destiny 2' : saison || null, extension: extensionOf(n) };
+  };
   // Index des catalyseurs (objets) et de leurs triomphes, par nom d'arme.
   const catalystItems = new Map();
   for (const i of Object.values(itemsFr)) {
@@ -100,9 +130,11 @@ export async function buildExotics({ ROOT, itemsFr, itemsEn, collectibles, sandb
       type: i.itemTypeDisplayName,
       element: ELEMENTS[i.defaultDamageType] ?? null,
       munition: AMMO[i.equippingBlock?.ammoType] ?? null,
+      emplacement: SLOTS[i.inventory?.bucketTypeHash] ?? null,
       perks: plugsOf(i, ['intrinsics', 'frames']).slice(0, 4),
       source: cleanSource(collectibles[i.collectibleHash]?.sourceString ?? ''),
       catalyseur: catalystFor(i.displayProperties.name),
+      sortie: sortieOf(i),
       description: clean(i.flavorText),
       ...(await fetchImages('armes', slug, i)),
     });
@@ -122,6 +154,8 @@ export async function buildExotics({ ROOT, itemsFr, itemsEn, collectibles, sandb
       classe: CLASSES[i.classType],
       piece: PIECES[i.itemSubType],
       perk,
+      source: cleanSource(collectibles[i.collectibleHash]?.sourceString ?? ''),
+      sortie: sortieOf(i),
       ...(await fetchImages('armures', slug, i)),
     });
   }

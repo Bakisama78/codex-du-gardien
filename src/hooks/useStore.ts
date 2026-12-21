@@ -62,3 +62,11 @@ export function useDraft() {
   const { defaultClass } = useGuardian();
   return useLocalStorage<Draft>('d2a:brouillon', DRAFTS[defaultClass]);
 }
+
+const NO_EXOS: string[] = [];
+/** Exotiques que le joueur dit posséder (slugs d'armes et d'armures). */
+export function useOwnedExotics() {
+  const [owned, setOwned] = useLocalStorage<string[]>('d2a:exotiques-possedes', NO_EXOS);
+  const toggle = useCallback((slug: string) => setOwned((o) => (o.includes(slug) ? o.filter((x) => x !== slug) : [...o, slug])), [setOwned]);
+  return { owned, toggle, setOwned };
+}

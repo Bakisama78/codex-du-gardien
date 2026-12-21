@@ -19,6 +19,7 @@ import { ExoticsPage } from './pages/ExoticsPage';
 import { LootPage } from './pages/LootPage';
 import { ArtifactPage } from './pages/ArtifactPage';
 import { NotFoundPage } from './pages/NotFoundPage';
+import { QuizPage } from './pages/QuizPage';
 
 const router = createBrowserRouter([
   {
@@ -34,6 +35,7 @@ const router = createBrowserRouter([
       { path: '/exotiques', element: <ExoticsPage /> },
       { path: '/butin', element: <LootPage /> },
       { path: '/artefact', element: <ArtifactPage /> },
+      { path: '/ou-trouver', element: <QuizPage /> },
       { path: '/conquetes', element: <Navigate to="/butin?vue=conquetes" replace /> },
       { path: '*', element: <NotFoundPage /> },
     ],

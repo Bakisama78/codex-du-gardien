@@ -2,7 +2,8 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { altText, coverPiece } from '../lib/data';
 import { searchByIntent } from '../lib/search';
-import { findWeapon, WEAPON_BY_SLUG } from '../lib/exotics';
+import { ARMOR_BY_SLUG, findWeapon, WEAPON_BY_SLUG } from '../lib/exotics';
+import { ArmorBuild } from '../components/ArmorBuild';
 import { WeaponBuild } from '../components/WeaponBuild';
 import { GuardianPicker } from '../components/GuardianPicker';
 import { useGuardian } from '../hooks/useStore';
@@ -17,11 +18,12 @@ export function IntentPage() {
   const [params, setParams] = useSearchParams();
   const q = params.get('q') ?? '';
   const [text, setText] = useState(q);
-  useEffect(() => setText(q || (params.get('arme') ? WEAPON_BY_SLUG.get(params.get('arme')!)?.nom ?? '' : '')), [q, params]);
+  useEffect(() => setText(q || (params.get('arme') ? WEAPON_BY_SLUG.get(params.get('arme')!)?.nom ?? '' : params.get('armure') ? ARMOR_BY_SLUG.get(params.get('armure')!)?.nom ?? '' : '')), [q, params]);
+  const armor = params.get('armure') ? ARMOR_BY_SLUG.get(params.get('armure')!) : undefined;
   // Une arme exotique citée dans l'envie (ou ?arme=slug) bascule en mode « build autour de l'arme ».
   const armeParam = params.get('arme');
-  const weapon = useMemo(() => (armeParam ? WEAPON_BY_SLUG.get(armeParam) : findWeapon(q)), [armeParam, q]);
-  const results = useMemo(() => (weapon ? [] : searchByIntent(q)), [q, weapon]);
+  const weapon = useMemo(() => (armeParam ? WEAPON_BY_SLUG.get(armeParam) : armor ? undefined : findWeapon(q)), [armeParam, q, armor]);
+  const results = useMemo(() => (weapon || armor ? [] : searchByIntent(q)), [q, weapon, armor]);
   const top = results[0]?.score ?? 1;
   const { defaultClass } = useGuardian();
 
@@ -30,7 +32,7 @@ export function IntentPage() {
   return (
     <div className="mx-auto max-w-[1100px] px-4 py-8 sm:px-6 sm:py-10">
       <PageHeader eyebrow="Trouve ton set" title="Quelle est ton envie ?">
-        Décris ce que tu veux jouer, ou tape le nom d'une arme exotique (« Infection parfaite ») pour obtenir l'armure exotique, les sets et la sous-classe qui vont avec.
+        Décris ce que tu veux jouer, ou tape le nom d'une arme exotique (« Infection parfaite ») pour obtenir l'armure exotique, les sets et la sous-classe qui vont avec. Pour partir d'une armure exotique, choisis-la dans la page Exotiques, onglet Armures.
       </PageHeader>
 
       <form role="search" onSubmit={(e) => { e.preventDefault(); submit(text); }} className="flex flex-col gap-2 sm:flex-row">
@@ -49,7 +51,9 @@ export function IntentPage() {
       </div>
 
       <div className="mt-10" aria-live="polite">
-        {weapon ? (
+        {armor ? (
+          <ArmorBuild key={armor.slug} armor={armor} />
+        ) : weapon ? (
           <WeaponBuild key={weapon.slug} weapon={weapon} />
         ) : !q ? null : results.length === 0 ? (
           <div className="panel px-6 py-12 text-center">

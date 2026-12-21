@@ -1,4 +1,4 @@
-import type { ExoticWeapon } from '../lib/exotics';
+import { OBTAIN, obtainKey, sortieLabel, type ExoticWeapon } from '../lib/exotics';
 import { guideFor, GUIDES_VERIFIED } from '../lib/guides';
 import { championsOf } from '../lib/champions';
 import { ChampionBadge } from './ChampionBadge';
@@ -23,6 +23,8 @@ export function WeaponObtain({ weapon, compact = false }: { weapon: ExoticWeapon
       <div>
         <dt className="label">Obtenir l'arme</dt>
         <dd className="mt-0.5 text-ink">{weapon.source ?? <span className="text-ink-3">Source non indiquée par le jeu</span>}</dd>
+        <dd className="mt-1 text-xs text-ink-3">{OBTAIN.find((o) => o.key === obtainKey(weapon.source))!.hint}</dd>
+        <dd className="mt-1 text-xs text-ink-2">Extension de sortie : <span className="text-ink">{sortieLabel(weapon.sortie) ?? 'non déterminée'}</span>{weapon.emplacement ? ` · Emplacement ${weapon.emplacement.toLowerCase()}` : ''}</dd>
       </div>
       <div>
         <dt className="label">Catalyseur</dt>

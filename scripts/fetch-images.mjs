@@ -202,6 +202,7 @@ async function main() {
     collectibles: await loadTable(frPaths, version, 'DestinyCollectibleDefinition', 'fr'),
     sandboxPerks: await loadTable(frPaths, version, 'DestinySandboxPerkDefinition', 'fr'),
     records: await loadTable(frPaths, version, 'DestinyRecordDefinition', 'fr'),
+    seasons: await loadTable(frPaths, version, 'DestinySeasonDefinition', 'fr'),
   });
   fs.writeFileSync(OUT_EXO, JSON.stringify(exo, null, 1));
 

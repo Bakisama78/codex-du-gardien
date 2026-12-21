@@ -8,6 +8,7 @@
    "type": "Épée",
    "element": "Solaire",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Directive de résurgence",
@@ -25,6 +26,11 @@
     "obtention": "S'obtient dans la mission exotique « Héliostat ».",
     "deblocage": "Appliquez n'importe quel catalyseur à Aconit grâce à la conception ou l'amélioration d'arme."
    },
+   "sortie": {
+    "saison": 27,
+    "saisonNom": "Saison Restitution",
+    "extension": "Les Confins du Destin"
+   },
    "description": "« Des nanites, Gardien. » – Seigneur Saladin",
    "icon": "/images/exotiques/armes/aconit-icon.jpg",
    "screenshot": "/images/exotiques/armes/aconit.jpg"
@@ -37,6 +43,7 @@
    "type": "Fusil à impulsion",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Vérités cruelles",
@@ -59,6 +66,11 @@
     "obtention": "Obtenu en remportant des victoires à l'Épreuve.",
     "deblocage": "Éliminez des Gardiens à l'Épreuve avec Aile de vigilance et gagnez des médailles Sang pour sang en vengeant vos équipiers tombés au combat."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "« L'œil reste ouvert. Le Phare reste allumé. » – Frère Vance",
    "icon": "/images/exotiques/armes/aile-de-vigilance-icon.jpg",
    "screenshot": "/images/exotiques/armes/aile-de-vigilance.jpg"
@@ -71,6 +83,7 @@
    "type": "Lance-grenades",
    "element": "Stase",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Pic récolteur",
@@ -93,6 +106,11 @@
     "obtention": "S'obtient avec le suivi des récompenses du Pass saisonnier de l'épisode Revenant.",
     "deblocage": "Éliminez des combattants en utilisant Aléthonyme."
    },
+   "sortie": {
+    "saison": 25,
+    "saisonNom": "Épisode : Revenant",
+    "extension": "La Forme Finale"
+   },
    "description": "Je connais votre nom.",
    "icon": "/images/exotiques/armes/alethonyme-icon.jpg",
    "screenshot": "/images/exotiques/armes/alethonyme.jpg"
@@ -105,6 +123,7 @@
    "type": "Lance-grenades",
    "element": "Cryo-électrique",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Pièges cryo-électriques",
@@ -127,6 +146,11 @@
     "obtention": "Obtenu dans les Opérations de l'Avant-garde, le Gambit et l'Épreuve.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 5,
+    "saisonNom": "Saison de la Forge",
+    "extension": "Renégats"
+   },
    "description": "« Colle-toi au mur, au sol, aux humains... Puis, BRÛÛÛÛÛÛÛLLLLLE ! Héhéhéhéhéhé. » – Siviks, Sans attaches",
    "icon": "/images/exotiques/armes/anarchie-icon.jpg",
    "screenshot": "/images/exotiques/armes/anarchie.jpg"
@@ -139,6 +163,7 @@
    "type": "Fusil à fusion linéaire",
    "element": "Cinétique",
    "munition": "Spéciale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Puissance combinée",
@@ -161,6 +186,11 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Éliminez des combattants en utilisant Arbalète."
    },
+   "sortie": {
+    "saison": 6,
+    "saisonNom": "Saison du Vagabond",
+    "extension": "Renégats"
+   },
    "description": "« Nous n'avions pas de fusils à fusion linéaire pendant l'Âge sombre. Mais, on faisait sans. » – Le Vagabond",
    "icon": "/images/exotiques/armes/arbalete-icon.jpg",
    "screenshot": "/images/exotiques/armes/arbalete.jpg"
@@ -173,6 +203,7 @@
    "type": "Revolver",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Memento Mori",
@@ -195,6 +226,11 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Éliminez des ennemis avec l'As de pique."
    },
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "description": "« Se coucher n'a jamais été une option. » – Cayde-6",
    "icon": "/images/exotiques/armes/as-de-pique-icon.jpg",
    "screenshot": "/images/exotiques/armes/as-de-pique.jpg"
@@ -207,6 +243,7 @@
    "type": "Fusil à fusion",
    "element": "Cinétique",
    "munition": "Spéciale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Poings de Saint",
@@ -229,6 +266,11 @@
     "obtention": "Obtenu dans les Opérations de l'Avant-garde, le Gambit et l'Épreuve.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 9,
+    "saisonNom": "Saison de l'Aube",
+    "extension": "Bastion des Ombres"
+   },
    "description": "« Je me bats là où je pose les pieds. Pas un pas plus loin. » – Saint-14",
    "icon": "/images/exotiques/armes/bastion-icon.jpg",
    "screenshot": "/images/exotiques/armes/bastion.jpg"
@@ -241,6 +283,7 @@
    "type": "Fusil automatique",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Jour de paie",
@@ -263,6 +306,11 @@
     "obtention": "Peut s'obtenir dans les Assauts et à l'Épreuve.",
     "deblocage": "Éliminez des groupes d'au moins quatre ennemis en utilisant Belle affaire."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "« ...j'adore mon boulot. »",
    "icon": "/images/exotiques/armes/belle-affaire-icon.jpg",
    "screenshot": "/images/exotiques/armes/belle-affaire.jpg"
@@ -275,6 +323,7 @@
    "type": "Lance-roquettes",
    "element": "Cryo-électrique",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Savant fou",
@@ -297,6 +346,11 @@
     "obtention": "Obtenu dans les Assauts en affrontant les ennemis les plus difficiles.",
     "deblocage": "Éliminez des ennemis avec la Bobine de Wardcliff."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "Prenez de l'ingéniosité, ajoutez un soupçon de désespoir et achevez le tout avec un prototype à la puissance terrifiante. Vous obtiendrez tous les ingrédients à l'origine de l'incident de Wardcliff.",
    "icon": "/images/exotiques/armes/bobine-de-wardcliff-icon.jpg",
    "screenshot": "/images/exotiques/armes/bobine-de-wardcliff.jpg"
@@ -309,6 +363,7 @@
    "type": "Fusil de précision",
    "element": "Abyssal",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Fondamental",
@@ -331,6 +386,11 @@
     "obtention": "Obtenu en éliminant les ennemis de l'humanité où qu'ils se cachent.",
     "deblocage": "Éliminez des ennemis avec Borealis."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "La lumière est un spectre. Pourquoi se limiter à une seule nuance ?",
    "icon": "/images/exotiques/armes/borealis-icon.jpg",
    "screenshot": "/images/exotiques/armes/borealis.jpg"
@@ -343,6 +403,7 @@
    "type": "Fusil de précision",
    "element": "Solaire",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Pas de sac à dos",
@@ -355,6 +416,11 @@
    ],
    "source": "Hôte Vesper",
    "catalyseur": null,
+   "sortie": {
+    "saison": 25,
+    "saisonNom": "Épisode : Revenant",
+    "extension": "La Forme Finale"
+   },
    "description": "Veuillez remplacer ces composants si l'arme cause des accidents mortels : REFROIDISSEUR. CHARGEUR. OPÉRATEUR.",
    "icon": "/images/exotiques/armes/brise-glace-icon.jpg",
    "screenshot": "/images/exotiques/armes/brise-glace.jpg"
@@ -367,6 +433,7 @@
    "type": "Fusil à pompe",
    "element": "Abyssal",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Répulsion",
@@ -389,6 +456,11 @@
     "obtention": "Obtenu en éliminant les ennemis de l'humanité où qu'ils se cachent.",
     "deblocage": "Éliminez des ennemis avec Canon tracteur."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "Propriété du Collectif d'Ishtar. AVERTISSEMENT : le rayon du propulseur de gravité peut provoquer des blessures graves, voire la mort.",
    "icon": "/images/exotiques/armes/canon-tracteur-icon.jpg",
    "screenshot": "/images/exotiques/armes/canon-tracteur.jpg"
@@ -401,6 +473,7 @@
    "type": "Épée",
    "element": "Abyssal",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Exhumation",
@@ -423,6 +496,11 @@
     "obtention": "S'obtient dans « Dualité ».",
     "deblocage": "Éliminez des cibles avec Cardiombre."
    },
+   "sortie": {
+    "saison": 17,
+    "saisonNom": "Saison des Tourments",
+    "extension": "La Reine Sorcière"
+   },
    "description": "Souffrance pour les conquis.",
    "icon": "/images/exotiques/armes/cardiombre-icon.jpg",
    "screenshot": "/images/exotiques/armes/cardiombre.jpg"
@@ -435,6 +513,7 @@
    "type": "Pistolet-mitrailleur",
    "element": "Cryo-électrique",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Conducteur cryo-électrique",
@@ -457,6 +536,11 @@
     "obtention": "Obtenu dans les Assauts en affrontant les ennemis les plus difficiles.",
     "deblocage": "Éliminez des ennemis en utilisant Casse-cou et en déchaînant des éclairs avec Supraconductivité."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "Rechargez votre âme et laissez chanter les électrons.",
    "icon": "/images/exotiques/armes/casse-cou-icon.jpg",
    "screenshot": "/images/exotiques/armes/casse-cou.jpg"
@@ -469,6 +553,7 @@
    "type": "Fusil automatique",
    "element": "Cryo-électrique",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Condensateur de surcharge",
@@ -491,6 +576,11 @@
     "obtention": "S'obtient grâce au Pass saisonnier de la Saison des Profondeurs.",
     "deblocage": "Éliminez des cibles avec Centrifuse."
    },
+   "sortie": {
+    "saison": 21,
+    "saisonNom": "Saison des Profondeurs",
+    "extension": "Éclipse"
+   },
    "description": "Découverte capitale ou échec cuisant ?",
    "icon": "/images/exotiques/armes/centrifuse-icon.jpg",
    "screenshot": "/images/exotiques/armes/centrifuse.jpg"
@@ -503,6 +593,7 @@
    "type": "Fusil automatique",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Chien à quatre têtes",
@@ -525,6 +616,11 @@
     "obtention": "Obtenu en éliminant les ennemis de l'humanité, où qu'ils se cachent.",
     "deblocage": "Éliminez des ennemis avec Cerberus+1."
    },
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "description": "« Parce que trois têtes c'est bien, mais quatre c'est encore mieux. » – Jeza « Danger » Verlayn",
    "icon": "/images/exotiques/armes/cerberus-1-icon.jpg",
    "screenshot": "/images/exotiques/armes/cerberus-1.jpg"
@@ -537,6 +633,7 @@
    "type": "Mitrailleuse",
    "element": "Abyssal",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Vexadécimal",
@@ -559,6 +656,11 @@
     "obtention": "Obtenu dans les Opérations de l'Avant-garde, le Gambit et l'Épreuve.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 20,
+    "saisonNom": "Saison de la Résistance",
+    "extension": "Éclipse"
+   },
    "description": "« Puisque chaque être n'est qu'un et qu'il continue à l'être quand il meurt, alors il ne cesse jamais d'exister. » – Épitaphe de Schrödinger",
    "icon": "/images/exotiques/armes/chaos-deterministe-icon.jpg",
    "screenshot": "/images/exotiques/armes/chaos-deterministe.jpg"
@@ -571,6 +673,7 @@
    "type": "Revolver",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Marque des flammes",
@@ -593,6 +696,11 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Éliminez des cibles en utilisant Chardon."
    },
+   "sortie": {
+    "saison": 6,
+    "saisonNom": "Saison du Vagabond",
+    "extension": "Renégats"
+   },
    "description": "« Écraser son ennemi, c'est le voir comme un objet, dénué d'importance et d'esprit. » – 13ᵉ Compréhension, 7ᵉ Tome du malheur",
    "icon": "/images/exotiques/armes/chardon-icon.jpg",
    "screenshot": "/images/exotiques/armes/chardon.jpg"
@@ -605,6 +713,7 @@
    "type": "Fusil de précision",
    "element": "Solaire",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Représailles de Cayde",
@@ -627,6 +736,11 @@
     "obtention": "Obtenu dans les Opérations de l'Avant-garde, le Gambit et l'Épreuve.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 24,
+    "saisonNom": "Épisode : Échos",
+    "extension": "La Forme Finale"
+   },
    "description": "Il y a trop de façons de tuer les gens qui le méritent.",
    "icon": "/images/exotiques/armes/chasse-a-laffut-icon.jpg",
    "screenshot": "/images/exotiques/armes/chasse-a-laffut.jpg"
@@ -639,6 +753,7 @@
    "type": "Fusil automatique",
    "element": "Abyssal",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Armature de contrôle",
@@ -656,6 +771,11 @@
     "obtention": "S'obtient dans la mission exotique Rappel.",
     "deblocage": "Appliquez n'importe quel catalyseur à Chorale solitaire grâce à la conception ou au refaçonnage d'arme."
    },
+   "sortie": {
+    "saison": 24,
+    "saisonNom": "Épisode : Échos",
+    "extension": "La Forme Finale"
+   },
    "description": "Une voix. Un choix. Une invitation.",
    "icon": "/images/exotiques/armes/chorale-solitaire-icon.jpg",
    "screenshot": "/images/exotiques/armes/chorale-solitaire.jpg"
@@ -668,6 +788,7 @@
    "type": "Fusil à rayon",
    "element": "Cryo-électrique",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Fusion froide",
@@ -690,6 +811,11 @@
     "obtention": "Obtenu dans les Assauts en affrontant les ennemis les plus difficiles.",
     "deblocage": "Éliminez des ennemis avec Cœur de glace."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "Ce tout nouvel équipement signé Omolon utilise du carburant liquide pour refroidir l'arme à des températures cryogéniques.",
    "icon": "/images/exotiques/armes/coeur-de-glace-icon.jpg",
    "screenshot": "/images/exotiques/armes/coeur-de-glace.jpg"
@@ -702,6 +828,7 @@
    "type": "Arc de combat",
    "element": "Stase",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Barrage de grêle",
@@ -724,6 +851,11 @@
     "obtention": "S'obtient grâce à la progression des récompenses de la Saison de la Résistance.",
     "deblocage": "Éliminez des cibles en utilisant Courbe verglacée."
    },
+   "sortie": {
+    "saison": 20,
+    "saisonNom": "Saison de la Résistance",
+    "extension": "Éclipse"
+   },
    "description": "Une salve de solutions à toutes les perturbations.",
    "icon": "/images/exotiques/armes/courbe-verglacee-icon.jpg",
    "screenshot": "/images/exotiques/armes/courbe-verglacee.jpg"
@@ -736,6 +868,7 @@
    "type": "Fusil à rayon",
    "element": "Solaire",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Enfer prismatique",
@@ -758,6 +891,11 @@
     "obtention": "Obtenu dans les Assauts en affrontant les ennemis les plus difficiles.",
     "deblocage": "Éliminez des ennemis avec le Cristal de Prométhée."
    },
+   "sortie": {
+    "saison": 2,
+    "saisonNom": "La Malédiction d'Osiris",
+    "extension": "La Malédiction d'Osiris"
+   },
    "description": "« Les Cryptarques ont créé un cristal qui met le feu ? Il m'en faut un. Je me fiche de savoir comment vous l'obtiendrez. Allez ! » – Cayde-6",
    "icon": "/images/exotiques/armes/cristal-de-promethee-icon.jpg",
    "screenshot": "/images/exotiques/armes/cristal-de-promethee.jpg"
@@ -770,6 +908,7 @@
    "type": "Fusil à pompe",
    "element": "Abyssal",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Vision du noctambule",
@@ -787,6 +926,11 @@
     "obtention": "S'obtient dans la mission exotique « La Chute du Kall ».",
     "deblocage": "Appliquez n'importe quel catalyseur à Croc du Bourreau grâce à la conception ou au refaçonnage d'arme."
    },
+   "sortie": {
+    "saison": 25,
+    "saisonNom": "Épisode : Revenant",
+    "extension": "La Forme Finale"
+   },
    "description": "Ne craignez ni les rêves ni les dents.",
    "icon": "/images/exotiques/armes/croc-du-bourreau-icon.jpg",
    "screenshot": "/images/exotiques/armes/croc-du-bourreau.jpg"
@@ -799,6 +943,7 @@
    "type": "Pistolet",
    "element": "Stase",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Rafale de LN2",
@@ -821,6 +966,11 @@
     "obtention": "S'obtient en terminant une quête de la Saison du Symbiote.",
     "deblocage": "Éliminez des combattants avec Cryosthésie 77K."
    },
+   "sortie": {
+    "saison": 14,
+    "saisonNom": "Saison du Symbiote",
+    "extension": "Au-delà de la Lumière"
+   },
    "description": "Certaines choses sont plus froides que le froid.",
    "icon": "/images/exotiques/armes/cryosthesie-77k-icon.jpg",
    "screenshot": "/images/exotiques/armes/cryosthesie-77k.jpg"
@@ -833,6 +983,7 @@
    "type": "Fusil de précision",
    "element": "Cryo-électrique",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Assistant personnel",
@@ -855,6 +1006,11 @@
     "obtention": "Obtenu en éliminant les ennemis de l'humanité où qu'ils se cachent.",
     "deblocage": "Éliminez des ennemis avec des frags de précision en utilisant D.A.R.C.I."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "Merci d'utiliser le Dispositif d'Analyse, de Recherche, et de Collecte d'Informations. Vous pouvez m'appeler Darci.",
    "icon": "/images/exotiques/armes/d-a-r-c-i-icon.jpg",
    "screenshot": "/images/exotiques/armes/d-a-r-c-i.jpg"
@@ -867,6 +1023,7 @@
    "type": "Fusil à fusion",
    "element": "Cinétique",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Propriété : indécidable",
@@ -889,6 +1046,11 @@
     "obtention": "S'obtient auprès de Spectre après une quête de La Forme Finale.",
     "deblocage": "Éliminez des cibles avec Dallage."
    },
+   "sortie": {
+    "saison": 22,
+    "saisonNom": "Saison de la Sorcière",
+    "extension": "Éclipse"
+   },
    "description": "Le monolithe est taillé, le monument est érigé.",
    "icon": "/images/exotiques/armes/dallage-icon.jpg",
    "screenshot": "/images/exotiques/armes/dallage.jpg"
@@ -901,6 +1063,7 @@
    "type": "Pistolet",
    "element": "Filobscur",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Toutes d'un coup",
@@ -923,6 +1086,11 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Éliminez des cibles avec Dernier avertissement."
    },
+   "sortie": {
+    "saison": 20,
+    "saisonNom": "Saison de la Résistance",
+    "extension": "Éclipse"
+   },
    "description": "De petites ailes qui papillonnent, une gâchette que l'on actionne.",
    "icon": "/images/exotiques/armes/dernier-avertissement-icon.jpg",
    "screenshot": "/images/exotiques/armes/dernier-avertissement.jpg"
@@ -935,6 +1103,7 @@
    "type": "Revolver",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Feu nourri",
@@ -961,6 +1130,11 @@
     "obtention": "Obtenu dans les Opérations de l'Avant-garde, le Gambit et l'Épreuve.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 5,
+    "saisonNom": "Saison de la Forge",
+    "extension": "Renégats"
+   },
    "description": "« Il est à vous, jusqu'à ce que la flamme s'éteigne et que tous les mots aient été prononcés. » – Shin Malphur, s'adressant à vous alors que vous vous aventurez vers l'inconnu",
    "icon": "/images/exotiques/armes/dernieres-paroles-icon.jpg",
    "screenshot": "/images/exotiques/armes/dernieres-paroles.jpg"
@@ -973,6 +1147,7 @@
    "type": "Arc de combat",
    "element": "Solaire",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Flamme sacrée",
@@ -995,6 +1170,11 @@
     "obtention": "S'obtient en terminant une quête du Pass saisonnier de la Saison 13.",
     "deblocage": "Éliminez des cibles avec Divination de Ticuu."
    },
+   "sortie": {
+    "saison": 13,
+    "saisonNom": "Saison des Élus",
+    "extension": "Au-delà de la Lumière"
+   },
    "description": "Trois points, repoussés à jamais.",
    "icon": "/images/exotiques/armes/divination-de-ticuu-icon.jpg",
    "screenshot": "/images/exotiques/armes/divination-de-ticuu.jpg"
@@ -1007,6 +1187,7 @@
    "type": "Fusil à rayon",
    "element": "Cryo-électrique",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Jugement",
@@ -1033,6 +1214,11 @@
     "obtention": "Obtenu soit dans un raid, soit dans un donjon.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 8,
+    "saisonNom": "Saison des Éternels",
+    "extension": "Bastion des Ombres"
+   },
    "description": "Calibrez la réalité. Cherchez l'inévitable. Incarnez la divinité.",
    "icon": "/images/exotiques/armes/divinite-icon.jpg",
    "screenshot": "/images/exotiques/armes/divinite.jpg"
@@ -1045,6 +1231,7 @@
    "type": "Fusil à rayon",
    "element": "Abyssal",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Laser harmonique",
@@ -1071,6 +1258,11 @@
     "obtention": "Obtenu dans les Opérations de l'Avant-garde, le Gambit et l'Épreuve.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "description": "Cette innovation technologique d'Omolon utilise des ondes soniques concentrées pour surchauffer des électrons et ainsi créer un rayon d'énergie dévastateur.",
    "icon": "/images/exotiques/armes/diviseur-dondes-icon.jpg",
    "screenshot": "/images/exotiques/armes/diviseur-dondes.jpg"
@@ -1083,6 +1275,7 @@
    "type": "Fusil à pompe",
    "element": "Solaire",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Chambre de compression",
@@ -1100,6 +1293,11 @@
     "obtention": "S'obtient en terminant une quête de la Saison de la Traque.",
     "deblocage": "Éliminez des combattants avec Dualité."
    },
+   "sortie": {
+    "saison": 12,
+    "saisonNom": "Saison de la Traque",
+    "extension": "Au-delà de la Lumière"
+   },
    "description": "« La question n'est plus de savoir où viser, mais s'il faut ou non tirer. » – Osiris",
    "icon": "/images/exotiques/armes/dualite-icon.jpg",
    "screenshot": "/images/exotiques/armes/dualite.jpg"
@@ -1112,6 +1310,7 @@
    "type": "Fusil à rayon",
    "element": "Abyssal",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Transmutation",
@@ -1134,6 +1333,11 @@
     "obtention": "S'obtient en éliminant un combattant à l'aide d'une sphère de transmutation d'Effigie désastreuse.",
     "deblocage": "Éliminez des combattants à l'aide d'Effigie désastreuse ou de sphères de transmutation, ou détruisez des Yeux de Savathûn pendant la Saison de l'Arrivée."
    },
+   "sortie": {
+    "saison": 11,
+    "saisonNom": "Saison de l'Arrivée",
+    "extension": "Bastion des Ombres"
+   },
    "description": "Les ailes de la ruine projettent un souffle qui refaçonnera ce monde mort.",
    "icon": "/images/exotiques/armes/effigie-desastreuse-icon.jpg",
    "screenshot": "/images/exotiques/armes/effigie-desastreuse.jpg"
@@ -1146,6 +1350,7 @@
    "type": "Pistolet",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Lumière assemblée",
@@ -1172,6 +1377,11 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Éliminez des cibles en utilisant Élu du Voyageur."
    },
+   "sortie": {
+    "saison": 11,
+    "saisonNom": "Saison de l'Arrivée",
+    "extension": "Bastion des Ombres"
+   },
    "description": "« Tout ce qui reste, c'est notre confiance. »",
    "icon": "/images/exotiques/armes/elu-du-voyageur-icon.jpg",
    "screenshot": "/images/exotiques/armes/elu-du-voyageur.jpg"
@@ -1184,6 +1394,7 @@
    "type": "Pistolet",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Effet de groupe",
@@ -1206,6 +1417,11 @@
     "obtention": "Obtenu dans les Assauts en affrontant les ennemis les plus difficiles.",
     "deblocage": "Éliminez des ennemis avec l'Empereur des rats. Seuls les frags effectués avec l'Empereur des rats en JcE avec les membres d'une escouade permettront de faire progresser cet objectif."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "Nous sommes petits, mais nous sommes légion.",
    "icon": "/images/exotiques/armes/empereur-des-rats-icon.jpg",
    "screenshot": "/images/exotiques/armes/empereur-des-rats.jpg"
@@ -1218,6 +1434,7 @@
    "type": "Épée",
    "element": "Cinétique",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Lumière assemblée",
@@ -1244,6 +1461,11 @@
     "obtention": "S'obtient en terminant « Excision » en difficulté Grand-maître.",
     "deblocage": "Éliminez des cibles en utilisant Ergo Sum. Lorsqu'Ergo Sum est équipée, les frags de grenade sous l'effet de Transcendance permettent de progresser plus vite."
    },
+   "sortie": {
+    "saison": 24,
+    "saisonNom": "Épisode : Échos",
+    "extension": "La Forme Finale"
+   },
    "description": "Silence. Silence. Silence.",
    "icon": "/images/exotiques/armes/ergo-sum-icon.jpg",
    "screenshot": "/images/exotiques/armes/ergo-sum.jpg"
@@ -1256,6 +1478,7 @@
    "type": "Fusil à fusion linéaire",
    "element": "Filobscur",
    "munition": "Spéciale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Démêlage",
@@ -1278,6 +1501,11 @@
     "obtention": "Obtenu soit dans un raid, soit dans un donjon.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 24,
+    "saisonNom": "Épisode : Échos",
+    "extension": "La Forme Finale"
+   },
    "description": "Peut-être la forme finale n'est-elle pas le silence, mais une symphonie.",
    "icon": "/images/exotiques/armes/euphonie-icon.jpg",
    "screenshot": "/images/exotiques/armes/euphonie.jpg"
@@ -1290,6 +1518,7 @@
    "type": "Lance-grenades",
    "element": "Cryo-électrique",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Nucléosynthèse corrompue",
@@ -1312,6 +1541,11 @@
     "obtention": "S'obtient grâce au Pass saisonnier de la Saison de la Sorcière.",
     "deblocage": "Éliminez des cibles en utilisant Ex Diris."
    },
+   "sortie": {
+    "saison": 22,
+    "saisonNom": "Saison de la Sorcière",
+    "extension": "Éclipse"
+   },
    "description": "« J'ai annoncé tant de désastres que ma simple présence ici est un présage. Qu'il en soit ainsi. » – Eris Morn",
    "icon": "/images/exotiques/armes/ex-diris-icon.jpg",
    "screenshot": "/images/exotiques/armes/ex-diris.jpg"
@@ -1324,6 +1558,7 @@
    "type": "Fusil à fusion",
    "element": "Solaire",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Exégèse éternelle",
@@ -1346,6 +1581,11 @@
     "obtention": "S'obtient dans le Caveau de verre.",
     "deblocage": "Éliminez des combattants avec Exégèse du Vex."
    },
+   "sortie": {
+    "saison": 14,
+    "saisonNom": "Saison du Symbiote",
+    "extension": "Au-delà de la Lumière"
+   },
    "description": "...une boucle de causalité à l'intérieur du mécanisme de l'arme, semblant indiquer que chaque tir unit le temps et l'espace en une...",
    "icon": "/images/exotiques/armes/exegese-du-vex-icon.jpg",
    "screenshot": "/images/exotiques/armes/exegese-du-vex.jpg"
@@ -1358,6 +1598,7 @@
    "type": "Fusil à fusion linéaire",
    "element": "Abyssal",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Nova quantique",
@@ -1380,6 +1621,11 @@
     "obtention": null,
     "deblocage": null
    },
+   "sortie": {
+    "saison": 28,
+    "saisonNom": "Monument des Triomphes",
+    "extension": "Rebelles"
+   },
    "description": "« Je crois que nous avons là un dragon interdimensionnel. » – Général Sam Galloway",
    "icon": "/images/exotiques/armes/fafnir-icon.jpg",
    "screenshot": "/images/exotiques/armes/fafnir.jpg"
@@ -1392,6 +1638,7 @@
    "type": "Fusil de précision",
    "element": "Cinétique",
    "munition": "Spéciale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Tranchant aiguisé",
@@ -1414,6 +1661,11 @@
     "obtention": "S'obtient en terminant des activités de programme.",
     "deblocage": "Éliminez des combattants avec Fardeau d'Izanagi."
    },
+   "sortie": {
+    "saison": 5,
+    "saisonNom": "Saison de la Forge",
+    "extension": "Renégats"
+   },
    "description": "« La honte. La culpabilité. La peur. Nous les portons tous en nous. Rassemblez vos regrets, puis purgez-les aussi bien que vous le pouvez. Que vos ennemis ressentent tout le poids de vos fardeaux. » – Ada-1",
    "icon": "/images/exotiques/armes/fardeau-dizanagi-icon.jpg",
    "screenshot": "/images/exotiques/armes/fardeau-dizanagi.jpg"
@@ -1426,6 +1678,7 @@
    "type": "Fusil à pompe",
    "element": "Stase",
    "munition": "Spéciale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Décision partagée",
@@ -1452,6 +1705,11 @@
     "obtention": "Obtenu soit dans un raid, soit dans un donjon.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 20,
+    "saisonNom": "Saison de la Résistance",
+    "extension": "Éclipse"
+   },
    "description": "Vous rêverez de moi... Je ne vous quitterai jamais...",
    "icon": "/images/exotiques/armes/finalite-conditionnelle-icon.jpg",
    "screenshot": "/images/exotiques/armes/finalite-conditionnelle.jpg"
@@ -1464,6 +1722,7 @@
    "type": "Fusil à fusion linéaire",
    "element": "Solaire",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Forge de scribe-ruine",
@@ -1486,6 +1745,11 @@
     "obtention": "S'obtient dans « Dogme fragmenté ».",
     "deblocage": "Éliminez des cibles avec Foreuse finale."
    },
+   "sortie": {
+    "saison": 26,
+    "saisonNom": "Épisode : Hérésie",
+    "extension": "La Forme Finale"
+   },
    "description": "Écrivez le futur dans le présent.",
    "icon": "/images/exotiques/armes/foreuse-finale-icon.jpg",
    "screenshot": "/images/exotiques/armes/foreuse-finale.jpg"
@@ -1498,6 +1762,7 @@
    "type": "Fusil de précision",
    "element": "Cryo-électrique",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Polarité mortelle",
@@ -1520,6 +1785,11 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Éliminez des combattants avec Frappe nuageuse."
    },
+   "sortie": {
+    "saison": 12,
+    "saisonNom": "Saison de la Traque",
+    "extension": "Au-delà de la Lumière"
+   },
    "description": "Ils retournent vers les lunes les mains vides. Leurs yeux cherchent. Ça vient juste de commencer. Tempête de bruit et de fureur, jusqu'à ce que le fracas du tonnerre retourne au silence.",
    "icon": "/images/exotiques/armes/frappe-nuageuse-icon.jpg",
    "screenshot": "/images/exotiques/armes/frappe-nuageuse.jpg"
@@ -1532,6 +1802,7 @@
    "type": "Revolver",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Arme interdite",
@@ -1554,6 +1825,11 @@
     "obtention": "Obtenu en éliminant les ennemis de l'humanité où qu'ils se cachent.",
     "deblocage": "Éliminez des ennemis en réalisant des frags de précision avec Garance."
    },
+   "sortie": {
+    "saison": 2,
+    "saisonNom": "La Malédiction d'Osiris",
+    "extension": "La Malédiction d'Osiris"
+   },
    "description": "En accordance avec la politique de l'Avant-garde, cette arme n'existe pas.",
    "icon": "/images/exotiques/armes/garance-icon.jpg",
    "screenshot": "/images/exotiques/armes/garance.jpg"
@@ -1566,6 +1842,7 @@
    "type": "Arc de combat",
    "element": "Filobscur",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Tisse-piège",
@@ -1583,6 +1860,11 @@
     "obtention": "S'obtient dans la mission « Malchance ».",
     "deblocage": "Appliquez n'importe quel catalyseur à Garde-souhaits grâce à la conception ou l'amélioration d'arme."
    },
+   "sortie": {
+    "saison": 23,
+    "saisonNom": "Saison du Vœu",
+    "extension": "Éclipse"
+   },
    "description": "« Vivez. » – Taranis, Compagnon de Riven",
    "icon": "/images/exotiques/armes/garde-souhaits-icon.jpg",
    "screenshot": "/images/exotiques/armes/garde-souhaits.jpg"
@@ -1595,6 +1877,7 @@
    "type": "Revolver",
    "element": "Abyssal",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Puissance latente",
@@ -1617,6 +1900,11 @@
     "obtention": null,
     "deblocage": null
    },
+   "sortie": {
+    "saison": 28,
+    "saisonNom": "Monument des Triomphes",
+    "extension": "Rebelles"
+   },
    "description": "Appuyez sur la détente. Assouvissez votre soif.",
    "icon": "/images/exotiques/armes/girouette-icon.jpg",
    "screenshot": "/images/exotiques/armes/girouette.jpg"
@@ -1629,6 +1917,7 @@
    "type": "Lance-roquettes",
    "element": "Solaire",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Munitions Meute de loups",
@@ -1651,6 +1940,11 @@
     "obtention": "S'obtient dans « Étreinte de l'avarice ».",
     "deblocage": "Éliminez des cibles avec Gjallarhorn."
    },
+   "sortie": {
+    "saison": 15,
+    "saisonNom": "Saison des Disparus",
+    "extension": "Au-delà de la Lumière"
+   },
    "description": "« La beauté de la destruction n'est pas juste celle de son résultat, elle est aussi celle de son exécution. » – Feizel Crux",
    "icon": "/images/exotiques/armes/gjallarhorn-icon.jpg",
    "screenshot": "/images/exotiques/armes/gjallarhorn.jpg"
@@ -1663,6 +1957,7 @@
    "type": "Fusil automatique",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Oiseau de malheur",
@@ -1685,6 +1980,11 @@
     "obtention": "S'obtient dans le raid « La Chute de Cropta ».",
     "deblocage": "Récupérez de l'Essence de l'Âme suprême dans le raid « La Chute de Cropta » et les Triomphes associés."
    },
+   "sortie": {
+    "saison": 22,
+    "saisonNom": "Saison de la Sorcière",
+    "extension": "Éclipse"
+   },
    "description": "Votre Lumière est-elle assez puissante pour pouvoir soutenir le regard menaçant de l'abysse de la Ruche ?",
    "icon": "/images/exotiques/armes/gouffre-necrotique-icon.jpg",
    "screenshot": "/images/exotiques/armes/gouffre-necrotique.jpg"
@@ -1697,6 +1997,7 @@
    "type": "Arc de combat",
    "element": "Cryo-électrique",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Électron scindé",
@@ -1719,6 +2020,11 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Éliminez des ennemis avec Goule trinitaire."
    },
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "description": "« Je n'avais pas le droit de manquer. Pas quand sa vie était en danger. » – Marin Mansanas, Cavalière enchevêtrée",
    "icon": "/images/exotiques/armes/goule-trinitaire-icon.jpg",
    "screenshot": "/images/exotiques/armes/goule-trinitaire.jpg"
@@ -1731,6 +2037,7 @@
    "type": "Mitrailleuse",
    "element": "Cryo-électrique",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Fureur du Colosse",
@@ -1753,6 +2060,11 @@
     "obtention": "S'obtient dans « Plus lourd, tu meurs ».",
     "deblocage": "Éliminez des combattants avec Grande ouverture."
    },
+   "sortie": {
+    "saison": 16,
+    "saisonNom": "Saison des Réincarnés",
+    "extension": "La Reine Sorcière"
+   },
    "description": "Ce n'est pas terminé tant que la vaste intelligence artificielle rouge ne chante pas.",
    "icon": "/images/exotiques/armes/grande-ouverture-icon.jpg",
    "screenshot": "/images/exotiques/armes/grande-ouverture.jpg"
@@ -1765,6 +2077,7 @@
    "type": "Épée",
    "element": "Abyssal",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Ailes de corbeau",
@@ -1791,6 +2104,11 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Éliminez des ennemis avec Griffe noire."
    },
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "description": "« Sa vie a apporté la paix au Récif. Sa mort a apporté une épée. » – Corbeaux de la coque noire",
    "icon": "/images/exotiques/armes/griffe-noire-icon.jpg",
    "screenshot": "/images/exotiques/armes/griffe-noire.jpg"
@@ -1803,6 +2121,7 @@
    "type": "Fusil à rayon",
    "element": "Cryo-électrique",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Rayon de lumière stellaire",
@@ -1825,6 +2144,11 @@
     "obtention": "S'obtient avec le Pass saisonnier de l'épisode Hérésie.",
     "deblocage": "Éliminez des cibles à l'aide de Guide stellaire."
    },
+   "sortie": {
+    "saison": 26,
+    "saisonNom": "Épisode : Hérésie",
+    "extension": "La Forme Finale"
+   },
    "description": "Potentia ex nihilo.",
    "icon": "/images/exotiques/armes/guide-stellaire-icon.jpg",
    "screenshot": "/images/exotiques/armes/guide-stellaire.jpg"
@@ -1837,6 +2161,7 @@
    "type": "Mitrailleuse",
    "element": "Solaire",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Suppresseur lourd",
@@ -1859,6 +2184,11 @@
     "obtention": "S'acquiert en participant aux Jeux des Gardiens.",
     "deblocage": "Éliminez des adversaires avec Héritage évident."
    },
+   "sortie": {
+    "saison": 10,
+    "saisonNom": "Saison des Dignes",
+    "extension": "Bastion des Ombres"
+   },
    "description": "« La Légion rouge reprendra sa marche. » – Caiatl",
    "icon": "/images/exotiques/armes/heritage-evident-icon.jpg",
    "screenshot": "/images/exotiques/armes/heritage-evident.jpg"
@@ -1871,6 +2201,7 @@
    "type": "Arc de combat",
    "element": "Solaire",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Anneau de guidage",
@@ -1893,6 +2224,11 @@
     "obtention": "Ce catalyseur peut être obtenu dans les parties de la « Flèche de la vigie » en difficulté Maîtrise.",
     "deblocage": "Éliminez des combattants en utilisant l'arc Hiérarchie des besoins."
    },
+   "sortie": {
+    "saison": 19,
+    "saisonNom": "Saison des Séraphins",
+    "extension": "La Reine Sorcière"
+   },
    "description": "« À travers les yeux de Chronos, j'ai prédit la voie vers l'avenir de l'humanité. » – Soteria, l'Esprit augure",
    "icon": "/images/exotiques/armes/hierarchie-des-besoins-icon.jpg",
    "screenshot": "/images/exotiques/armes/hierarchie-des-besoins.jpg"
@@ -1905,6 +2241,7 @@
    "type": "Arc de combat",
    "element": "Solaire",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Lanceur de carreaux",
@@ -1931,6 +2268,11 @@
     "obtention": "S'obtient dans le donjon « Équilibre ».",
     "deblocage": "Éliminez des combattants avec Hoirie. Les frags multiples font progresser plus vite."
    },
+   "sortie": {
+    "saison": 28,
+    "saisonNom": "Monument des Triomphes",
+    "extension": "Rebelles"
+   },
    "description": "L'apparence de cette arme indique qu'elle est l'héritage d'un parent ayant participé aux guerres du vieil empereur ; son état indique qu'elle n'a été abandonnée que récemment.",
    "icon": "/images/exotiques/armes/hoirie-icon.jpg",
    "screenshot": "/images/exotiques/armes/hoirie.jpg"
@@ -1943,6 +2285,7 @@
    "type": "Fusil à fusion linéaire",
    "element": "Solaire",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Belle au bois dormant",
@@ -1969,6 +2312,11 @@
     "obtention": "Peut s'obtenir dans les Assauts Nuit noire.",
     "deblocage": "Éliminez des combattants avec Image de l'Esprit dormant."
    },
+   "sortie": {
+    "saison": 3,
+    "saisonNom": "Résurgence",
+    "extension": "L'Esprit tutélaire"
+   },
    "description": "Sous-routine ICÉLOS : état=achevé. EXIGENCE DE MINUIT : état=en cours.",
    "icon": "/images/exotiques/armes/image-de-lesprit-dormant-icon.jpg",
    "screenshot": "/images/exotiques/armes/image-de-lesprit-dormant.jpg"
@@ -1981,6 +2329,7 @@
    "type": "Fusil à fusion",
    "element": "Solaire",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Mouvement perpétuel",
@@ -2003,6 +2352,11 @@
     "obtention": "Obtenu dans les Assauts en affrontant les ennemis les plus difficiles.",
     "deblocage": "Éliminez des ennemis avec Impitoyable."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "L'entropie est inévitable.",
    "icon": "/images/exotiques/armes/impitoyable-icon.jpg",
    "screenshot": "/images/exotiques/armes/impitoyable.jpg"
@@ -2015,6 +2369,7 @@
    "type": "Fusil à fusion linéaire",
    "element": "Abyssal",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Vision lagrangienne",
@@ -2027,6 +2382,11 @@
    ],
    "source": "Archives exotiques à la Tour",
    "catalyseur": null,
+   "sortie": {
+    "saison": 15,
+    "saisonNom": "Saison des Disparus",
+    "extension": "Au-delà de la Lumière"
+   },
    "description": "« Le système d'arme n'explose plus quand on appuie sur la détente. » — Notes de révision du prototype 7.2.1",
    "icon": "/images/exotiques/armes/impulsion-lorentz-icon.jpg",
    "screenshot": "/images/exotiques/armes/impulsion-lorentz.jpg"
@@ -2039,6 +2399,7 @@
    "type": "Fusil à impulsion",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "L'infection se répand",
@@ -2065,6 +2426,11 @@
     "obtention": "Mission exotique « Dernière heure » dans les Opérations de prestige",
     "deblocage": "Réalisez des frags de précision avec Infection parfaite ou appliquez le catalyseur à la version façonnée d'Infection parfaite."
    },
+   "sortie": {
+    "saison": 6,
+    "saisonNom": "Saison du Vagabond",
+    "extension": "Renégats"
+   },
    "description": "~directive = TUER quand ennemis = PRÉSENTS : exécuter(directive)~",
    "icon": "/images/exotiques/armes/infection-parfaite-icon.jpg",
    "screenshot": "/images/exotiques/armes/infection-parfaite.jpg"
@@ -2077,6 +2443,7 @@
    "type": "Fusil à fusion",
    "element": "Solaire",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Tir chargé",
@@ -2103,6 +2470,11 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Éliminez des cibles avec Jötunn."
    },
+   "sortie": {
+    "saison": 5,
+    "saisonNom": "Saison de la Forge",
+    "extension": "Renégats"
+   },
    "description": "« Indompté. Destructif. Aussi percutant et chaotique qu'Ymir en personne. » – Ada-1",
    "icon": "/images/exotiques/armes/jotunn-icon.jpg",
    "screenshot": "/images/exotiques/armes/jotunn.jpg"
@@ -2115,6 +2487,7 @@
    "type": "Fusil automatique",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Le Bon choix",
@@ -2131,6 +2504,11 @@
    ],
    "source": "Exploration du Cœur pâle",
    "catalyseur": null,
+   "sortie": {
+    "saison": 24,
+    "saisonNom": "Épisode : Échos",
+    "extension": "La Forme Finale"
+   },
    "description": "« Si vous saviez le temps que j'ai passé à vous chercher… »",
    "icon": "/images/exotiques/armes/khvostov-7g-0x-icon.jpg",
    "screenshot": "/images/exotiques/armes/khvostov-7g-0x.jpg"
@@ -2143,6 +2521,7 @@
    "type": "Pistolet",
    "element": "Cryo-électrique",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Sans remords",
@@ -2165,6 +2544,11 @@
     "obtention": "S'obtient dans une quête.",
     "deblocage": "Éliminez des cibles avec L'Intrus."
    },
+   "sortie": {
+    "saison": 17,
+    "saisonNom": "Saison des Tourments",
+    "extension": "La Reine Sorcière"
+   },
    "description": "Votre présence n'est pas la bienvenue.",
    "icon": "/images/exotiques/armes/lintrus-icon.jpg",
    "screenshot": "/images/exotiques/armes/lintrus.jpg"
@@ -2177,6 +2561,7 @@
    "type": "Pistolet-mitrailleur",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Rodéo",
@@ -2199,6 +2584,11 @@
     "obtention": "S'obtient en terminant des activités de programme.",
     "deblocage": "Éliminez des ennemis avec l'Opportun."
    },
+   "sortie": {
+    "saison": 3,
+    "saisonNom": "Résurgence",
+    "extension": "L'Esprit tutélaire"
+   },
    "description": "Il n'y a rien en ce bas monde qu'un 30 coups ne puisse résoudre.",
    "icon": "/images/exotiques/armes/lopportun-icon.jpg",
    "screenshot": "/images/exotiques/armes/lopportun.jpg"
@@ -2211,6 +2601,7 @@
    "type": "Lance-grenades",
    "element": "Abyssal",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Grenades insectoïdes",
@@ -2233,6 +2624,11 @@
     "obtention": "Obtenu en remportant des victoires à l'Épreuve.",
     "deblocage": "Éliminez des ennemis avec la Colonie."
    },
+   "sortie": {
+    "saison": 2,
+    "saisonNom": "La Malédiction d'Osiris",
+    "extension": "La Malédiction d'Osiris"
+   },
    "description": "Nous sommes plus nombreux que vous. Nous vous trouverons. Vous êtes seuls, et nous sommes toute une colonie.",
    "icon": "/images/exotiques/armes/la-colonie-icon.jpg",
    "screenshot": "/images/exotiques/armes/la-colonie.jpg"
@@ -2245,6 +2641,7 @@
    "type": "Lance-roquettes",
    "element": "Abyssal",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Délivrance obscure",
@@ -2267,6 +2664,11 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Éliminez des combattants avec La Faucheuse."
    },
+   "sortie": {
+    "saison": 8,
+    "saisonNom": "Saison des Éternels",
+    "extension": "Bastion des Ombres"
+   },
    "description": "« Chantez-leur une berceuse de mort et rien d'autre. »",
    "icon": "/images/exotiques/armes/la-faucheuse-icon.jpg",
    "screenshot": "/images/exotiques/armes/la-faucheuse.jpg"
@@ -2279,6 +2681,7 @@
    "type": "Fusil à pompe",
    "element": "Cinétique",
    "munition": "Spéciale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Cartouche de précision",
@@ -2301,6 +2704,11 @@
     "obtention": "Obtenu dans les Opérations de l'Avant-garde, le Gambit et l'Épreuve.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "description": "« Ma mère possédait un fusil à pompe que nous surnommions la Gouvernante. Avant notre arrivée à la Cité, il avait assuré notre survie. » – Amanda Holliday",
    "icon": "/images/exotiques/armes/la-gouvernante-icon.jpg",
    "screenshot": "/images/exotiques/armes/la-gouvernante.jpg"
@@ -2313,6 +2721,7 @@
    "type": "Pistolet-mitrailleur",
    "element": "Abyssal",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Croc volant",
@@ -2335,6 +2744,11 @@
     "obtention": "S'obtient dans une quête du Pass saisonnier.",
     "deblocage": "Éliminez des cibles avec La Manticore."
    },
+   "sortie": {
+    "saison": 19,
+    "saisonNom": "Saison des Séraphins",
+    "extension": "La Reine Sorcière"
+   },
    "description": "Et ma piqûre prend son envol.",
    "icon": "/images/exotiques/armes/la-manticore-icon.jpg",
    "screenshot": "/images/exotiques/armes/la-manticore.jpg"
@@ -2347,6 +2761,7 @@
    "type": "Glaive",
    "element": "Abyssal",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Lame d'action",
@@ -2364,6 +2779,11 @@
     "obtention": "Obtenu dans les Opérations de l'Avant-garde, le Gambit et l'Épreuve.",
     "deblocage": "Insérer le catalyseur"
    },
+   "sortie": {
+    "saison": 16,
+    "saisonNom": "Saison des Réincarnés",
+    "extension": "La Reine Sorcière"
+   },
    "description": "L'écho d'une arme ancienne, forgée à partir d'un souvenir de force.",
    "icon": "/images/exotiques/armes/lame-daction-icon.jpg",
    "screenshot": "/images/exotiques/armes/lame-daction.jpg"
@@ -2376,6 +2796,7 @@
    "type": "Glaive",
    "element": "Solaire",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Lame d'intention",
@@ -2393,6 +2814,11 @@
     "obtention": "Obtenu dans les Opérations de l'Avant-garde, le Gambit et l'Épreuve.",
     "deblocage": "Insérer le catalyseur"
    },
+   "sortie": {
+    "saison": 16,
+    "saisonNom": "Saison des Réincarnés",
+    "extension": "La Reine Sorcière"
+   },
    "description": "L'écho d'une arme ancienne, forgée à partir d'un souvenir de ruse.",
    "icon": "/images/exotiques/armes/lame-dintention-icon.jpg",
    "screenshot": "/images/exotiques/armes/lame-dintention.jpg"
@@ -2405,6 +2831,7 @@
    "type": "Glaive",
    "element": "Cryo-électrique",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Lame de compétition",
@@ -2422,6 +2849,11 @@
     "obtention": "Obtenu dans les Opérations de l'Avant-garde, le Gambit et l'Épreuve.",
     "deblocage": "Insérer le catalyseur"
    },
+   "sortie": {
+    "saison": 16,
+    "saisonNom": "Saison des Réincarnés",
+    "extension": "La Reine Sorcière"
+   },
    "description": "L'écho d'une arme ancienne, forgée à partir d'un souvenir d'ambition.",
    "icon": "/images/exotiques/armes/lame-de-competition-icon.jpg",
    "screenshot": "/images/exotiques/armes/lame-de-competition.jpg"
@@ -2434,6 +2866,7 @@
    "type": "Épée",
    "element": "Cinétique",
    "munition": "Spéciale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Arme à distance",
@@ -2455,6 +2888,11 @@
     "obtention": "Obtenez des catalyseurs dans le contenu de Rebelles.",
     "deblocage": "Insérez un catalyseur dans la Lame praxique."
    },
+   "sortie": {
+    "saison": 28,
+    "saisonNom": "Monument des Triomphes",
+    "extension": "Rebelles"
+   },
    "description": "Une arme d'espoir qui trace la ligne entre la Lumière et les Ténèbres.",
    "icon": "/images/exotiques/armes/lame-praxique-icon.jpg",
    "screenshot": "/images/exotiques/armes/lame-praxique.jpg"
@@ -2467,6 +2905,7 @@
    "type": "Épée",
    "element": "Solaire",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Hululement de banshee",
@@ -2493,6 +2932,11 @@
     "obtention": "Obtenu soit dans un raid, soit dans un donjon.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 12,
+    "saisonNom": "Saison de la Traque",
+    "extension": "Au-delà de la Lumière"
+   },
    "description": "La dernière chose que les Vex ont entendue ? Les hululements grinçants d'une banshee cruelle.",
    "icon": "/images/exotiques/armes/lamentation-icon.jpg",
    "screenshot": "/images/exotiques/armes/lamentation.jpg"
@@ -2505,6 +2949,7 @@
    "type": "Fusil d'éclaireur",
    "element": "Solaire",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Cinquième parfaite",
@@ -2527,6 +2972,11 @@
     "obtention": "S'obtient en terminant des activités de programme.",
     "deblocage": "Éliminez des combattants avec Lance de Polaris."
    },
+   "sortie": {
+    "saison": 3,
+    "saisonNom": "Résurgence",
+    "extension": "L'Esprit tutélaire"
+   },
    "description": "« Je me souviens si peu de mon ancienne vie, de ma famille. Mais quand je tiens ce fusil entre mes mains, tout me paraît naturel. C'est comme si j'étais... chez moi. » – Ana Bray",
    "icon": "/images/exotiques/armes/lance-de-polaris-icon.jpg",
    "screenshot": "/images/exotiques/armes/lance-de-polaris.jpg"
@@ -2539,6 +2989,7 @@
    "type": "Fusil à impulsion",
    "element": "Abyssal",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Trou noir",
@@ -2565,6 +3016,11 @@
     "obtention": "Peut s'obtenir dans les Assauts et à l'Épreuve.",
     "deblocage": "Éliminez des ennemis avec Lance du graviton et sa compétence Cosmologie."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "Si l'espace-temps était une tapisserie, cette arme en serait l'aiguille.",
    "icon": "/images/exotiques/armes/lance-du-graviton-icon.jpg",
    "screenshot": "/images/exotiques/armes/lance-du-graviton.jpg"
@@ -2577,6 +3033,7 @@
    "type": "Fusil d'éclaireur",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Le Destin des sots",
@@ -2603,6 +3060,11 @@
     "obtention": "Obtenu en remportant des victoires à l'Épreuve.",
     "deblocage": "Éliminez des Gardiens à l'Épreuve avec Lapin de jade."
    },
+   "sortie": {
+    "saison": 2,
+    "saisonNom": "La Malédiction d'Osiris",
+    "extension": "La Malédiction d'Osiris"
+   },
    "description": "« Avec quelle carotte vas-tu tenter de me faire marcher, cette fois ? »",
    "icon": "/images/exotiques/armes/le-lapin-de-jade-icon.jpg",
    "screenshot": "/images/exotiques/armes/le-lapin-de-jade.jpg"
@@ -2615,6 +3077,7 @@
    "type": "Arc de combat",
    "element": "Abyssal",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Flèches empoisonnées",
@@ -2637,6 +3100,11 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Éliminez des cibles avec Le Monarque."
    },
+   "sortie": {
+    "saison": 5,
+    "saisonNom": "Saison de la Forge",
+    "extension": "Renégats"
+   },
    "description": "« Le battement d'ailes. La beauté qui distrait. Le poison injecté. La malédiction du papillon s'étend à vos ennemis. Une courte vie, raccourcie davantage par vos mains. » – Ada-1",
    "icon": "/images/exotiques/armes/le-monarque-icon.jpg",
    "screenshot": "/images/exotiques/armes/le-monarque.jpg"
@@ -2649,6 +3117,7 @@
    "type": "Fusil à rayon",
    "element": "Filobscur",
    "munition": "Spéciale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Maille protectrice",
@@ -2671,6 +3140,11 @@
     "obtention": "S'obtient dans un affrontement secret du donjon « Fantômes des Profondeurs ».",
     "deblocage": "Éliminez des cibles avec Le Navigateur et terminez à nouveau l'affrontement secret."
    },
+   "sortie": {
+    "saison": 21,
+    "saisonNom": "Saison des Profondeurs",
+    "extension": "Éclipse"
+   },
    "description": "Je plonge pour comprendre.",
    "icon": "/images/exotiques/armes/le-navigateur-icon.jpg",
    "screenshot": "/images/exotiques/armes/le-navigateur.jpg"
@@ -2683,6 +3157,7 @@
    "type": "Fusil à fusion linéaire",
    "element": "Cryo-électrique",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Fusil d'arrêt",
@@ -2705,6 +3180,11 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Éliminez des cibles avec Le Parjure."
    },
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "description": "Malgré la trahison des Parjures, Sa Majesté reste inébranlable.",
    "icon": "/images/exotiques/armes/le-parjure-icon.jpg",
    "screenshot": "/images/exotiques/armes/le-parjure.jpg"
@@ -2717,6 +3197,7 @@
    "type": "Lance-grenades",
    "element": "Cryo-électrique",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Excavation",
@@ -2739,6 +3220,11 @@
     "obtention": "Obtenu dans les Assauts en affrontant les ennemis les plus difficiles.",
     "deblocage": "Éliminez des ennemis avec le Prospecteur."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "« Certaines choses devraient rester enterrées. »",
    "icon": "/images/exotiques/armes/le-prospecteur-icon.jpg",
    "screenshot": "/images/exotiques/armes/le-prospecteur.jpg"
@@ -2751,6 +3237,7 @@
    "type": "Fusil à pompe",
    "element": "Cryo-électrique",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Fracas de foudre",
@@ -2773,6 +3260,11 @@
     "obtention": "S'obtient en terminant des activités de programme.",
     "deblocage": "Éliminez des combattants avec le Quatrième Cavalier."
    },
+   "sortie": {
+    "saison": 10,
+    "saisonNom": "Saison des Dignes",
+    "extension": "Bastion des Ombres"
+   },
    "description": "Ce n'est pas une arme de résistance ; c'est un éclaireur.",
    "icon": "/images/exotiques/armes/le-quatrieme-cavalier-icon.jpg",
    "screenshot": "/images/exotiques/armes/le-quatrieme-cavalier.jpg"
@@ -2785,6 +3277,7 @@
    "type": "Fusil à pompe",
    "element": "Cryo-électrique",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Déflagration",
@@ -2811,6 +3304,11 @@
     "obtention": "Peut s'obtenir dans les Assauts Nuit noire.",
     "deblocage": "Éliminez des ennemis avec Légende d'Acrius."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "« Dans la légende des Cabals, un héros cherche à posséder le soleil. Il y parvient, et devient empereur. On admire là toute la subtilité des Cabals... » – Tyra Karn",
    "icon": "/images/exotiques/armes/legende-dacrius-icon.jpg",
    "screenshot": "/images/exotiques/armes/legende-dacrius.jpg"
@@ -2823,6 +3321,7 @@
    "type": "Épée",
    "element": "Cryo-électrique",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Tesseract",
@@ -2849,6 +3348,11 @@
     "obtention": "S'obtient en éliminant les ennemis de l'humanité, où qu'ils se cachent.",
     "deblocage": "Éliminez des combattants avec Ligne d'univers zéro."
    },
+   "sortie": {
+    "saison": 3,
+    "saisonNom": "Résurgence",
+    "extension": "L'Esprit tutélaire"
+   },
    "description": "Un assaut peut à lui seul changer le cours de l'histoire.",
    "icon": "/images/exotiques/armes/ligne-dunivers-zero-icon.jpg",
    "screenshot": "/images/exotiques/armes/ligne-dunivers-zero.jpg"
@@ -2861,6 +3365,7 @@
    "type": "Pistolet",
    "element": "Abyssal",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Querelle vorace",
@@ -2883,6 +3388,11 @@
     "obtention": "S'obtient en résolvant le puzzle de catalyseur de « Ruine de la Guerrière ».",
     "deblocage": "Éliminez des cibles en utilisant Lignée enterrée et aidez des joueurs à terminer leur puzzle de catalyseur pour Lignée enterrée."
    },
+   "sortie": {
+    "saison": 23,
+    "saisonNom": "Saison du Vœu",
+    "extension": "Éclipse"
+   },
    "description": "Les tombes peu profondes laissent place aux vieilles vendettas et aux revendications avides.",
    "icon": "/images/exotiques/armes/lignee-enterree-icon.jpg",
    "screenshot": "/images/exotiques/armes/lignee-enterree.jpg"
@@ -2895,6 +3405,7 @@
    "type": "Lance-grenades",
    "element": "Abyssal",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Satisfaction différée",
@@ -2917,6 +3428,11 @@
     "obtention": "Obtenu en éliminant les ennemis de l'humanité dans tout le système.",
     "deblocage": "Éliminez des ennemis avec Lion de guerre et terminez des Contrats."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "« Je l'appelle le Zhang Fei. Il frappe presque aussi fort que moi. » – Wei Ning",
    "icon": "/images/exotiques/armes/lion-de-guerre-icon.jpg",
    "screenshot": "/images/exotiques/armes/lion-de-guerre.jpg"
@@ -2929,6 +3445,7 @@
    "type": "Revolver",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Balles nobles",
@@ -2951,6 +3468,11 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Soignez des alliés avec Balles nobles à l'aide de Lumina."
    },
+   "sortie": {
+    "saison": 7,
+    "saisonNom": "Saison de l'Opulence",
+    "extension": "Renégats"
+   },
    "description": "Mes rugissements doivent avoir un sens.",
    "icon": "/images/exotiques/armes/lumina-icon.jpg",
    "screenshot": "/images/exotiques/armes/lumina.jpg"
@@ -2963,6 +3485,7 @@
    "type": "Mitrailleuse",
    "element": "Cryo-électrique",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Déchainement dévastateur",
@@ -2989,6 +3512,7 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Éliminez des combattants en utilisant Maître du tonnerre."
    },
+   "sortie": null,
    "description": "Ils reviennent des champs isolés. La tempête est passée, la fin se rapproche. Ne vous laissez pas apaiser. Déchaînez le tonnerre à nouveau.",
    "icon": "/images/exotiques/armes/maitre-du-tonnerre-icon.jpg",
    "screenshot": "/images/exotiques/armes/maitre-du-tonnerre.jpg"
@@ -3001,6 +3525,7 @@
    "type": "Revolver",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Ombre explosive",
@@ -3023,6 +3548,11 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Éliminez des combattants avec Malveillance."
    },
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "description": "« Rien ne tue mieux un Gardien qu'un autre Gardien. » — Le Vagabond",
    "icon": "/images/exotiques/armes/malveillance-icon.jpg",
    "screenshot": "/images/exotiques/armes/malveillance.jpg"
@@ -3035,6 +3565,7 @@
    "type": "Lance-grenades",
    "element": "Abyssal",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Vision ternaire",
@@ -3057,6 +3588,11 @@
     "obtention": "Mission exotique « Vox Obscura » dans les Opérations de prestige",
     "deblocage": "Éliminez des cibles avec Messager mort ou appliquez le catalyseur à la version façonnée de Messager mort."
    },
+   "sortie": {
+    "saison": 16,
+    "saisonNom": "Saison des Réincarnés",
+    "extension": "La Reine Sorcière"
+   },
    "description": "Un cadeau pour l'impératrice qui a déjà tout.",
    "icon": "/images/exotiques/armes/messager-mort-icon.jpg",
    "screenshot": "/images/exotiques/armes/messager-mort.jpg"
@@ -3069,6 +3605,7 @@
    "type": "Fusil à rayon",
    "element": "Cinétique",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Rayon paracausal",
@@ -3095,6 +3632,11 @@
     "obtention": "Obtenu dans les Opérations de l'Avant-garde, le Gambit et l'Épreuve.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 24,
+    "saisonNom": "Épisode : Échos",
+    "extension": "La Forme Finale"
+   },
    "description": "Nous devons tous notre existence à un moment bien précis, il y a tant d'années.",
    "icon": "/images/exotiques/armes/microcosme-icon.jpg",
    "screenshot": "/images/exotiques/armes/microcosme.jpg"
@@ -3107,6 +3649,7 @@
    "type": "Fusil à fusion",
    "element": "Solaire",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Œil d'Ahamkara",
@@ -3129,6 +3672,11 @@
     "obtention": null,
     "deblocage": null
    },
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "description": "Je peux être qui vous souhaitez, ô, mon meurtrier.",
    "icon": "/images/exotiques/armes/mille-voix-icon.jpg",
    "screenshot": "/images/exotiques/armes/mille-voix.jpg"
@@ -3141,6 +3689,7 @@
    "type": "Fusil automatique",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Méthode Monte-Carlo",
@@ -3163,6 +3712,11 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Éliminez des cibles en utilisant Monte-Carlo."
    },
+   "sortie": {
+    "saison": 8,
+    "saisonNom": "Saison des Éternels",
+    "extension": "Bastion des Ombres"
+   },
    "description": "Il y aura toujours des chemins à parcourir et des méthodes à essayer. Faites avec.",
    "icon": "/images/exotiques/armes/monte-carlo-icon.jpg",
    "screenshot": "/images/exotiques/armes/monte-carlo.jpg"
@@ -3175,6 +3729,7 @@
    "type": "Glaive",
    "element": "Stase",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Gros glaive glacé",
@@ -3201,6 +3756,11 @@
     "obtention": "Obtenu dans les Opérations de l'Avant-garde, le Gambit et l'Épreuve.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 20,
+    "saisonNom": "Saison de la Résistance",
+    "extension": "Éclipse"
+   },
    "description": "Ne glissez pas ou vous risquez de vous faire mal. Très mal.",
    "icon": "/images/exotiques/armes/morsure-hivernale-icon.jpg",
    "screenshot": "/images/exotiques/armes/morsure-hivernale.jpg"
@@ -3213,6 +3773,7 @@
    "type": "Fusil à impulsion",
    "element": "Solaire",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Rédemption",
@@ -3235,6 +3796,11 @@
     "obtention": "S'obtient au rang 145.",
     "deblocage": "Éliminez des cibles avec Mort rouge."
    },
+   "sortie": {
+    "saison": 24,
+    "saisonNom": "Épisode : Échos",
+    "extension": "La Forme Finale"
+   },
    "description": "La politique de l'Avant-garde est inchangée : les Gardiens doivent détruire cette arme à vue.",
    "icon": "/images/exotiques/armes/mort-rouge-reformee-icon.jpg",
    "screenshot": "/images/exotiques/armes/mort-rouge-reformee.jpg"
@@ -3247,6 +3813,7 @@
    "type": "Fusil de précision",
    "element": "Solaire",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Clou blanc",
@@ -3269,6 +3836,11 @@
     "obtention": "Mission exotique « Le Murmure » dans les Opérations de prestige",
     "deblocage": "Éliminez des cibles avec Murmure du Ver ou appliquez le catalyseur à la version façonnée de Murmure du Ver."
    },
+   "sortie": {
+    "saison": 3,
+    "saisonNom": "Résurgence",
+    "extension": "L'Esprit tutélaire"
+   },
    "description": "La Puissance des Gardiens est un sol fertile. Ne soyez pas horrifiés. Il existe des parasites qui peuvent profiter à leur hôte... et dont les dents sont plus aiguisées que les vôtres.",
    "icon": "/images/exotiques/armes/murmure-du-ver-icon.jpg",
    "screenshot": "/images/exotiques/armes/murmure-du-ver.jpg"
@@ -3281,6 +3853,7 @@
    "type": "Fusil de précision",
    "element": "Cinétique",
    "munition": "Spéciale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Le Maître",
@@ -3307,6 +3880,11 @@
     "obtention": "S'obtient grâce au Pass de récompenses.",
     "deblocage": "Éliminez des cibles avec Neo Finis Terræ. Les frags de précision permettent de progresser plus vite."
    },
+   "sortie": {
+    "saison": 26,
+    "saisonNom": "Épisode : Hérésie",
+    "extension": "La Forme Finale"
+   },
    "description": "Chaque tir trace la voie vers nos terres retrouvées.",
    "icon": "/images/exotiques/armes/neo-finis-terrae-icon.jpg",
    "screenshot": "/images/exotiques/armes/neo-finis-terrae.jpg"
@@ -3319,6 +3897,7 @@
    "type": "Fusil à impulsion",
    "element": "Filobscur",
    "munition": "Spéciale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Munitions atomisantes",
@@ -3341,6 +3920,11 @@
     "obtention": "S'obtient dans le suivi des récompenses.",
     "deblocage": "Éliminez des cibles avec Nouveau Malpais. Les frags multiples contre les combattants permettent de progresser plus vite."
    },
+   "sortie": {
+    "saison": 27,
+    "saisonNom": "Saison Restitution",
+    "extension": "Les Confins du Destin"
+   },
    "description": "« Décidez ! Vous pouvez posséder des principes ou le pouvoir, mais pas les deux. » – L'Araignée",
    "icon": "/images/exotiques/armes/nouveau-malpais-icon.jpg",
    "screenshot": "/images/exotiques/armes/nouveau-malpais.jpg"
@@ -3353,6 +3937,7 @@
    "type": "Fusil à impulsion",
    "element": "Abyssal",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Parasite abyssal",
@@ -3375,6 +3960,11 @@
     "obtention": "Obtenu soit dans un raid, soit dans un donjon.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 16,
+    "saisonNom": "Saison des Réincarnés",
+    "extension": "La Reine Sorcière"
+   },
    "description": "« Ce que le Témoin m'a donné, je vous le donne. Que cela puisse vous servir dans la mort, ou dans l'irrévocabilité. Pas dans les deux. » – Rhulk, disciple du Témoin",
    "icon": "/images/exotiques/armes/obligation-collective-icon.jpg",
    "screenshot": "/images/exotiques/armes/obligation-collective.jpg"
@@ -3387,6 +3977,7 @@
    "type": "Fusil à fusion",
    "element": "Cinétique",
    "munition": "Spéciale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Brûlure spirituelle",
@@ -3408,6 +3999,11 @@
     "obtention": "S'obtient dans la mission Oblation.",
     "deblocage": "Obtenez le catalyseur l'Ombre de Cull."
    },
+   "sortie": {
+    "saison": 28,
+    "saisonNom": "Monument des Triomphes",
+    "extension": "Rebelles"
+   },
    "description": "« … la mort de Cull va attirer ceux qui ont le plus hâte de plaire aux Ténèbres. Tout se déroule comme nous l'envisageons. » – Teben Grey",
    "icon": "/images/exotiques/armes/ombre-de-cull-icon.jpg",
    "screenshot": "/images/exotiques/armes/ombre-de-cull.jpg"
@@ -3420,6 +4016,7 @@
    "type": "Fusil automatique",
    "element": "Abyssal",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Lumière volatile",
@@ -3442,6 +4039,11 @@
     "obtention": "Obtenu dans les Assauts en affrontant les ennemis les plus difficiles.",
     "deblocage": "Éliminez des ennemis avec Ombres et lumière."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "Une plateforme antibalistique à polymères ionisés. Quel que soit l'environnement tactique, ce système peut adapter sa létalité.",
    "icon": "/images/exotiques/armes/ombres-et-lumiere-icon.jpg",
    "screenshot": "/images/exotiques/armes/ombres-et-lumiere.jpg"
@@ -3454,6 +4056,7 @@
    "type": "Fusil d'éclaireur",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Once de méchanceté",
@@ -3476,6 +4079,11 @@
     "obtention": "S'obtient dans le Cuirassé.",
     "deblocage": "Éliminez des combattants avec Once de méchanceté."
    },
+   "sortie": {
+    "saison": 18,
+    "saisonNom": "Saison du Butin",
+    "extension": "La Reine Sorcière"
+   },
    "description": "« Qu'ils subissent chaque coup, chaque malédiction, chaque once de méchanceté qu'ils m'ont d'abord fait subir. » – Eris Morn",
    "icon": "/images/exotiques/armes/once-de-mechancete-icon.jpg",
    "screenshot": "/images/exotiques/armes/once-de-mechancete.jpg"
@@ -3488,6 +4096,7 @@
    "type": "Pistolet-mitrailleur",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Nuée hurlante",
@@ -3505,6 +4114,11 @@
     "obtention": "S'obtient dans la campagne La Reine Sorcière.",
     "deblocage": "Refaçonnez Osteo Striga avec le catalyseur inséré."
    },
+   "sortie": {
+    "saison": 16,
+    "saisonNom": "Saison des Réincarnés",
+    "extension": "La Reine Sorcière"
+   },
    "description": "« La victoire n'est pas la déconstruction d'un ennemi, mais le fait de reconstruire un ennemi dans votre lame. » – 9e Compréhension, 7e Tome du malheur",
    "icon": "/images/exotiques/armes/osteo-striga-icon.jpg",
    "screenshot": "/images/exotiques/armes/osteo-striga.jpg"
@@ -3517,6 +4131,7 @@
    "type": "Fusil d'éclaireur",
    "element": "Stase",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Attrition insidieuse",
@@ -3543,6 +4158,11 @@
     "obtention": "S'obtient dans les Plongées profondes.",
     "deblocage": "Éliminez des cibles en utilisant Outil de folie."
    },
+   "sortie": {
+    "saison": 21,
+    "saisonNom": "Saison des Profondeurs",
+    "extension": "Éclipse"
+   },
    "description": "TOI, CHAMPION DE LA GUERRE, PORTE-ÉTENDARD DE LA VIOLENCE, QUE TA MARCHE NE CESSE JAMAIS.",
    "icon": "/images/exotiques/armes/outil-de-folie-icon.jpg",
    "screenshot": "/images/exotiques/armes/outil-de-folie.jpg"
@@ -3555,6 +4175,7 @@
    "type": "Fusil d'éclaireur",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Outil multifonction MIDA",
@@ -3577,6 +4198,11 @@
     "obtention": "S'obtient grâce aux victoires dans l'Épreuve. Les chances d'apparition augmentent avec le nombre de réinitialisations de l'Épreuve.",
     "deblocage": "Éliminez des Gardiens à l'Épreuve en réalisant des frags de précision avec l'Outil multifonction MIDA."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "Choisissez un mode : attaque balistique, pioche, filet aérien, pulvérisateur de trolls, sextant stellaire, et la liste continue.",
    "icon": "/images/exotiques/armes/outil-multifonction-mida-icon.jpg",
    "screenshot": "/images/exotiques/armes/outil-multifonction-mida.jpg"
@@ -3589,6 +4215,7 @@
    "type": "Lance-roquettes",
    "element": "Filobscur",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Culmination coronale",
@@ -3611,6 +4238,11 @@
     "obtention": null,
     "deblocage": null
    },
+   "sortie": {
+    "saison": 27,
+    "saisonNom": "Saison Restitution",
+    "extension": "Les Confins du Destin"
+   },
    "description": "Oubliez la douleur, oubliez les répétitions, oubliez les ampoules sous vos chaussures de danse. Votre public vous attend.",
    "icon": "/images/exotiques/armes/ovation-tourbillonnante-icon.jpg",
    "screenshot": "/images/exotiques/armes/ovation-tourbillonnante.jpg"
@@ -3623,6 +4255,7 @@
    "type": "Lance-grenades",
    "element": "Solaire",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Faim du ver",
@@ -3645,6 +4278,11 @@
     "obtention": "Obtenu dans les Opérations de l'Avant-garde, le Gambit et l'Épreuve.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 16,
+    "saisonNom": "Saison des Réincarnés",
+    "extension": "La Reine Sorcière"
+   },
    "description": "« Projections constantes. Destruction infinie. La volonté de tout parasite efficace. » – Ver de Savathûn",
    "icon": "/images/exotiques/armes/parasite-icon.jpg",
    "screenshot": "/images/exotiques/armes/parasite.jpg"
@@ -3657,6 +4295,7 @@
    "type": "Revolver",
    "element": "Cryo-électrique",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Manœuvre temporelle",
@@ -3674,6 +4313,11 @@
     "obtention": "S'obtient en explorant Kepler.",
     "deblocage": "Appliquez n'importe quel catalyseur à Pique du graviton grâce à la conception ou l'amélioration d'arme."
    },
+   "sortie": {
+    "saison": 27,
+    "saisonNom": "Saison Restitution",
+    "extension": "Les Confins du Destin"
+   },
    "description": "Ce n'est pas facile d'apprendre une nouvelle langue.",
    "icon": "/images/exotiques/armes/pique-du-graviton-icon.jpg",
    "screenshot": "/images/exotiques/armes/pique-du-graviton.jpg"
@@ -3686,6 +4330,7 @@
    "type": "Fusil automatique",
    "element": "Solaire",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Boutefeu",
@@ -3708,6 +4353,11 @@
     "obtention": "Obtenez le catalyseur de la Pochette d'allumettes de Tommy en terminant la poursuite « Bonne association ». Requiert le fusil automatique exotique Pochette d'allumettes de Tommy.",
     "deblocage": "Éliminez des combattants à l'aide de la Pochette d'allumettes de Tommy."
    },
+   "sortie": {
+    "saison": 10,
+    "saisonNom": "Saison des Dignes",
+    "extension": "Bastion des Ombres"
+   },
    "description": "« Il fait chaud, ici. »",
    "icon": "/images/exotiques/armes/pochette-dallumettes-de-tommy-icon.jpg",
    "screenshot": "/images/exotiques/armes/pochette-dallumettes-de-tommy.jpg"
@@ -3720,6 +4370,7 @@
    "type": "Lance-grenades",
    "element": "Stase",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Cryocanon",
@@ -3742,6 +4393,11 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Éliminez des combattants avec Poigne du Salut."
    },
+   "sortie": {
+    "saison": 12,
+    "saisonNom": "Saison de la Traque",
+    "extension": "Au-delà de la Lumière"
+   },
    "description": "« Je respecte tout ce à quoi je ne peux rien prendre et vous ne pouvez rien prendre à la noirceur. » – Extrait d'un vieux manifeste éliksni récupéré",
    "icon": "/images/exotiques/armes/poigne-du-salut-icon.jpg",
    "screenshot": "/images/exotiques/armes/poigne-du-salut.jpg"
@@ -3754,6 +4410,7 @@
    "type": "Fusil à impulsion",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Malédictions",
@@ -3780,6 +4437,11 @@
     "obtention": "S'obtient en terminant des activités de programme.",
     "deblocage": "Éliminez des combattants avec Poupée vaudou."
    },
+   "sortie": {
+    "saison": 7,
+    "saisonNom": "Saison de l'Opulence",
+    "extension": "Renégats"
+   },
    "description": "« Si vous pensez votre arme capable d'éradiquer toute chose, alors elle le fera. » – Toland, le Morcelé",
    "icon": "/images/exotiques/armes/poupee-vaudou-icon.jpg",
    "screenshot": "/images/exotiques/armes/poupee-vaudou.jpg"
@@ -3792,6 +4454,7 @@
    "type": "Pistolet",
    "element": "Cinétique",
    "munition": "Spéciale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Arrêt total",
@@ -3814,6 +4477,11 @@
     "obtention": "Obtenu à partir d'une quête exotique 30e anniversaire.",
     "deblocage": "Éliminez des combattants en utilisant cette arme pour déverrouiller l'amélioration."
    },
+   "sortie": {
+    "saison": 15,
+    "saisonNom": "Saison des Disparus",
+    "extension": "Au-delà de la Lumière"
+   },
    "description": "Un nouveau chapitre pour une vieille légende.",
    "icon": "/images/exotiques/armes/predecesseur-icon.jpg",
    "screenshot": "/images/exotiques/armes/predecesseur.jpg"
@@ -3826,6 +4494,7 @@
    "type": "Revolver",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Tir paracausal",
@@ -3848,6 +4517,11 @@
     "obtention": "S'obtient en terminant des activités de programme.",
     "deblocage": "Éliminez des combattants avec Rapace noir."
    },
+   "sortie": {
+    "saison": 12,
+    "saisonNom": "Saison de la Traque",
+    "extension": "Au-delà de la Lumière"
+   },
    "description": "Traquez votre proie et laissez votre piège se refermer autour des Ténèbres.",
    "icon": "/images/exotiques/armes/rapace-noir-icon.jpg",
    "screenshot": "/images/exotiques/armes/rapace-noir.jpg"
@@ -3860,6 +4534,7 @@
    "type": "Revolver",
    "element": "Solaire",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Insolation",
@@ -3882,6 +4557,11 @@
     "obtention": "Peut s'obtenir dans les Assauts et à l'Épreuve.",
     "deblocage": "Éliminez des ennemis avec Rayon de soleil et sa compétence Explosion solaire."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "« On ne peut échapper à l'aube. » – Liu Feng",
    "icon": "/images/exotiques/armes/rayon-de-soleil-icon.jpg",
    "screenshot": "/images/exotiques/armes/rayon-de-soleil.jpg"
@@ -3894,6 +4574,7 @@
    "type": "Fusil d'éclaireur",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Pic crânien",
@@ -3911,6 +4592,11 @@
     "obtention": "Mission exotique « Présage » dans les Opérations de prestige",
     "deblocage": "Éliminez des cibles avec Récit d'un homme mort ou appliquez le catalyseur à la version façonnée de Récit d'un homme mort."
    },
+   "sortie": {
+    "saison": 13,
+    "saisonNom": "Saison des Élus",
+    "extension": "Au-delà de la Lumière"
+   },
    "description": "« Longs ou courts, ils finissent tous de la même manière. » – Katabase",
    "icon": "/images/exotiques/armes/recit-dun-homme-mort-icon.jpg",
    "screenshot": "/images/exotiques/armes/recit-dun-homme-mort.jpg"
@@ -3923,6 +4609,7 @@
    "type": "Lance-roquettes",
    "element": "Solaire",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Regard périphérique",
@@ -3949,6 +4636,11 @@
     "obtention": "Obtenu soit dans un raid, soit dans un donjon.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 12,
+    "saisonNom": "Saison de la Traque",
+    "extension": "Au-delà de la Lumière"
+   },
    "description": "« Je veux tout voir, en toute liberté, et savoir que tout m'est destiné. » – Clovis Bray",
    "icon": "/images/exotiques/armes/regard-du-lendemain-icon.jpg",
    "screenshot": "/images/exotiques/armes/regard-du-lendemain.jpg"
@@ -3961,6 +4653,7 @@
    "type": "Fusil automatique",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Classique de SUROS",
@@ -3983,6 +4676,11 @@
     "obtention": "Obtenu en remportant des victoires à l'Épreuve.",
     "deblocage": "Éliminez des Gardiens à l'Épreuve avec Règne de SUROS."
    },
+   "sortie": {
+    "saison": 3,
+    "saisonNom": "Résurgence",
+    "extension": "L'Esprit tutélaire"
+   },
    "description": "La nostalgie pour arme, le style pour étendard.",
    "icon": "/images/exotiques/armes/regne-de-suros-icon.jpg",
    "screenshot": "/images/exotiques/armes/regne-de-suros.jpg"
@@ -3995,6 +4693,7 @@
    "type": "Lance-roquettes",
    "element": "Abyssal",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Tirs jumeaux",
@@ -4012,6 +4711,11 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Éliminez des cibles avec Renard à deux queues."
    },
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "description": "Adorablement meurtrier.",
    "icon": "/images/exotiques/armes/renard-a-deux-queues-icon.jpg",
    "screenshot": "/images/exotiques/armes/renard-a-deux-queues.jpg"
@@ -4024,6 +4728,7 @@
    "type": "Fusil à impulsion",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Trace du chasseur",
@@ -4041,6 +4746,11 @@
     "obtention": "Mission exotique « Opération : Bouclier de Séraphin » dans les Opérations de prestige",
     "deblocage": "Appliquez n'importe quel catalyseur à Révision zéro grâce à la conception ou l'amélioration d'arme."
    },
+   "sortie": {
+    "saison": 19,
+    "saisonNom": "Saison des Séraphins",
+    "extension": "La Reine Sorcière"
+   },
    "description": "La première d'une longue série.",
    "icon": "/images/exotiques/armes/revision-zero-icon.jpg",
    "screenshot": "/images/exotiques/armes/revision-zero.jpg"
@@ -4053,6 +4763,7 @@
    "type": "Pistolet",
    "element": "Solaire",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Écart réduit",
@@ -4075,6 +4786,11 @@
     "obtention": "Obtenu dans les Opérations de l'Avant-garde, le Gambit et l'Épreuve.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 9,
+    "saisonNom": "Saison de l'Aube",
+    "extension": "Bastion des Ombres"
+   },
    "description": "« Avancez ! Les Diables regretteront le jour où ils sont venus à nos portes ! » – Seigneur Shaxx",
    "icon": "/images/exotiques/armes/ruines-du-diable-icon.jpg",
    "screenshot": "/images/exotiques/armes/ruines-du-diable.jpg"
@@ -4087,6 +4803,7 @@
    "type": "Fusil à rayon",
    "element": "Stase",
    "munition": "Spéciale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Appel d'Ager",
@@ -4109,6 +4826,11 @@
     "obtention": "S'obtient en terminant des activités de programme.",
     "deblocage": "Éliminez des combattants avec le Sceptre d'Ager pour débloquer cette amélioration. Les frags de précision permettent de progresser plus vite. La destruction de murs dans le Domaine brisé fait progresser beaucoup plus vite."
    },
+   "sortie": {
+    "saison": 15,
+    "saisonNom": "Saison des Disparus",
+    "extension": "Au-delà de la Lumière"
+   },
    "description": "« Un jour, tu façonneras le monde selon tes désirs, cher frère, comme je l'ai toujours fait. » — Reine Mara Sov",
    "icon": "/images/exotiques/armes/sceptre-dager-icon.jpg",
    "screenshot": "/images/exotiques/armes/sceptre-dager.jpg"
@@ -4121,6 +4843,7 @@
    "type": "Fusil à pompe",
    "element": "Solaire",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Lance-shrapnels",
@@ -4143,6 +4866,11 @@
     "obtention": "Peut s'obtenir dans les Assauts, le Gambit et à l'Épreuve.",
     "deblocage": "Éliminez des ennemis avec Seigneur des Loups."
    },
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "description": "« Par ce droit que je me confère, je règne. »",
    "icon": "/images/exotiques/armes/seigneur-des-loups-icon.jpg",
    "screenshot": "/images/exotiques/armes/seigneur-des-loups.jpg"
@@ -4155,6 +4883,7 @@
    "type": "Revolver",
    "element": "Solaire",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Regards mortels",
@@ -4177,6 +4906,11 @@
     "obtention": "S'obtient grâce à la Quête « Le Serment ».",
     "deblocage": "Éliminez des ennemis avec Serment d'Ériana."
    },
+   "sortie": {
+    "saison": 8,
+    "saisonNom": "Saison des Éternels",
+    "extension": "Bastion des Ombres"
+   },
    "description": "Une lumière dans l'obscurité.",
    "icon": "/images/exotiques/armes/serment-deriana-icon.jpg",
    "screenshot": "/images/exotiques/armes/serment-deriana.jpg"
@@ -4189,6 +4923,7 @@
    "type": "Fusil d'éclaireur",
    "element": "Solaire",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Plombeur",
@@ -4215,6 +4950,11 @@
     "obtention": "S'obtient en terminant des activités de programme.",
     "deblocage": "Éliminez des ennemis cabals avec le Serment des Embraseurs."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "L'inscription, écrite en dialecte cabal, signifie : « Victoire inexorable. »",
    "icon": "/images/exotiques/armes/serment-des-embraseurs-icon.jpg",
    "screenshot": "/images/exotiques/armes/serment-des-embraseurs.jpg"
@@ -4227,6 +4967,7 @@
    "type": "Mitrailleuse",
    "element": "Filobscur",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Pensée dichotomique",
@@ -4249,6 +4990,11 @@
     "obtention": "S'obtient dans le Pass saisonnier.",
     "deblocage": "Éliminez des combattants à l'aide de Service de Luzaku. Les frags avec des Brindilles font progresser plus vite."
    },
+   "sortie": {
+    "saison": 28,
+    "saisonNom": "Monument des Triomphes",
+    "extension": "Rebelles"
+   },
    "description": "« Celle-ci l'a fait pour vous. Il apporte la mort mais ne promet rien au-delà. » – Luzaku",
    "icon": "/images/exotiques/armes/service-de-luzaku-icon.jpg",
    "screenshot": "/images/exotiques/armes/service-de-luzaku.jpg"
@@ -4261,6 +5007,7 @@
    "type": "Lance-roquettes",
    "element": "Solaire",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Propulseur composite",
@@ -4283,6 +5030,11 @@
     "obtention": "S'obtient grâce au Pass saisonnier de la Saison du Vœu.",
     "deblocage": "Éliminez des ennemis avec Souffle du dragon."
    },
+   "sortie": {
+    "saison": 23,
+    "saisonNom": "Saison du Vœu",
+    "extension": "Éclipse"
+   },
    "description": "Mettez le monde à feu. Brûlez tout.",
    "icon": "/images/exotiques/armes/souffle-du-dragon-icon.jpg",
    "screenshot": "/images/exotiques/armes/souffle-du-dragon.jpg"
@@ -4295,6 +5047,7 @@
    "type": "Arc de combat",
    "element": "Abyssal",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Chasse au gros gibier",
@@ -4321,6 +5074,11 @@
     "obtention": "S'obtient en éliminant un combattant puissant avec Souffle du Léviathan.",
     "deblocage": "Éliminez des combattants avec Souffle du Léviathan. Vaincre des ennemis puissants avec n'importe quelle arme ou compétence permet de déverrouiller cet objectif beaucoup plus vite."
    },
+   "sortie": {
+    "saison": 8,
+    "saisonNom": "Saison des Éternels",
+    "extension": "Bastion des Ombres"
+   },
    "description": "« Projetez une Ombre vers les territoires sauvages de cet univers. Et revenez avec de glorieux trophées. » – Empereur Calus",
    "icon": "/images/exotiques/armes/souffle-du-leviathan-icon.jpg",
    "screenshot": "/images/exotiques/armes/souffle-du-leviathan.jpg"
@@ -4333,6 +5091,7 @@
    "type": "Revolver",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Complice",
@@ -4355,6 +5114,11 @@
     "obtention": "Obtenu en éliminant les ennemis de l'humanité sur Nessos.",
     "deblocage": "Éliminez des ennemis en ayant à la fois Sturm et Drang d'équipés."
    },
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "description": "Ces pistolets de cérémonie datent du début de l'Âge d'or. On y distingue encore une gravure partiellement effacée : « Pour Sigrun, de la part de Victor. »",
    "icon": "/images/exotiques/armes/sturm-icon.jpg",
    "screenshot": "/images/exotiques/armes/sturm.jpg"
@@ -4367,6 +5131,7 @@
    "type": "Fusil d'éclaireur",
    "element": "Cryo-électrique",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Révolution",
@@ -4393,6 +5158,11 @@
     "obtention": "S'obtient avec la quête « Symétrie repensée. »",
     "deblocage": "Éliminez des ennemis avec Symétrie."
    },
+   "sortie": {
+    "saison": 9,
+    "saisonNom": "Saison de l'Aube",
+    "extension": "Bastion des Ombres"
+   },
    "description": "« La dualité n'est pas une malédiction, mais un don. » – Auteur inconnu",
    "icon": "/images/exotiques/armes/symetrie-icon.jpg",
    "screenshot": "/images/exotiques/armes/symetrie.jpg"
@@ -4405,6 +5175,7 @@
    "type": "Pistolet-mitrailleur",
    "element": "Solaire",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Bête vorace",
@@ -4427,6 +5198,11 @@
     "obtention": "Obtenu soit dans un raid, soit dans un donjon.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 7,
+    "saisonNom": "Saison de l'Opulence",
+    "extension": "Renégats"
+   },
    "description": "Nous marchons sur les pas de nos ancêtres.",
    "icon": "/images/exotiques/armes/tarrabah-icon.jpg",
    "screenshot": "/images/exotiques/armes/tarrabah.jpg"
@@ -4439,6 +5215,7 @@
    "type": "Fusil à fusion",
    "element": "Abyssal",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Sursis imprévu",
@@ -4465,6 +5242,11 @@
     "obtention": "S'obtient dans les Secteurs oubliés en difficulté Légende ou Maîtrise.",
     "deblocage": "Éliminez des combattants avec Télesto."
    },
+   "sortie": {
+    "saison": 2,
+    "saisonNom": "La Malédiction d'Osiris",
+    "extension": "La Malédiction d'Osiris"
+   },
    "description": "Des vestiges des Augures de la Reine sont toujours présents aux alentours des lunes de Saturne.",
    "icon": "/images/exotiques/armes/telesto-icon.jpg",
    "screenshot": "/images/exotiques/armes/telesto.jpg"
@@ -4477,6 +5259,7 @@
    "type": "Fusil automatique",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Missiles chercheurs",
@@ -4499,6 +5282,11 @@
     "obtention": "S'obtient dans « À bon port de données ».",
     "deblocage": "Éliminez des cibles en utilisant Tempête de vif-argent."
    },
+   "sortie": {
+    "saison": 18,
+    "saisonNom": "Saison du Butin",
+    "extension": "La Reine Sorcière"
+   },
    "description": "Trois mots gravés à la main. Affinité. Altruisme. Conscience.",
    "icon": "/images/exotiques/armes/tempete-de-vif-argent-icon.jpg",
    "screenshot": "/images/exotiques/armes/tempete-de-vif-argent.jpg"
@@ -4511,6 +5299,7 @@
    "type": "Fusil à fusion",
    "element": "Cryo-électrique",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Réceptacle du traître",
@@ -4533,6 +5322,11 @@
     "obtention": "S'obtient dans une quête du Pass saisonnier.",
     "deblocage": "Éliminez des combattants en utilisant Tombe délicate."
    },
+   "sortie": {
+    "saison": 18,
+    "saisonNom": "Saison du Butin",
+    "extension": "La Reine Sorcière"
+   },
    "description": "Sa dangerosité nous révulse.",
    "icon": "/images/exotiques/armes/tombe-delicate-icon.jpg",
    "screenshot": "/images/exotiques/armes/tombe-delicate.jpg"
@@ -4545,6 +5339,7 @@
    "type": "Lance-grenades",
    "element": "Cinétique",
    "munition": "Spéciale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Tourment de Primordial",
@@ -4567,6 +5362,11 @@
     "obtention": "S'obtient grâce à la progression des récompenses de la Saison de l'Arrivée.",
     "deblocage": "Éliminez des combattants en utilisant Trésor asséché."
    },
+   "sortie": {
+    "saison": 11,
+    "saisonNom": "Saison de l'Arrivée",
+    "extension": "Bastion des Ombres"
+   },
    "description": "« Une société de sécurité privée entière réunie en une seule et même personne. » – Le Vagabond",
    "icon": "/images/exotiques/armes/tresor-asseche-icon.jpg",
    "screenshot": "/images/exotiques/armes/tresor-asseche.jpg"
@@ -4579,6 +5379,7 @@
    "type": "Fusil d'éclaireur",
    "element": "Abyssal",
    "munition": "Principale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Conducteur de masse triplan",
@@ -4601,6 +5402,11 @@
     "obtention": "S'obtient grâce au Pass de récompenses de la saison 27 : Restitution.",
     "deblocage": "Éliminez des cibles avec Troisième itération. Les frags de précision permettent de progresser plus vite."
    },
+   "sortie": {
+    "saison": 27,
+    "saisonNom": "Saison Restitution",
+    "extension": "Les Confins du Destin"
+   },
    "description": "La première qui soit conforme.",
    "icon": "/images/exotiques/armes/troisieme-iteration-icon.jpg",
    "screenshot": "/images/exotiques/armes/troisieme-iteration.jpg"
@@ -4613,6 +5419,7 @@
    "type": "Fusil à impulsion",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Nouveau rembobinage",
@@ -4639,6 +5446,11 @@
     "obtention": "S'obtient auprès de l'Exo inconnue en terminant la campagne d'Au-delà de la Lumière.",
     "deblocage": "Éliminez des combattants avec Trop long à expliquer."
    },
+   "sortie": {
+    "saison": 12,
+    "saisonNom": "Saison de la Traque",
+    "extension": "Au-delà de la Lumière"
+   },
    "description": "Un mot est gravé sur la face intérieure de la coque de l'arme : « Maintenant ».",
    "icon": "/images/exotiques/armes/trop-long-a-expliquer-icon.jpg",
    "screenshot": "/images/exotiques/armes/trop-long-a-expliquer.jpg"
@@ -4651,6 +5463,7 @@
    "type": "Arc de combat",
    "element": "Cinétique",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Ire de la Reine",
@@ -4673,6 +5486,11 @@
     "obtention": "Obtenu soit dans un raid, soit dans un donjon.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "description": "« Ne vous en faites pas. Ce n'est qu'une simple expédition. Nous serons de retour pour le déjeuner. » — Sjur Eido, première Ire de la Reine",
    "icon": "/images/exotiques/armes/tueur-de-souhaits-icon.jpg",
    "screenshot": "/images/exotiques/armes/tueur-de-souhaits.jpg"
@@ -4685,6 +5503,7 @@
    "type": "Pistolet-mitrailleur",
    "element": "Filobscur",
    "munition": "Principale",
+   "emplacement": "Cinétique",
    "perks": [
     {
      "nom": "Réaction panique",
@@ -4702,6 +5521,11 @@
     "obtention": "S'obtient dans la quête « Le chemin corrompu ».",
     "deblocage": "Appliquez n'importe quel catalyseur à Tumulus dyadique grâce à la conception ou l'amélioration d'arme."
    },
+   "sortie": {
+    "saison": 26,
+    "saisonNom": "Épisode : Hérésie",
+    "extension": "La Forme Finale"
+   },
    "description": "Faites taire ces pensées bavardes.",
    "icon": "/images/exotiques/armes/tumulus-dyadique-icon.jpg",
    "screenshot": "/images/exotiques/armes/tumulus-dyadique.jpg"
@@ -4714,6 +5538,7 @@
    "type": "Lance-roquettes",
    "element": "Abyssal",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Prototype de tête chercheuse",
@@ -4736,6 +5561,11 @@
     "obtention": "Obtenu dans les Opérations de l'Avant-garde, le Gambit et l'Épreuve.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 7,
+    "saisonNom": "Saison de l'Opulence",
+    "extension": "Renégats"
+   },
    "description": "« Elle se trouve là où vous la cherchez. » – Lomar",
    "icon": "/images/exotiques/armes/verite-icon.jpg",
    "screenshot": "/images/exotiques/armes/verite.jpg"
@@ -4748,6 +5578,7 @@
    "type": "Glaive",
    "element": "Abyssal",
    "munition": "Spéciale",
+   "emplacement": "Énergétique",
    "perks": [
     {
      "nom": "Matrice de distribution M1R",
@@ -4760,6 +5591,11 @@
    ],
    "source": "Quête exotique « //module.manuel.AVALON// »",
    "catalyseur": null,
+   "sortie": {
+    "saison": 20,
+    "saisonNom": "Saison de la Résistance",
+    "extension": "Éclipse"
+   },
    "description": "Et ils arrivèrent à un lac aussi beau que grand. « Regardez, dit la voix. Là est la lame dont je parlais. »",
    "icon": "/images/exotiques/armes/vexcalibur-icon.jpg",
    "screenshot": "/images/exotiques/armes/vexcalibur.jpg"
@@ -4772,6 +5608,7 @@
    "type": "Mitrailleuse",
    "element": "Solaire",
    "munition": "Lourde",
+   "emplacement": "Puissante",
    "perks": [
     {
      "nom": "Munitions à pyrotoxine",
@@ -4798,6 +5635,11 @@
     "obtention": "Obtenu soit dans un raid, soit dans un donjon.",
     "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
    },
+   "sortie": {
+    "saison": 8,
+    "saisonNom": "Saison des Éternels",
+    "extension": "Bastion des Ombres"
+   },
    "description": "Cela va peut-être piquer.",
    "icon": "/images/exotiques/armes/xenophage-icon.jpg",
    "screenshot": "/images/exotiques/armes/xenophage.jpg"
@@ -4815,6 +5657,12 @@
     "nom": "Tome de l'aube",
     "description": "Quand vous avez un Super solaire équipé, viser lorsque vous êtes dans les airs vous suspend à mi-hauteur pendant une courte durée. Quand cet effet est actif, vous résistez mieux aux dégâts subis et les combattants sont moins précis. Réussir des tirs rallonge la durée de cet effet, et les frags d'arme solaire confèrent Restauration et rechargent vos autres armes à partir des réserves. Fournit un grand avantage à la statistique d'efficacité aérienne de toutes les armes."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "icon": "/images/exotiques/armures/ailes-de-laube-sacree-icon.jpg",
    "screenshot": "/images/exotiques/armures/ailes-de-laube-sacree.jpg"
   },
@@ -4828,6 +5676,12 @@
    "perk": {
     "nom": "Magie du sang",
     "description": "Dans n'importe quelle Faille, infliger des dégâts à une cible la marque. Vous infligez des dégâts supplémentaires aux cibles marquées et vous obtenez un bonus pour les armes dont le type de dégâts correspond à votre Super équipé. Les frags à l'arme en se tenant dans une Faille mettent en pause le compte à rebours de la Faille, ce qui rallonge sa durée."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 3,
+    "saisonNom": "Résurgence",
+    "extension": "L'Esprit tutélaire"
    },
    "icon": "/images/exotiques/armures/alchimie-sanguine-icon.jpg",
    "screenshot": "/images/exotiques/armures/alchimie-sanguine.jpg"
@@ -4843,6 +5697,12 @@
     "nom": "Brassard adamantin",
     "description": "La fenêtre de tir parfait de l'arc peut être maintenue indéfiniment. Obtenez un bonus aux dégâts de l'arc quand vous relâchez la corde, en fonction de la durée du maintien du tir parfait. Fournit un avantage moyen à la statistique d'efficacité aérienne des arcs."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "icon": "/images/exotiques/armures/allegeance-au-serment-icon.jpg",
    "screenshot": "/images/exotiques/armures/allegeance-au-serment.jpg"
   },
@@ -4856,6 +5716,12 @@
    "perk": {
     "nom": "Lien d'auto-chargement",
     "description": "Recharge de façon continue des portions du chargeur de votre mitrailleuse ou fusil automatique équipé en puisant dans la réserve. Fournit un avantage moyen à la statistique d'efficacité aérienne des fusils automatiques et des mitrailleuses."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
    },
    "icon": "/images/exotiques/armures/armure-de-guerre-dactium-icon.jpg",
    "screenshot": "/images/exotiques/armures/armure-de-guerre-dactium.jpg"
@@ -4871,6 +5737,12 @@
     "nom": "Duo de choc",
     "description": ": convertir votre grenade cryo-électrique en Âme cryo-électrique et recevez Amplificateur. L'Âme cryo-électrique fonctionne comme une tourelle autonome."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 6,
+    "saisonNom": "Saison du Vagabond",
+    "extension": "Renégats"
+   },
    "icon": "/images/exotiques/armures/as-de-levasion-icon.jpg",
    "screenshot": "/images/exotiques/armures/as-de-levasion.jpg"
   },
@@ -4884,6 +5756,12 @@
    "perk": {
     "nom": "Symbolique de la vipère",
     "description": "Améliore la portée de la mêlée ainsi que la vitesse de préparation et la vitesse de rechargement des armes. Augmente légèrement l'efficacité aérienne pour toutes les armes."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 2,
+    "saisonNom": "La Malédiction d'Osiris",
+    "extension": "La Malédiction d'Osiris"
    },
    "icon": "/images/exotiques/armures/aspect-ophidien-icon.jpg",
    "screenshot": "/images/exotiques/armures/aspect-ophidien.jpg"
@@ -4899,6 +5777,12 @@
     "nom": "Lueurs de puissance",
     "description": "Soleil invaincu dure deux fois plus longtemps. Les alliés qui passent dans votre Tache solaire obtiennent Soleil invaincu et Restauration. Infliger des dégâts solaires continus dans une Tache solaire allonge la durée de celle-ci. Appliquer des bonus solaires aux alliés a une chance de créer une Tache solaire à vos pieds."
    },
+   "source": "Campagne de Bastion des Ombres",
+   "sortie": {
+    "saison": 8,
+    "saisonNom": "Saison des Éternels",
+    "extension": "Bastion des Ombres"
+   },
    "icon": "/images/exotiques/armures/berceau-du-phenix-icon.jpg",
    "screenshot": "/images/exotiques/armures/berceau-du-phenix.jpg"
   },
@@ -4912,6 +5796,12 @@
    "perk": {
     "nom": "Contrôle du marionnettiste",
     "description": "Améliore Fouet de drengr et fait apparaître des projectiles supplémentaires. Ces projectiles traquent les cibles plus agressivement, se déplacent plus loin et suspendent plus solidement. Obtenez Maille tissée lorsque vous suspendez une cible."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 20,
+    "saisonNom": "Saison de la Résistance",
+    "extension": "Éclipse"
    },
    "icon": "/images/exotiques/armures/bond-suspendu-icon.jpg",
    "screenshot": "/images/exotiques/armures/bond-suspendu.jpg"
@@ -4927,6 +5817,12 @@
     "nom": "Bénédiction de l'ordre",
     "description": "En vous tenant dans une Faille, vous créez des Balles nobles qui cherchent vos alliés et les soignent. En vous tenant dans une Faille renforçante, vous créez des Balles nobles qui octroient un bonus de dégâts à vos alliés et à vous-même. Quand une Balle noble trouve un allié, vous gagnez de l'énergie de compétence de classe. Améliore l'efficacité aérienne du revolver Lumina."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 14,
+    "saisonNom": "Saison du Symbiote",
+    "extension": "Au-delà de la Lumière"
+   },
    "icon": "/images/exotiques/armures/bottes-de-lassembleur-icon.jpg",
    "screenshot": "/images/exotiques/armures/bottes-de-lassembleur.jpg"
   },
@@ -4940,6 +5836,12 @@
    "perk": {
     "nom": "Eaux-fortes alchimiques",
     "description": "Augmente la portée et la précision des tirs sans viser des armes à munitions principales. Vos Failles gagnent la capacité d'augmenter les vitesses de rechargement des armes. La Faille renforçante rend les armes efficaces à plus longue portée."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
    },
    "icon": "/images/exotiques/armures/bottes-de-lunafaction-icon.jpg",
    "screenshot": "/images/exotiques/armures/bottes-de-lunafaction.jpg"
@@ -4955,6 +5857,12 @@
     "nom": "Volets réflecteurs",
     "description": "Lorsque vous glissez et que votre énergie de compétence de classe est pleine, vous gagnez un bouclier frontal qui renvoie les dégâts subis. Après avoir renvoyé les dégâts, votre énergie de compétence de classe est réduite en fonction des dégâts renvoyés."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "icon": "/images/exotiques/armures/bouclier-dantee-icon.jpg",
    "screenshot": "/images/exotiques/armures/bouclier-dantee.jpg"
   },
@@ -4968,6 +5876,12 @@
    "perk": {
     "nom": "Désorientation",
     "description": "Esquiver désoriente les ennemis qui se trouvent à proximité et masque temporairement leur radar."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 2,
+    "saisonNom": "La Malédiction d'Osiris",
+    "extension": "La Malédiction d'Osiris"
    },
    "icon": "/images/exotiques/armures/bouffon-gemeau-icon.jpg",
    "screenshot": "/images/exotiques/armures/bouffon-gemeau.jpg"
@@ -4983,6 +5897,12 @@
     "nom": "Caresse du vampire",
     "description": "Les frags de mêlée et avec coups de grâce confèrent immédiatement des soins et octroient Restauration pendant une courte durée."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "icon": "/images/exotiques/armures/bracelets-de-karnstein-icon.jpg",
    "screenshot": "/images/exotiques/armures/bracelets-de-karnstein.jpg"
   },
@@ -4996,6 +5916,12 @@
    "perk": {
     "nom": "Seuls avec l'abysse",
     "description": "Vos Âmes abyssales durent plus longtemps. Elles obtiennent également plus de dégâts et une résistance croissante. Vous pouvez récupérer vos Âmes abyssales en interagissant avec elles, ce qui leur permet d'être redéployées."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 22,
+    "saisonNom": "Saison de la Sorcière",
+    "extension": "Éclipse"
    },
    "icon": "/images/exotiques/armures/bras-de-ronces-icon.jpg",
    "screenshot": "/images/exotiques/armures/bras-de-ronces.jpg"
@@ -5011,6 +5937,12 @@
     "nom": "Spirales d'hélium",
     "description": "Augmente la durée des grenades solaires. Les frags de mêlée solaire confèrent de l'énergie illimitée de grenade solaire pendant une période limitée."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "icon": "/images/exotiques/armures/brasse-soleil-icon.jpg",
    "screenshot": "/images/exotiques/armures/brasse-soleil.jpg"
   },
@@ -5024,6 +5956,12 @@
    "perk": {
     "nom": "Exécution fuyante",
     "description": "Les frags de mêlée chargés confèrent l'invisibilité et régénèrent une partie des points de vie et boucliers. Les coups de grâce et les frags de cibles puissantes augmentent la durée de l'invisibilité et la quantité de points de vie et de boucliers restaurés."
+   },
+   "source": "Campagne de Bastion des Ombres",
+   "sortie": {
+    "saison": 8,
+    "saisonNom": "Saison des Éternels",
+    "extension": "Bastion des Ombres"
    },
    "icon": "/images/exotiques/armures/capuche-dassassin-icon.jpg",
    "screenshot": "/images/exotiques/armures/capuche-dassassin.jpg"
@@ -5039,6 +5977,12 @@
     "nom": "Poings ardents",
     "description": "Éliminer une cible avec une attaque de mêlée ou un coup de grâce confère des dégâts de mêlée croissants qui diminuent au fil du temps. Les niveaux supérieurs de Poings ardents confèrent une augmentation des dégâts d'arme."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 3,
+    "saisonNom": "Résurgence",
+    "extension": "L'Esprit tutélaire"
+   },
    "icon": "/images/exotiques/armures/caresse-du-ver-divin-icon.jpg",
    "screenshot": "/images/exotiques/armures/caresse-du-ver-divin.jpg"
   },
@@ -5052,6 +5996,12 @@
    "perk": {
     "nom": "Nuit sans étoile",
     "description": "Armes de Lumière persiste après la fin de Rempart d'aurore. Quand Armes de Lumière est activé, les frags ou les dégâts continus confèrent des cumuls du Saint. Les sources de dégâts abyssaux et cinétiques activent aussi une rafale neutralisante. Ramasser Rempart d'aurore consomme tous les cumuls du Saint et augmente sa durée en fonction du nombre de cumuls consommés."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 2,
+    "saisonNom": "La Malédiction d'Osiris",
+    "extension": "La Malédiction d'Osiris"
    },
    "icon": "/images/exotiques/armures/casque-de-saint-14-icon.jpg",
    "screenshot": "/images/exotiques/armures/casque-de-saint-14.jpg"
@@ -5067,6 +6017,12 @@
     "nom": "Destin",
     "description": "Après avoir réussi un frag quand vous avez tous vos PV, ou quand vous êtes hors combat pendant une durée rallongée, vos boucliers se rechargeront lentement pour devenir un surbouclier. Lorsque vous avez un surbouclier, vos armes gagnent en précision, en stabilité, en maniement et en dégâts contre les combattants. De plus, les frags confèrent une mobilité accrue pendant une courte période une fois que le surbouclier est épuisé."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 28,
+    "saisonNom": "Monument des Triomphes",
+    "extension": "Rebelles"
+   },
    "icon": "/images/exotiques/armures/chance-souriante-icon.jpg",
    "screenshot": "/images/exotiques/armures/chance-souriante.jpg"
   },
@@ -5080,6 +6036,12 @@
    "perk": {
     "nom": "Rites de braise",
     "description": "Vos projectiles de Point du jour embrasent les cibles à l'impact. Vos Blessures solaires infligent plus de dégâts et augmentent la puissance de vos Embrasements. Infliger des dégâts de Blessure solaire ou d'Embrasement octroie de l'énergie de mêlée."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 12,
+    "saisonNom": "Saison de la Traque",
+    "extension": "Au-delà de la Lumière"
    },
    "icon": "/images/exotiques/armures/choeur-de-laube-icon.jpg",
    "screenshot": "/images/exotiques/armures/choeur-de-laube.jpg"
@@ -5095,6 +6057,12 @@
     "nom": "Kintsugi",
     "description": "Les frags avec des armes dont le type de dégâts correspond à votre Super créent un boost de guérison autour de vous qui confère Restauration à vos alliés. Vous bénéficiez d'une aura fournissant un surbouclier à vos alliés proches et à vous-même quand vous réanimez un allié ou qu'un allié vous réanime."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 12,
+    "saisonNom": "Saison de la Traque",
+    "extension": "Au-delà de la Lumière"
+   },
    "icon": "/images/exotiques/armures/cicatrices-precieuses-icon.jpg",
    "screenshot": "/images/exotiques/armures/cicatrices-precieuses.jpg"
   },
@@ -5108,6 +6076,12 @@
    "perk": {
     "nom": "Point serré",
     "description": "Maximise les statistiques de garde des épées à munitions lourdes équipées. Vous subissez moins de dégâts lorsque vous bloquez avec une épée. Infliger rapidement des dégâts aux cibles après avoir bloqué des tirs avec une épée octroie Restauration pendant un moment dont la durée est déterminée par le nombre de tirs bloqués."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 6,
+    "saisonNom": "Saison du Vagabond",
+    "extension": "Renégats"
    },
    "icon": "/images/exotiques/armures/citadelle-icon.jpg",
    "screenshot": "/images/exotiques/armures/citadelle.jpg"
@@ -5123,6 +6097,12 @@
     "nom": "Conducteur de furie",
     "description": "Les coups de mêlée octroient de la charge d'armure. Vous subissez moins de dégâts de mêlée des combattants lorsque vous avez de la charge d'armure. Subir des dégâts de mêlée vous fait libérer une explosion d'énergie cryo-électrique qui inflige une Secousse aux cibles, consommant votre charge d'armure et infligeant davantage de dégâts en fonction du nombre d'unités consommées."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "icon": "/images/exotiques/armures/cloture-electrique-cda-0-icon.jpg",
    "screenshot": "/images/exotiques/armures/cloture-electrique-cda-0.jpg"
   },
@@ -5136,6 +6116,12 @@
    "perk": {
     "nom": "Lumière débordante",
     "description": "Utiliser une capacité (grenade, mêlée ou barricade) renforce les deux autres capacités. Ces capacités se rechargent alors plus rapidement et font plus de dégâts."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
    },
    "icon": "/images/exotiques/armures/coeur-de-la-lumiere-intime-icon.jpg",
    "screenshot": "/images/exotiques/armures/coeur-de-la-lumiere-intime.jpg"
@@ -5151,6 +6137,12 @@
     "nom": "Fournaise solaire",
     "description": "Pendant que votre Super solaire est chargé, les frags de compétence vous soignent et vous confèrent des cumuls de Fournaise solaire. Pendant que Fournaise solaire est active, les frags de grenade et de Bouclier ravageur déclenchent un embrasement. Chaque cumul augmente la régénération de grenade, la régénération de compétence de classe et les dégâts de Super. À la fin de votre Super, tous les cumuls sont convertis en énergie de Super."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "icon": "/images/exotiques/armures/coeur-des-flammes-sanctifiees-icon.jpg",
    "screenshot": "/images/exotiques/armures/coeur-des-flammes-sanctifiees.jpg"
   },
@@ -5164,6 +6156,12 @@
    "perk": {
     "nom": "Vigie du lancier",
     "description": "Quand vous avez un Super stasique équipé, les dégâts des tirs rapides à l'arme stasique ou les dégâts réalisés derrière votre Barricade de ralliement créent une Pointe de diamant près de vous. Lancer des Pointes de diamant crée des cristaux de stase. Plus vous avez de cumuls d'Armure de givre, plus vos Pointes de diamant infligent de dégâts."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 20,
+    "saisonNom": "Saison de la Résistance",
+    "extension": "Éclipse"
    },
    "icon": "/images/exotiques/armures/coiffe-de-la-crete-de-cadmus-icon.jpg",
    "screenshot": "/images/exotiques/armures/coiffe-de-la-crete-de-cadmus.jpg"
@@ -5179,6 +6177,12 @@
     "nom": "Flèches étranges",
     "description": "Fournit de l'énergie de compétence pour chaque cible attachée par les laisses du Traquenard. Le Carquois de Moebius a un tir supplémentaire."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "icon": "/images/exotiques/armures/combinaison-orpheus-icon.jpg",
    "screenshot": "/images/exotiques/armures/combinaison-orpheus.jpg"
   },
@@ -5192,6 +6196,12 @@
    "perk": {
     "nom": "Le don de la certitude",
     "description": "Activer Ascension ou Attaque de la tempête lance des explosifs rebondissants sur les cibles proches, leur infligeant des Secousses et des dégâts. Les Secousses sur les cibles proches vous confèrent de la résistance aux dégâts."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 24,
+    "saisonNom": "Épisode : Échos",
+    "extension": "La Forme Finale"
    },
    "icon": "/images/exotiques/armures/conviction-donnee-icon.jpg",
    "screenshot": "/images/exotiques/armures/conviction-donnee.jpg"
@@ -5207,6 +6217,12 @@
     "nom": "Rempart solaire",
     "description": "Les frags solaires rechargent votre Barricade. Quand vous avez un Super solaire équipé, lancer votre Barricade libère des vagues d'énergie solaire qui infligent des dégâts et des Blessures solaires aux cibles. Les combattants touchés et les Gardiens éliminés par ces vagues sont enveloppés dans une Tache solaire."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 2,
+    "saisonNom": "La Malédiction d'Osiris",
+    "extension": "La Malédiction d'Osiris"
+   },
    "icon": "/images/exotiques/armures/corne-de-khepri-icon.jpg",
    "screenshot": "/images/exotiques/armures/corne-de-khepri.jpg"
   },
@@ -5220,6 +6236,12 @@
    "perk": {
     "nom": "Âmes ardentes",
     "description": "Activer votre compétence de classe confère Soin. Effectuer rapidement des frags solaires confère des cumuls d'Âmes ardentes qui augmentent les dégâts des compétences solaires, augmentent le potentiel de guérison d'Esquive et répandent le soin aux alliés proches."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 3,
+    "saisonNom": "Résurgence",
+    "extension": "L'Esprit tutélaire"
    },
    "icon": "/images/exotiques/armures/couronne-de-lecaille-de-ver-icon.jpg",
    "screenshot": "/images/exotiques/armures/couronne-de-lecaille-de-ver.jpg"
@@ -5235,6 +6257,12 @@
     "nom": "Crans de conduction",
     "description": "Quand vous avez une compétence cryo-électrique équipée, les frags de compétence cryo-électrique ou par Secousses améliorent le temps de rechargement de vos compétences et prolongent la durée de Transe de l'orage. Si vous bénéficiez de Crans de conduction, Sentinelle ionique crée une Grenade de l'orage lorsque vous la déployez."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "icon": "/images/exotiques/armures/couronne-des-tempetes-icon.jpg",
    "screenshot": "/images/exotiques/armures/couronne-des-tempetes.jpg"
   },
@@ -5248,6 +6276,12 @@
    "perk": {
     "nom": "Grandeur véritable",
     "description": "Lancer une Bombe nova octroie brièvement un lancement gratuit de Bombe nova : Pointe, qui sera plus rapide mais aussi plus faible. Votre Bombe nova : Cataclysme est plus puissante si elle est combinée avec une autre Bombe nova. Les frags par Bombe nova et les frags par arme quand vous avez Dévoration confèrent de l'énergie de Super."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
    },
    "icon": "/images/exotiques/armures/crane-du-desespoir-dahamkara-icon.jpg",
    "screenshot": "/images/exotiques/armures/crane-du-desespoir-dahamkara.jpg"
@@ -5263,6 +6297,12 @@
     "nom": "Charge glorieuse",
     "description": "Augmente grandement les dégâts de votre Coup de tonnerre et votre résistance aux dégâts après l'impact. Les frags de mêlée quand vous avez Amplificateur vous confèrent de l'énergie de Super."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 13,
+    "saisonNom": "Saison des Élus",
+    "extension": "Au-delà de la Lumière"
+   },
    "icon": "/images/exotiques/armures/cuirasse-de-letoile-filante-icon.jpg",
    "screenshot": "/images/exotiques/armures/cuirasse-de-letoile-filante.jpg"
   },
@@ -5276,6 +6316,12 @@
    "perk": {
     "nom": "Amplitude ascendante",
     "description": "Les coups et les frags portés par Transe de l'orage augmentent ses dégâts. Recharge de l'énergie de Super quand elle prend fin. Quand Transe de l'orage est équipée, les dégâts de compétence infligés sous l'effet d'Amplificateur confèrent Charge éclair."
+   },
+   "source": "Campagne de Bastion des Ombres",
+   "sortie": {
+    "saison": 8,
+    "saisonNom": "Saison des Éternels",
+    "extension": "Bastion des Ombres"
    },
    "icon": "/images/exotiques/armures/cuirasse-de-la-danse-de-lorage-icon.jpg",
    "screenshot": "/images/exotiques/armures/cuirasse-de-la-danse-de-lorage.jpg"
@@ -5291,6 +6337,12 @@
     "nom": "Vol contrôlé praxique",
     "description": "Vous gagnez un jetpack de déplacement aérien. Les frags à l'arme et aux attaques de mêlée chargée cryo-électriques alimentent le carburant de jetpack. Lorsque vous êtes en l'air, : chargez votre jetpack. Quand vous relâchez, votre jetpack s'active avec une puissante explosion d'énergie cryo-électrique, puis vous volez sur une courte distance en fonction de la quantité chargée. Percutez un combattant pour libérer une explosion énergétique aveuglante et obtenir un bonus temporaire à votre statistique de mêlée."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 28,
+    "saisonNom": "Monument des Triomphes",
+    "extension": "Rebelles"
+   },
    "icon": "/images/exotiques/armures/cuirasse-praxique-icon.jpg",
    "screenshot": "/images/exotiques/armures/cuirasse-praxique.jpg"
   },
@@ -5304,6 +6356,12 @@
    "perk": {
     "nom": "Torrent planétaire",
     "description": "Les Failles libèrent régulièrement des ondes de choc cryo-électriques. Les frags réalisés par ces ondes créent une explosion cryo-électrique. Avec un Super cryo-électrique équipé, les ondes de choc et les explosions aveuglent les cibles proches. L'énergie de Faille se recharge plus vite quand vous êtes entouré de cibles."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 2,
+    "saisonNom": "La Malédiction d'Osiris",
+    "extension": "La Malédiction d'Osiris"
    },
    "icon": "/images/exotiques/armures/cycle-du-rayon-icon.jpg",
    "screenshot": "/images/exotiques/armures/cycle-du-rayon.jpg"
@@ -5319,6 +6377,12 @@
     "nom": "Jet de venin",
     "description": "Éliminer une cible affaiblie libère une rafale de fumée affaiblissante et restaure de l'énergie d'attaque de mêlée abyssale."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 7,
+    "saisonNom": "Saison de l'Opulence",
+    "extension": "Renégats"
+   },
    "icon": "/images/exotiques/armures/dard-de-khepri-icon.jpg",
    "screenshot": "/images/exotiques/armures/dard-de-khepri.jpg"
   },
@@ -5332,6 +6396,12 @@
    "perk": {
     "nom": "Portée de Myrmidon",
     "description": "Gagnez une deuxième charge pour votre attaque de mêlée Lancer de bouclier. Cette attaque affaiblit désormais les cibles, crée une Brèche abyssale en cas de frag et perfore les boucliers, ce qui étourdit les Champions bloqueurs et restaure une charge de lancer de bouclier. Ramasser une Brèche abyssale vous confère de l'énergie de Lancer de bouclier."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 17,
+    "saisonNom": "Saison des Tourments",
+    "extension": "La Reine Sorcière"
    },
    "icon": "/images/exotiques/armures/deuxieme-chance-icon.jpg",
    "screenshot": "/images/exotiques/armures/deuxieme-chance.jpg"
@@ -5347,6 +6417,12 @@
     "nom": "Festin de Lumière",
     "description": "Vous gagnez de l'énergie de Super supplémentaire grâce aux orbes de puissance que vous ramassez. Quand votre énergie de Super est pleine, ramasser un orbe de puissance surcharge votre Super et donne un boost de guérison à l'utilisation ainsi qu'un bonus à vos dégâts de Super. À la surcharge maximum, vous gagnez aussi un surbouclier."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 14,
+    "saisonNom": "Saison du Symbiote",
+    "extension": "Au-delà de la Lumière"
+   },
    "icon": "/images/exotiques/armures/ecailles-du-mangeur-detoiles-icon.jpg",
    "screenshot": "/images/exotiques/armures/ecailles-du-mangeur-detoiles.jpg"
   },
@@ -5360,6 +6436,12 @@
    "perk": {
     "nom": "Croc de Dragon fantastique",
     "description": "Augmente la durée et le rayon d'explosion de la Grenade laser. Les dégâts causés par les capacités confèrent de l'énergie de Grenade laser."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
    },
    "icon": "/images/exotiques/armures/echine-du-jeune-ahamkara-icon.jpg",
    "screenshot": "/images/exotiques/armures/echine-du-jeune-ahamkara.jpg"
@@ -5375,6 +6457,12 @@
     "nom": "Rebords tranchants",
     "description": "Les frags par couteau de lancer réduisent le temps de récupération de votre Super. Toucher une seule cible avec le plus de Déluge de lames couteaux dans une volée leur fait déclencher une violente explosion solaire, qui envoie de la mitraille infligeant Blessure solaire. Les coups et les frags à l'aide de Déluge de lames permettent de récupérer de l'énergie de Super lorsque celui-ci prend fin."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "icon": "/images/exotiques/armures/eclats-de-galanor-icon.jpg",
    "screenshot": "/images/exotiques/armures/eclats-de-galanor.jpg"
   },
@@ -5388,6 +6476,12 @@
    "perk": {
     "nom": "Puits de survie",
     "description": "Génère un orbe de puissance supplémentaire à partir des Supers. Générer une Barricade, infliger des dégâts continus ou éliminer des cibles quand vous êtes derrière une Barricade crée une onde de soin. Soigner vos alliés confère de l'énergie de Barricade."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
    },
    "icon": "/images/exotiques/armures/ecusson-dalpha-lupi-icon.jpg",
    "screenshot": "/images/exotiques/armures/ecusson-dalpha-lupi.jpg"
@@ -5403,6 +6497,12 @@
     "nom": "Échangeur chaotique",
     "description": "Résistez aux dégâts pendant que vous chargez votre grenade abyssale avec Catalyse du chaos. À l'impact, les grenades abyssales chargées rendent de l'énergie de grenade et appliquent Affaiblissement."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "icon": "/images/exotiques/armures/emprise-parallele-icon.jpg",
    "screenshot": "/images/exotiques/armures/emprise-parallele.jpg"
   },
@@ -5416,6 +6516,12 @@
    "perk": {
     "nom": "Détente sphéromatique",
     "description": "Les frags de mêlée chargés créent une explosion infligeant des dégâts. Les coups de grâce et les frags de cibles puissantes augmentent le rayon et les dégâts de l'explosion."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 9,
+    "saisonNom": "Saison de l'Aube",
+    "extension": "Bastion des Ombres"
    },
    "icon": "/images/exotiques/armures/enclos-de-rupture-icon.jpg",
    "screenshot": "/images/exotiques/armures/enclos-de-rupture.jpg"
@@ -5431,6 +6537,12 @@
     "nom": "Cornes de malédiction",
     "description": "Éliminer des cibles avec des dégâts abyssaux offre une chance d'octroyer un bonus croissant aux dégâts des armes abyssales. Éliminer des cibles avec une mêlée abyssale confère de l'énergie de Super. Quand le Bouclier de Sentinelle est actif, éliminer des cibles avec des attaques de mêlée recharge le Lancer de bouclier, ce qui prolonge la durée de votre Super quand vous touchez une cible."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "icon": "/images/exotiques/armures/epaulettes-du-croc-de-la-mort-icon.jpg",
    "screenshot": "/images/exotiques/armures/epaulettes-du-croc-de-la-mort.jpg"
   },
@@ -5444,6 +6556,12 @@
    "perk": {
     "nom": "Tisons de Lumière",
     "description": "Quand vous avez un Super solaire équipé, les frags à l'arme confèrent de l'énergie de compétence de classe. Éliminer des cibles avec votre arme en vous tenant dans une Faille curative crée une onde conférant Radiance pour vous et vos alliés proches ; une Faille renforçante confère quant à elle Soin pour vous et vos alliés proches. Les frags avec Point du jour confèrent les deux effets."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 9,
+    "saisonNom": "Saison de l'Aube",
+    "extension": "Bastion des Ombres"
    },
    "icon": "/images/exotiques/armures/eperon-prometheen-icon.jpg",
    "screenshot": "/images/exotiques/armures/eperon-prometheen.jpg"
@@ -5459,6 +6577,12 @@
     "nom": "On double la mise",
     "description": "Votre Esprit entrelacé voit sa durée et sa durabilité augmentées. S'il subit des dégâts, il libère des Brindilles supplémentaires. Quand vous êtes proche de votre Esprit entrelacé, vous n'apparaissez pas sur les radars."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 24,
+    "saisonNom": "Épisode : Échos",
+    "extension": "La Forme Finale"
+   },
    "icon": "/images/exotiques/armures/equilibre-des-forces-icon.jpg",
    "screenshot": "/images/exotiques/armures/equilibre-des-forces.jpg"
   },
@@ -5472,6 +6596,12 @@
    "perk": {
     "nom": "Culte de la force",
     "description": "Vous vous spécialisez dans le châtiment de combattants puissants afin qu'ils ne puissent pas blesser vos alliés."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 2,
+    "saisonNom": "La Malédiction d'Osiris",
+    "extension": "La Malédiction d'Osiris"
    },
    "icon": "/images/exotiques/armures/esprit-des-eons-icon.jpg",
    "screenshot": "/images/exotiques/armures/esprit-des-eons.jpg"
@@ -5487,6 +6617,12 @@
     "nom": "Essaimeurs",
     "description": "Détruire un Enchevêtrement fait apparaître une Brindille. Vos Brindilles effilochent les cibles à qui elles infligent des dégâts."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 20,
+    "saisonNom": "Saison de la Résistance",
+    "extension": "Éclipse"
+   },
    "icon": "/images/exotiques/armures/essaimeurs-icon.jpg",
    "screenshot": "/images/exotiques/armures/essaimeurs.jpg"
   },
@@ -5500,6 +6636,12 @@
    "perk": {
     "nom": "Portée du hallebardier",
     "description": "Augmente la vitesse de rechargement et les dégâts de mêlée du glaive en cas d'encerclement. Les frags à la mêlée de glaive placent une munition de plus dans le chargeur. Les frags au projectile de glaive provoquent une explosion."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 21,
+    "saisonNom": "Saison des Profondeurs",
+    "extension": "Éclipse"
    },
    "icon": "/images/exotiques/armures/etau-de-triton-icon.jpg",
    "screenshot": "/images/exotiques/armures/etau-de-triton.jpg"
@@ -5515,6 +6657,12 @@
     "nom": "Conducteur ionique",
     "description": "Les Pistes ioniques que vous créez se déplacent plus vite et vous confèrent de l'énergie de compétence supplémentaire. Les alliés proches gagnent aussi de l'énergie de compétence quand vous récupérez une Piste ionique."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 18,
+    "saisonNom": "Saison du Butin",
+    "extension": "La Reine Sorcière"
+   },
    "icon": "/images/exotiques/armures/etoile-solaire-dechue-icon.jpg",
    "screenshot": "/images/exotiques/armures/etoile-solaire-dechue.jpg"
   },
@@ -5528,6 +6676,12 @@
    "perk": {
     "nom": "Dard furtif",
     "description": "Couteau lesté bénéficie d'un deuxième rebond. Les tirs de précision effectués rapidement avec vos armes confèrent à Couteau lesté un bonus de dégâts important, un bonus de mêlée et la capacité d'étourdir des combattants dépourvus de bouclier pendant une courte durée. Efficace contre les Champions implacables."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 12,
+    "saisonNom": "Saison de la Traque",
+    "extension": "Au-delà de la Lumière"
    },
    "icon": "/images/exotiques/armures/etreinte-dathrys-icon.jpg",
    "screenshot": "/images/exotiques/armures/etreinte-dathrys.jpg"
@@ -5543,6 +6697,12 @@
     "nom": "Terrain du Consul",
     "description": "Plus ils vont loin, plus les projectiles de Trublion infligent de dégâts et se fracturent en mitraille qui inflige des Blessures solaires."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 27,
+    "saisonNom": "Saison Restitution",
+    "extension": "Les Confins du Destin"
+   },
    "icon": "/images/exotiques/armures/eunoia-icon.jpg",
    "screenshot": "/images/exotiques/armures/eunoia.jpg"
   },
@@ -5556,6 +6716,12 @@
    "perk": {
     "nom": "Concentration de l'acrobate",
     "description": "Activer le grappin vous confère Maille tissée. Lorsqu'active, Maille tissée fournit un bonus de résistance au sursaut et de santé quand vous éliminez des cibles."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 20,
+    "saisonNom": "Saison de la Résistance",
+    "extension": "Éclipse"
    },
    "icon": "/images/exotiques/armures/facade-de-cyrtarachne-icon.jpg",
    "screenshot": "/images/exotiques/armures/facade-de-cyrtarachne.jpg"
@@ -5571,6 +6737,12 @@
     "nom": "Transistor cristallin",
     "description": "Les frags effectués avec une arme cinétique créent une explosion élémentaire de l'élément de votre Super équipé, qui inflige des dégâts et applique un effet élémentaire correspondant : • Applique Cécité aux cibles. • Applique des Blessures solaires aux cibles. • Applique Affaiblissement aux cibles. • Applique Ralentissement aux cibles. • Applique Sectionnement aux cibles Les frags élémentaires augmentent temporairement la taille de l'explosion. Les frags de précision augmentent toujours la taille de l'explosion au maximum."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "icon": "/images/exotiques/armures/feu-chromatique-icon.jpg",
    "screenshot": "/images/exotiques/armures/feu-chromatique.jpg"
   },
@@ -5584,6 +6756,12 @@
    "perk": {
     "nom": "Faille dévorante",
     "description": "En utilisant un Super abyssal, créer une Faille renforçante vous octroie Dévoration. Les dégâts infligés par vous et vos alliés depuis l'intérieur de votre Faille renforçante perturbent les combattants. Éliminer une cible lorsque Dévoration est activée confère de l'énergie de compétence de classe."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 16,
+    "saisonNom": "Saison des Réincarnés",
+    "extension": "La Reine Sorcière"
    },
    "icon": "/images/exotiques/armures/filaments-secants-icon.jpg",
    "screenshot": "/images/exotiques/armures/filaments-secants.jpg"
@@ -5599,6 +6777,12 @@
     "nom": "Jonctions de synapses",
     "description": "Des attaques successives rapides avec la Lance cryo-électrique augmentent la durée et l'intensité de ses dégâts, ainsi que le nombre de cibles affectées par des Secousses."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "icon": "/images/exotiques/armures/flux-raiden-icon.jpg",
    "screenshot": "/images/exotiques/armures/flux-raiden.jpg"
   },
@@ -5612,6 +6796,12 @@
    "perk": {
     "nom": "Ombre furtive",
     "description": "Prolonge les effets d'invisibilité. Quand vous devenez invisible, vos compétences de grenade, de mêlée et de classe se rechargent plus rapidement. Lorsque les cumuls sont au maximum, vous obtenez aussi un Surbouclier abyssal."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 2,
+    "saisonNom": "La Malédiction d'Osiris",
+    "extension": "La Malédiction d'Osiris"
    },
    "icon": "/images/exotiques/armures/forfait-du-graviton-icon.jpg",
    "screenshot": "/images/exotiques/armures/forfait-du-graviton.jpg"
@@ -5627,6 +6817,12 @@
     "nom": "Matrice de transfusion",
     "description": "Les frags de mêlée cryo-électrique déclenchent une régénération des points de vie et restaurent complètement l'énergie de mêlée. Les frags de mêlée confèrent de l'énergie de mêlée cryo-électrique."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "icon": "/images/exotiques/armures/forteresse-cranienne-icon.jpg",
    "screenshot": "/images/exotiques/armures/forteresse-cranienne.jpg"
   },
@@ -5640,6 +6836,12 @@
    "perk": {
     "nom": "Récupération rapide",
     "description": "Lorsque vous sprintez, la récupération de l'énergie de grenade, de mêlée et d'esquive est plus rapide. Gagnez des cumuls d'Armure de givre en sprintant. Quand Armure de givre est activé, les armes stasiques infligent des dégâts supplémentaires."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 3,
+    "saisonNom": "Résurgence",
+    "extension": "L'Esprit tutélaire"
    },
    "icon": "/images/exotiques/armures/g1vr-ee5-icon.jpg",
    "screenshot": "/images/exotiques/armures/g1vr-ee5.jpg"
@@ -5655,6 +6857,12 @@
     "nom": "Flammes percussives",
     "description": "Modifie la Masse enflammée en un seul coup de marteau à dégâts élevés qui crée plusieurs cyclones de flammes. Le second coup de Consécration crée un cyclone de flammes."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 22,
+    "saisonNom": "Saison de la Sorcière",
+    "extension": "Éclipse"
+   },
    "icon": "/images/exotiques/armures/gantelets-du-vent-incandescent-icon.jpg",
    "screenshot": "/images/exotiques/armures/gantelets-du-vent-incandescent.jpg"
   },
@@ -5668,6 +6876,12 @@
    "perk": {
     "nom": "Coup de froid fervent",
     "description": "Vos grenades coup de froid ont une charge supplémentaire qui se recharge plus vite en cas d'impact. Le projectile à tête chercheuse issu des grenades coup de froid a une meilleure portée."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 16,
+    "saisonNom": "Saison des Réincarnés",
+    "extension": "La Reine Sorcière"
    },
    "icon": "/images/exotiques/armures/gants-dosmiomancie-icon.jpg",
    "screenshot": "/images/exotiques/armures/gants-dosmiomancie.jpg"
@@ -5683,6 +6897,12 @@
     "nom": "Barri-nade",
     "description": "L'utilisation de votre compétence de classe canalise une Lumière défensive vers l'intérieur, ce qui fournit une grenade créant une barricade à l'impact. Ramasser des orbes de puissance améliore votre prochaine Barri-nade, qui crée plus de barricades à l'impact."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 21,
+    "saisonNom": "Saison des Profondeurs",
+    "extension": "Éclipse"
+   },
    "icon": "/images/exotiques/armures/garde-arboricole-icon.jpg",
    "screenshot": "/images/exotiques/armures/garde-arboricole.jpg"
   },
@@ -5696,6 +6916,12 @@
    "perk": {
     "nom": "Fortification glaciaire",
     "description": "Lorsque vous avez un Super stasique équipé, votre Barricade devient un mur de cristaux de stase qui ralentit les cibles proches à sa création. Quand vous êtes derrière ce mur, vos alliés et vous obtenez une amélioration de la vitesse de rechargement, de la stabilité et de la portée pour votrearme."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 16,
+    "saisonNom": "Saison des Réincarnés",
+    "extension": "La Reine Sorcière"
    },
    "icon": "/images/exotiques/armures/givre-z-icon.jpg",
    "screenshot": "/images/exotiques/armures/givre-z.jpg"
@@ -5711,6 +6937,12 @@
     "nom": "Frappe du faucon",
     "description": "Tous les coups d'épaule (Charge sismique, Frappe de marteau ou Coup de bouclier) infligent des dégâts supplémentaires lorsqu'ils sont activés dans les airs. Infliger des dégâts aux mini-boss, aux Tourmenteurs ou aux Champions avec votre coup d'épaule recharge votre énergie de mêlée. Fournit un petit avantage à la statistique d'efficacité aérienne de toutes les armes."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 7,
+    "saisonNom": "Saison de l'Opulence",
+    "extension": "Renégats"
+   },
    "icon": "/images/exotiques/armures/greves-du-pelerin-icon.jpg",
    "screenshot": "/images/exotiques/armures/greves-du-pelerin.jpg"
   },
@@ -5724,6 +6956,12 @@
    "perk": {
     "nom": "Les Murmures",
     "description": "Vous obtenez une charge de mêlée supplémentaire. Les frags de mêlée chargée font apparaître un orbe de puissance."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 3,
+    "saisonNom": "Résurgence",
+    "extension": "L'Esprit tutélaire"
    },
    "icon": "/images/exotiques/armures/griffes-dahamkara-icon.jpg",
    "screenshot": "/images/exotiques/armures/griffes-dahamkara.jpg"
@@ -5739,6 +6977,12 @@
     "nom": "Fermeté",
     "description": "Les frags cryo-électriques confèrent un bonus de dégâts croissant avec les armes cryo-électriques. Quand vous utilisez Onde dévastatrice, activer votre Super confère un surbouclier, les frags allongent sa durée, et vous gagnez un bonus de dégâts pour vos armes cryo-électriques quand elle prend fin."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 3,
+    "saisonNom": "Résurgence",
+    "extension": "L'Esprit tutélaire"
+   },
    "icon": "/images/exotiques/armures/guerrier-eternel-icon.jpg",
    "screenshot": "/images/exotiques/armures/guerrier-eternel.jpg"
   },
@@ -5752,6 +6996,12 @@
    "perk": {
     "nom": "Conduit de Mobius",
     "description": "Activer Formation orageuse fait tomber la foudre sur toutes les cibles proches, et leur inflige Secousse tout en conférant Amplificateur aux alliés. Éliminer des cibles qui subissent un malus cryo-électrique confère une petite quantité d'énergie de Formation orageuse."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 10,
+    "saisonNom": "Saison des Dignes",
+    "extension": "Bastion des Ombres"
    },
    "icon": "/images/exotiques/armures/harnais-de-raiju-icon.jpg",
    "screenshot": "/images/exotiques/armures/harnais-de-raiju.jpg"
@@ -5767,6 +7017,12 @@
     "nom": "Tu me vois, je te vois",
     "description": "Vos armes abyssales obtiennent des munitions volatiles après la fin de votre invisibilité. Quand vous êtes invisible et éliminez un combattant avec un coup de grâce, toutes vos armes obtiennent un bonus de dégâts. Vous et vos alliés proches obtenez un surbouclier de réserve et une régénération de compétence de classe améliorée. Ces surboucliers de réserve peuvent être déployés avec une compétence de classe."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 18,
+    "saisonNom": "Saison du Butin",
+    "extension": "La Reine Sorcière"
+   },
    "icon": "/images/exotiques/armures/haubert-du-gerfaut-icon.jpg",
    "screenshot": "/images/exotiques/armures/haubert-du-gerfaut.jpg"
   },
@@ -5780,6 +7036,12 @@
    "perk": {
     "nom": "Fin du Seigneur de guerre",
     "description": "Les attaques de mêlée chargée affaiblissent les cibles. Les frags de mêlée chargés créent une explosion d'énergie qui affaiblit considérablement les cibles à proximité. Les coups de grâce et les frags sur des cibles puissantes augmentent le rayon de l'explosion et la durée de l'effet d'affaiblissement."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 10,
+    "saisonNom": "Saison des Dignes",
+    "extension": "Bastion des Ombres"
    },
    "icon": "/images/exotiques/armures/heaume-de-felwinter-icon.jpg",
    "screenshot": "/images/exotiques/armures/heaume-de-felwinter.jpg"
@@ -5795,6 +7057,12 @@
     "nom": "Flamme cautérisante",
     "description": "Quand vous utilisez un Super solaire, lancer votre Barricade ou être en état critique avec votre énergie de compétence de classe au maximum crée une Tache solaire à votre emplacement."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 16,
+    "saisonNom": "Saison des Réincarnés",
+    "extension": "La Reine Sorcière"
+   },
    "icon": "/images/exotiques/armures/heaume-de-splendeur-de-loreley-icon.jpg",
    "screenshot": "/images/exotiques/armures/heaume-de-splendeur-de-loreley.jpg"
   },
@@ -5808,6 +7076,12 @@
    "perk": {
     "nom": "Serres de dragon fantastique",
     "description": "Obtenez une charge de Lame frénétique supplémentaire. La Lame frénétique et la Tempête de fléchettes augmentent brièvement leurs dégâts à chaque frappe. Les pulsations de votre Bannière de guerre confèrent de l'énergie de mêlée en fonction du nombre d'alliés soignés."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 24,
+    "saisonNom": "Épisode : Échos",
+    "extension": "La Forme Finale"
    },
    "icon": "/images/exotiques/armures/ignorance-optimiste-icon.jpg",
    "screenshot": "/images/exotiques/armures/ignorance-optimiste.jpg"
@@ -5823,6 +7097,12 @@
     "nom": "Poigne malveillante",
     "description": "Quand un Super filobscur est équipé, lancer une Faille suspend les combattants proches. Cela inflige des dégâts sur la durée, qui vous soignent en parallèle. Les cibles qui se libèrent de leur suspension subissent des dégâts supplémentaires. Éliminer des cibles suspendues vous soigne d'une quantité modérée."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 28,
+    "saisonNom": "Monument des Triomphes",
+    "extension": "Rebelles"
+   },
    "icon": "/images/exotiques/armures/impregnation-de-deimos-icon.jpg",
    "screenshot": "/images/exotiques/armures/impregnation-de-deimos.jpg"
   },
@@ -5836,6 +7116,12 @@
    "perk": {
     "nom": "Miroir voltaïque",
     "description": "Se protéger avec sa Lance cryo-électrique ne consomme pas d'énergie de Super supplémentaire. : Annulez la Lance cryo-électrique plus tôt, ce qui augmente temporairement les dégâts des armes cryo-électriques et crée une salve aveuglante. Les attaques renvoyées augmentent les dégâts de la salve, allongent la durée de votre Super et infligent des dégâts supplémentaires."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 16,
+    "saisonNom": "Saison des Réincarnés",
+    "extension": "La Reine Sorcière"
    },
    "icon": "/images/exotiques/armures/infection-reflechie-icon.jpg",
    "screenshot": "/images/exotiques/armures/infection-reflechie.jpg"
@@ -5851,6 +7137,12 @@
     "nom": "Opérateurs linéaires",
     "description": "Augmente la vitesse de sprint. Le sprint accumule des charges statiques. Ces charges infligent des dégâts en chaîne aux ennemis proches en cas d'attaque de mêlée. Vous obtenez Charge éclair pour chaque cible touchée par la chaîne."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "icon": "/images/exotiques/armures/jambarts-des-dunes-icon.jpg",
    "screenshot": "/images/exotiques/armures/jambarts-des-dunes.jpg"
   },
@@ -5864,6 +7156,12 @@
    "perk": {
     "nom": "Jambières à onde de choc",
     "description": "Gagnez de la résistance à vos explosifs. Éliminez des cibles pour charger cette armure. Une fois chargée, utilisez une attaque de mêlée Frappe frissonnante ou infligez-vous des dégâts explosifs pour faire un saut en arrière et créer une explosion qui libère des projectiles de mitraille mortels. Le souffle gèle les combattants et ralentit les Gardiens. Les sauts chargés confèrent Armure de givre."
+   },
+   "source": "Secteurs oubliés en solo (Expert et Maîtrise)",
+   "sortie": {
+    "saison": 25,
+    "saisonNom": "Épisode : Revenant",
+    "extension": "La Forme Finale"
    },
    "icon": "/images/exotiques/armures/jambieres-a-onde-de-choc-icon.jpg",
    "screenshot": "/images/exotiques/armures/jambieres-a-onde-de-choc.jpg"
@@ -5879,6 +7177,12 @@
     "nom": "Encore une chose",
     "description": "Vous obtenez une charge de grenade supplémentaire. Les frags à la grenade font apparaître un orbe de puissance. Les frags avec une arme confèrent de l'énergie de grenade. Votre arme équipée est rechargée depuis vos réserves lorsque vous utilisez vos grenades."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 3,
+    "saisonNom": "Résurgence",
+    "extension": "L'Esprit tutélaire"
+   },
    "icon": "/images/exotiques/armures/larmementarium-icon.jpg",
    "screenshot": "/images/exotiques/armures/larmementarium.jpg"
   },
@@ -5892,6 +7196,12 @@
    "perk": {
     "nom": "Marche-feu",
     "description": "Augmentez les dégâts des armes solaires et des Embrasements solaires en fonction de votre cumul de Flammes vives. Il est plus difficile de vous suspendre, de vous ralentir ou de vous geler. Vous ne subissez aucun dégât en vous libérant et vous créez une aura d'énergie solaire autour de vous."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 14,
+    "saisonNom": "Saison du Symbiote",
+    "extension": "Au-delà de la Lumière"
    },
    "icon": "/images/exotiques/armures/la-voie-des-pas-enflammes-icon.jpg",
    "screenshot": "/images/exotiques/armures/la-voie-des-pas-enflammes.jpg"
@@ -5907,6 +7217,12 @@
     "nom": "Chers disparus",
     "description": "Votre Faille offre une réduction des dégâts aux Gardiens alliés qui se trouvent dedans. Confère de l'énergie de Faille en cas de blessure critique. En cas de mort, une Faille curative apparaîtra brièvement à l'emplacement de votre corps."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 2,
+    "saisonNom": "La Malédiction d'Osiris",
+    "extension": "La Malédiction d'Osiris"
+   },
    "icon": "/images/exotiques/armures/le-cerf-icon.jpg",
    "screenshot": "/images/exotiques/armures/le-cerf.jpg"
   },
@@ -5920,6 +7236,12 @@
    "perk": {
     "nom": "Double esquive",
     "description": "Gagnez une charge d'esquive. Peu après avoir esquivé, votre prochain frag à l'arme fait apparaitre un orbe de puissance."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
    },
    "icon": "/images/exotiques/armures/le-sixieme-coyote-icon.jpg",
    "screenshot": "/images/exotiques/armures/le-sixieme-coyote.jpg"
@@ -5935,6 +7257,12 @@
     "nom": "Cadeau de départ",
     "description": "Esquiver laisse derrière un explosif qui détone après un bref délai et blesse les cibles alentour en créant un effet secondaire basé sur votre élément de Super : • Aveugle les cibles. • Inflige des Blessures solaires aux cibles. • Neutralise les cibles. • Ralentit les cibles. • Sectionne les cibles."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 9,
+    "saisonNom": "Saison de l'Aube",
+    "extension": "Bastion des Ombres"
+   },
    "icon": "/images/exotiques/armures/les-bombardiers-icon.jpg",
    "screenshot": "/images/exotiques/armures/les-bombardiers.jpg"
   },
@@ -5948,6 +7276,12 @@
    "perk": {
     "nom": "Appoints de saut",
     "description": "Augmente la portée et la précision des tirs sans viser des armes à munitions principales. Fournit un surcroît de maniabilité aérienne et permet de tirer lorsque vous êtes en l'air pendant un saut. Augmente la statistique d'efficacité aérienne de toutes les armes."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
    },
    "icon": "/images/exotiques/armures/lion-rampant-icon.jpg",
    "screenshot": "/images/exotiques/armures/lion-rampant.jpg"
@@ -5963,6 +7297,12 @@
     "nom": "Barbecue",
     "description": "Votre couteau de proximité inflige des Blessures solaires aux cibles touchées par ses explosions ou un Embrasement en cas de frag. Après avoir lancé un couteau de proximité, votre régénération de mêlée augmente jusqu'à l'explosion du couteau. Vous gagnez une petite quantité d'énergie de mêlée chaque fois que vos Blessures solaires affectent une cible, les frags par Embrasement vous rendent toute votre énergie de mêlée et le surplus peut se transformer en une charge de couteau supplémentaire."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 17,
+    "saisonNom": "Saison des Tourments",
+    "extension": "La Reine Sorcière"
+   },
    "icon": "/images/exotiques/armures/main-de-caliban-icon.jpg",
    "screenshot": "/images/exotiques/armures/main-de-caliban.jpg"
   },
@@ -5976,6 +7316,12 @@
    "perk": {
     "nom": "Montage sur ressort",
     "description": "Augmente l'efficacité aérienne, la vitesse de préparation et la vitesse de rechargement du pistolet. Lorsque vous êtes en état critique, passer à un pistolet le recharge et augmente ses dégâts. Les frags par pistolet rechargent l'arme et augmentent la durée de l'effet lorsque celui-ci est actif."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
    },
    "icon": "/images/exotiques/armures/manches-des-mecaniseurs-icon.jpg",
    "screenshot": "/images/exotiques/armures/manches-des-mecaniseurs.jpg"
@@ -5991,6 +7337,12 @@
     "nom": "Cellules d'absorption",
     "description": "Les frags ou les dégâts continus infligés avec des armes correspondant au type de dégâts de votre Super équipé vous confèrent de l'énergie de Super. Quand votre jauge d'énergie de Super est pleine, vous gagnez à la place un bonus de dégâts d'armes temporaire de ce type. Quand votre Super est épuisé, les dégâts infligés avec des armes du même élément provoquent temporairement des explosions autour de la cible."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 13,
+    "saisonNom": "Saison des Élus",
+    "extension": "Au-delà de la Lumière"
+   },
    "icon": "/images/exotiques/armures/manteau-dharmonie-de-bataille-icon.jpg",
    "screenshot": "/images/exotiques/armures/manteau-dharmonie-de-bataille.jpg"
   },
@@ -6004,6 +7356,12 @@
    "perk": {
     "nom": "Garde glaciaire",
     "description": "Quand vous avez un Super stasique équipé, les frags stasiques rapides octroient Armure de givre. Vous guérissez un peu dès que vous obtenez Armure de givre. Remplace votre compétence de classe par une salve d'énergie stasique qui gèle les combattants proches, ralentit les adversaires proches et confère une meilleure Armure de givre."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 12,
+    "saisonNom": "Saison de la Traque",
+    "extension": "Au-delà de la Lumière"
    },
    "icon": "/images/exotiques/armures/manteau-de-glace-icon.jpg",
    "screenshot": "/images/exotiques/armures/manteau-de-glace.jpg"
@@ -6019,6 +7377,12 @@
     "nom": "Facteur nul",
     "description": "Les impacts et les rebonds de Lame cinglante créent un cristal de stase et restaurent une partie de l'énergie de mêlée. Utiliser la Lame cinglante pour briser des cristaux ou des cibles gelées libère une salve de Lames cinglantes."
    },
+   "source": "Secteurs oubliés en solo (Expert et Maîtrise)",
+   "sortie": {
+    "saison": 25,
+    "saisonNom": "Épisode : Revenant",
+    "extension": "La Forme Finale"
+   },
    "icon": "/images/exotiques/armures/masque-dallegeance-icon.jpg",
    "screenshot": "/images/exotiques/armures/masque-dallegeance.jpg"
   },
@@ -6032,6 +7396,12 @@
    "perk": {
     "nom": "Léger déplacement",
     "description": "Quand vous avez un Super stasique ou cryo-électrique équipé, votre esquive devient un mouvement plus rapide et à plus grande portée qui vous dissimule partiellement pendant son utilisation. Après le déplacement, vos armes stasiques et cryo-électriques obtiennent un bonus de dégâts cumulables pendant un court moment. Les frags avec ce bonus actif restaurent de l'énergie de compétence de classe."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 12,
+    "saisonNom": "Saison de la Traque",
+    "extension": "Au-delà de la Lumière"
    },
    "icon": "/images/exotiques/armures/masque-de-bakris-icon.jpg",
    "screenshot": "/images/exotiques/armures/masque-de-bakris.jpg"
@@ -6047,6 +7417,12 @@
     "nom": "Vengeance",
     "description": "Met en surbrillance la cible qui ose vous infliger des dégâts. Traquez et détruisez cette dernière pour bénéficier d'un surbouclier."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "icon": "/images/exotiques/armures/masque-du-borgne-icon.jpg",
    "screenshot": "/images/exotiques/armures/masque-du-borgne.jpg"
   },
@@ -6060,6 +7436,12 @@
    "perk": {
     "nom": "Haute priorité",
     "description": "Recharge régulièrement depuis les réserves une portion du chargeur de votre fusil à rayon équipé. Infliger des dégâts à un véhicule, un boss ou un Champion avec un fusil à rayon les marque en tant que cible. Si un allié élimine une cible marquée, cela génère des munitions spéciales pour vous et des munitions lourdes pour vos alliés."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 21,
+    "saisonNom": "Saison des Profondeurs",
+    "extension": "Éclipse"
    },
    "icon": "/images/exotiques/armures/masque-du-cenotaphe-icon.jpg",
    "screenshot": "/images/exotiques/armures/masque-du-cenotaphe.jpg"
@@ -6075,6 +7457,12 @@
     "nom": "Visage redouté",
     "description": "Confère de l'énergie de compétence quand vous subissez des dégâts. Quand vous avez un Super abyssal équipé, les frags rapides et les frags quand vous êtes en état critique confèrent Dévoration."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "icon": "/images/exotiques/armures/masque-du-silencieux-icon.jpg",
    "screenshot": "/images/exotiques/armures/masque-du-silencieux.jpg"
   },
@@ -6088,6 +7476,12 @@
    "perk": {
     "nom": "Acupuncture",
     "description": "Les cibles qui subissent des dégâts d'Aiguille arcanique émettent une détonation qui suspend quand elles sont vaincues. Toucher la même cible avec Aiguilles arcaniques ou Tempête d'aiguilles déclenche immédiatement une explosion plus grande et plus puissante. Éliminer des cibles suspendues confère de l'énergie de mêlée. Vos Aiguilles arcaniques sont efficaces contre les Champions bloqueurs."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 24,
+    "saisonNom": "Épisode : Échos",
+    "extension": "La Forme Finale"
    },
    "icon": "/images/exotiques/armures/mataiodoxia-icon.jpg",
    "screenshot": "/images/exotiques/armures/mataiodoxia.jpg"
@@ -6103,6 +7497,12 @@
     "nom": "Maître des forges",
     "description": "Récupérer un Feu follet ou réaliser des frags solaires rapides fait de vous un Maître des forges, ce qui vous permet de rappeler votre Lancer de marteau. Après l'impact sur la cible, rappelez votre marteau à pleine intensité pour réaliser un rappel parfait, causant une explosion de scories. Les rappels parfaits et les Feux follets allongent votre durée de Maître des forges."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 27,
+    "saisonNom": "Saison Restitution",
+    "extension": "Les Confins du Destin"
+   },
    "icon": "/images/exotiques/armures/melas-panoplia-icon.jpg",
    "screenshot": "/images/exotiques/armures/melas-panoplia.jpg"
   },
@@ -6116,6 +7516,12 @@
    "perk": {
     "nom": "Charge à dispersion",
     "description": "Vous obtenez une charge de grenade à dispersion supplémentaire. Active le suivi pour les projectiles de grenade à dispersion. Les frags à la grenade à dispersion créent des projectiles de grenade à dispersion supplémentaires."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 15,
+    "saisonNom": "Saison des Disparus",
+    "extension": "Au-delà de la Lumière"
    },
    "icon": "/images/exotiques/armures/menottes-du-non-etre-icon.jpg",
    "screenshot": "/images/exotiques/armures/menottes-du-non-etre.jpg"
@@ -6131,6 +7537,12 @@
     "nom": "Sérieusement, faites attention",
     "description": "Quand votre bouclier de Charge inflexible est actif, vous gagnez lentement des cumuls de Charge éclair au fil du temps et une meilleure vitesse de préparation des armes. Sprinter sous l'effet d'Amplificateur crée un champ énergisant derrière vous qui confère un boost de vitesse aux alliés proches."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 2,
+    "saisonNom": "La Malédiction d'Osiris",
+    "extension": "La Malédiction d'Osiris"
+   },
    "icon": "/images/exotiques/armures/mk-44-ecartez-vous-icon.jpg",
    "screenshot": "/images/exotiques/armures/mk-44-ecartez-vous.jpg"
   },
@@ -6144,6 +7556,12 @@
    "perk": {
     "nom": "Attrape-toile",
     "description": "Pointe entrelacée peut rebondir sur les Enchevêtrements, les faire exploser et revenir immédiatement. Les Enchevêtrements qui explosent à cause de Pointe entrelacée sont retissés et récupérés par celle-ci. Les prises sans Enchevêtrement restaurent de l'énergie de mêlée supplémentaire."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 27,
+    "saisonNom": "Saison Restitution",
+    "extension": "Les Confins du Destin"
    },
    "icon": "/images/exotiques/armures/moirai-icon.jpg",
    "screenshot": "/images/exotiques/armures/moirai.jpg"
@@ -6159,6 +7577,12 @@
     "nom": "Lien cérébral",
     "description": "Met en surbrillance les cibles prioritaires et améliore la vitesse de régénération de votre attaque de mêlée, de votre Grenade et de votre Faille. Fournit un petit avantage à la statistique d'efficacité aérienne de toutes les armes."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "icon": "/images/exotiques/armures/oeil-dun-autre-monde-icon.jpg",
    "screenshot": "/images/exotiques/armures/oeil-dun-autre-monde.jpg"
   },
@@ -6172,6 +7596,12 @@
    "perk": {
     "nom": "Maille de fantômétal",
     "description": "Après une esquive, recharge toutes vos armes et augmente la vitesse de déplacement et de maniement pendant une courte période."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
    },
    "icon": "/images/exotiques/armures/ombre-du-dragon-icon.jpg",
    "screenshot": "/images/exotiques/armures/ombre-du-dragon.jpg"
@@ -6187,6 +7617,12 @@
     "nom": "Au-delà du voile",
     "description": "Vous gagnez une deuxième bombe fumigène et vous bénéficiez de la résistance aux dégâts quand vous êtes invisible. Lorsque vous rendez un allié invisible, celui-ci bénéficie aussi de la résistance aux dégâts et vous obtenez de l'énergie de mêlée."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 13,
+    "saisonNom": "Saison des Élus",
+    "extension": "Au-delà de la Lumière"
+   },
    "icon": "/images/exotiques/armures/omnioculus-icon.jpg",
    "screenshot": "/images/exotiques/armures/omnioculus.jpg"
   },
@@ -6200,6 +7636,12 @@
    "perk": {
     "nom": "Améliorations hydrauliques",
     "description": "Augmente la distance de glissade et améliore le Saut élevé, le Saut directionnel et le Triple saut. Vous subissez moins de dégâts de la part des cibles lorsque vous êtes en l'air."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
    },
    "icon": "/images/exotiques/armures/p1etin-eu5e5-icon.jpg",
    "screenshot": "/images/exotiques/armures/p1etin-eu5e5.jpg"
@@ -6215,6 +7657,12 @@
     "nom": "Serré",
     "description": "Esquiver recharge instantanément toutes vos armes et améliore la vitesse de rechargement et le maniement pour vous et vos alliés proches. Quand le bonus est actif, les esquives supplémentaires augmentent sa puissance et réinitialisent le compte à rebours, avec un cumul maximum de 5. Infliger des dégâts continus confère de l'énergie de compétence de classe."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 20,
+    "saisonNom": "Saison de la Résistance",
+    "extension": "Éclipse"
+   },
    "icon": "/images/exotiques/armures/pantalon-de-chargeur-rapide-icon.jpg",
    "screenshot": "/images/exotiques/armures/pantalon-de-chargeur-rapide.jpg"
   },
@@ -6228,6 +7676,12 @@
    "perk": {
     "nom": "Étui modifié illégalement",
     "description": "Améliore le sprint, la glissade et l'efficacité aérienne quand vous avez un revolver équipé. Pendant un court moment après avoir dégainé, les revolvers sont prêts plus vite et plus précis. De plus, chaque tir qui touche un combattant augmente les dégâts des revolvers."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
    },
    "icon": "/images/exotiques/armures/pantalon-porte-bonheur-icon.jpg",
    "screenshot": "/images/exotiques/armures/pantalon-porte-bonheur.jpg"
@@ -6243,6 +7697,12 @@
     "nom": "Multiplicateur de force",
     "description": "Les frags de fusil à pompe et de mêlée vous rendent des points de vie. Lorsque vous êtes sous l'effet d'un bonus défensif (Surbouclier abyssal, Amplificateur, Restauration, Armure de givre, Maille tissée), vos fusils à pompe et vos attaques de mêlée infligent des dégâts supplémentaires, et leurs frags prolongent ces bonus. Fournit un avantage moyen à l'efficacité aérienne et à la vitesse de rechargement des fusils à pompe."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 15,
+    "saisonNom": "Saison des Disparus",
+    "extension": "Au-delà de la Lumière"
+   },
    "icon": "/images/exotiques/armures/pas-de-plan-b-icon.jpg",
    "screenshot": "/images/exotiques/armures/pas-de-plan-b.jpg"
   },
@@ -6256,6 +7716,12 @@
    "perk": {
     "nom": "Rapporteur étrange",
     "description": "La vitesse du sprint est améliorée. Au bout de quelques instants de sprint, votre arme équipée est automatiquement rechargée."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
    },
    "icon": "/images/exotiques/armures/pas-transversifs-icon.jpg",
    "screenshot": "/images/exotiques/armures/pas-transversifs.jpg"
@@ -6271,6 +7737,12 @@
     "nom": "Extracteurs abyssaux",
     "description": "Les frags abyssaux augmentent la vitesse de rechargement de l'énergie de compétence. Les combattants affectés par Siphon spirituel sont neutralisés. Éliminer des cibles neutralisées octroie plus de temps aux Extracteurs abyssaux."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "icon": "/images/exotiques/armures/peche-de-nezarec-icon.jpg",
    "screenshot": "/images/exotiques/armures/peche-de-nezarec.jpg"
   },
@@ -6284,6 +7756,12 @@
    "perk": {
     "nom": "Domaine lugubre",
     "description": "Vos tourelles d'Observateur lugubre sont améliorées avec une plus longue portée et sont entourées de cristaux de stase ainsi que d'une tempête. Lorsque vous vous tenez dans la tempête, des projectiles de glace vous sont octroyés sur la durée. Les projectiles de glace s'activent lorsque vous tirez, et appliquent Ralentissement aux cibles qu'ils touchent."
+   },
+   "source": "Secteurs oubliés en solo (Expert et Maîtrise)",
+   "sortie": {
+    "saison": 25,
+    "saisonNom": "Épisode : Revenant",
+    "extension": "La Forme Finale"
    },
    "icon": "/images/exotiques/armures/plastron-de-givre-icon.jpg",
    "screenshot": "/images/exotiques/armures/plastron-de-givre.jpg"
@@ -6299,6 +7777,12 @@
     "nom": "Fusilier volant",
     "description": "L'esquive aérienne recharge toutes vos armes et améliore l'efficacité aérienne des fusils à fusion et des fusils à fusion linéaire. Les frags avec ces armes vous confèrent Radiance. Fournit un avantage moyen à la statistique d'efficacité aérienne des fusils à fusion et fusils à fusion linéaire."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 17,
+    "saisonNom": "Saison des Tourments",
+    "extension": "La Reine Sorcière"
+   },
    "icon": "/images/exotiques/armures/pluie-de-feu-icon.jpg",
    "screenshot": "/images/exotiques/armures/pluie-de-feu.jpg"
   },
@@ -6312,6 +7796,12 @@
    "perk": {
     "nom": "Contre-attaque",
     "description": "En utilisant votre attaque de mêlée cryo-électrique ou en ayant subit une attaque de mêlée, vous pourrez effectuer une contre-attaque puissante qui vous rendra des points de vie."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 6,
+    "saisonNom": "Saison du Vagabond",
+    "extension": "Renégats"
    },
    "icon": "/images/exotiques/armures/poignee-de-main-des-menteurs-icon.jpg",
    "screenshot": "/images/exotiques/armures/poignee-de-main-des-menteurs.jpg"
@@ -6327,6 +7817,12 @@
     "nom": "Étreinte des flammes",
     "description": "Blesser une cible avec une attaque de mêlée applique une puissante corruption, ce qui lui inflige plus de dégâts sur la durée. Éliminer une cible affectée par la corruption répand la contamination. Fournit un avantage moyen à la statistique d'efficacité aérienne de toutes les Armes du malheur."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 12,
+    "saisonNom": "Saison de la Traque",
+    "extension": "Au-delà de la Lumière"
+   },
    "icon": "/images/exotiques/armures/poignee-necrotique-icon.jpg",
    "screenshot": "/images/exotiques/armures/poignee-necrotique.jpg"
   },
@@ -6340,6 +7836,12 @@
    "perk": {
     "nom": "Éclipse ailée",
     "description": "Éliminez des cibles pour charger des cages de mites loyales qui voleront en direction des cibles ou alliés proches. : lancez la cage de mites loyales afin de les libérer à l'impact. Lorsqu'elles atteignent des cibles, les mites provoquent une explosion aveuglante. Lorsqu'elles atteignent des alliés, les mites leur confèrent un surbouclier abyssal."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 22,
+    "saisonNom": "Saison de la Sorcière",
+    "extension": "Éclipse"
    },
    "icon": "/images/exotiques/armures/poignes-du-garde-mite-icon.jpg",
    "screenshot": "/images/exotiques/armures/poignes-du-garde-mite.jpg"
@@ -6355,6 +7857,12 @@
     "nom": "Étoffe des cauchemars",
     "description": "Les frags par attaque de mêlée chargée et par coup de grâce confèrent Étoffe des cauchemars, ce qui améliore le maniement et l'efficacité aérienne. Quand cet attribut est actif, les armes que vous venez de dégainer infligent plus de dégâts et confèrent Étoffe des cauchemars en cas de frag. Obtenir Étoffe des cauchemars recharge toutes les armes rangées."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 3,
+    "saisonNom": "Résurgence",
+    "extension": "L'Esprit tutélaire"
+   },
    "icon": "/images/exotiques/armures/poings-dahamkara-hermetiques-icon.jpg",
    "screenshot": "/images/exotiques/armures/poings-dahamkara-hermetiques.jpg"
   },
@@ -6368,6 +7876,12 @@
    "perk": {
     "nom": "Profondeurs du champ crépusculaire",
     "description": "Augmente considérablement le rayon d'effet de vos grenades à champ crépusculaire.Les alliés à l'intérieur du champ crépusculaire obtiennent Armure de givre, et les cibles à l'intérieur de la zone infligent des dégâts réduits."
+   },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 16,
+    "saisonNom": "Saison des Réincarnés",
+    "extension": "La Reine Sorcière"
    },
    "icon": "/images/exotiques/armures/poings-du-renouveau-icon.jpg",
    "screenshot": "/images/exotiques/armures/poings-du-renouveau.jpg"
@@ -6383,6 +7897,12 @@
     "nom": "Danger proche",
     "description": "Les frags ou les tirs de précision de l'arme ont une chance de charger un micro-missile cinétique de l'Exode. Activer votre compétence de classe tire des micro-missiles de l'Exode chargés. Infliger des dégâts avec des micro-missiles de l'Exode augmente temporairement les dégâts que vous infligez avec les autres micro-missiles et les lance-roquettes."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 24,
+    "saisonNom": "Épisode : Échos",
+    "extension": "La Forme Finale"
+   },
    "icon": "/images/exotiques/armures/propulsion-dangereuse-icon.jpg",
    "screenshot": "/images/exotiques/armures/propulsion-dangereuse.jpg"
   },
@@ -6396,6 +7916,12 @@
    "perk": {
     "nom": "Étui mécha",
     "description": "Quand vous maniez un pistolet-mitrailleur, le maniement, l'efficacité aérienne et le mouvement sont améliorés. Plus vous restez sur la cible, plus les dégâts contre les combattants augmentent. Les pistolets-mitrailleurs se rechargent quand vous les rangez."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
    },
    "icon": "/images/exotiques/armures/protecteurs-de-paix-icon.jpg",
    "screenshot": "/images/exotiques/armures/protecteurs-de-paix.jpg"
@@ -6411,6 +7937,12 @@
     "nom": "Harnais de fusion",
     "description": "Les grenades à fusion ont une charge supplémentaire et se rechargent avec les dégâts des armes renforcées. Les frags à l'arme renforcée fournissent plus d'énergie. Éliminer des cibles avec des grenades à fusion octroient de l'énergie de Faille."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "icon": "/images/exotiques/armures/protocole-de-feu-stellaire-icon.jpg",
    "screenshot": "/images/exotiques/armures/protocole-de-feu-stellaire.jpg"
   },
@@ -6424,6 +7956,12 @@
    "perk": {
     "nom": "Amour du combat",
     "description": "Les frags et les assistances que vous effectuez en vous tenant à l'intérieur de votre Source de radiance vous renvoient de l'énergie de Super."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
    },
    "icon": "/images/exotiques/armures/protocole-du-phenix-icon.jpg",
    "screenshot": "/images/exotiques/armures/protocole-du-phenix.jpg"
@@ -6439,6 +7977,12 @@
     "nom": "Capteur intégré amélioré",
     "description": "Fournit un radar quand vous visez. Améliore la résolution de votre radar quand vous êtes en position accroupie. Marque visuellement les ennemis ciblés. Inflige davantage de dégâts aux ennemis ciblés qui ont peu de points de vie. Fournit un petit avantage à la statistique d'efficacité aérienne de toutes les armes."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "icon": "/images/exotiques/armures/radar-a-decerebres-icon.jpg",
    "screenshot": "/images/exotiques/armures/radar-a-decerebres.jpg"
   },
@@ -6452,6 +7996,12 @@
    "perk": {
     "nom": "Matrice de probabilité",
     "description": "Les capacités d'enchaînement des grenades à répercussions sont améliorées et celles-ci infligent une Secousse aux cibles touchées. Infliger des dégâts aux combattants avec Secousse ou appliquer Secousse aux cibles permet de récupérer de l'énergie de grenade à répercussions supplémentaire."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
    },
    "icon": "/images/exotiques/armures/rapiere-des-chanceux-icon.jpg",
    "screenshot": "/images/exotiques/armures/rapiere-des-chanceux.jpg"
@@ -6467,6 +8017,12 @@
     "nom": "Esprit du dragon",
     "description": "Vos armes sont prêtes plus rapidement et sont plus stables. Utiliser votre compétence de classe améliore temporairement ce bonus, recharge votre arme équipée à partir des réserves."
    },
+   "source": "Exploration du Cœur pâle",
+   "sortie": {
+    "saison": 24,
+    "saisonNom": "Épisode : Échos",
+    "extension": "La Forme Finale"
+   },
    "icon": "/images/exotiques/armures/relativisme-icon.jpg",
    "screenshot": "/images/exotiques/armures/relativisme.jpg"
   },
@@ -6480,6 +8036,12 @@
    "perk": {
     "nom": "Barricade d'assaut",
     "description": "Vous et vos alliés pouvez tirer à travers votre Barricade imposante. Votre Barricade imposante subit plus de dégâts des autres Gardiens."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 10,
+    "saisonNom": "Saison des Dignes",
+    "extension": "Bastion des Ombres"
    },
    "icon": "/images/exotiques/armures/remparts-de-citan-icon.jpg",
    "screenshot": "/images/exotiques/armures/remparts-de-citan.jpg"
@@ -6495,6 +8057,12 @@
     "nom": "Marteau des dieux",
     "description": "Éliminer des cibles avec votre attaque de mêlée Coup foudroyant restaure votre énergie de mêlée. Les cibles près de vous quand vous utilisez Coup foudroyant subissent la foudre et les Secousses. Être sous l'effet d'Amplificateur augmente les dégâts causés par les éclairs."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 18,
+    "saisonNom": "Saison du Butin",
+    "extension": "La Reine Sorcière"
+   },
    "icon": "/images/exotiques/armures/renfort-de-canon-a-contact-ponctuel-icon.jpg",
    "screenshot": "/images/exotiques/armures/renfort-de-canon-a-contact-ponctuel.jpg"
   },
@@ -6508,6 +8076,12 @@
    "perk": {
     "nom": "Culte de la force",
     "description": "Vous vous spécialisez dans le châtiment de combattants puissants afin qu'ils ne puissent pas blesser vos alliés."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 2,
+    "saisonNom": "La Malédiction d'Osiris",
+    "extension": "La Malédiction d'Osiris"
    },
    "icon": "/images/exotiques/armures/resilience-des-eons-icon.jpg",
    "screenshot": "/images/exotiques/armures/resilience-des-eons.jpg"
@@ -6523,6 +8097,12 @@
     "nom": "Piratage du faucon",
     "description": "Les frags de précision réduisent le délai de récupération de votre Super. Modifie le Pistolet d'or pour qu'il tire une seule balle à hauts dégâts. Les cibles éliminées par ce tir explosent et vous confèrent de l'énergie de Super."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
+   },
    "icon": "/images/exotiques/armures/rodeur-nocturne-icon.jpg",
    "screenshot": "/images/exotiques/armures/rodeur-nocturne.jpg"
   },
@@ -6536,6 +8116,12 @@
    "perk": {
     "nom": "Sceau du seigneur de guerre",
     "description": "Les frags de mêlée et avec coup de grâce augmentent les dégâts de mêlée. Lorsque les cumuls sont au maximum, votre vitesse de rechargement de l'attaque de mêlée est largement augmentée pendant un court moment."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
    },
    "icon": "/images/exotiques/armures/ruse-de-lhiver-icon.jpg",
    "screenshot": "/images/exotiques/armures/ruse-de-lhiver.jpg"
@@ -6551,6 +8137,12 @@
     "nom": "La Danse",
     "description": "Augmente modérément l'efficacité aérienne et la mobilité sans viser, ainsi que la portée et la précision des armes à munitions principales. Les frags avec des armes à munitions principales renvoient de l'énergie d'esquive qui, une fois pleine, peut surcharger pour créer des charges supplémentaires."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 15,
+    "saisonNom": "Saison des Disparus",
+    "extension": "Au-delà de la Lumière"
+   },
    "icon": "/images/exotiques/armures/saltimbanque-radieux-icon.jpg",
    "screenshot": "/images/exotiques/armures/saltimbanque-radieux.jpg"
   },
@@ -6564,6 +8156,12 @@
    "perk": {
     "nom": "Nouveaux tours",
     "description": "Gagnez une charge supplémentaire de grenade à ricochets. Les dégâts de cette grenade confèrent une Charge éclair et le gain de Charge éclair confère de l'énergie de grenade à ricochets. Quand la Charge éclair est prête, vous soignez les alliés proches et améliorez votre prochaine grenade à ricochets."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 2,
+    "saisonNom": "La Malédiction d'Osiris",
+    "extension": "La Malédiction d'Osiris"
    },
    "icon": "/images/exotiques/armures/serment-de-shinobu-icon.jpg",
    "screenshot": "/images/exotiques/armures/serment-de-shinobu.jpg"
@@ -6579,6 +8177,12 @@
     "nom": "Esprit de nécrose",
     "description": "Blesser une cible avec une attaque de mêlée applique une puissante corruption. Éliminer une cible affectée par la corruption répand la contamination."
    },
+   "source": "Exploration du Cœur pâle",
+   "sortie": {
+    "saison": 24,
+    "saisonNom": "Épisode : Échos",
+    "extension": "La Forme Finale"
+   },
    "icon": "/images/exotiques/armures/solipsisme-icon.jpg",
    "screenshot": "/images/exotiques/armures/solipsisme.jpg"
   },
@@ -6592,6 +8196,12 @@
    "perk": {
     "nom": "La Quatrième Magie",
     "description": "Les frags effectués avec des armes dont le type de dégâts correspond à votre grenade vous confèrent Agonie, qui procure un bonus de dégâts de grenade ainsi que de l'énergie de grenade. Lorsque vous lancez une grenade et qu'Agonie est activé, l'énergie de grenade des alliés à proximité se recharge nettement plus rapidement pendant une courte durée."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 3,
+    "saisonNom": "Résurgence",
+    "extension": "L'Esprit tutélaire"
    },
    "icon": "/images/exotiques/armures/sourcil-de-verite-icon.jpg",
    "screenshot": "/images/exotiques/armures/sourcil-de-verite.jpg"
@@ -6607,6 +8217,12 @@
     "nom": "Cisailles aux doigts",
     "description": "Obtenez un deuxième couteau par charge. Les frags au couteau de lancer confèrent un bonus de dégâts cumulés temporaire aux couteaux successifs. Esquive du parieur renouvelle le compte à rebours du bonus."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 3,
+    "saisonNom": "Résurgence",
+    "extension": "L'Esprit tutélaire"
+   },
    "icon": "/images/exotiques/armures/spathe-ophidienne-icon.jpg",
    "screenshot": "/images/exotiques/armures/spathe-ophidienne.jpg"
   },
@@ -6620,6 +8236,12 @@
    "perk": {
     "nom": "Proximité suffisante",
     "description": "Infliger des dégâts aux cibles avec Extension du chaos allonge sa durée. Ramasser des Pistes ioniques octroie de l'énergie pour Extension du chaos. Sprinter quand vous êtes proche du maximum de Charge éclair vous donnera des cumuls de charge au fil du temps."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
    },
    "icon": "/images/exotiques/armures/stabilisateurs-de-geomagnetisme-icon.jpg",
    "screenshot": "/images/exotiques/armures/stabilisateurs-de-geomagnetisme.jpg"
@@ -6635,6 +8257,12 @@
     "nom": "Esprit de rupture",
     "description": "Les frags de mêlée chargée ou de coup de grâce déclenchent une explosion destructrice."
    },
+   "source": "Exploration du Cœur pâle",
+   "sortie": {
+    "saison": 24,
+    "saisonNom": "Épisode : Échos",
+    "extension": "La Forme Finale"
+   },
    "icon": "/images/exotiques/armures/stoicisme-icon.jpg",
    "screenshot": "/images/exotiques/armures/stoicisme.jpg"
   },
@@ -6648,6 +8276,12 @@
    "perk": {
     "nom": "Renforcements biotiques",
     "description": "En cas d'encerclement, les dégâts de mêlée et de Super sont augmentés, et la vitesse de rechargement et le maniement d'arme sont améliorés."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
    },
    "icon": "/images/exotiques/armures/synthoceps-icon.jpg",
    "screenshot": "/images/exotiques/armures/synthoceps.jpg"
@@ -6663,6 +8297,12 @@
     "nom": "Cœurs de glace",
     "description": "Les cibles gelées par votre Super Courroux de l'hiver subissent plus de dégâts de Brisure. Les alliés à portée de l'onde de choc de votre Courroux de l'hiver et de votre Pulsation de givre gagnent une Armure de givre et font plus de dégâts avec les armes stasiques. Octroyer ces bonus aux alliés vous confère de l'énergie de Super."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 20,
+    "saisonNom": "Saison de la Résistance",
+    "extension": "Éclipse"
+   },
    "icon": "/images/exotiques/armures/tisse-courroux-daiguille-de-glace-icon.jpg",
    "screenshot": "/images/exotiques/armures/tisse-courroux-daiguille-de-glace.jpg"
   },
@@ -6676,6 +8316,12 @@
    "perk": {
     "nom": "Traqueur impitoyable",
     "description": "Infliger des dégâts à un combattant puissant ou à un Gardien avec une compétence augmente temporairement les dégâts d'arme du même type. Éliminer la cible marquée avec des dégâts correspondants à l'élément permet de créer un objet élémentaire."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 1,
+    "saisonNom": "Lancement de Destiny 2",
+    "extension": "La Guerre rouge"
    },
    "icon": "/images/exotiques/armures/traqueur-dennemi-icon.jpg",
    "screenshot": "/images/exotiques/armures/traqueur-dennemi.jpg"
@@ -6691,6 +8337,12 @@
     "nom": "Garde ursine",
     "description": "Déplacez-vous plus vite lorsque vous parez avec Bouclier de Sentinelle ou le bouclier d'Indestructible. Les dégâts bloqués avec Bouclier de Sentinelle sont convertis en énergie de Super, et les dégâts bloqués avec le bouclier d'Indestructible sont convertis en énergie de grenade."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "icon": "/images/exotiques/armures/ursa-furiosa-icon.jpg",
    "screenshot": "/images/exotiques/armures/ursa-furiosa.jpg"
   },
@@ -6704,6 +8356,12 @@
    "perk": {
     "nom": "Chaud bouillant",
     "description": "Les grenades à fusion sont lancées plus rapidement, explosent à l'impact et étourdissent les Champions implacables. Les frags par grenade à fusion confèrent de l'énergie de grenade."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 3,
+    "saisonNom": "Résurgence",
+    "extension": "L'Esprit tutélaire"
    },
    "icon": "/images/exotiques/armures/veillee-de-cendre-icon.jpg",
    "screenshot": "/images/exotiques/armures/veillee-de-cendre.jpg"
@@ -6719,6 +8377,12 @@
     "nom": "Culte de la force",
     "description": "Vous vous spécialisez dans le châtiment de combattants puissants afin qu'ils ne puissent pas blesser vos alliés."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 2,
+    "saisonNom": "La Malédiction d'Osiris",
+    "extension": "La Malédiction d'Osiris"
+   },
    "icon": "/images/exotiques/armures/velocite-des-eons-icon.jpg",
    "screenshot": "/images/exotiques/armures/velocite-des-eons.jpg"
   },
@@ -6732,6 +8396,12 @@
    "perk": {
     "nom": "Mobilité salvatrice",
     "description": "Avec Saut éclair équipé, dans les airs pour réaliser un Saut éclair. Celui-ci confère des munitions volatiles. Le saut va plus loin, rend les cibles proches volatiles, et a une récupération plus courte. Lorsque votre Super Distorsion Nova est actif, la téléportation ne consomme pas d'énergie de Super. Fournit un avantage moyen à l'efficacité aérienne de toutes les armes."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 7,
+    "saisonNom": "Saison de l'Opulence",
+    "extension": "Renégats"
    },
    "icon": "/images/exotiques/armures/verset-de-lastrocyte-icon.jpg",
    "screenshot": "/images/exotiques/armures/verset-de-lastrocyte.jpg"
@@ -6747,6 +8417,12 @@
     "nom": "Assassin itinérant",
     "description": "Chaque tir ou frag de Lames spectrales que vous faites avant de devenir invisible restaure plus d'énergie de Super. Sortir de votre invisibilité lorsque vous êtes à proximité d'une cible crée un nuage de fumée affaiblissante autour de vous."
    },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 4,
+    "saisonNom": "Saison des hors-la-loi",
+    "extension": "Renégats"
+   },
    "icon": "/images/exotiques/armures/veste-de-gwishin-icon.jpg",
    "screenshot": "/images/exotiques/armures/veste-de-gwishin.jpg"
   },
@@ -6761,6 +8437,12 @@
     "nom": "La voix perdue",
     "description": "Les grenades de soin font apparaître une Tourelle réparatrice. Soigner des alliés fait parfois apparaître un orbe de puissance."
    },
+   "source": "Concentration d'armure exotique",
+   "sortie": {
+    "saison": 24,
+    "saisonNom": "Épisode : Échos",
+    "extension": "La Forme Finale"
+   },
    "icon": "/images/exotiques/armures/vision-du-guide-icon.jpg",
    "screenshot": "/images/exotiques/armures/vision-du-guide.jpg"
   },
@@ -6774,6 +8456,12 @@
    "perk": {
     "nom": "Insatiable",
     "description": "Activer votre Super régénère les points de vie et l'énergie de mêlée, de grenade et de Faille pour vous et vos alliés proches. Lorsque votre Super prend fin, vos régénérations de mêlée et de grenade sont considérablement augmentées pendant un moment."
+   },
+   "source": "Engrammes exotiques ; récompense extrêmement rare de destinations.",
+   "sortie": {
+    "saison": 3,
+    "saisonNom": "Résurgence",
+    "extension": "L'Esprit tutélaire"
    },
    "icon": "/images/exotiques/armures/voile-dapotheose-icon.jpg",
    "screenshot": "/images/exotiques/armures/voile-dapotheose.jpg"

@@ -1,0 +1,282 @@
+import { useMemo, useRef, useState, useEffect } from 'react';
+import { Link, useNavigate } from 'react-router';
+import { altText, CLASSES, classLabel, coverPiece, fold, pieceLabel, type ClassKey } from '../lib/data';
+import { ARMORS, ELEMENT_COLORS, sortieLabel, suggestCombo, WEAPON_TYPES, WEAPONS, type ExoticArmor, type ExoticWeapon } from '../lib/exotics';
+import { ACTIVITIES, DOCTRINES, quizResult, STYLES, type ActivityKey, type Doctrine, type Pick, type QuizAnswers, type StyleKey } from '../lib/quiz';
+import { loadoutFor } from '../lib/artifact';
+import { availabilityOf, STATUS_COLOR } from '../lib/availability';
+import { EMPTY_SLOTS, useDraft, useGuardian, useOwnedExotics } from '../hooks/useStore';
+import { useLocalStorage } from '../hooks/useLocalStorage';
+import { PageHeader } from '../components/Layout';
+import { ArmorImage } from '../components/ArmorImage';
+import { LegendaryList } from '../components/BuildBits';
+import { FamilyBadge } from '../components/Badges';
+import { Icon } from '../components/Icon';
+
+interface Draft { classe: ClassKey | null; doctrine: Doctrine | null; activite: ActivityKey | null; style: StyleKey | null; arme: string | null | undefined }
+const EMPTY: Draft = { classe: null, doctrine: null, activite: null, style: null, arme: undefined };
+const STEPS = ['Classe', 'Doctrine', 'Activité', 'Style', "Type d'arme", 'Tes exotiques'] as const;
+const DOCTRINE_COLOR: Record<string, string> = { ...ELEMENT_COLORS, Prismatique: '#F2A6E8' };
+
+/** Questionnaire « Où trouver » : quelques questions, puis un build complet et où trouver chaque pièce. */
+export function QuizPage() {
+  const { guardian } = useGuardian();
+  const [draft, setDraft] = useLocalStorage<Draft>('d2a:questionnaire', { ...EMPTY, classe: guardian });
+  const [step, setStep] = useState(0);
+  const [done, setDone] = useState(false);
+  const headingRef = useRef<HTMLHeadingElement>(null);
+  useEffect(() => { headingRef.current?.focus(); }, [step, done]);
+
+  const set = (patch: Partial<Draft>, next = true) => { setDraft({ ...draft, ...patch }); if (next) setStep((s) => Math.min(s + 1, STEPS.length - 1)); };
+  const answered = [draft.classe, draft.doctrine, draft.activite, draft.style, draft.arme !== undefined, true];
+  const complete = answered.every(Boolean);
+
+  if (done && complete) {
+    return (
+      <div className="mx-auto max-w-[1200px] px-4 py-8 sm:px-6 sm:py-10">
+        <Results draft={draft as Required<Draft>} headingRef={headingRef} onEdit={(s) => { setStep(s); setDone(false); }} />
+      </div>
+    );
+  }
+
+  return (
+    <div className="mx-auto max-w-[900px] px-4 py-8 sm:px-6 sm:py-10">
+      <PageHeader eyebrow="Où trouver" title="Ton build en 6 questions">
+        Réponds à quelques questions : on te propose les exotiques, les armes et armures légendaires et l'artefact qui vont ensemble, et surtout où les trouver.
+      </PageHeader>
+
+      <ol className="mb-6 flex flex-wrap gap-1.5" aria-label="Étapes">
+        {STEPS.map((s, i) => (
+          <li key={s}>
+            <button type="button" onClick={() => setStep(i)} aria-current={i === step ? 'step' : undefined}
+              className={`rounded-full border px-3 py-1 text-xs font-semibold ${i === step ? 'border-gold text-gold' : answered[i] && i < STEPS.length - 1 ? 'border-[#5FD3A6]/60 text-[#5FD3A6]' : 'border-line text-ink-3'}`}>
+              {i + 1}. {s}
+            </button>
+          </li>
+        ))}
+      </ol>
+
+      <section className="panel flex flex-col gap-4 p-5" aria-labelledby="question">
+        <h2 id="question" ref={headingRef} tabIndex={-1} className="text-2xl font-bold outline-none">
+          {['Quelle est ta classe ?', 'Quelle doctrine (sous-classe) joues-tu ?', 'Où veux-tu jouer surtout ?', 'Quel style te plaît ?', "Quel type d'arme préfères-tu ?", 'Quels exotiques as-tu déjà ?'][step]}
+        </h2>
+
+        {step === 0 && (
+          <Choices value={draft.classe} onPick={(v) => set({ classe: v as ClassKey })} options={CLASSES.map((c) => ({ key: c.key, label: c.label }))} />
+        )}
+        {step === 1 && (
+          <Choices value={draft.doctrine} onPick={(v) => set({ doctrine: v as Doctrine })}
+            options={DOCTRINES.map((d) => ({ key: d, label: d, color: DOCTRINE_COLOR[d], hint: d === 'Prismatique' ? 'Mélange de Lumière et de Ténèbres' : undefined }))} />
+        )}
+        {step === 2 && (
+          <Choices value={draft.activite} onPick={(v) => set({ activite: v as ActivityKey })} options={ACTIVITIES.map((a) => ({ key: a.key, label: a.label, hint: a.hint }))} />
+        )}
+        {step === 3 && (
+          <Choices value={draft.style} onPick={(v) => set({ style: v as StyleKey })} options={STYLES.map((s) => ({ key: s.key, label: s.label, hint: s.hint }))} />
+        )}
+        {step === 4 && (
+          <Choices value={draft.arme === null ? '_' : draft.arme ?? null} onPick={(v) => set({ arme: v === '_' ? null : v })}
+            options={[{ key: '_', label: 'Peu importe', hint: 'On choisit pour toi' }, ...WEAPON_TYPES.map((t) => ({ key: t, label: t }))]} small />
+        )}
+        {step === 5 && draft.classe && <OwnedPicker classe={draft.classe} />}
+
+        <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4">
+          <button type="button" className="btn btn-ghost" disabled={step === 0} onClick={() => setStep(step - 1)}>Retour</button>
+          {step < STEPS.length - 1 ? (
+            <button type="button" className="btn btn-ghost" disabled={!answered[step]} onClick={() => setStep(step + 1)}>Suivant <Icon name="arrowRight" size={16} /></button>
+          ) : (
+            <button type="button" className="btn btn-primary" disabled={!complete} onClick={() => setDone(true)}>
+              {complete ? 'Voir mon build' : 'Il manque des réponses'} <Icon name="arrowRight" size={16} />
+            </button>
+          )}
+        </div>
+      </section>
+      <button type="button" className="mt-3 text-xs text-ink-3 underline underline-offset-2 hover:text-gold" onClick={() => { setDraft({ ...EMPTY, classe: guardian }); setStep(0); }}>Recommencer</button>
+    </div>
+  );
+}
+
+function Choices({ options, value, onPick, small = false }: { options: { key: string; label: string; hint?: string; color?: string }[]; value: string | null; onPick: (k: string) => void; small?: boolean }) {
+  return (
+    <ul className={`grid gap-2 ${small ? 'grid-cols-2 sm:grid-cols-3' : 'sm:grid-cols-2'}`}>
+      {options.map((o) => (
+        <li key={o.key}>
+          <button type="button" aria-pressed={value === o.key} onClick={() => onPick(o.key)}
+            className={`flex h-full w-full flex-col items-start rounded-lg border px-4 text-left transition-colors ${small ? 'py-2' : 'py-3'} ${value === o.key ? 'border-gold bg-surface-2' : 'border-line bg-bg/40 hover:border-ink-3/50'}`}>
+            <span className="flex items-center gap-2 font-display text-lg font-bold" style={o.color ? { color: o.color } : undefined}>
+              {o.color && <span className="h-2.5 w-2.5 rotate-45" style={{ background: o.color }} aria-hidden="true" />}{o.label}
+            </span>
+            {o.hint && <span className="text-xs text-ink-3">{o.hint}</span>}
+          </button>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** Cocher les exotiques possédés (enregistré dans le navigateur). */
+function OwnedPicker({ classe }: { classe: ClassKey }) {
+  const { owned, toggle, setOwned } = useOwnedExotics();
+  const [q, setQ] = useState('');
+  const [kind, setKind] = useState<'armures' | 'armes'>('armures');
+  const list: (ExoticArmor | ExoticWeapon)[] = kind === 'armures' ? ARMORS.filter((a) => a.classe === classe) : WEAPONS;
+  const shown = list.filter((x) => !q || fold(`${x.nom} ${x.nomEn ?? ''}`).includes(fold(q)));
+  const mine = list.filter((x) => owned.includes(x.slug)).length;
+  return (
+    <div className="flex flex-col gap-3">
+      <p className="text-sm text-ink-2">Facultatif : coche ceux que tu as déjà (regarde tes Collections en jeu). Le build les utilisera en priorité, et te dira lesquels aller chercher. Tu peux passer cette étape.</p>
+      <div className="flex flex-wrap items-center gap-2">
+        {(['armures', 'armes'] as const).map((k) => (
+          <button key={k} type="button" className="chip" aria-pressed={kind === k} onClick={() => setKind(k)}>{k === 'armures' ? `Armures (${classLabel(classe)})` : 'Armes'}</button>
+        ))}
+        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Chercher un exotique…" aria-label="Chercher un exotique" className="input h-9 min-w-0 flex-1 basis-48" />
+        <span className="text-xs text-ink-3">{mine} coché{mine > 1 ? 's' : ''}</span>
+        {mine > 0 && <button type="button" className="text-xs text-ink-3 underline" onClick={() => setOwned(owned.filter((s) => !list.some((x) => x.slug === s)))}>Tout décocher</button>}
+      </div>
+      <ul className="grid max-h-[420px] grid-cols-1 gap-1.5 overflow-y-auto pr-1 sm:grid-cols-2 md:grid-cols-3">
+        {shown.map((x) => {
+          const on = owned.includes(x.slug);
+          return (
+            <li key={x.slug}>
+              <button type="button" aria-pressed={on} onClick={() => toggle(x.slug)}
+                className={`flex w-full items-center gap-2 rounded-md border p-1.5 text-left text-sm ${on ? 'border-[#5FD3A6] bg-[#5FD3A6]/10' : 'border-line hover:border-ink-3/50'}`}>
+                {x.icon && <img src={x.icon} alt="" className="h-8 w-8 shrink-0 rounded" loading="lazy" />}
+                <span className="min-w-0 flex-1 leading-tight">{x.nom}</span>
+                <span aria-hidden="true" className={on ? 'text-[#5FD3A6]' : 'text-ink-3'}>{on ? '✓' : '+'}</span>
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
+
+function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headingRef: React.RefObject<HTMLHeadingElement | null>; onEdit: (step: number) => void }) {
+  const { owned } = useOwnedExotics();
+  const ans: QuizAnswers = { classe: draft.classe!, doctrine: draft.doctrine!, activite: draft.activite!, style: draft.style!, arme: draft.arme ?? null, possedes: owned };
+  const r = useMemo(() => quizResult(ans), [JSON.stringify(ans)]); // eslint-disable-line react-hooks/exhaustive-deps
+  const [, setBuilder] = useDraft();
+  const navigate = useNavigate();
+  const combo = r.armure ? suggestCombo(r.sets.map((s) => ({ set: s.set, score: 1, reasons: [] })), { armor: r.armure.item, score: 1, reasons: [], element: null }) : null;
+  const cls = ans.classe;
+  const style = STYLES.find((s) => s.key === ans.style)!;
+  const act = ACTIVITIES.find((a) => a.key === ans.activite)!;
+
+  const openBuilder = () => {
+    if (!combo) return;
+    setBuilder({ classe: cls, slots: { ...EMPTY_SLOTS, ...combo.slots }, exotique: r.armure?.item.slug ?? null, arme: r.armeExo?.item.slug ?? null });
+    navigate('/builder');
+  };
+
+  return (
+    <div className="flex flex-col gap-8">
+      <div className="flex flex-col gap-2">
+        <p className="label text-gold">Où trouver · ton build</p>
+        <h1 ref={headingRef} tabIndex={-1} className="text-4xl leading-none font-bold outline-none sm:text-5xl">{classLabel(cls)} {ans.doctrine}</h1>
+        <p className="flex flex-wrap gap-2 text-sm text-ink-2">
+          {[
+            { t: act.label, s: 2 }, { t: style.label, s: 3 }, { t: ans.arme ?? "Type d'arme : peu importe", s: 4 }, { t: `${owned.length} exotique${owned.length > 1 ? 's' : ''} coché${owned.length > 1 ? 's' : ''}`, s: 5 },
+          ].map((x) => (
+            <button key={x.s} type="button" className="chip" onClick={() => onEdit(x.s)} title="Modifier cette réponse">{x.t} <Icon name="edit" size={12} /></button>
+          ))}
+          <button type="button" className="chip" onClick={() => onEdit(0)}>Modifier les réponses</button>
+        </p>
+      </div>
+
+      {/* Exotiques */}
+      <section aria-labelledby="res-exo" className="flex flex-col gap-3">
+        <h2 id="res-exo" className="text-3xl font-bold">1. Tes exotiques</h2>
+        <div className="grid gap-3 md:grid-cols-2">
+          <ExoCard title="Armure exotique" pick={r.armure} kind="armure" />
+          <ExoCard title="Arme exotique" pick={r.armeExo} kind="arme" />
+        </div>
+        {(r.armureAObtenir || r.armeExoAObtenir) && (
+          <>
+            <h3 className="mt-2 text-xl font-bold">À aller chercher ensuite</h3>
+            <div className="grid gap-3 md:grid-cols-2">
+              {r.armureAObtenir && <ExoCard title="Armure exotique encore meilleure" pick={r.armureAObtenir} kind="armure" />}
+              {r.armeExoAObtenir && <ExoCard title="Arme exotique encore meilleure" pick={r.armeExoAObtenir} kind="arme" />}
+            </div>
+          </>
+        )}
+      </section>
+
+      {/* Armes légendaires */}
+      <section aria-labelledby="res-leg">
+        <h2 id="res-leg" className="mb-1 text-3xl font-bold">2. Armes légendaires et où les trouver</h2>
+        <p className="mb-3 text-sm text-ink-3">Armes propres à un raid, un donjon ou une Conquête{r.legendairesType ? ` (${r.legendairesType.toLowerCase()})` : ", d'autres types que ton arme exotique pour compléter"}{r.element ? `, de préférence ${r.element}` : ''}.</p>
+        <LegendaryList weapons={r.legendaires} empty={ans.activite === 'pvp' ? "Pour le JcJ, les armes de la Bannière de Fer et du Jugement d'Osiris ne sont pas encore répertoriées ici : regarde les vendeurs à la Tour." : 'Aucune arme de raid, donjon ou Conquête ne correspond à ces réponses.'} />
+      </section>
+
+      {/* Sets */}
+      <section aria-labelledby="res-sets">
+        <h2 id="res-sets" className="mb-3 text-3xl font-bold">3. Armures légendaires et où les trouver</h2>
+        <ol className="grid gap-3 md:grid-cols-2">
+          {r.sets.map(({ set: s, reasons }) => {
+            const { piece, img } = coverPiece(s.slug, cls);
+            const av = availabilityOf(s);
+            return (
+              <li key={s.slug}>
+                <Link to={`/sets/${s.slug}?classe=${cls}`} className="group panel flex h-full gap-3 p-3 transition-colors hover:border-ink-3/40">
+                  <ArmorImage src={img?.screenshot} alt={altText(s.nom, piece, cls)} ratio="aspect-[4/3]" className="w-28 shrink-0 rounded-md" />
+                  <div className="min-w-0">
+                    <FamilyBadge family={s.family} />
+                    <p className="font-display text-lg leading-tight font-bold group-hover:text-gold">{s.nom}</p>
+                    <p className="text-xs text-ink-2">Où : {av.where}</p>
+                    <p className="text-xs font-semibold" style={{ color: STATUS_COLOR[av.status] }}>{av.short}</p>
+                    <p className="mt-1 text-xs text-ink-3">{s.bonus4Fr} : {s.bonus4_effet}</p>
+                    {reasons.length > 0 && <p className="mt-1 text-xs text-[#5FD3A6]">Pourquoi : {reasons.slice(0, 2).join(' ; ')}.</p>}
+                  </div>
+                </Link>
+              </li>
+            );
+          })}
+        </ol>
+      </section>
+
+      {/* Artefact */}
+      {r.artefact && (
+        <section aria-labelledby="res-art" className="panel flex flex-col gap-3 p-5">
+          <h2 id="res-art" className="text-3xl font-bold">4. Artefact</h2>
+          <div className="flex items-center gap-3">
+            {r.artefact.artifact.icon && <img src={r.artefact.artifact.icon} alt="" className="h-12 w-12 rounded border border-line" />}
+            <div>
+              <p className="font-display text-xl font-bold">{r.artefact.artifact.nom}{r.artefact.artifact.actif && <span className="ml-2 text-xs text-gold">actif sur ton compte</span>}</p>
+              <p className="text-xs text-ink-3">{r.artefact.artifact.origine}</p>
+            </div>
+          </div>
+          <p className="text-sm text-ink-2">Attributs à activer : {loadoutFor(r.artefact).flat().map((s) => s.mod.nom).join(', ')}.</p>
+          <Link to={`/artefact?a=${r.artefact.artifact.slug}${r.element ? `&element=${encodeURIComponent(r.element)}` : ''}`} className="text-sm font-semibold text-gold underline-offset-2 hover:underline">Voir la grille de l'artefact</Link>
+        </section>
+      )}
+
+      {combo && (
+        <button type="button" className="btn btn-primary self-start" onClick={openBuilder}>
+          Ouvrir ce build dans le constructeur <Icon name="arrowRight" size={16} />
+        </button>
+      )}
+      <p className="text-xs text-ink-3">Conseils calculés à partir des textes du jeu et de tes réponses : une base pour démarrer vite, pas un classement méta. Tes exotiques cochés restent enregistrés dans ce navigateur.</p>
+    </div>
+  );
+}
+
+function ExoCard<T extends ExoticArmor | ExoticWeapon>({ title, pick, kind }: { title: string; pick: Pick<T> | null; kind: 'arme' | 'armure' }) {
+  if (!pick) return <div className="panel p-4 text-sm text-ink-3">{title} : aucune ne correspond vraiment à tes réponses, prends celle que tu préfères.</div>;
+  const x = pick.item;
+  const sub = 'piece' in x ? `${pieceLabel(x.piece)}` : `${x.type}${x.element ? ` · ${x.element}` : ''}`;
+  return (
+    <Link to={`/envie?${kind}=${x.slug}`} className="group panel flex gap-3 p-3 transition-colors hover:border-ink-3/40">
+      <ArmorImage src={x.icon} alt="" ratio="aspect-square" className="w-20 shrink-0 rounded-md" />
+      <div className="min-w-0">
+        <p className="label">{title}</p>
+        <p className="font-display text-xl leading-tight font-bold group-hover:text-gold">{x.nom}</p>
+        <p className="text-xs text-ink-3">{sub}</p>
+        <p className={`mt-1 text-xs font-semibold ${pick.possede ? 'text-[#5FD3A6]' : 'text-gold'}`}>{pick.possede ? 'Tu l’as déjà' : 'À obtenir'}</p>
+        {!pick.possede && <p className="text-xs text-ink-2">Où : {x.source ?? 'source non indiquée'}{sortieLabel(x.sortie) ? ` · ${sortieLabel(x.sortie)}` : ''}</p>}
+        {pick.reasons.length > 0 && <p className="mt-1 text-xs text-[#5FD3A6]">Pourquoi : {pick.reasons.join(', ')}.</p>}
+        <span className="mt-1 inline-flex items-center gap-1 text-xs font-semibold text-gold">Voir son build <Icon name="arrowRight" size={12} /></span>
+      </div>
+    </Link>
+  );
+}

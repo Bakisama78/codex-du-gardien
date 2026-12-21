@@ -2,6 +2,8 @@ import rawExo from '../data/exotiques.json';
 import { asset, fold, SETS, type ArmorSet, type ClassKey, type PieceKey } from './data';
 
 export interface Perk { nom: string; description: string }
+/** Saison et extension de sortie (d'après le filigrane de l'icône). */
+export interface Sortie { saison: number; saisonNom: string | null; extension: string }
 export interface ExoticWeapon {
   hash: number; slug: string; nom: string; nomEn: string | null; type: string;
   element: string | null; munition: string | null; perks: Perk[]; description: string;
@@ -9,6 +11,9 @@ export interface ExoticWeapon {
   /** Où obtenir l'arme (Collections). */
   source: string | null;
   catalyseur: Catalyst | null;
+  /** Cinétique, Énergétique ou Puissante. */
+  emplacement: string | null;
+  sortie: Sortie | null;
 }
 export interface Catalyst {
   nom: string;
@@ -22,6 +27,8 @@ export interface Catalyst {
 export interface ExoticArmor {
   hash: number; slug: string; nom: string; nomEn: string | null; classe: ClassKey; piece: PieceKey;
   perk: Perk; icon: string | null; screenshot: string | null;
+  source: string | null;
+  sortie: Sortie | null;
 }
 
 const raw = rawExo as unknown as { armes: ExoticWeapon[]; armures: ExoticArmor[] };
@@ -32,6 +39,38 @@ const exo = {
 export const WEAPONS = exo.armes;
 export const ARMORS = exo.armures;
 export const WEAPON_BY_SLUG = new Map(WEAPONS.map((w) => [w.slug, w]));
+export const ARMOR_BY_SLUG = new Map(ARMORS.map((a) => [a.slug, a]));
+export const WEAPON_SLOTS = ['Cinétique', 'Énergétique', 'Puissante'];
+export const WEAPON_TYPES = [...new Set(WEAPONS.map((w) => w.type))].sort((a, b) => a.localeCompare(b, 'fr'));
+/** Extensions dans l'ordre de sortie. */
+export const EXTENSIONS = [...new Map([...WEAPONS, ...ARMORS].filter((x) => x.sortie).sort((a, b) => a.sortie!.saison - b.sortie!.saison).map((x) => [x.sortie!.extension, x.sortie!.saison])).keys()];
+/** « Rebelles » ou « La Reine Sorcière · Saison des Séraphins » (le nom de saison n'est donné que jusqu'à La Forme Finale). */
+export const sortieLabel = (s: Sortie | null) => (!s ? null : s.saisonNom && s.saisonNom !== s.extension && s.saison <= 26 && s.saison > 1 ? `${s.extension} · ${s.saisonNom}` : s.extension);
+
+/* Manières d'obtenir un exotique, d'après le texte « Source » du jeu. */
+export type ObtainKey = 'quete' | 'raid' | 'archives' | 'engrammes' | 'concentration' | 'pass' | 'achat' | 'autre';
+export const OBTAIN: { key: ObtainKey; label: string; hint: string }[] = [
+  { key: 'quete', label: 'Quêtes, missions et exploration', hint: "Une quête, une mission exotique ou une zone à explorer : souvent la plus longue, mais l'exotique est garanti. Regarde le guide sur la fiche quand il y en a un." },
+  { key: 'raid', label: 'Raids et donjons', hint: "Butin rare de fin de raid ou de donjon : il faut refaire l'activité, en général avec une équipe." },
+  { key: 'archives', label: 'Archives exotiques (Tour)', hint: 'Le jeu les range aux Archives exotiques de la Tour : on les récupère là-bas.' },
+  { key: 'engrammes', label: 'Engrammes exotiques (butin aléatoire)', hint: 'Au hasard : engrammes exotiques et récompense rare des activités sur les destinations.' },
+  { key: 'concentration', label: "Concentration d'armure exotique", hint: "On choisit la pièce d'armure exotique à obtenir en concentrant un engramme exotique." },
+  { key: 'pass', label: 'Pass de saison ou de récompenses', hint: 'Récompense de pass : seulement pendant la saison concernée, sinon à chercher ailleurs (Archives, engrammes).' },
+  { key: 'achat', label: 'Précommande ou édition spéciale', hint: "Offert avec une précommande ou une édition d'extension." },
+  { key: 'autre', label: 'Autres', hint: 'Source particulière : regarde le texte exact.' },
+];
+export function obtainKey(source: string | null): ObtainKey {
+  const t = fold(source ?? '');
+  if (!t) return 'autre';
+  if (/precommande|edition|deluxe/.test(t)) return 'achat';
+  if (/\bpass\b/.test(t)) return 'pass';
+  if (/concentration/.test(t)) return 'concentration';
+  if (/archives exotiques/.test(t)) return 'archives';
+  if (/engrammes exotiques/.test(t)) return 'engrammes';
+  if (/\braid\b|donjon|dernier voeu|^equilibre$/.test(t)) return 'raid';
+  if (/quete|mission|defi|campagne|exploration|secteurs|hote|forteresse|malchance|opus|monument|episode|saison des|chasses|^rebelles$|^renegats$|confins du destin/.test(t)) return 'quete';
+  return 'autre';
+}
 
 export const ELEMENT_COLORS: Record<string, string> = {
   Cinétique: '#C3CAD6', 'Cryo-électrique': '#7CC7FF', Solaire: '#FF9F5A', Abyssal: '#B38BFF', Stase: '#5C8CFF', Filobscur: '#4FD18B',
@@ -78,6 +117,10 @@ const TYPE_WORDS: Record<string, RegExp> = {
   'Fusil à impulsion': /fusils? à impulsion/i,
   'Canon à main': /canons? à main/i,
   Mitraillette: /\bSMG\b|mitraillette/i,
+  'Pistolet-mitrailleur': /\bSMG\b|mitraillette|pistolets?-mitrailleurs?/i,
+  Revolver: /canons? à main|revolver/i,
+  'Arc de combat': /\barcs?\b/,
+  'Fusil à rayon': /fusils? à rayon/i,
   // L'arme « arc » s'écrit en minuscule ; l'élément « Arc » prend une majuscule.
   Arc: /\barcs?\b/,
   'Fusil à pompe': /pompe/i,
@@ -116,7 +159,7 @@ function hasElement(el: string, original: string) {
   return (el === 'Cryo-électrique' && /\bArc\b/.test(original)) || !!ELEMENT_WORDS[el]?.test(fold(original));
 }
 
-function elementIn(text: string): string | null {
+export function elementIn(text: string): string | null {
   for (const el of Object.keys(ELEMENT_WORDS)) if (el !== 'Cinétique' && hasElement(el, text)) return el;
   return null;
 }
@@ -187,4 +230,38 @@ export function findWeapon(query: string): ExoticWeapon | undefined {
     WEAPONS.find((w) => q.includes(norm(w.nom)) || (w.nomEn && q.includes(norm(w.nomEn)))) ??
     (q.length >= 4 ? WEAPONS.find((w) => norm(w.nom).startsWith(q) || (w.nomEn && norm(w.nomEn).startsWith(q))) : undefined)
   );
+}
+
+/** Thèmes présents dans un texte (perk d'armure, envie…). */
+export function themesIn(text: string) {
+  const f = fold(text);
+  return THEMES.filter((t) => t.weapon.test(f) || t.target.test(f));
+}
+/** Types d'armes cités dans un texte. */
+export function typesIn(text: string) {
+  return WEAPON_TYPES.filter((t) => TYPE_WORDS[t]?.test(text));
+}
+
+/** Build autour d'une armure exotique : armes exotiques, sets, élément de la doctrine. */
+export function recommendForArmor(a: ExoticArmor) {
+  const text = `${a.perk.nom} ${a.perk.description}`;
+  const element = elementIn(text);
+  const types = typesIn(text);
+  const themes = themesIn(text);
+  const weapons: { weapon: ExoticWeapon; score: number; reasons: Reason[] }[] = WEAPONS.map((w) => {
+    const reasons = scoreText(w, text, weaponProfile(w).themes);
+    return { weapon: w, reasons, score: reasons.reduce((n, r) => n + r.weight, 0) };
+  }).filter((x) => x.score > 0).sort((x, y) => y.score - x.score || x.weapon.nom.localeCompare(y.weapon.nom, 'fr')).slice(0, 6);
+
+  const sets: ScoredSet[] = SETS.map((s) => {
+    const setText = [s.build, s.bonus2_effet, s.bonus4_effet].join(' · ');
+    const f = fold(setText);
+    const reasons: Reason[] = [];
+    for (const t of types) if (TYPE_WORDS[t]?.test(setText)) reasons.push({ text: `cite le type ${t.toLowerCase()}`, weight: 5 });
+    if (element && hasElement(element, setText)) reasons.push({ text: `même élément (${element})`, weight: 3 });
+    for (const t of themes) if (t.target.test(f)) reasons.push({ text: t.label, weight: 2 });
+    return { set: s, reasons, score: reasons.reduce((n, r) => n + r.weight, 0) + (reasons.length && s.meta_s_plus ? 0.5 : 0) };
+  }).filter((x) => x.score > 0).sort((x, y) => y.score - x.score || x.set.nom.localeCompare(y.set.nom, 'fr')).slice(0, 8);
+
+  return { element, types, themes, weapons, sets };
 }

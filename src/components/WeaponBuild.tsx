@@ -4,6 +4,8 @@ import { altText, classLabel, coverPiece, pieceLabel, type ClassKey } from '../l
 import { ELEMENT_COLORS, recommendFor, suggestCombo, type ExoticWeapon, type ScoredArmor } from '../lib/exotics';
 import { WeaponObtain } from './WeaponObtain';
 import { ArtifactPicks } from './ArtifactPicks';
+import { legendaryWeapons } from '../lib/legendaries';
+import { LegendaryList } from './BuildBits';
 import { EMPTY_SLOTS, useDraft, useGuardian } from '../hooks/useStore';
 import { ArmorImage } from './ArmorImage';
 import { ClassToggle } from './ClassToggle';
@@ -34,6 +36,10 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
   const subclass = weapon.element && weapon.element !== 'Cinétique' ? weapon.element : exotic?.element ?? null;
   const [, setDraft] = useDraft();
   const navigate = useNavigate();
+  // Armes légendaires pour les deux autres emplacements : on évite celui de l'exotique.
+  const legendaries = useMemo(() => legendaryWeapons({ types: [], element: subclass, limit: 60 })
+    .filter((l) => !(weapon.emplacement === 'Puissante' ? ['Lance-roquettes', 'Mitrailleuse', 'Lance-grenades', 'Épée', 'Fusil à fusion linéaire', 'Glaive'] : []).includes(l.type) && l.type !== weapon.type)
+    .slice(0, 6), [subclass, weapon]);
 
   const openBuilder = () => {
     if (!combo) return;
@@ -120,6 +126,13 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
             ))}
           </ul>
         )}
+      </section>
+
+      {/* Armes légendaires */}
+      <section aria-labelledby="exo-legendaires">
+        <h3 id="exo-legendaires" className="mb-1 text-2xl font-bold">Armes légendaires pour compléter</h3>
+        <p className="mb-3 text-sm text-ink-3">Armes de raid, de donjon ou de Conquête d'un autre type{subclass ? `, de préférence ${subclass}` : ''}.</p>
+        <LegendaryList weapons={legendaries} empty="Aucune arme de raid, donjon ou Conquête ne correspond." />
       </section>
 
       {/* Sets */}

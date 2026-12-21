@@ -4,6 +4,7 @@ import { Icon } from './Icon';
 import { GuardianPicker } from './GuardianPicker';
 
 const NAV = [
+  { to: '/ou-trouver', label: 'Où trouver' },
   { to: '/sets', label: 'Catalogue' },
   { to: '/destinations', label: 'Destinations' },
   { to: '/exotiques', label: 'Exotiques' },

@@ -38,7 +38,7 @@
         ["Threaded Blast", "Cauterized Darkness", "Elemental Daze", "Shoulder to Shoulder", "Elemental Coalescence", "That Fresh Bullets Smell", "Energy Acceleration"],
         ["Radiant Shrapnel", "Shieldcrush", "Elemental Overdrive", "Tangled Web", "Frigid Glare", "Iron Lord's Vigor", "Argent Quiver"]
       ] },
-    { "en": "Encrypted Data Disk", "origine": "Renégats", "elements": ["Cinétique", "Abyssal", "Cryo-électrique"], "armes": ["Épée", "Fusil de précision", "Mitrailleuse"],
+    { "en": "Encrypted Data Disk", "origine": "Rebelles", "elements": ["Cinétique", "Abyssal", "Cryo-électrique"], "armes": ["Épée", "Fusil de précision", "Mitrailleuse"],
       "colonnes": [
         ["Press the Advantage", "Kinetic Synthesis", "Reload at Range", "Riposte", "Power from Pain", "Fierce Proxemics", "Rapid Remedy"],
         ["Dielectric", "Armorsmith", "Counter Energy", "Combination Argent Blade", "Singularity Blade", "Blinding Jolts", "Precision Equity"],
