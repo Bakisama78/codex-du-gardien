@@ -13,7 +13,8 @@
     "guides": "node scripts/guides-data.mjs",
     "champions": "node scripts/champions-data.mjs",
     "artefact": "node scripts/artifact-data.mjs",
-    "monde": "node scripts/world-data.mjs"
+    "monde": "node scripts/world-data.mjs",
+    "mods": "node scripts/mods-data.mjs"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.1",

@@ -3,6 +3,7 @@ import { championPlan, type ChampionPlan, type FarmKey } from './championPlan';
 import type { ClassKey } from './data';
 import { planDoctrine, wordsIn, type DoctrinePlan } from './doctrines';
 import type { ExoticWeapon } from './exotics';
+import { ammoOf, modPlan, type ModPlan, type ModWeapon } from './mods';
 
 /**
  * Doctrine, armes anti-champion et artefact choisis ensemble, pour qu'ils aillent dans le même sens :
@@ -28,7 +29,7 @@ export function buildSynergy(o: {
   types?: string[];
   /** Provenance voulue des armes légendaires. */
   farm?: FarmKey;
-}): { plan: DoctrinePlan | null; advice: ArtifactAdvice[]; champions: ChampionPlan; recommended: string | null } {
+}): { plan: DoctrinePlan | null; advice: ArtifactAdvice[]; champions: ChampionPlan; recommended: string | null; mods: ModPlan } {
   const auto = planDoctrine(o.classe, o.element, o.text, o.why);
   const first = o.force ? planDoctrine(o.classe, o.force, o.text, 'la doctrine que tu as choisie', '', true) : auto;
   const docEl = first?.doctrine.element ?? null;
@@ -41,5 +42,15 @@ export function buildSynergy(o: {
   const top = advice[0];
   const artText = top && top.score ? loadoutFor(top).flat().map((s) => s.mod.description).join(' ') : '';
   const plan = first ? planDoctrine(o.classe, docEl, o.text, first.why, artText, true) : null;
-  return { plan, advice, champions, recommended: auto?.doctrine.element ?? null };
+  // 5. Mods d'armure et d'arme pour ces armes et cette doctrine.
+  const finalWords = plan ? [...new Set([...words, ...plan.words.map((w) => w.replace(/^« (.*) »$/, '$1'))])] : words;
+  const mods = modPlan({
+    doctrine: plan?.doctrine.element ?? docEl,
+    words: finalWords,
+    focus: [...wordsIn(o.text).map((w) => w.label), ...(plan?.words ?? [])],
+    weapons: champions.slots.flatMap((s): ModWeapon[] => s.exotic
+      ? [{ nom: s.exotic.nom, type: s.exotic.type, element: s.exotic.element, munition: s.exotic.munition, exotique: true }]
+      : s.legendary ? [{ nom: s.legendary.nom, type: s.legendary.type, element: s.legendary.element, munition: ammoOf(s.legendary.type, s.emplacement), exotique: false, champion: s.legendary.champions.length > 0 }] : []),
+  });
+  return { plan, advice, champions, recommended: auto?.doctrine.element ?? null, mods };
 }

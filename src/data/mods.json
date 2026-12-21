@@ -1,0 +1,1385 @@
+{
+ "verifie": "2026-12-21",
+ "armure": {
+  "casque": [
+   {
+    "hash": 2175577211,
+    "nom": "Amis puissants",
+    "description": "La récupération d'un orbe de puissance octroie une charge d'armure supplémentaire aux alliés proches qui en ont déjà au moins une.",
+    "cout": 1,
+    "icon": "/images/mods/amis-puissants.jpg"
+   },
+   {
+    "hash": 2136310244,
+    "nom": "Cendres utiles",
+    "description": "Les frags à la grenade rechargent davantage l'énergie de votre Super.",
+    "cout": 1,
+    "icon": "/images/mods/cendres-utiles.jpg"
+   },
+   {
+    "hash": 2888195476,
+    "nom": "Ciblage abyssal",
+    "description": "Améliore l'acquisition de cibles, la précision et le temps nécessaire pour viser avec les armes abyssales.",
+    "cout": 1,
+    "icon": "/images/mods/ciblage-abyssal.jpg"
+   },
+   {
+    "hash": 2214424583,
+    "nom": "Ciblage cinétique",
+    "description": "Améliore l'acquisition de cibles, la précision et le temps nécessaire pour viser avec les armes cinétiques.",
+    "cout": 1,
+    "icon": "/images/mods/ciblage-cinetique.jpg"
+   },
+   {
+    "hash": 96682422,
+    "nom": "Ciblage cryo-électrique",
+    "description": "Améliore l'acquisition de cibles, la précision et le temps nécessaire pour viser avec les armes cryo-électriques.",
+    "cout": 1,
+    "icon": "/images/mods/ciblage-cryo-electrique.jpg"
+   },
+   {
+    "hash": 3013778406,
+    "nom": "Ciblage filobscur",
+    "description": "Améliore l'acquisition de cibles, la précision et le temps nécessaire pour viser avec les armes filobscures.",
+    "cout": 1,
+    "icon": "/images/mods/ciblage-filobscur.jpg"
+   },
+   {
+    "hash": 331268185,
+    "nom": "Ciblage solaire",
+    "description": "Améliore l'acquisition de cibles, la précision et le temps nécessaire pour viser avec les armes solaires.",
+    "cout": 1,
+    "icon": "/images/mods/ciblage-solaire.jpg"
+   },
+   {
+    "hash": 1801153435,
+    "nom": "Ciblage stasique",
+    "description": "Améliore l'acquisition de cibles, la précision et le temps nécessaire pour viser avec les armes stasiques.",
+    "cout": 1,
+    "icon": "/images/mods/ciblage-stasique.jpg"
+   },
+   {
+    "hash": 3518670115,
+    "nom": "Compensateur en vol",
+    "description": "Augmente l'efficacité aérienne de toutes les armes équipées.",
+    "cout": 1,
+    "icon": "/images/mods/compensateur-en-vol.jpg"
+   },
+   {
+    "hash": 644105,
+    "nom": "Détecteur de munitions lourdes",
+    "description": "Améliore l'effet de toutes les progressions de la jauge de munitions lourdes.",
+    "cout": 1,
+    "icon": "/images/mods/detecteur-de-munitions-lourdes.jpg"
+   },
+   {
+    "hash": 3775800797,
+    "nom": "Détecteur de munitions spéciales",
+    "description": "Améliore l'effet de toutes les progressions de la jauge de munitions spéciales.",
+    "cout": 1,
+    "icon": "/images/mods/detecteur-de-munitions-speciales.jpg"
+   },
+   {
+    "hash": 1604394872,
+    "nom": "Dynamo",
+    "description": "Réduit le délai de récupération de votre Super lorsque vous utilisez votre compétence de classe à proximité des cibles.",
+    "cout": 1,
+    "icon": "/images/mods/dynamo.jpg"
+   },
+   {
+    "hash": 2199590568,
+    "nom": "Lumière rayonnante",
+    "description": "Utiliser votre Super octroie une charge d'armure supplémentaire aux alliés proches qui en ont déjà au moins une. Les alliés qui ont un élément de Super différent du vôtre gagnent une charge d'armure supplémentaire.",
+    "cout": 1,
+    "icon": "/images/mods/lumiere-rayonnante.jpg"
+   },
+   {
+    "hash": 1036557198,
+    "nom": "Manuel",
+    "description": "Les frags de mêlée rechargent davantage l'énergie de votre Super.",
+    "cout": 1,
+    "icon": "/images/mods/manuel.jpg"
+   },
+   {
+    "hash": 1274140735,
+    "nom": "Munitions lourdes pour tous",
+    "description": "Quand vous remplissez votre jauge de munitions lourdes, cela crée aussi de petites briques de munitions lourdes pour vos alliés.",
+    "cout": 1,
+    "icon": "/images/mods/munitions-lourdes-pour-tous.jpg"
+   },
+   {
+    "hash": 25154119,
+    "nom": "Munitions spéciales pour tous",
+    "description": "Quand vous remplissez votre jauge de munitions spéciales, cela crée aussi de petites briques de munitions spéciales pour vos alliés.",
+    "cout": 1,
+    "icon": "/images/mods/munitions-speciales-pour-tous.jpg"
+   },
+   {
+    "hash": 2982306509,
+    "nom": "Préservation de puissance",
+    "description": "Vos frags de Super créent des orbes de puissance supplémentaires pour vos alliés.",
+    "cout": 1,
+    "icon": "/images/mods/preservation-de-puissance.jpg"
+   },
+   {
+    "hash": 1210012576,
+    "nom": "Siphon abyssal",
+    "description": "Les frags rapides à l'arme abyssale créent un orbe de puissance.",
+    "cout": 1,
+    "icon": "/images/mods/siphon-abyssal.jpg"
+   },
+   {
+    "hash": 897335593,
+    "nom": "Siphon cinétique",
+    "description": "Les frags rapides à l'arme cinétique créent un orbe de puissance.",
+    "cout": 1,
+    "icon": "/images/mods/siphon-cinetique.jpg"
+   },
+   {
+    "hash": 3847471926,
+    "nom": "Siphon cryo-électrique",
+    "description": "Les frags rapides à l'arme cryo-électrique créent un orbe de puissance.",
+    "cout": 1,
+    "icon": "/images/mods/siphon-cryo-electrique.jpg"
+   },
+   {
+    "hash": 3279257734,
+    "nom": "Siphon filobscur",
+    "description": "Les frags rapides à l'arme filobscure créent des orbes de puissance.",
+    "cout": 1,
+    "icon": "/images/mods/siphon-filobscur.jpg"
+   },
+   {
+    "hash": 1086997255,
+    "nom": "Siphon solaire",
+    "description": "Les frags rapides à l'arme solaire créent un orbe de puissance.",
+    "cout": 1,
+    "icon": "/images/mods/siphon-solaire.jpg"
+   },
+   {
+    "hash": 3188328909,
+    "nom": "Siphon stasique",
+    "description": "Les frags rapides à l'arme stasique créent un orbe de puissance.",
+    "cout": 1,
+    "icon": "/images/mods/siphon-stasique.jpg"
+   },
+   {
+    "hash": 3461249873,
+    "nom": "Source de Super",
+    "description": "Vous gagnez un bonus de Super tant que vous disposez d'une charge d'armure. La charge d'armure se réduit au fil du temps.",
+    "cout": 1,
+    "icon": "/images/mods/source-de-super.jpg"
+   }
+  ],
+  "gants": [
+   {
+    "hash": 3245543337,
+    "nom": "Détonation renforçante",
+    "description": "Confère de l'énergie de capacité de classe lorsque vous infligez des dégâts avec une grenade.",
+    "cout": 1,
+    "icon": "/images/mods/detonation-renforcante.jpg"
+   },
+   {
+    "hash": 1017385934,
+    "nom": "Dextérité aux armes abyssales",
+    "description": "Vos armes abyssales sont plus rapidement prêtes à l'action ou rangées.",
+    "cout": 1,
+    "icon": "/images/mods/dexterite-aux-armes-abyssales.jpg"
+   },
+   {
+    "hash": 1561736585,
+    "nom": "Dextérité aux armes cinétiques",
+    "description": "Vos armes cinétiques sont plus rapidement prêtes à l'action ou rangées.",
+    "cout": 1,
+    "icon": "/images/mods/dexterite-aux-armes-cinetiques.jpg"
+   },
+   {
+    "hash": 2794359402,
+    "nom": "Dextérité aux armes cryo-électriques",
+    "description": "Vos armes cryo-électriques sont plus rapidement prêtes à l'action ou rangées.",
+    "cout": 1,
+    "icon": "/images/mods/dexterite-aux-armes-cryo-electriques.jpg"
+   },
+   {
+    "hash": 3979300428,
+    "nom": "Dextérité aux armes filobscures",
+    "description": "Vos armes filobscures sont plus rapidement prêtes à l'action ou rangées.",
+    "cout": 1,
+    "icon": "/images/mods/dexterite-aux-armes-filobscures.jpg"
+   },
+   {
+    "hash": 531665167,
+    "nom": "Dextérité aux armes solaires",
+    "description": "Vos armes solaires sont plus rapidement prêtes à l'action ou rangées.",
+    "cout": 1,
+    "icon": "/images/mods/dexterite-aux-armes-solaires.jpg"
+   },
+   {
+    "hash": 2267311547,
+    "nom": "Dextérité aux armes stasiques",
+    "description": "Vos armes stasiques sont plus rapidement prêtes à l'action ou rangées.",
+    "cout": 1,
+    "icon": "/images/mods/dexterite-aux-armes-stasiques.jpg"
+   },
+   {
+    "hash": 3657186535,
+    "nom": "Frappe concentrée",
+    "description": "Confère de l'énergie de compétence de classe lorsque vous infligez des dégâts avec une attaque de mêlée chargée.",
+    "cout": 1,
+    "icon": "/images/mods/frappe-concentree.jpg"
+   },
+   {
+    "hash": 2649291407,
+    "nom": "Lanceur puissant",
+    "description": "Augmente la portée des lancers de grenades.",
+    "cout": 1,
+    "icon": "/images/mods/lanceur-puissant.jpg"
+   },
+   {
+    "hash": 1709236482,
+    "nom": "Main lourde",
+    "description": "Vos frags par attaque de mêlée chargée génèrent des orbes de puissance.",
+    "cout": 1,
+    "icon": "/images/mods/main-lourde.jpg"
+   },
+   {
+    "hash": 965934024,
+    "nom": "Puissance de feu",
+    "description": "Vos frags à la grenade génèrent des orbes de puissance.",
+    "cout": 1,
+    "icon": "/images/mods/puissance-de-feu.jpg"
+   },
+   {
+    "hash": 3224649746,
+    "nom": "Ravitailleur abyssal",
+    "description": "Augmente la vitesse de rechargement des armes abyssales.",
+    "cout": 1,
+    "icon": "/images/mods/ravitailleur-abyssal.jpg"
+   },
+   {
+    "hash": 2237975061,
+    "nom": "Ravitailleur cinétique",
+    "description": "Augmente la vitesse de rechargement des armes cinétiques.",
+    "cout": 1,
+    "icon": "/images/mods/ravitailleur-cinetique.jpg"
+   },
+   {
+    "hash": 3046678542,
+    "nom": "Ravitailleur cryo-électrique",
+    "description": "Augmente la vitesse de rechargement des armes cryo-électriques.",
+    "cout": 1,
+    "icon": "/images/mods/ravitailleur-cryo-electrique.jpg"
+   },
+   {
+    "hash": 95934356,
+    "nom": "Ravitailleur filobscur",
+    "description": "Augmente la vitesse de rechargement des armes filobscures.",
+    "cout": 1,
+    "icon": "/images/mods/ravitailleur-filobscur.jpg"
+   },
+   {
+    "hash": 634608391,
+    "nom": "Ravitailleur solaire",
+    "description": "Augmente la vitesse de rechargement des armes solaires.",
+    "cout": 1,
+    "icon": "/images/mods/ravitailleur-solaire.jpg"
+   },
+   {
+    "hash": 703902595,
+    "nom": "Ravitailleur stasique",
+    "description": "Augmente la vitesse de rechargement des armes stasiques.",
+    "cout": 1,
+    "icon": "/images/mods/ravitailleur-stasique.jpg"
+   },
+   {
+    "hash": 1924584408,
+    "nom": "Réamorçage de grenade",
+    "description": "Quand votre énergie de grenade est à son niveau maximum, votre charge d'armure se consume et vous gagnez de l'énergie de grenade pour chaque charge d'armure utilisée.",
+    "cout": 1,
+    "icon": "/images/mods/reamorcage-de-grenade.jpg"
+   },
+   {
+    "hash": 1139671158,
+    "nom": "Réamorçage de mêlée",
+    "description": "Quand votre énergie de mêlée est à son niveau maximum, votre charge d'armure se consume et vous gagnez de l'énergie de mêlée pour chaque charge d'armure utilisée.",
+    "cout": 1,
+    "icon": "/images/mods/reamorcage-de-melee.jpg"
+   },
+   {
+    "hash": 1153260021,
+    "nom": "Récupérateur d'impact",
+    "description": "Infliger des dégâts avec une attaque de mêlée chargée réduit le délai de récupération de votre grenade.",
+    "cout": 1,
+    "icon": "/images/mods/recuperateur-d-impact.jpg"
+   },
+   {
+    "hash": 1255614814,
+    "nom": "Source de grenade",
+    "description": "Vous gagnez un bonus de grenade tant que vous disposez d'une charge d'armure. Votre charge d'armure se réduit au fil du temps.",
+    "cout": 1,
+    "icon": "/images/mods/source-de-grenade.jpg"
+   },
+   {
+    "hash": 2771425787,
+    "nom": "Source de mêlée",
+    "description": "Vous gagnez un bonus de mêlée tant que vous disposez d'une charge d'armure. Votre charge d'armure se réduit au fil du temps.",
+    "cout": 1,
+    "icon": "/images/mods/source-de-melee.jpg"
+   },
+   {
+    "hash": 3047946307,
+    "nom": "Surcharge de surbouclier",
+    "description": "Briser le bouclier d'un combattant avec le même type d'énergie vous confère Charge d'armure.",
+    "cout": 1,
+    "icon": "/images/mods/surcharge-de-surbouclier.jpg"
+   },
+   {
+    "hash": 2031584061,
+    "nom": "Transfert d'élan",
+    "description": "Infliger des dégâts avec une grenade réduit le délai de récupération de votre attaque de mêlée.",
+    "cout": 1,
+    "icon": "/images/mods/transfert-d-elan.jpg"
+   }
+  ],
+  "torse": [
+   {
+    "hash": 930759851,
+    "nom": "Amortisseur de commotion",
+    "description": "Réduit les dégâts de zone infligés par les combattants.",
+    "cout": 1,
+    "icon": "/images/mods/amortisseur-de-commotion.jpg"
+   },
+   {
+    "hash": 422994787,
+    "nom": "Consolidation d'urgence",
+    "description": "Quand vos boucliers sont brisés, vous obtenez une réduction temporaire des dégâts. Consume 3 unités ou plus de charge d'armure, ce qui confère une plus longue durée à la réduction des dégâts à chaque charge utilisée.",
+    "cout": 1,
+    "icon": "/images/mods/consolidation-d-urgence.jpg"
+   },
+   {
+    "hash": 2413278875,
+    "nom": "Génération de munitions abyssales",
+    "description": "Augmente la génération de munitions des armes abyssales.",
+    "cout": 0,
+    "icon": "/images/mods/generation-de-munitions-abyssales.jpg"
+   },
+   {
+    "hash": 2305736470,
+    "nom": "Génération de munitions cinétiques",
+    "description": "Augmente la génération de munitions des armes cinétiques.",
+    "cout": 0,
+    "icon": "/images/mods/generation-de-munitions-cinetiques.jpg"
+   },
+   {
+    "hash": 4283953067,
+    "nom": "Génération de munitions cryo-électriques",
+    "description": "Augmente la génération de munitions des armes cryo-électriques.",
+    "cout": 0,
+    "icon": "/images/mods/generation-de-munitions-cryo-electriques.jpg"
+   },
+   {
+    "hash": 2303417969,
+    "nom": "Génération de munitions filobscures",
+    "description": "Augmente la génération de munitions des armes filobscures.",
+    "cout": 0,
+    "icon": "/images/mods/generation-de-munitions-filobscures.jpg"
+   },
+   {
+    "hash": 411014648,
+    "nom": "Génération de munitions solaires",
+    "description": "Augmente la génération de munitions des armes solaires.",
+    "cout": 0,
+    "icon": "/images/mods/generation-de-munitions-solaires.jpg"
+   },
+   {
+    "hash": 3294892432,
+    "nom": "Génération de munitions stasiques",
+    "description": "Augmente la génération de munitions des armes stasiques.",
+    "cout": 0,
+    "icon": "/images/mods/generation-de-munitions-stasiques.jpg"
+   },
+   {
+    "hash": 830369300,
+    "nom": "Lames lumineuses",
+    "description": "Augmente le temps de chargement en énergie de vos épées équipées. Vos glaives équipés gagnent plus d'énergie en infligeant des dégâts avec leurs attaques à distance.",
+    "cout": 1,
+    "icon": "/images/mods/lames-lumineuses.jpg"
+   },
+   {
+    "hash": 2788997987,
+    "nom": "Résistance abyssale",
+    "description": "Réduit les dégâts abyssaux infligés par les combattants.",
+    "cout": 1,
+    "icon": "/images/mods/resistance-abyssale.jpg"
+   },
+   {
+    "hash": 657773637,
+    "nom": "Résistance aux dégâts à distance",
+    "description": "Réduit les dégâts infligés par les combattants qui se trouvent à longue distance.",
+    "cout": 1,
+    "icon": "/images/mods/resistance-aux-degats-a-distance.jpg"
+   },
+   {
+    "hash": 2562645296,
+    "nom": "Résistance aux dégâts de mêlée",
+    "description": "Réduit les dégâts infligés par les combattants qui se trouvent à bout portant.",
+    "cout": 1,
+    "icon": "/images/mods/resistance-aux-degats-de-melee.jpg"
+   },
+   {
+    "hash": 3539253011,
+    "nom": "Résistance cryo-électrique",
+    "description": "Réduit les dégâts cryo-électriques infligés par les combattants.",
+    "cout": 1,
+    "icon": "/images/mods/resistance-cryo-electrique.jpg"
+   },
+   {
+    "hash": 2959732323,
+    "nom": "Résistance filobscure",
+    "description": "Réduit les dégâts filobscurs infligés par les combattants.",
+    "cout": 2,
+    "icon": "/images/mods/resistance-filobscure.jpg"
+   },
+   {
+    "hash": 3846931924,
+    "nom": "Résistance solaire",
+    "description": "Réduit les dégâts solaires infligés par les combattants.",
+    "cout": 1,
+    "icon": "/images/mods/resistance-solaire.jpg"
+   },
+   {
+    "hash": 1176372075,
+    "nom": "Résistance stasique",
+    "description": "Réduit les dégâts filobscurs infligés par les combattants.",
+    "cout": 1,
+    "icon": "/images/mods/resistance-stasique.jpg"
+   },
+   {
+    "hash": 3075302157,
+    "nom": "Source de santé",
+    "description": "Vous gagnez un bonus de santé tant que vous disposez d'une charge d'armure. Votre charge d'armure se réduit au fil du temps.",
+    "cout": 1,
+    "icon": "/images/mods/source-de-sante.jpg"
+   },
+   {
+    "hash": 3887037435,
+    "nom": "Visée imperturbable aux armes abyssales",
+    "description": "Réduit la perte de précision subie en essuyant des tirs quand vous visez avec une arme abyssale.",
+    "cout": 1,
+    "icon": "/images/mods/visee-imperturbable-aux-armes-abyssales.jpg"
+   },
+   {
+    "hash": 2325151798,
+    "nom": "Visée imperturbable aux armes cinétiques",
+    "description": "Réduit la perte de précision subie en essuyant des tirs quand vous visez avec une arme cinétique.",
+    "cout": 1,
+    "icon": "/images/mods/visee-imperturbable-aux-armes-cinetiques.jpg"
+   },
+   {
+    "hash": 792400107,
+    "nom": "Visée imperturbable aux armes cryo-électriques",
+    "description": "Réduit la perte de précision subie en essuyant des tirs quand vous visez avec une arme cryo-électrique.",
+    "cout": 1,
+    "icon": "/images/mods/visee-imperturbable-aux-armes-cryo-electriques.jpg"
+   },
+   {
+    "hash": 3598972737,
+    "nom": "Visée imperturbable aux armes filobscures",
+    "description": "Réduit la perte de précision subie en essuyant des tirs quand vous visez avec une arme filobscure.",
+    "cout": 1,
+    "icon": "/images/mods/visee-imperturbable-aux-armes-filobscures.jpg"
+   },
+   {
+    "hash": 1019574576,
+    "nom": "Visée imperturbable aux armes solaires",
+    "description": "Réduit la perte de précision subie en essuyant des tirs quand vous visez avec une arme solaire.",
+    "cout": 1,
+    "icon": "/images/mods/visee-imperturbable-aux-armes-solaires.jpg"
+   },
+   {
+    "hash": 1118428792,
+    "nom": "Visée imperturbable aux armes stasiques",
+    "description": "Réduit la perte de précision subie en essuyant des tirs quand vous visez avec une arme stasique.",
+    "cout": 1,
+    "icon": "/images/mods/visee-imperturbable-aux-armes-stasiques.jpg"
+   }
+  ],
+  "jambes": [
+   {
+    "hash": 3184690956,
+    "nom": "Absolution",
+    "description": "Réduit tous les délais de récupération des capacités lorsque vous ramassez un orbe de puissance.",
+    "cout": 1,
+    "icon": "/images/mods/absolution.jpg"
+   },
+   {
+    "hash": 2996369932,
+    "nom": "Charge élémentaire",
+    "description": "Ramasser un objet élémentaire ou détruire un Enchevêtrement augmente progressivement vos chances d'obtenir une charge d'armure. Les objets élémentaires comprennent les Feux follets, les Brèches abyssales, les Pistes ioniques, les éclats stasiques et les Enchevêtrements de filobscur.",
+    "cout": 1,
+    "icon": "/images/mods/charge-elementaire.jpg"
+   },
+   {
+    "hash": 2194294579,
+    "nom": "Déjà mieux",
+    "description": "Vous commencez à récupérer des points de vie dès que vous ramassez un orbe de puissance.",
+    "cout": 1,
+    "icon": "/images/mods/deja-mieux.jpg"
+   },
+   {
+    "hash": 2634786903,
+    "nom": "Étui abyssal",
+    "description": "Recharge peu à peu vos armes abyssales rangées.",
+    "cout": 1,
+    "icon": "/images/mods/etui-abyssal.jpg"
+   },
+   {
+    "hash": 3276278122,
+    "nom": "Étui cinétique",
+    "description": "Recharge peu à peu vos armes cinétiques rangées.",
+    "cout": 1,
+    "icon": "/images/mods/etui-cinetique.jpg"
+   },
+   {
+    "hash": 3798468567,
+    "nom": "Étui cryo-électrique",
+    "description": "Recharge peu à peu vos armes cryo-électriques rangées.",
+    "cout": 1,
+    "icon": "/images/mods/etui-cryo-electrique.jpg"
+   },
+   {
+    "hash": 2805854721,
+    "nom": "Étui filobscur",
+    "description": "Recharge peu à peu vos armes filobscures rangées.",
+    "cout": 1,
+    "icon": "/images/mods/etui-filobscur.jpg"
+   },
+   {
+    "hash": 3675553168,
+    "nom": "Étui solaire",
+    "description": "Recharge peu à peu vos armes solaires rangées.",
+    "cout": 1,
+    "icon": "/images/mods/etui-solaire.jpg"
+   },
+   {
+    "hash": 2801811288,
+    "nom": "Étui stasique",
+    "description": "Recharge peu à peu vos armes stasiques rangées.",
+    "cout": 1,
+    "icon": "/images/mods/etui-stasique.jpg"
+   },
+   {
+    "hash": 1133590731,
+    "nom": "Forme physique améliorée",
+    "description": "Augmente votre vitesse de déplacement de base et la hauteur de vos sauts.",
+    "cout": 1,
+    "icon": "/images/mods/forme-physique-amelioree.jpg"
+   },
+   {
+    "hash": 1750845415,
+    "nom": "Innervation",
+    "description": "Réduit le délai de récupération de la grenade lorsque vous ramassez un orbe de puissance.",
+    "cout": 1,
+    "icon": "/images/mods/innervation.jpg"
+   },
+   {
+    "hash": 3325390304,
+    "nom": "Isolation",
+    "description": "Réduit le délai de récupération de la compétence de classe lorsque vous ramassez un orbe de puissance.",
+    "cout": 1,
+    "icon": "/images/mods/isolation.jpg"
+   },
+   {
+    "hash": 3791691774,
+    "nom": "Orbes de remise en état",
+    "description": "Ramasser un orbe de puissance confère une petite quantité d'énergie à votre compétence qui en a le moins.",
+    "cout": 1,
+    "icon": "/images/mods/orbes-de-remise-en-etat.jpg"
+   },
+   {
+    "hash": 2815817957,
+    "nom": "Pillage abyssal",
+    "description": "Les armes abyssales reçoivent une réserve bonus quand vous ramassez des munitions utilisées par cette arme.",
+    "cout": 1,
+    "icon": "/images/mods/pillage-abyssal.jpg"
+   },
+   {
+    "hash": 579997810,
+    "nom": "Pillage cinétique",
+    "description": "Les armes cinétiques reçoivent une réserve bonus quand vous ramassez des munitions utilisées par cette arme.",
+    "cout": 1,
+    "icon": "/images/mods/pillage-cinetique.jpg"
+   },
+   {
+    "hash": 2436471653,
+    "nom": "Pillage cryo-électrique",
+    "description": "Les armes cryo-électriques reçoivent une réserve bonus quand vous ramassez des munitions utilisées par cette arme.",
+    "cout": 1,
+    "icon": "/images/mods/pillage-cryo-electrique.jpg"
+   },
+   {
+    "hash": 1305848463,
+    "nom": "Pillage filobscur",
+    "description": "Les armes filobscures reçoivent une réserve bonus quand vous ramassez des munitions utilisées par cette arme.",
+    "cout": 1,
+    "icon": "/images/mods/pillage-filobscur.jpg"
+   },
+   {
+    "hash": 56663992,
+    "nom": "Pillage solaire",
+    "description": "Les armes solaires reçoivent une réserve bonus quand vous ramassez des munitions utilisées par cette arme.",
+    "cout": 1,
+    "icon": "/images/mods/pillage-solaire.jpg"
+   },
+   {
+    "hash": 3174771856,
+    "nom": "Pillage stasique",
+    "description": "Les armes stasiques reçoivent une réserve bonus quand vous ramassez des munitions utilisées par cette arme.",
+    "cout": 1,
+    "icon": "/images/mods/pillage-stasique.jpg"
+   },
+   {
+    "hash": 4087056174,
+    "nom": "Récupération",
+    "description": "Vous récupérez des points de vie lorsque vous ramassez un orbe de puissance.",
+    "cout": 1,
+    "icon": "/images/mods/recuperation.jpg"
+   },
+   {
+    "hash": 1901221009,
+    "nom": "Source d'armes",
+    "description": "Vous gagnez un bonus d'armes tant que vous disposez d'une charge d'armure. Votre charge d'armure se réduit au fil du temps.",
+    "cout": 1,
+    "icon": "/images/mods/source-d-armes.jpg"
+   },
+   {
+    "hash": 3914973263,
+    "nom": "Surcharge d'arme abyssale",
+    "description": "Vos armes abyssales ont un petit bonus de dégâts tant que vous disposez d'une charge d'armure. Votre charge d'armure se réduit au fil du temps.",
+    "cout": 1,
+    "icon": "/images/mods/surcharge-d-arme-abyssale.jpg"
+   },
+   {
+    "hash": 2318667184,
+    "nom": "Surcharge d'arme cinétique",
+    "description": "Vos armes cinétiques ont un petit bonus de dégâts tant que vous disposez d'une charge d'armure. Votre charge d'armure se réduit au fil du temps.",
+    "cout": 1,
+    "icon": "/images/mods/surcharge-d-arme-cinetique.jpg"
+   },
+   {
+    "hash": 2246316031,
+    "nom": "Surcharge d'arme cryo-électrique",
+    "description": "Vos armes cryo-électriques ont un petit bonus de dégâts tant que vous disposez d'une charge d'armure. Votre charge d'armure se réduit au fil du temps.",
+    "cout": 1,
+    "icon": "/images/mods/surcharge-d-arme-cryo-electrique.jpg"
+   },
+   {
+    "hash": 1501094193,
+    "nom": "Surcharge d'arme filobscure",
+    "description": "Vos armes filobscures ont un petit bonus de dégâts tant que vous disposez d'une charge d'armure. Votre charge d'armure se réduit au fil du temps.",
+    "cout": 1,
+    "icon": "/images/mods/surcharge-d-arme-filobscure.jpg"
+   },
+   {
+    "hash": 2283894334,
+    "nom": "Surcharge d'arme solaire",
+    "description": "Vos armes solaires ont un petit bonus de dégâts tant que vous disposez d'une charge d'armure. Votre charge d'armure se réduit au fil du temps.",
+    "cout": 1,
+    "icon": "/images/mods/surcharge-d-arme-solaire.jpg"
+   },
+   {
+    "hash": 2526922422,
+    "nom": "Surcharge d'arme stasique",
+    "description": "Vos armes stasiques ont un petit bonus de dégâts tant que vous disposez d'une charge d'armure. Votre charge d'armure se réduit au fil du temps.",
+    "cout": 1,
+    "icon": "/images/mods/surcharge-d-arme-stasique.jpg"
+   },
+   {
+    "hash": 1848187513,
+    "nom": "Tonique",
+    "description": "Réduit le délai de récupération de l'attaque de mêlée lorsque vous ramassez un orbe de puissance.",
+    "cout": 1,
+    "icon": "/images/mods/tonique.jpg"
+   },
+   {
+    "hash": 1627901452,
+    "nom": "Unité par unité",
+    "description": "Ramasser un orbe de puissance confère 1 charge d'armure supplémentaire.",
+    "cout": 1,
+    "icon": "/images/mods/unite-par-unite.jpg"
+   }
+  ],
+  "classe": [
+   {
+    "hash": 11126525,
+    "nom": "Attraction puissante",
+    "description": "Ramasse automatiquement les orbes de puissance proches quand vous activez votre compétence de classe.",
+    "cout": 2,
+    "icon": "/images/mods/attraction-puissante.jpg"
+   },
+   {
+    "hash": 4188291233,
+    "nom": "Bombardier",
+    "description": "Réduit le délai de récupération de la grenade lorsque vous utilisez votre compétence de classe.",
+    "cout": 1,
+    "icon": "/images/mods/bombardier.jpg"
+   },
+   {
+    "hash": 3064687909,
+    "nom": "Coup de grâce bienveillant",
+    "description": "Les coups de grâce infligés aux combattants créent des orbes de puissance pour vos alliés. Consomme 3 cumuls de charge d'armure.",
+    "cout": 1,
+    "icon": "/images/mods/coup-de-grace-bienveillant.jpg"
+   },
+   {
+    "hash": 1170405455,
+    "nom": "Coup de grâce de restauration",
+    "description": "Quand vous utilisez un coup de grâce, vous gagnez une portion d'énergie pour votre compétence la moins chargée. Consume 2 unités de charge d'armure.",
+    "cout": 1,
+    "icon": "/images/mods/coup-de-grace-de-restauration.jpg"
+   },
+   {
+    "hash": 4004774877,
+    "nom": "Coup de grâce explosif",
+    "description": "Les coups de grâce restaurent les grenades. Consume 3 unités ou plus de charge d'armure, ce qui confère de l'énergie supplémentaire à chaque charge utilisée.",
+    "cout": 1,
+    "icon": "/images/mods/coup-de-grace-explosif.jpg"
+   },
+   {
+    "hash": 4004774876,
+    "nom": "Coup de grâce rechargeur",
+    "description": "Les coups de grâce rechargent toutes vos armes. Consume 1 unité de charge d'armure.",
+    "cout": 1,
+    "icon": "/images/mods/coup-de-grace-rechargeur.jpg"
+   },
+   {
+    "hash": 4004774874,
+    "nom": "Coup de grâce rempart",
+    "description": "Les coups de grâce génèrent un surbouclier. Consume 3 unités ou plus de charge d'armure, ce qui confère une plus longue durée au bouclier à chaque charge utilisée.",
+    "cout": 1,
+    "icon": "/images/mods/coup-de-grace-rempart.jpg"
+   },
+   {
+    "hash": 4004774875,
+    "nom": "Coup de grâce sain",
+    "description": "Les coups de grâce vous soignent. Consume 1 unité de charge d'armure.",
+    "cout": 1,
+    "icon": "/images/mods/coup-de-grace-sain.jpg"
+   },
+   {
+    "hash": 4004774872,
+    "nom": "Coup de grâce spécial",
+    "description": "Les coups de grâce génèrent des munitions spéciales pour la totalité de l'escouade. Consume 3 unités de charge d'armure.",
+    "cout": 1,
+    "icon": "/images/mods/coup-de-grace-special.jpg"
+   },
+   {
+    "hash": 1125986156,
+    "nom": "Coup de grâce utilitaire",
+    "description": "Les coups de grâce restaurent les compétences de classe. Consume 3 unités ou plus de charge d'armure, ce qui confère de l'énergie supplémentaire à chaque charge utilisée.",
+    "cout": 1,
+    "icon": "/images/mods/coup-de-grace-utilitaire.jpg"
+   },
+   {
+    "hash": 1783952505,
+    "nom": "Dilatation du temps",
+    "description": "Votre charge d'armure déclinante dure plus longtemps.",
+    "cout": 1,
+    "icon": "/images/mods/dilatation-du-temps.jpg"
+   },
+   {
+    "hash": 4267244538,
+    "nom": "Distribution",
+    "description": "Réduit tous les délais de récupération des compétences lorsque vous utilisez votre compétence de classe à proximité des cibles.",
+    "cout": 1,
+    "icon": "/images/mods/distribution.jpg"
+   },
+   {
+    "hash": 4149682173,
+    "nom": "Faucheur",
+    "description": "Peu après avoir utilisé votre compétence de classe, votre prochain frag à l'arme fait apparaitre un orbe de puissance.",
+    "cout": 1,
+    "icon": "/images/mods/faucheur.jpg"
+   },
+   {
+    "hash": 1208761894,
+    "nom": "Finition énergique",
+    "description": "Les frags avec coup de grâce vous confèrent 1 charge d'armure temporaire quand vous n'en avez aucune.",
+    "cout": 1,
+    "icon": "/images/mods/finition-energique.jpg"
+   },
+   {
+    "hash": 4160037471,
+    "nom": "Rayonnement",
+    "description": "Réduit le délai de récupération de l'attaque de mêlée lorsque vous utilisez votre compétence de classe.",
+    "cout": 1,
+    "icon": "/images/mods/rayonnement.jpg"
+   },
+   {
+    "hash": 1044888195,
+    "nom": "Réamorçage utilitaire",
+    "description": "Quand votre énergie de compétence de classe est à son niveau maximum, votre charge d'armure se consume et vous gagnez de l'énergie de compétence de classe pour chaque charge d'armure utilisée.",
+    "cout": 1,
+    "icon": "/images/mods/reamorcage-utilitaire.jpg"
+   },
+   {
+    "hash": 2245839670,
+    "nom": "Rempart de proximité",
+    "description": "Vous obtenez un surbouclier puissant en effectuant votre coup de grâce.",
+    "cout": 1,
+    "icon": "/images/mods/rempart-de-proximite.jpg"
+   },
+   {
+    "hash": 1672155562,
+    "nom": "Source de classe",
+    "description": "Vous gagnez un bonus de classe tant que vous disposez d'une charge d'armure. Votre charge d'armure se réduit au fil du temps.",
+    "cout": 1,
+    "icon": "/images/mods/source-de-classe.jpg"
+   }
+  ],
+  "general": [
+   {
+    "hash": 1703647492,
+    "nom": "Mod d'armes mineur",
+    "description": "Arme +5 ▲",
+    "cout": 1,
+    "icon": "/images/mods/mod-d-armes-mineur.jpg"
+   },
+   {
+    "hash": 2493161484,
+    "nom": "Mod de classe",
+    "description": "Classe +10 ▲",
+    "cout": 1,
+    "icon": "/images/mods/mod-de-classe.jpg"
+   },
+   {
+    "hash": 1124184622,
+    "nom": "Mod de classe mineur",
+    "description": "Classe +5 ▲",
+    "cout": 1,
+    "icon": "/images/mods/mod-de-classe-mineur.jpg"
+   },
+   {
+    "hash": 3896141096,
+    "nom": "Mod de grenade",
+    "description": "Grenade +10 ▲",
+    "cout": 1,
+    "icon": "/images/mods/mod-de-grenade.jpg"
+   },
+   {
+    "hash": 4021790309,
+    "nom": "Mod de grenade mineur",
+    "description": "Grenade +5 ▲",
+    "cout": 1,
+    "icon": "/images/mods/mod-de-grenade-mineur.jpg"
+   },
+   {
+    "hash": 1763607626,
+    "nom": "Mod de mêlée",
+    "description": "Mêlée +10 ▲",
+    "cout": 1,
+    "icon": "/images/mods/mod-de-melee.jpg"
+   },
+   {
+    "hash": 2639422088,
+    "nom": "Mod de mêlée mineur",
+    "description": "Mêlée +5 ▲",
+    "cout": 1,
+    "icon": "/images/mods/mod-de-melee-mineur.jpg"
+   },
+   {
+    "hash": 2568808786,
+    "nom": "Mod de santé",
+    "description": "Santé +10 ▲",
+    "cout": 1,
+    "icon": "/images/mods/mod-de-sante.jpg"
+   },
+   {
+    "hash": 2113881316,
+    "nom": "Mod de santé mineur",
+    "description": "Santé +5 ▲",
+    "cout": 1,
+    "icon": "/images/mods/mod-de-sante-mineur.jpg"
+   },
+   {
+    "hash": 1866564759,
+    "nom": "Mod de Super",
+    "description": "Super +10 ▲",
+    "cout": 1,
+    "icon": "/images/mods/mod-de-super.jpg"
+   },
+   {
+    "hash": 2519597513,
+    "nom": "Mod de Super mineur",
+    "description": "Super +5 ▲",
+    "cout": 1,
+    "icon": "/images/mods/mod-de-super-mineur.jpg"
+   },
+   {
+    "hash": 3808902618,
+    "nom": "Mods d'arme",
+    "description": "Arme +10 ▲",
+    "cout": 1,
+    "icon": "/images/mods/mods-d-arme.jpg"
+   }
+  ]
+ },
+ "armes": [
+  {
+   "hash": 2136827418,
+   "nom": "Aérodynamique",
+   "description": "Augmente grandement le rayon d'explosion et la vitesse du projectile.",
+   "cout": 0,
+   "icon": "/images/mods/aerodynamique.jpg",
+   "epee": false
+  },
+  {
+   "hash": 3115937974,
+   "nom": "Ajustement du ciblage",
+   "description": "Améliore grandement l'acquisition de cible.",
+   "cout": 0,
+   "icon": "/images/mods/ajustement-du-ciblage.jpg",
+   "epee": false
+  },
+  {
+   "hash": 967505927,
+   "nom": "Anti-sursaut",
+   "description": "Réduit fortement le sursaut occasionné par le tir ennemi pour cette arme.",
+   "cout": 0,
+   "icon": "/images/mods/anti-sursaut.jpg",
+   "epee": false
+  },
+  {
+   "hash": 414077027,
+   "nom": "Balistique",
+   "description": "Augmente grandement la portée et la stabilité.",
+   "cout": 0,
+   "icon": "/images/mods/balistique.jpg",
+   "epee": false
+  },
+  {
+   "hash": 1350538053,
+   "nom": "Cartouchière",
+   "description": "Augmente la génération de munitions et la taille du chargeur.",
+   "cout": 0,
+   "icon": "/images/mods/cartouchiere.jpg",
+   "epee": false
+  },
+  {
+   "hash": 3720500948,
+   "nom": "Chaleur générée améliorée",
+   "description": "Chaleur générée -10",
+   "cout": 0,
+   "icon": "/images/mods/chaleur-generee-amelioree.jpg",
+   "epee": false
+  },
+  {
+   "hash": 1893041875,
+   "nom": "Charge d'étourdissement",
+   "description": "Étourdir un Champion recharge considérablement cette arme depuis les réserves.",
+   "cout": 0,
+   "icon": "/images/mods/charge-d-etourdissement.jpg",
+   "epee": false
+  },
+  {
+   "hash": 1225726778,
+   "nom": "Chargeur d'expert",
+   "description": "Augmente grandement la taille du chargeur.",
+   "cout": 0,
+   "icon": "/images/mods/chargeur-d-expert.jpg",
+   "epee": false
+  },
+  {
+   "hash": 1523545668,
+   "nom": "Chargeur de secours",
+   "description": "Augmente grandement la taille du chargeur.",
+   "cout": 0,
+   "icon": "/images/mods/chargeur-de-secours.jpg",
+   "epee": false
+  },
+  {
+   "hash": 1710791394,
+   "nom": "Ciblage d'expert",
+   "description": "Améliore grandement l'acquisition de cible.",
+   "cout": 0,
+   "icon": "/images/mods/ciblage-d-expert.jpg",
+   "epee": false
+  },
+  {
+   "hash": 1525622117,
+   "nom": "Contrepoids d'expert",
+   "description": "Améliore grandement la direction de recul.",
+   "cout": 0,
+   "icon": "/images/mods/contrepoids-d-expert.jpg",
+   "epee": false
+  },
+  {
+   "hash": 1285109626,
+   "nom": "Corde d'arc en tungstène",
+   "description": "Inflige plus de dégâts, mais réduit la vitesse de tir et le maniement. Libère une explosion élémentaire correspondant à cette arme quand l'arc est complètement tendu. Les armes cinétiques libèrent une rafale correspondant à votre Super équipé.",
+   "cout": 0,
+   "icon": "/images/mods/corde-d-arc-en-tungstene.jpg",
+   "epee": false
+  },
+  {
+   "hash": 285783873,
+   "nom": "Crosse de contrepoids",
+   "description": "Améliore grandement la direction de recul.",
+   "cout": 0,
+   "icon": "/images/mods/crosse-de-contrepoids.jpg",
+   "epee": false
+  },
+  {
+   "hash": 3392654408,
+   "nom": "Durée du bouclier améliorée",
+   "description": "Durée du bouclier +10",
+   "cout": 0,
+   "icon": "/images/mods/duree-du-bouclier-amelioree.jpg",
+   "epee": false
+  },
+  {
+   "hash": 1342449029,
+   "nom": "Durée du bouclier expert",
+   "description": "",
+   "cout": 0,
+   "icon": "/images/mods/duree-du-bouclier-expert.jpg",
+   "epee": false
+  },
+  {
+   "hash": 1285109627,
+   "nom": "Hampes brisantes",
+   "description": "Les flèches et les carreaux se séparent en plusieurs projectiles après avoir parcouru une courte distance.",
+   "cout": 0,
+   "icon": "/images/mods/hampes-brisantes.jpg",
+   "epee": false
+  },
+  {
+   "hash": 2483028033,
+   "nom": "Holster débordant",
+   "description": "Cette arme est automatiquement rechargée après une courte période quand elle est équipée, mais non dégainée. Cet effet ignore complètement la taille du chargeur.",
+   "cout": 0,
+   "icon": "/images/mods/holster-debordant.jpg",
+   "epee": false
+  },
+  {
+   "hash": 81592656,
+   "nom": "Impact amélioré",
+   "description": "Impact +10",
+   "cout": 0,
+   "icon": "/images/mods/impact-ameliore.jpg",
+   "epee": false
+  },
+  {
+   "hash": 3208647503,
+   "nom": "Impact d'expert",
+   "description": "Impact +10",
+   "cout": 0,
+   "icon": "/images/mods/impact-d-expert.jpg",
+   "epee": false
+  },
+  {
+   "hash": 2924082573,
+   "nom": "Maniement amélioré",
+   "description": "Maniement +10",
+   "cout": 0,
+   "icon": "/images/mods/maniement-ameliore.jpg",
+   "epee": false
+  },
+  {
+   "hash": 4278960718,
+   "nom": "Maniement d'expert",
+   "description": "Maniement +10",
+   "cout": 0,
+   "icon": "/images/mods/maniement-d-expert.jpg",
+   "epee": false
+  },
+  {
+   "hash": 2483028032,
+   "nom": "Mouvement chaotique",
+   "description": "Fournit un avantage non cumulable au rayon d'explosion et réduit les dégâts infligés au lanceur. Lorsque vous vous infligez des dégâts, vous êtes lancé plus loin que d'habitude. Les frags rapides avec cette arme font toujours apparaître une brique de munitions lourdes améliorée.",
+   "cout": 0,
+   "icon": "/images/mods/mouvement-chaotique.jpg",
+   "epee": false
+  },
+  {
+   "hash": 325500297,
+   "nom": "Munitions abondantes",
+   "description": "Augmente la génération de munitions.",
+   "cout": 0,
+   "icon": "/images/mods/munitions-abondantes.jpg",
+   "epee": false
+  },
+  {
+   "hash": 1847129788,
+   "nom": "Optique de Tireur d'élite : élevé",
+   "description": "Augmente légèrement le grossissement du zoom.",
+   "cout": 0,
+   "icon": "/images/mods/optique-de-tireur-d-elite-eleve.jpg",
+   "epee": false
+  },
+  {
+   "hash": 2649250174,
+   "nom": "Optique de Tireur d'élite : faible",
+   "description": "Réduit légèrement le grossissement du zoom.",
+   "cout": 0,
+   "icon": "/images/mods/optique-de-tireur-d-elite-faible.jpg",
+   "epee": false
+  },
+  {
+   "hash": 52638289,
+   "nom": "Optique en combat rapproché : élevée",
+   "description": "Augmente légèrement le grossissement du zoom.",
+   "cout": 0,
+   "icon": "/images/mods/optique-en-combat-rapproche-elevee.jpg",
+   "epee": false
+  },
+  {
+   "hash": 3310993845,
+   "nom": "Optique en combat rapproché : faible",
+   "description": "Réduit légèrement le grossissement du zoom.",
+   "cout": 0,
+   "icon": "/images/mods/optique-en-combat-rapproche-faible.jpg",
+   "epee": false
+  },
+  {
+   "hash": 4285947411,
+   "nom": "Persistance améliorée",
+   "description": "Persistance +10",
+   "cout": 0,
+   "icon": "/images/mods/persistance-amelioree.jpg",
+   "epee": false
+  },
+  {
+   "hash": 2800463518,
+   "nom": "Persistance experte",
+   "description": "Persistance +10",
+   "cout": 0,
+   "icon": "/images/mods/persistance-experte.jpg",
+   "epee": false
+  },
+  {
+   "hash": 3656042814,
+   "nom": "Poignée d'Icare",
+   "description": "Augmente fortement l'efficacité aérienne.",
+   "cout": 0,
+   "icon": "/images/mods/poignee-d-icare.jpg",
+   "epee": false
+  },
+  {
+   "hash": 3789184904,
+   "nom": "Poignée d'Icare d'expert",
+   "description": "Augmente modérément l'efficacité en l'air. Augmente légèrement le maniement.",
+   "cout": 0,
+   "icon": "/images/mods/poignee-d-icare-d-expert.jpg",
+   "epee": false
+  },
+  {
+   "hash": 890612500,
+   "nom": "Poignée de sprint",
+   "description": "Augmente grandement pendant un certain temps la vitesse de préparation de l'arme et la vitesse à laquelle vous regardez dans le viseur après avoir sprinté.",
+   "cout": 0,
+   "icon": "/images/mods/poignee-de-sprint.jpg",
+   "epee": false
+  },
+  {
+   "hash": 2268413950,
+   "nom": "Poignée main libre",
+   "description": "Améliore grandement la précision et la vitesse de préparation lors du tir sans viser.",
+   "cout": 0,
+   "icon": "/images/mods/poignee-main-libre.jpg",
+   "epee": false
+  },
+  {
+   "hash": 260490301,
+   "nom": "Portée améliorée",
+   "description": "Portée +10",
+   "cout": 0,
+   "icon": "/images/mods/portee-amelioree.jpg",
+   "epee": false
+  },
+  {
+   "hash": 299264772,
+   "nom": "Portée d'expert",
+   "description": "Portée +10",
+   "cout": 0,
+   "icon": "/images/mods/portee-d-expert.jpg",
+   "epee": false
+  },
+  {
+   "hash": 2243475693,
+   "nom": "Précision améliorée",
+   "description": "Précision +10",
+   "cout": 0,
+   "icon": "/images/mods/precision-amelioree.jpg",
+   "epee": false
+  },
+  {
+   "hash": 117884138,
+   "nom": "Précision d'expert",
+   "description": "Précision +10",
+   "cout": 0,
+   "icon": "/images/mods/precision-d-expert.jpg",
+   "epee": false
+  },
+  {
+   "hash": 1252257233,
+   "nom": "Rayon du souffle amélioré",
+   "description": "Rayon du souffle +10",
+   "cout": 0,
+   "icon": "/images/mods/rayon-du-souffle-ameliore.jpg",
+   "epee": false
+  },
+  {
+   "hash": 229003538,
+   "nom": "Rayon du souffle d'expert",
+   "description": "Rayon du souffle +10",
+   "cout": 0,
+   "icon": "/images/mods/rayon-du-souffle-d-expert.jpg",
+   "epee": false
+  },
+  {
+   "hash": 711469637,
+   "nom": "Recharge améliorée",
+   "description": "Recharge +10",
+   "cout": 0,
+   "icon": "/images/mods/recharge-amelioree.jpg",
+   "epee": false
+  },
+  {
+   "hash": 634781242,
+   "nom": "Recharge d'expert",
+   "description": "Recharge +10",
+   "cout": 0,
+   "icon": "/images/mods/recharge-d-expert.jpg",
+   "epee": false
+  },
+  {
+   "hash": 139132552,
+   "nom": "Sangle d'accès rapide",
+   "description": "Cette arme est beaucoup plus rapidement prête à l'action ou rangée.",
+   "cout": 0,
+   "icon": "/images/mods/sangle-d-acces-rapide.jpg",
+   "epee": false
+  },
+  {
+   "hash": 2057879635,
+   "nom": "Stabilité améliorée",
+   "description": "Stabilité +10",
+   "cout": 0,
+   "icon": "/images/mods/stabilite-amelioree.jpg",
+   "epee": false
+  },
+  {
+   "hash": 4003264426,
+   "nom": "Stabilité d'expert",
+   "description": "Stabilité +10",
+   "cout": 0,
+   "icon": "/images/mods/stabilite-d-expert.jpg",
+   "epee": false
+  },
+  {
+   "hash": 3634656993,
+   "nom": "Synergie",
+   "description": "Les frags avec cette arme ont une plus grande chance de créer un objet élémentaire qui correspond à son type de dégâts ou un orbe de puissance pour les armes qui infligent des dégâts cinétiques.",
+   "cout": 0,
+   "icon": "/images/mods/synergie.jpg",
+   "epee": false
+  },
+  {
+   "hash": 974161790,
+   "nom": "Tactique",
+   "description": "Augmente la vitesse de dissipation et le maniement.",
+   "cout": 0,
+   "icon": "/images/mods/tactique.jpg",
+   "epee": false
+  },
+  {
+   "hash": 1592913511,
+   "nom": "Tension",
+   "description": "Augmente grandement la vitesse de tir et la précision.",
+   "cout": 0,
+   "icon": "/images/mods/tension.jpg",
+   "epee": false
+  },
+  {
+   "hash": 1285109625,
+   "nom": "Tir sauté",
+   "description": "Dégainer cette arme en l'air déclenche une augmentation des dégâts, une meilleure vitesse de tir, une acquisition de cible améliorée et une vitesse de déplacement dramatiquement plus rapide pendant un court moment ou jusqu'à ce que vous touchiez le sol. Cet effet s'active une fois par saut et devient à nouveau disponible après avoir passé un moment au sol.",
+   "cout": 0,
+   "icon": "/images/mods/tir-saute.jpg",
+   "epee": false
+  },
+  {
+   "hash": 3487893044,
+   "nom": "Tranchant",
+   "description": "Augmente grandement la vitesse de charge et la résistance de la garde.",
+   "cout": 0,
+   "icon": "/images/mods/tranchant.jpg",
+   "epee": true
+  },
+  {
+   "hash": 3779301690,
+   "nom": "Vitesse de charge améliorée",
+   "description": "Vitesse de charge +10",
+   "cout": 0,
+   "icon": "/images/mods/vitesse-de-charge-amelioree.jpg",
+   "epee": false
+  },
+  {
+   "hash": 744770875,
+   "nom": "Vitesse de charge d'expert",
+   "description": "Vitesse de charge +10",
+   "cout": 0,
+   "icon": "/images/mods/vitesse-de-charge-d-expert.jpg",
+   "epee": false
+  },
+  {
+   "hash": 1455043575,
+   "nom": "Vitesse de dissipation améliorée",
+   "description": "Vitesse de dissipation +10",
+   "cout": 0,
+   "icon": "/images/mods/vitesse-de-dissipation-amelioree.jpg",
+   "epee": false
+  },
+  {
+   "hash": 2274738792,
+   "nom": "Vitesse de tir améliorée",
+   "description": "Vitesse de tir +10",
+   "cout": 0,
+   "icon": "/images/mods/vitesse-de-tir-amelioree.jpg",
+   "epee": false
+  },
+  {
+   "hash": 1885045197,
+   "nom": "Vitesse de tir d'expert",
+   "description": "Vitesse de tir +10",
+   "cout": 0,
+   "icon": "/images/mods/vitesse-de-tir-d-expert.jpg",
+   "epee": false
+  },
+  {
+   "hash": 1653281839,
+   "nom": "Vitesse du projectile améliorée",
+   "description": "Vitesse du projectile +10",
+   "cout": 0,
+   "icon": "/images/mods/vitesse-du-projectile-amelioree.jpg",
+   "epee": false
+  },
+  {
+   "hash": 2299766748,
+   "nom": "Vitesse du projectile d'expert",
+   "description": "Vitesse du projectile +10",
+   "cout": 0,
+   "icon": "/images/mods/vitesse-du-projectile-d-expert.jpg",
+   "epee": false
+  },
+  {
+   "hash": 4268478333,
+   "nom": "Vol",
+   "description": "Augmente la persistance et la vitesse des projectiles.",
+   "cout": 0,
+   "icon": "/images/mods/vol.jpg",
+   "epee": false
+  }
+ ]
+}

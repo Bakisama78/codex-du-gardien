@@ -4,6 +4,7 @@ import { altText, classLabel, coverPiece, pieceLabel, type ClassKey } from '../l
 import { ELEMENT_COLORS, recommendFor, suggestCombo, type ExoticWeapon, type ScoredArmor } from '../lib/exotics';
 import { WeaponObtain } from './WeaponObtain';
 import { ArtifactPicks } from './ArtifactPicks';
+import { ModsPlan } from './ModsPlan';
 import { ChampionPlan } from './ChampionPlan';
 import type { FarmKey } from '../lib/championPlan';
 import { EMPTY_SLOTS, useDraft, useGuardian } from '../hooks/useStore';
@@ -44,7 +45,7 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
   const [farm, setFarm] = useState<FarmKey>('tout');
   const choiceKey = `${weapon.slug}:${cls}`;
   const forced = choice.key === choiceKey ? choice.el : null;
-  const { plan, advice, champions, recommended } = buildSynergy({ classe: cls, element: subclass, force: forced, text: docText, why: docWhy, farm, weapon: { element: weapon.element, type: weapon.type }, exotic: weapon });
+  const { plan, advice, champions, recommended, mods } = buildSynergy({ classe: cls, element: subclass, force: forced, text: docText, why: docWhy, farm, weapon: { element: weapon.element, type: weapon.type }, exotic: weapon });
   const artifactName = advice[0]?.score ? advice[0].artifact.nom : undefined;
   const [, setDraft] = useDraft();
   const navigate = useNavigate();
@@ -112,6 +113,8 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
       <DoctrinePlan classe={cls} element={subclass} text={docText} why={docWhy} plan={plan} artifactName={artifactName} recommended={recommended} chosen={forced} onChoose={(el) => setChoice({ key: choiceKey, el })} id="arme-doctrine" />
 
       <ChampionPlan plan={champions} id="arme-champions" farm={farm} onFarm={setFarm} />
+
+      <ModsPlan plan={mods} id="arme-mods" />
 
       <section aria-labelledby="exo-armures">
         <h3 id="exo-armures" className="mb-3 text-2xl font-bold">Armures exotiques qui vont avec · {classLabel(cls)}</h3>
