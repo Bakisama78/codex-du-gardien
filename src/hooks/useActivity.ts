@@ -3,6 +3,8 @@ import type { KindKey, TierKey } from '../lib/activity';
 
 type Module = typeof import('../lib/activity');
 let loaded: Module | null = null;
+/** Même principe que chargerBonus. */
+export const chargerActivites = () => import('../lib/activity').then((m) => { loaded = m; });
 
 /** Activités et difficultés, chargées à la demande (fichier lourd) : null tant qu'elles ne sont pas arrivées. */
 export function useActivity(): Module | null {
@@ -10,7 +12,7 @@ export function useActivity(): Module | null {
   useEffect(() => {
     if (loaded) return;
     let alive = true;
-    import('../lib/activity').then((m) => { loaded = m; if (alive) setMod(m); });
+    void chargerActivites().then(() => { if (alive) setMod(loaded); });
     return () => { alive = false; };
   }, []);
   return mod;

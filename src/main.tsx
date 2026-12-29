@@ -19,6 +19,15 @@ window.addEventListener('vite:preloadError', () => {
   location.reload();
 });
 
+// Adresse tapée, favori ou lien reçu : la page s'ouvre en haut. On retrouve sa place seulement en actualisant
+// ou en revenant en arrière. (Les pages ouvertes ainsi sont mémorisées par leur adresse, voir ScrollRestoration.)
+const [arrivee] = performance.getEntriesByType('navigation') as PerformanceNavigationTiming[];
+if (arrivee?.type === 'navigate') {
+  const cle = 'react-router-scroll-positions';
+  const places = Object.entries(JSON.parse(sessionStorage.getItem(cle) ?? '{}') as Record<string, number>);
+  sessionStorage.setItem(cle, JSON.stringify(Object.fromEntries(places.filter(([k]) => !k.startsWith('/')))));
+}
+
 const router = createBrowserRouter([
   {
     element: <Layout />,

@@ -1,10 +1,23 @@
 /* Chaque page est un fichier à part, chargé quand on l'ouvre : l'accueil reste léger.
  * Une seule liste pour les routes et pour le chargement anticipé. */
+import { chargerActivites } from '../hooks/useActivity';
+import { chargerBonus } from '../hooks/useBonus';
+
+/** Affiche la page d'un coup avec ses données : arrivées après, elles pousseraient le texte pendant la lecture.
+ * Si elles ne se chargent pas, la page s'affiche quand même. */
+const avec = async <T>(page: Promise<T>, ...donnees: Promise<void>[]) => {
+  await Promise.all(donnees.map((d) => d.catch(() => {})));
+  return page;
+};
 
 export const PAGES = {
-  '/guide': () => import('../pages/QuizPage').then((m) => ({ Component: m.QuizPage })),
+  '/guide': () => {
+    // Pour les résultats, à la fin du questionnaire : inutile de les attendre pour la première question.
+    void avec(Promise.resolve(), chargerBonus(), chargerActivites());
+    return import('../pages/QuizPage').then((m) => ({ Component: m.QuizPage }));
+  },
   '/builds': () => import('../pages/BuildsPage').then((m) => ({ Component: m.BuildsPage })),
-  '/builds/:slug': () => import('../pages/BuildPage').then((m) => ({ Component: m.BuildPage })),
+  '/builds/:slug': () => avec(import('../pages/BuildPage').then((m) => ({ Component: m.BuildPage })), chargerBonus(), chargerActivites()),
   '/builder': () => import('../pages/ComingSoonPage').then((m) => ({ Component: m.BuilderSoonPage })),
   '/mes-builds': () => import('../pages/ComingSoonPage').then((m) => ({ Component: m.MyBuildsSoonPage })),
   '/raids-et-donjons': () => import('../pages/RaidsPage').then((m) => ({ Component: m.RaidsPage })),
@@ -12,13 +25,13 @@ export const PAGES = {
   '/coffres-caches': () => import('../pages/HiddenChestsPage').then((m) => ({ Component: m.HiddenChestsPage })),
   '/destinations': () => import('../pages/DestinationsPage').then((m) => ({ Component: m.DestinationsPage })),
   '/butin': () => import('../pages/LootPage').then((m) => ({ Component: m.LootPage })),
-  '/exotiques': () => import('../pages/ExoticsPage').then((m) => ({ Component: m.ExoticsPage })),
+  '/exotiques': () => avec(import('../pages/ExoticsPage').then((m) => ({ Component: m.ExoticsPage })), chargerBonus()),
   '/sets': () => import('../pages/CatalogPage').then((m) => ({ Component: m.CatalogPage })),
   '/sets/:slug': () => import('../pages/SetPage').then((m) => ({ Component: m.SetPage })),
-  '/doctrines': () => import('../pages/DoctrinesPage').then((m) => ({ Component: m.DoctrinesPage })),
-  '/artefact': () => import('../pages/ArtifactPage').then((m) => ({ Component: m.ArtifactPage })),
-  '/bonus': () => import('../pages/BonusPage').then((m) => ({ Component: m.BonusPage })),
-  '/envie': () => import('../pages/IntentPage').then((m) => ({ Component: m.IntentPage })),
+  '/doctrines': () => avec(import('../pages/DoctrinesPage').then((m) => ({ Component: m.DoctrinesPage })), chargerBonus()),
+  '/artefact': () => avec(import('../pages/ArtifactPage').then((m) => ({ Component: m.ArtifactPage })), chargerBonus()),
+  '/bonus': () => avec(import('../pages/BonusPage').then((m) => ({ Component: m.BonusPage })), chargerBonus()),
+  '/envie': () => avec(import('../pages/IntentPage').then((m) => ({ Component: m.IntentPage })), chargerBonus(), chargerActivites()),
 };
 
 const deja = new Set<string>();
