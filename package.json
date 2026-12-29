@@ -19,7 +19,8 @@
     "builds": "node --max-old-space-size=8192 scripts/builds-data.mjs",
     "activites": "node scripts/activities-data.mjs",
     "parcours": "node scripts/parcours-data.mjs",
-    "lieux": "node scripts/places-data.mjs"
+    "lieux": "node scripts/places-data.mjs",
+    "objets": "node --max-old-space-size=8192 scripts/items-data.mjs"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.1",

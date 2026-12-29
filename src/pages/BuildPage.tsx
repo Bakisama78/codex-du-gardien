@@ -68,6 +68,7 @@ function Build({ b }: { b: CreatorBuild }) {
         <p className="text-sm text-ink-3">Joué par son auteur : {b.preuve}.</p>
         <div className="flex flex-wrap items-center gap-3">
           <a className="btn btn-primary" href={videoUrl(b.video)} target="_blank" rel="noreferrer">Voir la vidéo de {b.createur}</a>
+          <Link to={`/builder?build=${b.slug}`} className="btn">Faire ce build avec mon coffre</Link>
           {b.dim && <a className="btn" href={dimUrl(b.dim)} target="_blank" rel="noreferrer">Ouvrir l'équipement dans DIM</a>}
           <span className="text-xs text-ink-3">{b.buildBattle ? 'Build Battle · ' : ''}{fmtDate(b.date)} · <span lang="en">{b.titreVideo}</span></span>
         </div>

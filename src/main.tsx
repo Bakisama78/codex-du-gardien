@@ -11,6 +11,12 @@ import { Layout } from './components/Layout';
 import { HomePage } from './pages/HomePage';
 import { NotFoundPage } from './pages/NotFoundPage';
 import { PAGES } from './lib/pages';
+import { retourDeBungie } from './lib/bungie';
+import { attendreConnexion } from './hooks/useCompte';
+
+// Retour de bungie.net : l'adresse est nettoyée avant que le routeur ne la lise.
+const connexion = retourDeBungie();
+if (connexion) attendreConnexion(connexion);
 
 // Après une mise en ligne, un onglet resté ouvert demande des fichiers qui n'existent plus : on recharge une fois.
 window.addEventListener('vite:preloadError', () => {

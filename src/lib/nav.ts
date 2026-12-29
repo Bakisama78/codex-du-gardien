@@ -44,8 +44,8 @@ export const ONGLETS: Onglet[] = [
     ],
     pages: [
       { to: '/builds', label: 'Builds de créateurs', texte: 'Des builds joués en vidéo, triés par activité et par difficulté.', mots: 'youtube aztecross build battle meta nuit noire grand-maitre ultime solo' },
-      { to: '/builder', label: 'Constructeur', texte: 'Bientôt : composer un build avec les objets de ton coffre.', mots: 'creer composer armure combinaison coffre vault compte bungie', bientot: true },
-      { to: '/mes-builds', label: 'Mes builds', texte: 'Bientôt : retrouver les équipements enregistrés dans le jeu.', mots: 'enregistres sauvegarde equipements loadout compte bungie', bientot: true },
+      { to: '/builder', label: 'Constructeur', texte: 'Composer un build avec les objets de ton coffre, et l\'équiper dans le jeu.', mots: 'creer composer armure combinaison coffre vault compte bungie connexion' },
+      { to: '/mes-builds', label: 'Mes builds', texte: 'Tes équipements enregistrés, dans le jeu et ici, à équiper en un clic.', mots: 'enregistres sauvegarde equipements loadout compte bungie connexion' },
     ],
   },
   {
