@@ -106,7 +106,7 @@ export interface LoadoutSlot { mod: ArtifactMod; raisons: string[] }
  * d'abord les attributs liés à l'élément ou au type de l'arme (les mieux notés), puis des attributs
  * polyvalents (sans élément), des paliers hauts vers les bas. Renvoie la sélection par palier.
  */
-export function loadoutFor(advice: ArtifactAdvice): LoadoutSlot[][] {
+export function loadoutFor(advice: ArtifactAdvice, dabord: readonly string[] = []): LoadoutSlot[][] {
   const tiers: number[] = [];
   const byTier: LoadoutSlot[][] = [[], [], []];
   const add = (tier: number, slot: LoadoutSlot) => {
@@ -114,6 +114,8 @@ export function loadoutFor(advice: ArtifactAdvice): LoadoutSlot[][] {
     tiers.push(tier);
     byTier[tier].push(slot);
   };
+  // Ceux que l'auteur du build a équipés, du palier le plus haut au plus bas.
+  for (let tier = 2; tier >= 0; tier--) for (const mod of advice.artifact.colonnes[tier]?.mods ?? []) if (dabord.includes(mod.nomEn ?? '')) add(tier, { mod, raisons: advice.picks.find((p) => p.mod === mod)?.raisons ?? [] });
   for (const p of advice.picks) add(p.colonne, { mod: p.mod, raisons: p.raisons });
   for (let tier = 2; tier >= 0; tier--) {
     for (const mod of advice.artifact.colonnes[tier]?.mods ?? []) if (!mod.elements.length && fitsWeapons(mod, advice.types ?? [])) add(tier, { mod, raisons: [] });

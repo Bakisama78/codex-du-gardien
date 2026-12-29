@@ -7,19 +7,21 @@ import { ammoOf } from './mods';
 import { powerElement } from './synergy';
 import type { Focus, StatKey } from './stats';
 import { WEAPONS } from './exotics';
+import type { Ecarte, PartCalcul } from './degats';
+import { ficheDe, type Fiche } from './fiche';
+import { ARTIFACTS } from './artifact';
 
 /* Builds publiés par des créateurs, relevés le 28 décembre 2026 (généré par `npm run builds`).
  * Fichier lourd : réservé aux pages « Builds » et « fiche d'un build », chargées à la demande. */
 
 export interface BuildObject { nom: string; nomEn: string; icon: string | null; type: 'pouvoir' | 'mod' | 'arme' | 'armure'; cout?: number; genre?: string; element?: string; emplacement?: string; /** Exotique du Codex. */ slug?: string }
-export interface CalcPart { nom: string; v: number; e?: string; c?: string; emp?: boolean; deb?: boolean; surge?: boolean; stat?: boolean }
 export interface CreatorBuild {
   id: number; slug: string; titre: string; classe: ClassKey; element: string; createur: string;
   video: string; titreVideo: string; date: string; dim: string | null; buildBattle?: boolean;
   activites: string[]; niveau: string[]; preuve: string; focus: Focus;
   resume: string; etapes: string[]; limite: string;
   stats: { stat: StatKey; valeur: number; raison: string }[];
-  calc: { label: string; arme?: string; parts: CalcPart[]; total: number }[];
+  calc: { label: string; arme?: string; parts: PartCalcul[]; ecartes?: Ecarte[]; min: number; max: number }[];
   armes: number[]; armure: number;
   esprits?: { source: 'conseil' | 'auteur'; noms: { nom: string; nomEn: string }[]; raison?: string };
   sets: { slug: string | null; nom: string; n: number; bonus: { nom: string; nomEn: string }[] }[];
@@ -53,6 +55,13 @@ export const weaponsOf = (b: CreatorBuild) => b.armes.map((h) => {
   const o = objectOf(h);
   const exo = o.slug ? WEAPONS.find((w) => w.slug === o.slug) : undefined;
   return { hash: h, nom: o.nom, type: o.genre ?? '', element: o.element ?? null, munition: exo?.munition ?? ammoOf(o.genre ?? '', o.emplacement ?? null), emplacement: o.emplacement ?? null, exotique: !!o.slug, slug: o.slug ?? null, icon: o.icon };
+});
+
+const nomAttribut = new Map(ARTIFACTS.flatMap((a) => a.colonnes.flatMap((c) => c.mods.map((m) => [m.nomEn ?? m.nom, m.nom] as const))));
+/** Le build tel que la relecture le lit. */
+export const ficheDuBuild = (b: CreatorBuild): Fiche => ficheDe(b, {
+  objet: objectOf, doctrines: DOCTRINES, attribut: (n) => nomAttribut.get(n) ?? n,
+  munition: (o) => (o.slug ? WEAPONS.find((w) => w.slug === o.slug)?.munition : undefined) ?? ammoOf(o.genre ?? '', o.emplacement ?? null),
 });
 
 /** Le build tel que la préparation d'activité le lit. */

@@ -21,6 +21,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { getApiKey } from './env.mjs';
+import { calculer, cumuler, familleEcrite } from '../src/lib/degats.ts';
+import { ficheDe } from '../src/lib/fiche.ts';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = 'https://www.bungie.net';
@@ -421,11 +423,18 @@ for (const b of conf.builds) {
     if (OBJ[h].en === 'Facet of Dominance' && arcGrenade) add('surcharge', OBJ[h].fr, 'Secousse par la grenade');
   }
 
-  /* Artefact et attributs donnés par l'auteur */
+  /* Artefact et attributs donnés par l'auteur. Quand ses attributs viennent en majorité d'un autre artefact
+   * que celui inscrit dans la source, ce sont eux qui disent vrai : c'est ce qu'il a équipé. */
   const an = fold(b.artefact ?? '').replace('repulsion', 'repulsor');
-  const art = an ? ARTIFACTS.find((a) => fold(a.nomEn) === an) : null;
+  let art = an ? ARTIFACTS.find((a) => fold(a.nomEn) === an) : null;
   if (an && !art) errors.push(`build ${b.id} : artefact « ${b.artefact} »`);
   const attributs = [...new Set((b.attributs ?? []).map((x) => artifactPerk.get(fold(x))?.nomEn).filter(Boolean))];
+
+  const couvre = (a) => attributs.filter((n) => a.colonnes.some((c) => c.mods.some((m) => m.nomEn === n))).length;
+  if (attributs.length >= 3) {
+    const best = [...ARTIFACTS].sort((x, y) => couvre(y) - couvre(x))[0];
+    if (best !== art && couvre(best) > attributs.length / 2 && couvre(best) > (art ? couvre(art) : 0)) art = best;
+  }
 
   /* Sets */
   const sets = Object.entries(b.sets ?? {}).map(([n, k]) => {
@@ -467,11 +476,31 @@ for (const b of conf.builds) {
     artefact: art?.slug ?? null, attributs, champions: champ, ...(b.statsAuteur ? { statsAuteur: true } : {}),
   });
 }
+/* ---------- Dégâts : les bonus relevés à la main, ceux que le build contient, et ce qui se cumule vraiment ---------- */
+const COUP = Object.fromEntries(Object.entries(LABELS).map(([k, v]) => [v, k]));
+const nomAttribut = new Map(ARTIFACTS.flatMap((a) => a.colonnes.flatMap((c) => c.mods.map((m) => [m.nomEn, m.nom]))));
+for (const b of builds) {
+  const f = ficheDe(b, {
+    objet: (h) => objets[h], doctrines: DOCTRINES, attribut: (n) => nomAttribut.get(n) ?? n,
+    munition: (o) => (o.slug && EXO.armes.find((w) => w.slug === o.slug)?.munition) || (o.emplacement === 'Puissante' ? 'Lourde' : /^(Fusil à pompe|Fusil de précision|Fusil à fusion|Glaive|Lance-grenades|Pistolet à rayon)/.test(o.genre ?? '') ? 'Spéciale' : 'Principale'),
+  });
+  const auto = calculer(f, BONUS);
+  const ecrits = b.calc.map((c) => {
+    const coup = ['arme', 'melee', 'grenade', 'super'].includes(COUP[c.label]) ? COUP[c.label] : null;
+    const jumeau = auto.find((x) => x.label === c.label && (!c.arme || x.arme === c.arme));
+    const parts = c.parts.map(({ emp, deb, surge, stat, ...p }) => ({ ...p, f: familleEcrite({ ...p, emp, deb, surge, stat }, coup) }));
+    const radieux = parts.some((p) => p.e?.startsWith('Radiance'));
+    const plus = jumeau ? [...jumeau.parts, ...jumeau.ecartes.map(({ a, ...p }) => p)].filter((p) => !parts.some((q) => fold(q.nom) === fold(p.nom) || (q.f === p.f && ['stat', 'surcharge'].includes(p.f))) && !(radieux && p.nom === 'Radiance')) : [];
+    return { label: c.label, ...(c.arme ? { arme: c.arme } : {}), ...cumuler(coup ?? 'super', [...parts, ...plus]) };
+  });
+  const enPlus = auto.filter((x) => x.coup !== 'arme' && x.parts.some((p) => p.f === 'competence') && (x.min >= 3 || x.parts.filter((p) => p.f === 'competence').length > 1) && !ecrits.some((c) => c.label === x.label)).map(({ coup, ...x }) => x);
+  b.calc = [...ecrits, ...enPlus].map((c) => ({ ...c, ...(c.ecartes.length ? {} : { ecartes: undefined }) }));
+}
 for (const id of fiches.keys()) if (!conf.builds.some((b) => b.id === id)) errors.push(`fiche ${id} sans configuration`);
 
 console.log(`Builds : ${builds.length}/${conf.builds.length} · objets : ${Object.keys(objets).length} · calculs : ${builds.reduce((n, b) => n + b.calc.length, 0)}`);
 if (warns.length) console.log(`À savoir (${warns.length}) :\n  ${warns.join('\n  ')}`);
-if (process.argv.includes('--calculs')) for (const b of builds) for (const c of b.calc) console.log(`#${b.id} ${b.titre} | ${c.label}${c.arme ? ' ' + c.arme : ''} ×${c.total} = ${c.parts.map((p) => `${p.nom} +${p.v} [${p.e ?? '?'}${p.c ? ' ; ' + p.c : ''}]`).join(' · ')}`);
+if (process.argv.includes('--calculs')) for (const b of builds) for (const c of b.calc) console.log(`#${b.id} ${b.titre} | ${c.label}${c.arme ? ' ' + c.arme : ''} ×${c.min}${c.max !== c.min ? ' à ' + c.max : ''} = ${c.parts.map((p) => `${p.nom} +${p.v} [${p.f}]`).join(' · ')}${c.ecartes ? ' ; ÉCARTÉ : ' + c.ecartes.map((p) => `${p.nom} +${p.v} (${p.a})`).join(', ') : ''}`);
 if (errors.length) {
   console.error(`\n${errors.length} erreurs :\n  ${errors.join('\n  ')}`);
   process.exit(1);

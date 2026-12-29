@@ -1,0 +1,210 @@
+/**
+ * À quel coup s'applique chaque bonus de dégâts, et ce qu'il lui faut.
+ * Le texte et la condition viennent des fiches chiffrées (bonus.json) : la
+ * troisième colonne est le début de l'effet visé, la quatrième sa valeur au mieux.
+ */
+export type Coup = 'arme' | 'melee' | 'grenade' | 'super'
+export interface Regle {
+  /** Arme : le genre d'arme concerné (même écriture que les liens). */
+  si?: string
+  /** Un effet que le build doit savoir donner : « gel », « surbouclier|maille ». */
+  avec?: string
+  /** Ne vaut que pour ces pouvoirs (noms anglais). */
+  pour?: readonly string[]
+}
+export type LigneDegats = readonly [cat: string, nom: string, effet: string, valeur: number, coups: Coup | readonly Coup[], regle?: Regle]
+
+const EPAULE = ['Seismic Strike', 'Hammer Strike', 'Shield Bash', 'Shiver Strike'] as const
+const SUPER_MELEE = ['Fists of Havoc', 'Burning Maul', 'Bladefury', 'Glacial Quake', 'Arc Staff', 'Spectral Blades', 'Silkstrike'] as const
+
+export const DEGATS: readonly LigneDegats[] = [
+  // Bonus propres à une arme exotique : une ligne par arme, la plus représentative.
+  ['arme', "As de pique", 'Dégâts des balles', 68, 'arme'],
+  ['arme', "Sceptre d'Ager", 'Dégâts du mode alternatif', 80, 'arme'],
+  ['arme', 'Arbalète', 'Fragilité cinétique', 50, 'arme'],
+  ['arme', 'Poupée vaudou', "Dégâts de l'arme", 100, 'arme'],
+  ['arme', 'Bastion', 'Dégâts du coup de mêlée', 300, 'melee'],
+  ['arme', 'Bastion', "Dégâts de l'arme après", 35, 'arme'],
+  ['arme', 'Cerberus+1', 'Dégâts en tir concentré', 50, 'arme'],
+  ['arme', 'La Gouvernante', 'Dégâts de précision', 22, 'arme'],
+  ['arme', "Récit d'un homme mort", "Dégâts de l'arme", 17, 'arme'],
+  ['arme', 'Euphonie', "Dégâts de l'arme", 50, 'arme'],
+  ['arme', 'Dernier avertissement', 'Dégâts de précision', 100, 'arme'],
+  ['arme', 'Rapace noir', "Dégâts de l'arme", 66.6, 'arme'],
+  ['arme', "L'opportun", "Dégâts de l'arme", 66, 'arme'],
+  ['arme', 'Lumina', "Dégâts d'arme pour toi", 35, 'arme'],
+  ['arme', 'Outil multifonction MIDA', "Dégâts de l'arme", 15, 'arme'],
+  ['arme', 'Monte-Carlo', "Dégâts de l'arme", 65, 'arme'],
+  ['arme', 'Gouffre nécrotique', "Dégâts de l'arme", 35, 'arme'],
+  ['arme', 'Neo Finis Terræ', 'Dégâts de précision', 70, 'arme'],
+  ['arme', 'Infection parfaite', 'Dégâts contre une cible', 150, 'arme'],
+  ['arme', 'Lame praxique', 'Dégâts selon la forme', 15, 'arme'],
+  ['arme', 'Sturm', 'Dégâts des balles', 300, 'arme'],
+  ['arme', 'Règne de SUROS', 'Dégâts dans la seconde', 10, 'arme'],
+  ['arme', 'Le Navigateur', "Dégâts de l'arme", 25, 'arme', { avec: 'maille' }],
+  ['arme', 'Chardon', 'Dégâts du poison', 200, 'arme'],
+  ['arme', 'Once de méchanceté', 'Dégâts de la dernière', 132, 'arme'],
+  ['arme', 'Courbe verglacée', 'Dégâts contre une cible gelée', 50, 'arme', { avec: 'gel|cristal' }],
+  ['arme', 'Garde-souhaits', 'Dégâts contre une cible suspendue', 50, 'arme', { avec: 'suspendu' }],
+  ['arme', 'Borealis', "Dégâts de l'arme", 30, 'arme'],
+  ['arme', 'Lignée enterrée', 'Affaiblissement', 15, ['arme', 'melee', 'grenade', 'super'], { avec: 'devoration' }],
+  ['arme', 'Cœur de glace', "Dégâts de l'arme", 80, 'arme'],
+  ['arme', 'Obligation collective', "Dégâts pendant l'Absorption", 20, 'arme'],
+  ['arme', 'Messager mort', "Dégâts de l'arme", 30, 'arme'],
+  ['arme', 'Tombe délicate', 'Dégâts de la rafale', 100, 'arme'],
+  ['arme', 'Divinité', 'Affaiblissement', 15, ['arme', 'melee', 'grenade', 'super']],
+  ['arme', 'Dualité', 'Dégâts de précision', 54.7, 'arme'],
+  ['arme', 'Ergo Sum', 'Dégâts pendant la Transcendance', 35, 'arme', { avec: 'transcendance' }],
+  ['arme', "Serment d'Ériana", 'Dégâts du premier tir', 32.5, 'arme'],
+  ['arme', 'Pique du graviton', "Dégâts de l'arme", 20, 'arme'],
+  ['arme', 'Ombres et lumière', "Dégâts de l'arme", 30, 'arme'],
+  ['arme', 'Hoirie', 'Dégâts contre une cible', 10, 'arme', { avec: 'brulure' }],
+  ['arme', 'Guide stellaire', 'Dégâts contre une cible', 30, 'arme', { avec: 'secousse|cecite' }],
+  ['arme', 'Impulsion Lorentz', "Dégâts de l'arme", 50, 'arme'],
+  ['arme', 'Impitoyable', "Dégâts de l'arme", 50, 'arme'],
+  ['arme', 'Mort rouge reformée', 'Dégâts quand ton bouclier', 40, 'arme'],
+  ['arme', 'Casse-cou', "Dégâts de l'arme", 10, 'arme'],
+  ['arme', 'Effigie désastreuse', "Dégâts de l'arme", 30, 'arme'],
+  ['arme', 'Croc du Bourreau', 'Dégâts de précision', 15, 'arme'],
+  ['arme', 'Croc du Bourreau', 'Affaiblissement', 15, ['arme', 'melee', 'grenade', 'super']],
+  ['arme', 'Symétrie', 'Dégâts du mode traqueur', 450, 'arme'],
+  ['arme', 'Tarrabah', "Dégâts de l'arme en Bête", 99, 'arme'],
+  ['arme', 'Le Quatrième Cavalier', 'Dégâts des tirs', 77.5, 'arme'],
+  ['arme', 'La Manticore', "Dégâts de l'arme en vol", 100, 'arme'],
+  ['arme', 'Troisième itération', 'Dégâts contre une cible marquée', 95, 'arme'],
+  ['arme', 'Divination de Ticuu', "Dégâts d'impact", 87, 'arme'],
+  ['arme', "Pochette d'allumettes de Tommy", "Dégâts de l'arme en surchauffe", 99, 'arme'],
+  ['arme', "L'Intrus", 'Dégâts de la prochaine rafale', 200, 'arme'],
+  ['arme', 'Girouette', 'Affaiblissement', 15, ['arme', 'melee', 'grenade', 'super']],
+  ['arme', "Diviseur d'ondes", 'Dégâts au niveau', 68.7, 'arme'],
+  ['arme', 'Exégèse du Vex', 'Dégâts en mode automatique', 20, 'arme'],
+  ['arme', 'D.A.R.C.I.', 'Dégâts sur une cible analysée', 18.35, 'arme'],
+  ['arme', 'Chaos déterministe', 'Affaiblissement', 15, ['arme', 'melee', 'grenade', 'super']],
+  ['arme', 'Souffle du dragon', "Dégâts d'explosion", 28.6, 'arme'],
+  ['arme', 'Regard du lendemain', 'Dégâts de la salve', 50, 'arme'],
+  ['arme', 'Fafnir', 'Affaiblissement', 30, ['arme', 'melee', 'grenade', 'super']],
+  ['arme', 'Cardiombre', "Dégâts de l'arme après", 25, 'arme'],
+  ['arme', 'Cardiombre', 'Affaiblissement', 15, ['arme', 'melee', 'grenade', 'super']],
+  ['arme', 'Microcosme', "Dégâts de l'arme à la fin", 20, 'arme'],
+  ['arme', 'Poigne du Salut', 'Dégâts contre une cible gelée', 25, 'arme', { avec: 'gel|cristal' }],
+  ['arme', 'Parasite', "Dégâts de l'arme", 200, 'arme'],
+  ['arme', 'Lamentation', "Dégâts de l'attaque lourde", 109, 'arme'],
+  ['arme', 'Canon tracteur', 'Affaiblissement', 30, ['arme', 'melee', 'grenade', 'super']],
+  ['arme', 'Murmure du Ver', 'Dégâts de précision', 35, 'arme'],
+  ['arme', 'Aconit', 'Dégâts en surcadence', 25, 'arme'],
+  // Armes qui frappent au corps à corps.
+  ['arme', 'Ombre de Cull', 'Dégâts des lames', 50, 'melee'],
+  ['arme', 'Vexcalibur', 'Dégâts de mêlée au glaive', 20, 'melee', { avec: 'surbouclier' }],
+  ['arme', 'Morsure hivernale', 'Dégâts de mêlée', 50, 'melee'],
+
+  // Armures exotiques.
+  ['armure', "Étreinte d'Athrys", 'Dégâts du Couteau', 300, 'melee', { pour: ['Weighted Throwing Knife'] }],
+  ['armure', "Armure de guerre d'Actium", 'Dégâts de fusil automatique', 15, 'arme', { si: 't:Fusil automatique|t:Mitrailleuse' }],
+  ['armure', "Bottes de l'assembleur", 'Dégâts donnés', 35, 'arme'],
+  ['armure', 'Emprise parallèle', 'Affaiblissement', 15, ['arme', 'melee', 'grenade', 'super']],
+  ['armure', 'Chance souriante', "Dégâts d'arme tant qu'un surbouclier", 15, 'arme'],
+  ['armure', "Cuirasse de l'étoile filante", 'Dégâts du Coup de tonnerre', 55, 'super', { pour: ['Thundercrash'] }],
+  ['armure', 'Heaume de Felwinter', 'Dégâts subis par les ennemis', 30, ['arme', 'melee', 'grenade', 'super']],
+  ['armure', 'Haubert du gerfaut', 'Dégâts après un coup de grâce', 35, 'arme'],
+  ['armure', 'Cœur des flammes sanctifiées', 'Dégâts du Super', 150, 'super'],
+  ['armure', 'Propulsion dangereuse', 'Dégâts de lance-roquettes', 35, 'arme', { si: 't:Lance-roquettes' }],
+  ['armure', 'Cœur de la Lumière intime', 'Dégâts de grenade', 35, 'grenade'],
+  ['armure', 'Cœur de la Lumière intime', 'Dégâts de mêlée', 50, 'melee'],
+  ['armure', 'Poignée de main des menteurs', 'Dégâts du coup suivant', 400, 'melee'],
+  ['armure', 'Pantalon porte-bonheur', 'Dégâts de revolver', 450, 'arme', { si: 't:Revolver' }],
+  ['armure', 'Masque de Bakris', "Dégâts d'arme cryo", 33, 'arme', { si: 'e:Cryo-électrique|e:Stase' }],
+  ['armure', 'Masque de Bakris', "Dégâts d'arme contre", 10, 'arme', { avec: 'gel|ralenti' }],
+  ['armure', 'Manches des mécaniseurs', 'Dégâts de pistolet', 100, 'arme', { si: 't:Pistolet' }],
+  ['armure', 'Allégeance au serment', 'Dégâts des arcs', 200, 'arme', { si: 't:Arc de combat+m:Principale' }],
+  ['armure', 'Pas de plan B', 'Dégâts de fusil à pompe', 35, 'arme', { si: 't:Fusil à pompe' }],
+  ['armure', 'Pas de plan B', 'Dégâts de mêlée', 30, 'melee'],
+  ['armure', 'Spathe ophidienne', 'Dégâts du couteau', 200, 'melee', { pour: ['Knife Trick', 'Lightweight Knife', 'Weighted Throwing Knife', 'Proximity Explosive Knife', 'Snare Bomb'] }],
+  ['armure', 'La voie des pas enflammés', "Dégâts d'arme solaire", 12.4, 'arme', { si: 'e:Solaire' }],
+  ['armure', 'Flux Raiden', 'Dégâts de la Lance', 105, 'super', { pour: ['Arc Staff'] }],
+  ['armure', 'Protecteurs de paix', 'Dégâts de pistolet-mitrailleur', 100, 'arme', { si: 't:Pistolet-mitrailleur' }],
+  ['armure', 'Grèves du Pèlerin', "Dégâts de la charge d'épaule", 250, 'melee', { pour: EPAULE }],
+  ['armure', "Poings d'Ahamkara hermétiques", "Dégâts d'arme", 35, 'arme'],
+  ['armure', 'Gantelets du vent incandescent', 'Dégâts de la Masse', 650, 'super', { pour: ['Burning Maul'] }],
+  ['armure', "Cuirasse de la Danse de l'orage", 'Dégâts de la Transe', 200, 'super', { pour: ['Stormtrance'] }],
+  ['armure', 'Deuxième chance', 'Affaiblissement', 15, ['arme', 'melee', 'grenade', 'super']],
+  ['armure', "Écailles du mangeur d'étoiles", 'Dégâts du Super', 70, 'super'],
+  ['armure', "Tisse-courroux d'aiguille de glace", 'Dégâts de brisure', 150, 'super', { pour: ["Winter's Wrath"] }],
+  ['armure', 'Stabilisateurs de géomagnétisme', 'Dégâts totaux', 120, 'super', { pour: ['Chaos Reach'] }],
+  ['armure', 'Éclats de Galanor', "Dégâts d'impact", 25, 'super', { pour: ['Blade Barrage'] }],
+  ['armure', 'Échine du jeune Ahamkara', "Dégâts d'explosion", 14, 'grenade', { pour: ['Tripmine Grenade'] }],
+  ['armure', 'Étau de Triton', 'Dégâts de mêlée au glaive', 200, 'melee', { si: 't:Glaive' }],
+  ['armure', 'Synthoceps', 'Dégâts de mêlée', 165, 'melee'],
+  ['armure', 'Synthoceps', 'Dégâts du Super', 50, 'super'],
+  ['armure', 'Sourcil de vérité', 'Dégâts de grenade', 100, 'grenade'],
+  ['armure', "Couronne de l'écaille de ver", 'Dégâts des compétences solaires', 15, ['melee', 'grenade', 'super']],
+  ['armure', 'Ignorance optimiste', 'Dégâts de Lame frénétique', 120, 'melee', { pour: ['Frenzied Blade'] }],
+  ['armure', 'Caresse du ver divin', 'Dégâts de mêlée', 400, 'melee'],
+  ['armure', 'Caresse du ver divin', "Dégâts d'arme", 35, 'arme'],
+  ['armure', "Ruse de l'hiver", 'Dégâts de mêlée', 300, 'melee'],
+  ['armure', 'Culte de la force', 'Dégâts subis', 20, ['arme', 'melee', 'grenade', 'super']],
+
+  // Artefact.
+  ['artefact', 'Spécialiste des armures', 'Dégâts de mêlée', 100, 'melee'],
+  ['artefact', 'Méditation du tireur', 'Dégâts de sniper', 15, 'arme', { si: 't:Fusil de précision' }],
+  ['artefact', 'Équité de précision', "Dégâts d'arme", 17, 'arme'],
+  ['artefact', 'Ténèbres cautérisées', 'Dégâts solaires', 75, 'arme', { si: 'e:Solaire', avec: 'gel|ralenti|suspendu|effiloche|section' }],
+  ['artefact', 'Broyeur de bouclier', 'Dégâts de mêlée chargée', 50, 'melee', { avec: 'givre|surbouclier|maille' }],
+  ['artefact', 'Broyeur de bouclier', 'Dégâts de grenade', 25, 'grenade', { avec: 'ampli|radiance' }],
+  ['artefact', 'Suralimentation élémentaire', 'Dégâts des armes', 22, 'arme', { avec: 'ionique|follet|breche|eclat|enchevetrement' }],
+  ['artefact', "L'arôme des balles neuves", "Dégâts d'arme cinétique", 17, 'arme', { si: 'e:Cinétique' }],
+  ['artefact', 'Carquois argenté', 'Dégâts des 3 flèches', 35, 'arme', { si: 't:Arc de combat' }],
+  ['artefact', 'Reconstruction de particules', 'Dégâts des fusils', 28, 'arme', { si: 't:Fusil à fusion|t:Fusil à fusion linéaire' }],
+  ['artefact', 'Réfraction cruelle', 'Dégâts de fusil à rayon', 50, 'arme', { si: 't:Fusil à rayon' }],
+  ['artefact', 'Plus de limite', 'Dégâts du Super', 15, 'super'],
+  ['artefact', 'Supernova', 'Onde affaiblissante', 15, ['arme', 'melee', 'grenade', 'super'], { avec: 'breche' }],
+  ['artefact', 'Récolte ignoble', 'Onde affaiblissante', 15, ['arme', 'melee', 'grenade', 'super'], { avec: 'volatile' }],
+  ['artefact', 'Affaiblissement clair', 'Affaiblissement', 15, ['melee', 'grenade', 'super']],
+  ['artefact', 'Recharge automatique du ciblage', 'Dégâts de fusil automatique', 20, 'arme', { si: 't:Fusil automatique' }],
+  ['artefact', "Lame d'argent", "Dégâts d'épée", 15, 'arme', { si: 't:Épée' }],
+  ['artefact', "Artillerie d'argent", 'Dégâts de lance-roquettes', 15, 'arme', { si: 't:Lance-roquettes' }],
+  ['artefact', 'Riposte foudroyante', 'Dégâts du Super', 30, 'super'],
+  ['artefact', "Canalisation d'arme abyssale", "Dégâts d'arme", 25, 'arme', { si: 'e:Abyssal' }],
+
+  // Doctrine.
+  ['classe', 'Faille renforçante', "Dégâts d'arme", 20, 'arme'],
+  ['doctrine', 'Écho de démoralisation', 'Affaiblissement', 15, ['arme', 'melee', 'grenade', 'super']],
+  ['doctrine', 'Facette de domination', 'Grenades abyssales', 15, ['arme', 'melee', 'super'], { avec: 'affaibli' }],
+  ['doctrine', 'Bourreau élégant', 'Dégâts de mêlée', 300, 'melee'],
+  ['doctrine', 'Rempart offensif', 'Dégâts de mêlée', 160, 'melee', { avec: 'surbouclier' }],
+  ['doctrine', 'Catalyse du chaos', 'Dégâts des grenades', 25, 'grenade', { pour: ['Axion Bolt', 'Scatter Grenade'] }],
+  ['doctrine', 'Enfant des dieux anciens', 'Affaiblissement', 15, ['arme', 'melee', 'grenade', 'super']],
+  ['doctrine', "Tir de l'ombre - Traquenard", 'Dégâts subis', 35, ['arme', 'melee', 'grenade']],
+  ['doctrine', "Tir de l'ombre : Carquois de Moebius", 'Dégâts subis', 30, ['arme', 'melee', 'grenade']],
+  ['doctrine', "Rempart d'aurore", "Dégâts d'arme", 25, 'arme'],
+  ['doctrine', 'Étincelle de rétroaction', 'Dégâts du coup suivant', 100, 'melee'],
+  ['doctrine', 'Knockout', 'Dégâts de mêlée', 160, 'melee'],
+  ['doctrine', 'Touche de tonnerre', 'Dégâts de la Grenade', 25, 'grenade', { pour: ['Pulse Grenade'] }],
+  ['doctrine', 'Coups combinés', 'Dégâts de mêlée', 400, 'melee'],
+  ['doctrine', 'Bannière de guerre', 'Dégâts de mêlée', 100, 'melee'],
+  ['doctrine', 'Bannière de guerre', "Dégâts d'épée", 20, 'arme', { si: 't:Épée' }],
+  ['doctrine', 'Radiance', "Dégâts d'arme", 20, 'arme', { avec: 'radiance' }],
+  ['doctrine', 'Flammes vives', 'Dégâts de mêlée solaire', 200, 'melee'],
+  ['doctrine', 'Flammes vives', 'Dégâts de grenade', 73, ['grenade', 'super']],
+  ['doctrine', 'Source de radiance', "Dégâts d'arme", 25, 'arme'],
+  ['doctrine', 'Murmure de la déchirure', 'Dégâts des armes principales', 50, 'arme', { si: 'm:Principale', avec: 'gel|cristal' }],
+  ['doctrine', 'Hurlement de la tempête', 'Dégâts contre une cible gelée', 50, 'melee'],
+  ['doctrine', 'Facette de courage', 'Mêlées chargées de Lumière', 50, 'melee', { avec: 'gel|ralenti|suspendu|effiloche|section' }],
+
+  // Esprits des objets de classe.
+  ['esprit', "Esprit du mangeur d'étoiles", 'Dégâts du Super', 50, 'super'],
+  ['esprit', 'Esprit du Synthoceps', 'Dégâts de mêlée', 165, 'melee'],
+  ['esprit', 'Esprit de vérité', 'Dégâts de grenade', 100, 'grenade'],
+  ['esprit', 'Esprit du menteur', 'Dégâts du coup suivant', 400, 'melee'],
+
+  // Mod de jambes, si l'arme est de l'élément du mod.
+  ['mod', "Surcharge d'arme", 'Dégâts des armes', 17, 'arme'],
+]
+export const SUPERS_DE_MELEE: readonly string[] = SUPER_MELEE
+
+/**
+ * Deux bonus qui s'excluent sans être du même groupe : le jeu garde le plus fort.
+ * Source : relevés du D2 Data Compendium.
+ */
+export const EXCLUSIFS: readonly (readonly [string, string])[] = [
+  ['Caresse du ver divin', 'Hurlement de la tempête'],
+]

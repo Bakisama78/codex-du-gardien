@@ -2,6 +2,8 @@ import { useMemo, type ReactNode } from 'react';
 import { Link, useParams } from 'react-router';
 import { ActivityPrep } from '../components/ActivityPrep';
 import { ArtifactBuffs, ExoticHighlights, ModBuffs, SetBuffs } from '../components/BuffList';
+import { Degats } from '../components/Degats';
+import { Revue } from '../components/Revue';
 import { ChampionBadge } from '../components/ChampionBadge';
 import { Icon } from '../components/Icon';
 import { BackLink } from '../components/PageHeader';
@@ -11,7 +13,8 @@ import { StatsPlan } from '../components/StatsPlan';
 import { ElementBadge } from '../components/ElementBadge';
 import { ARTIFACTS, artifactAdviceFor, loadoutFor } from '../lib/artifact';
 import { buildActivity, levelRange } from '../lib/buildRefs';
-import { buildBySlug, BUILDS, dimUrl, loadoutOfBuild, objectOf, videoUrl, weaponsOf, type CreatorBuild } from '../lib/builds';
+import { reviser, survie } from '../lib/revue';
+import { buildBySlug, BUILDS, dimUrl, ficheDuBuild, loadoutOfBuild, objectOf, videoUrl, weaponsOf, type CreatorBuild } from '../lib/builds';
 import { CHAMPIONS } from '../lib/champions';
 import { classLabel, fold } from '../lib/base';
 import { usePageTitle } from '../hooks/usePageTitle';
@@ -24,7 +27,6 @@ import { lootHref } from '../lib/loot';
 import { archetypeFor, STAT_KEYS, STATS, type StatPlan } from '../lib/stats';
 import { PowerCard } from './DoctrinesPage';
 
-const nf = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 2 });
 const fmtDate = (d: string) => new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${d}T12:00:00`));
 
 /** Fiche complète d'un build de créateur. */
@@ -54,6 +56,7 @@ function Build({ b }: { b: CreatorBuild }) {
     const order = b.stats.map((s) => s.stat);
     return { focus: b.focus, buts: b.stats.map((s) => ({ stat: s.stat, valeur: s.valeur, raison: s.raison })), sacrifiees: STAT_KEYS.filter((k) => !order.includes(k)).sort((x, y) => Number(y === 'sante') - Number(x === 'sante')), archetype: archetypeFor(order), createurs: 1 };
   }, [b]);
+  const { remarques, vie } = useMemo(() => { const f = ficheDuBuild(b); return { remarques: reviser(f, DOCTRINES), vie: survie(f) }; }, [b]);
   const others = BUILDS.filter((x) => x.slug !== b.slug && (x.armure === b.armure || x.armes.some((h) => objectOf(h).slug && b.armes.includes(h)))).slice(0, 6);
 
   return (
@@ -76,7 +79,7 @@ function Build({ b }: { b: CreatorBuild }) {
         </div>
       </header>
 
-      <Sommaire parties={[['jeu', 'Comment le jouer'], ['equipement', 'Équipement'], ['calc', 'Combien ça tape'], ['stats', 'Stats'], ['doctrine', 'Doctrine'], ['champions', 'Champions'], ['mods', 'Mods'], ['artefact', 'Artefact'], ['sets', 'Sets'], ['activite', 'Selon l\'activité'], ['autres', 'Autres builds']]} />
+      <Sommaire parties={[['jeu', 'Comment le jouer'], ['equipement', 'Équipement'], ['calc', 'Combien ça tape'], ['mieux', 'À améliorer'], ['stats', 'Stats'], ['doctrine', 'Doctrine'], ['champions', 'Champions'], ['mods', 'Mods'], ['artefact', 'Artefact'], ['sets', 'Sets'], ['activite', 'Selon l\'activité'], ['autres', 'Autres builds']]} />
 
       <Section id="jeu" title="Comment le jouer">
         <ol className="grid gap-3 md:grid-cols-2">
@@ -110,10 +113,13 @@ function Build({ b }: { b: CreatorBuild }) {
             );
           })}
         </ul>
-        {b.attributs.length > 0 && <p className="mt-3 text-sm text-ink-3">Attributs d'arme donnés par l'auteur : <span className="text-ink-2" lang="en">{b.attributs.join(', ')}</span>.</p>}
       </Section>
 
       {b.calc.length > 0 && <Calc b={b} />}
+
+      <Section id="mieux" title="Ce qu'on peut améliorer" note={`${remarques.length ? 'Remarques du Codex, qui a relu chaque pièce avec les autres.' : 'Rien à redire : chaque pièce relue trouve son utilité dans ce build.'} Le build reste affiché tel que ${b.createur} l'a publié.`}>
+        <Revue remarques={remarques} soin={vie.soin} />
+      </Section>
 
       <Partie id="stats"><StatsPlan plan={plan} id="build-stats" origine={b.statsAuteur ? `Objectifs donnés par ${b.createur}.` : `Valeurs du build publié par ${b.createur}.`} raisons={Object.fromEntries(b.stats.map((s) => [s.stat, <RichText key={s.stat} text={cap(s.raison)} />]))} armure={<ArmorNotes b={b} plan={plan} />} /></Partie>
 
@@ -186,28 +192,11 @@ function ItemHead({ icon, nom, sub, href, children }: { icon: string | null; nom
   );
 }
 
-/** « Combien ça tape ? » : les bonus du build multipliés entre eux, si tout est actif en même temps. */
+/** Combien ça tape : les bonus du build, avec les règles de cumul du jeu. */
 function Calc({ b }: { b: CreatorBuild }) {
   return (
-    <Section id="calc" title="Combien ça tape ?" note="Multiplicateur obtenu quand tous ces bonus sont actifs en même temps, face à un ennemi du jeu. C'est un plafond, pas une moyenne.">
-      <ul className="grid gap-3 lg:grid-cols-2">
-        {b.calc.map((c) => (
-          <li key={`${c.label}${c.arme ?? ''}`} className="panel flex flex-col gap-3 p-4">
-            <div className="flex items-end justify-between gap-3">
-              <p className="font-display text-xl leading-tight font-bold">{c.label}{c.arme ? ` · ${c.arme}` : ''}</p>
-              <p className="font-display text-4xl leading-none font-bold text-gold tabular-nums">×{nf.format(c.total)}</p>
-            </div>
-            <ul className="flex flex-col divide-y divide-line/70 text-sm">
-              {c.parts.map((p, i) => (
-                <li key={i} className="flex items-start justify-between gap-3 py-2">
-                  <div className="min-w-0"><p className="font-semibold">{p.nom}</p>{p.c && <p className="text-xs text-ink-3">{cap(p.c)}</p>}</div>
-                  <p className="shrink-0 text-right font-semibold tabular-nums"><span>+{nf.format(p.v)} %</span><span className="block text-xs font-normal text-ink-3">×{nf.format(1 + p.v / 100)}</span></p>
-                </li>
-              ))}
-            </ul>
-          </li>
-        ))}
-      </ul>
+    <Section id="calc" title="Combien ça tape" note="Ce que valent les coups quand tous ces bonus sont actifs en même temps, face à un ennemi du jeu. C'est le mieux possible, pas une moyenne.">
+      <Degats calculs={b.calc} />
     </Section>
   );
 }
@@ -287,13 +276,13 @@ function Artifact({ b, loadout }: { b: CreatorBuild; loadout: ReturnType<typeof 
     const advice = artifactAdviceFor([...(armure ? [{ nom: armure.nom, liens: liensActifs(liensArmure(armure.slug), armes.map((a) => a.arme)) }] : []), ...armes, ...pouvoirs.map((p) => pieceDe(p, 0.6))], loadout.armes.map((a) => a.type));
     const mine = b.artefact ? advice.find((a) => a.artifact.slug === b.artefact) : undefined;
     const pick = mine ?? advice[0];
-    return { artifact: pick?.artifact ?? ARTIFACTS.find((a) => a.slug === b.artefact), loads: pick ? loadoutFor(pick) : [], own: !!b.artefact };
+    return { artifact: pick?.artifact ?? ARTIFACTS.find((a) => a.slug === b.artefact), loads: pick ? loadoutFor(pick, b.attributs) : [], own: !!b.artefact };
   }, [b, loadout]);
   const list = loads.flat();
   if (!artifact) return null;
   const given = new Set(b.attributs.map(fold));
   return (
-    <Section id="artefact" title={`Artefact · ${artifact.nom}`} note={own ? `Choisi par ${b.createur}. Les attributs ci-dessous sont ceux que le Codex retient pour ce build.` : `${b.createur} ne précise pas son artefact : celui-ci est conseillé par le Codex pour ces armes et cette doctrine.`}>
+    <Section id="artefact" title={`Artefact · ${artifact.nom}`} note={own ? `${b.attributs.length ? `Équipé par ${b.createur}. Ses attributs passent d'abord, le Codex complète.` : `Choisi par ${b.createur}. Les attributs sont ceux que le Codex retient pour ce build.`}` : `${b.createur} ne précise pas son artefact : celui-ci est conseillé par le Codex pour ces armes et cette doctrine.`}>
       <div className="panel p-4">
         <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
           {list.map((s) => (

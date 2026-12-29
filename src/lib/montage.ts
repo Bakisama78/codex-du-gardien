@@ -57,24 +57,24 @@ export function besoinDans(armure: string | null, d: DoctrineBase, toutes: reado
 }
 
 /** Ces fragments ne marchent qu'avec certaines grenades. */
-const GRENADES_LIEES: Readonly<Record<string, readonly string[]>> = {
+export const GRENADES_LIEES: Readonly<Record<string, readonly string[]>> = {
   'Spark of Magnitude': ['Pulse Grenade', 'Storm Grenade', 'Lightning Grenade'],
   'Echo of Remnants': ['Vortex Grenade', 'Void Wall', 'Void Spike', 'Axion Bolt'],
   'Facet of Dominance': ['Vortex Grenade', 'Storm Grenade', 'Suppressor Grenade', 'Pulse Grenade', 'Magnetic Grenade', 'Arcbolt Grenade'],
 }
 /** Ces fragments font double emploi avec l'armure exotique, chiffres à l'appui. */
-const DOUBLONS: Readonly<Record<string, readonly string[]>> = {
+export const DOUBLONS: Readonly<Record<string, readonly string[]>> = {
   // La résistance du fragment tombe de 25 à 15 % quand celle de l'armure est active.
   'conviction-donnee': ['Spark of Resistance'],
 }
 
 /** Ce que la pièce réclame avant tout n'existe pas dans le build : elle ne servira presque jamais. */
-const orphelin = (l: readonly Lien[], raisons: readonly Raison[]) => l.some((x) => x[0] === 'v' && (x[3] ?? 2) === 3) && !raisons.some((r) => r.b.some((b) => l.some((x) => x[0] === 'v' && x[2] === b)))
+export const orphelin = (l: readonly Lien[], raisons: readonly Raison[]) => l.some((x) => x[0] === 'v' && (x[3] ?? 2) === 3) && !raisons.some((r) => r.b.some((b) => l.some((x) => x[0] === 'v' && x[2] === b)))
 
 /* ----------------------------------------------------------------------- Composer */
 
 /** Tout build doit tenir debout : la survie compte un peu partout, sans jamais mener le choix. */
-const SURVIE: Piece = { nom: '', liens: [['v', 'sante|resist', 'survivre', 1]], part: 0.8 }
+export const SURVIE: Piece = { nom: '', liens: [['v', 'sante|resist', 'survivre', 1]], part: 0.8 }
 const piece = (p: Pouvoir, part = 0.55): Piece => ({ nom: p.nom, liens: liensPouvoir(p.nomEn), part })
 
 export function composerDoctrine<P extends Pouvoir>(o: { doctrine: DoctrineBase<P>; toutes: readonly DoctrineBase[]; armure: string | null; contexte: readonly Piece[]; habitudes?: Habitudes }): Montage<P> {
