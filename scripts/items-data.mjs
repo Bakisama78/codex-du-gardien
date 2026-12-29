@@ -57,6 +57,30 @@ const out = {
 const f = path.join(ROOT, 'src', 'data', 'objets.json');
 fs.writeFileSync(f, JSON.stringify(out));
 console.log(`${Object.keys(objets).length} objets, ${sets.length} sets, ${Object.keys(doctrines).length} doctrines, ${Math.round(fs.statSync(f).size / 1024)} Ko`);
+// Mods, attributs et esprits : pour afficher un build partagé. Famille : 0 mod, 1 réglage, 2 attribut d'arme, 3 artefact, 4 esprit.
+const famille = (i) => {
+  const c = i.plug?.plugCategoryIdentifier ?? '';
+  if (/^enhancements\.(?!ghosts|season|universal)/.test(c)) return 0;
+  if (c === 'core.gear_systems.armor_tiering.plugs.tuning.mods') return 1;
+  if (c === 'frames' || c === 'origins') return 2;
+  if (c === 'artifact_perks') return 3;
+  return c === 'intrinsics' && /^Esprit d/.test(i.displayProperties.name) ? 4 : -1;
+};
+/** Où va un mod : 0 l'emplacement général, 3 à 7 la pièce. Les mods de raid et d'artifice n'en ont pas. */
+const lieu = (i) => ({ v2_general: 0, v2_head: 3, v2_arms: 4, v2_chest: 5, v2_legs: 6, v2_class_item: 7 })[i.plug.plugCategoryIdentifier.replace('enhancements.', '')] ?? -1;
+const vide = /^(Emplacement|Mod d'artéfact vide|Aucun)/;
+const plugs = {}; const artefacts = {};
+for (const i of Object.values(items)) {
+  const n = i.displayProperties?.name;
+  if (!n || i.redacted) continue;
+  if (i.inventory?.bucketTypeHash === 1506418338) artefacts[i.hash] = n;
+  const k = famille(i);
+  if (k >= 0 && !vide.test(n)) plugs[i.hash] = [n, court(i.displayProperties.icon), k, ...(k ? [] : [i.plug.energyCost?.energyCost ?? 0, lieu(i)])];
+}
+const fp = path.join(ROOT, 'src', 'data', 'plugs.json');
+fs.writeFileSync(fp, JSON.stringify({ plugs, artefacts }));
+console.log(`${Object.keys(plugs).length} mods et attributs, ${Object.keys(artefacts).length} artefacts, ${Math.round(fs.statSync(fp).size / 1024)} Ko`);
+
 // Contrôle : chaque doctrine d'un build de créateur doit entrer dans une doctrine du jeu.
 const { builds } = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'data', 'builds.json'), 'utf8'));
 let ok = 0; const non = [];

@@ -39,7 +39,7 @@ export function Connexion({ titre, points, children }: { titre: string; points: 
         </div>
         {!ici && <p className="mt-3 text-sm text-gold">La connexion ne marche que sur le site en ligne.</p>}
         <p className="mt-6 max-w-[62ch] text-sm leading-relaxed text-ink-3">
-          Tu donnes ton accord sur bungie.net : le site ne voit jamais ton mot de passe. Il peut lire ton coffre, déplacer et équiper tes objets, rien d'autre. Tout reste dans ton navigateur, et la connexion dure une heure.
+          Tu donnes ton accord sur bungie.net : le site ne voit jamais ton mot de passe. Il peut lire ton coffre, déplacer et équiper tes objets, régler leurs mods et ta doctrine, rien d'autre. Tout reste dans ton navigateur, et la connexion dure une heure.
         </p>
         {children}
       </div>

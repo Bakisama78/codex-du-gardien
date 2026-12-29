@@ -1,17 +1,38 @@
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { BarreCompte, Connexion } from '../components/Connexion';
 import { Equiper, Vignette } from '../components/Equiper';
 import { Icon } from '../components/Icon';
+import { BarresStats } from '../components/BarresStats';
+import { Partager } from '../components/Partager';
 import { PageHeader } from '../components/PageHeader';
 import { useCompte } from '../hooks/useCompte';
 import { useEquipements, type Equipement } from '../hooks/useEquipements';
 import { useGuardian } from '../hooks/useStore';
 import { classLabel, fold } from '../lib/base';
-import { buildBySlug, BUILDS, type CreatorBuild } from '../lib/builds';
+import { buildBySlug, BUILDS } from '../lib/builds';
 import { DOCTRINE, doctrinePour, SLOTS, type Compte, type Objet, type Personnage } from '../lib/coffre';
-import { composer, poser, pouvoirsDe, setsPortes, totaux, VIDE, type Choix } from '../lib/composer';
+import { composer, modeleDuBuild, poser, pouvoirsDe, setsPortes, totaux, VIDE, type Choix, type Modele } from '../lib/composer';
 import { STAT_KEYS, STATS } from '../lib/stats';
+
+/** Le build à refaire : celui d'un créateur, ou celui qu'un ami a envoyé. */
+interface Source { cle: string; titre: string; modele: Modele; /** Où lire les mods et l'artefact. */ page: string; slug: string | null }
+const sourceDuBuild = (slug: string): Source | null => { const b = buildBySlug(slug); return b ? { cle: b.slug, titre: b.titre, modele: modeleDuBuild(b), page: `/builds/${b.slug}#mods`, slug: b.slug } : null; };
+
+/** Lit le build du lien. undefined : en cours. */
+function useRecu(code: string | null, nom: string): Source | null | undefined {
+  const [recu, setRecu] = useState<{ code: string; source: Source | null } | null>(null);
+  useEffect(() => {
+    if (!code) return;
+    let la = true;
+    void Promise.all([import('../lib/lien'), import('../lib/partage')]).then(([{ adresse, decoder }, { lirePartage }]) => {
+      const p = decoder(code, nom); const v = p && lirePartage(p);
+      if (la) setRecu({ code, source: v && { cle: code, titre: v.nom, modele: v.modele, page: `/partage?${adresse(p)}#a-la-main`, slug: null } });
+    });
+    return () => { la = false; };
+  }, [code, nom]);
+  return !code ? null : recu?.code === code ? recu.source : undefined;
+}
 
 /** Composer un build avec les objets du joueur, puis l'équiper dans le jeu. */
 export function BuilderPage() {
@@ -20,10 +41,12 @@ export function BuilderPage() {
   const { liste } = useEquipements();
   const { guardian } = useGuardian();
   const [voulu, setVoulu] = useState<string | null>(null);
-  if (!compte) return <Connexion titre="Constructeur" points={['Voir les armes et les armures de ton coffre et de tes personnages.', 'Refaire un build de créateur avec ce que tu possèdes vraiment.', "L'équiper dans le jeu en un clic."]} />;
-  const build = buildBySlug(params.get('build') ?? '') ?? null;
+  const recu = useRecu(params.get('partage'), params.get('n') ?? '');
+  if (!compte) return <Connexion titre={recu ? `Refaire « ${recu.titre} »` : 'Constructeur'} points={['Voir les armes et les armures de ton coffre et de tes personnages.', 'Refaire un build de créateur avec ce que tu possèdes vraiment.', "L'équiper dans le jeu en un clic."]} />;
+  if (recu === undefined) return <div className="skeleton mx-auto mt-10 h-96 max-w-[1400px]" aria-label="Lecture du lien" />;
+  const build = recu ?? sourceDuBuild(params.get('build') ?? '');
   const garde = liste.find((x) => x.id === params.get('equipement')) ?? null;
-  const classe = garde?.classe ?? build?.classe;
+  const classe = garde?.classe ?? build?.modele.classe;
   const perso = compte.persos.find((p) => p.id === voulu && (!classe || p.classe === classe)) ?? compte.persos.find((p) => p.classe === (classe ?? guardian)) ?? (classe ? undefined : compte.persos[0]);
   // Changer pour une autre classe abandonne le build demandé, qui n'est pas pour elle.
   const choisir = (id: string) => {
@@ -35,7 +58,7 @@ export function BuilderPage() {
       <PageHeader title="Constructeur">Choisis un build de créateur ou change chaque emplacement toi-même, puis équipe le tout dans le jeu.</PageHeader>
       <BarreCompte perso={perso?.id ?? ''} onPerso={choisir} />
       {perso
-        ? <Atelier key={`${perso.id}|${build?.slug}|${garde?.id}`} compte={compte} perso={perso} build={build ?? buildBySlug(garde?.build ?? '') ?? null} garde={garde}
+        ? <Atelier key={`${perso.id}|${build?.cle}|${garde?.id}`} compte={compte} perso={perso} build={build ?? sourceDuBuild(garde?.build ?? '')} garde={garde}
             onBuild={(s) => setParams(s ? { build: s } : {}, { replace: true, preventScrollReset: true })} />
         : <p className="panel p-6">Ce build est pour un {classLabel(classe!)}, et tu n'as pas ce personnage. <Link to="/builder" className="text-gold underline underline-offset-4">Partir de ton équipement actuel</Link></p>}
     </div>
@@ -45,10 +68,10 @@ export function BuilderPage() {
 /** Les doctrines ne changent pas de personnage : seules les siennes comptent. */
 const aMoi = (compte: Compte, perso: Personnage) => compte.objets.filter((o) => o.slot !== DOCTRINE || o.perso === perso.id);
 
-function depart(compte: Compte, perso: Personnage, build: CreatorBuild | null, garde: Equipement | null): Choix {
+function depart(compte: Compte, perso: Personnage, build: Source | null, garde: Equipement | null): Choix {
   let c = VIDE;
   for (const o of compte.objets) if (o.perso === perso.id && o.equipe) c = c.map((x, i) => (i === o.slot ? o : x));
-  const pose = garde ? garde.objets.flatMap((g) => compte.objets.find((o) => o.id === g.id) ?? []) : build ? composer(build, aMoi(compte, perso)).choix.filter((o) => !!o) : [];
+  const pose = garde ? garde.objets.flatMap((g) => compte.objets.find((o) => o.id === g.id) ?? []) : build ? composer(build.modele, aMoi(compte, perso)).choix.filter((o) => !!o) : [];
   for (const o of pose) c = poser(c, o.slot, o);
   return completer(c, compte, perso);
 }
@@ -57,16 +80,16 @@ function completer(c: Choix, compte: Compte, perso: Personnage): Choix {
   return c.map((x, i) => x ?? (i === DOCTRINE ? null : compte.objets.filter((o) => o.slot === i && !o.exotique && (!o.classe || o.classe === perso.classe)).sort((a, b) => Number(b.perso === perso.id) - Number(a.perso === perso.id) || b.puissance - a.puissance)[0] ?? null));
 }
 
-function Atelier({ compte, perso, build, garde, onBuild }: { compte: Compte; perso: Personnage; build: CreatorBuild | null; garde: Equipement | null; onBuild: (slug: string) => void }) {
+function Atelier({ compte, perso, build, garde, onBuild }: { compte: Compte; perso: Personnage; build: Source | null; garde: Equipement | null; onBuild: (slug: string) => void }) {
   const [ids, setIds] = useState(() => depart(compte, perso, build, garde).map((o) => o?.id ?? null));
   // Après « Actualiser », les mêmes objets sont relus à leur nouvelle place.
   const choix: Choix = useMemo(() => { const m = new Map(compte.objets.map((o) => [o.id, o])); return ids.map((id) => (id ? m.get(id) ?? null : null)); }, [ids, compte]);
-  const bilan = useMemo(() => (build && !garde ? composer(build, aMoi(compte, perso)) : null), [build, garde, compte, perso]);
+  const bilan = useMemo(() => (build && !garde ? composer(build.modele, aMoi(compte, perso)) : null), [build, garde, compte, perso]);
   // Les builds dont le personnage n'a pas la doctrine sortent de la liste, sauf celui qu'on vient d'ouvrir.
   const { possibles, caches } = useMemo(() => {
     const miens = aMoi(compte, perso); const l = BUILDS.filter((b) => b.classe === perso.classe);
     const ok = new Set(l.filter((b) => doctrinePour(miens, pouvoirsDe(b))));
-    return { possibles: l.filter((b) => ok.has(b) || b === build), caches: l.filter((b) => !ok.has(b) && b !== build) };
+    return { possibles: l.filter((b) => ok.has(b) || b.slug === build?.slug), caches: l.filter((b) => !ok.has(b) && b.slug !== build?.slug) };
   }, [compte, perso, build]);
   const verrous = [...new Set(caches.map((b) => b.element))];
   const [slot, setSlot] = useState<number | null>(null);
@@ -77,12 +100,13 @@ function Atelier({ compte, perso, build, garde, onBuild }: { compte: Compte; per
   const total = totaux(choix);
   const sets = setsPortes(choix);
   const vides = choix.flatMap((o, i) => (o ? [] : [SLOTS[i]]));
-  const pouvoirs = build ? pouvoirsDe(build) : [];
+  const pouvoirs = build ? build.modele.pouvoirs : garde?.pouvoirs ?? [];
+  const mods = build ? build.modele.mods : garde?.mods;
   const portes = choix.filter((o) => !!o);
-  const buts = new Map(build?.stats.map((s) => [s.stat, s.valeur]));
+  const buts = new Map(build?.modele.stats.map((s) => [s.stat, s.valeur]));
   const enregistrer = () => {
     idGarde.current ??= crypto.randomUUID();
-    garder({ id: idGarde.current, nom: nom.trim() || `Build ${classLabel(perso.classe)}`, classe: perso.classe, build: build?.slug ?? null, objets: portes.map(({ id, nom: n, icone, slot: s, exotique }) => ({ id, nom: n, icone, slot: s, exotique })), pouvoirs });
+    garder({ id: idGarde.current, nom: nom.trim() || `Build ${classLabel(perso.classe)}`, classe: perso.classe, build: build?.slug ?? null, objets: portes.map(({ id, nom: n, icone, slot: s, exotique }) => ({ id, nom: n, icone, slot: s, exotique })), pouvoirs, mods });
     setNote('Enregistré dans « Mes builds ».');
   };
   return (
@@ -90,7 +114,8 @@ function Atelier({ compte, perso, build, garde, onBuild }: { compte: Compte; per
       <div className="flex min-w-0 flex-col gap-5">
         <label className="flex flex-col gap-1.5">
           <span className="label">Partir d'un build de créateur</span>
-          <select className="input h-11" value={build?.slug ?? ''} onChange={(e) => onBuild(e.target.value)}>
+          <select className="input h-11" value={build ? build.slug ?? 'recu' : ''} onChange={(e) => onBuild(e.target.value)}>
+            {build && !build.slug && <option value="recu">Reçu d'un ami : {build.titre}</option>}
             <option value="">Mon équipement actuel</option>
             {possibles.map((b) => <option key={b.slug} value={b.slug}>{b.titre} ({b.element}, {b.createur})</option>)}
           </select>
@@ -124,33 +149,24 @@ function Atelier({ compte, perso, build, garde, onBuild }: { compte: Compte; per
             </ul>
           </section>
         ))}
-        {build && !bilan?.manque.some((m) => m.slot === 'Doctrine') && <p className="text-sm text-ink-3">Les pouvoirs, aspects et fragments du build sont placés en même temps. Les mods d'armure et l'artefact restent à mettre dans le jeu : <Link to={`/builds/${build.slug}#mods`} className="text-ink-2 underline underline-offset-4 hover:text-gold">voir la liste</Link>.</p>}
+        {build && !bilan?.manque.some((m) => m.slot === 'Doctrine') && <p className="text-sm text-ink-3">Les pouvoirs, aspects, fragments et mods d'armure du build sont placés en même temps. L'artefact reste à régler dans le jeu : <Link to={build.page} className="text-ink-2 underline underline-offset-4 hover:text-gold">voir la liste</Link>.</p>}
       </div>
 
       <aside className="panel flex flex-col gap-5 p-4 lg:sticky lg:top-20 lg:self-start">
         <section aria-label="Stats">
           <h2 className="text-2xl font-bold">Stats de tes armures</h2>
-          <ul className="mt-2 flex flex-col gap-2 text-sm">
-            {STAT_KEYS.map((k) => {
-              const but = buts.get(k);
-              return (
-                <li key={k}>
-                  <span className="flex justify-between"><span className="text-ink-2">{STATS[k].nom}</span><span className="tabular-nums"><span className="font-semibold">{total[k]}</span>{but ? <span className="text-ink-3"> / {but}</span> : null}</span></span>
-                  <span aria-hidden="true" className="relative mt-1 block h-1.5 rounded bg-surface-2"><span className="block h-full rounded" style={{ width: `${total[k] / 2}%`, background: STATS[k].color }} />{but && <span className="absolute -top-0.5 h-2.5 w-0.5 bg-ink" style={{ left: `calc(${Math.min(100, but / 2)}% - 1px)` }} />}</span>
-                </li>
-              );
-            })}
-          </ul>
+          <div className="mt-2"><BarresStats total={total} buts={buts} /></div>
           <p className="mt-2 text-xs text-ink-3">Avec les mods déjà posés sur chaque pièce{build ? ' ; le trait blanc marque l\'objectif du build' : ''}. Les fragments peuvent encore les changer.</p>
         </section>
         {sets.length > 0 && <section aria-label="Sets"><h2 className="text-lg font-bold">Bonus de set</h2><ul className="text-sm text-ink-2">{sets.map(([s, n]) => <li key={s}>{s}, {n >= 4 ? 'bonus 2 et 4 pièces' : 'bonus 2 pièces'}</li>)}</ul></section>}
-        <Equiper compte={compte} perso={perso} choix={portes} pouvoirs={pouvoirs} bloque={vides.length ? `Choisis un objet pour : ${vides.join(', ')}.` : undefined} />
+        <Equiper compte={compte} perso={perso} choix={portes} pouvoirs={pouvoirs} mods={mods} bloque={vides.length ? `Choisis un objet pour : ${vides.join(', ')}.` : undefined} />
         <form className="flex flex-col gap-2 border-t border-line pt-4" onSubmit={(e) => { e.preventDefault(); enregistrer(); }}>
           <label className="label" htmlFor="nom-build">Garder ce build pour plus tard</label>
           <input id="nom-build" className="input" value={nom} maxLength={60} placeholder="Nom du build" onChange={(e) => setNom(e.target.value)} />
           <button type="submit" className="btn">Enregistrer</button>
           <p role="status" className="text-sm text-planete">{note}</p>
         </form>
+        {vides.length === 0 && <div className="border-t border-line pt-4"><Partager key={ids.join()} compte={compte} perso={perso} nom={nom.trim() || `Build ${classLabel(perso.classe)}`} objets={portes} pouvoirs={pouvoirs} /></div>}
       </aside>
       {slot !== null && <Choisir slot={slot} compte={compte} perso={perso} actuel={ids[slot]} onFermer={() => setSlot(null)}
         onChoisir={(o) => { setIds(completer(poser(choix, slot, o), compte, perso).map((x) => x?.id ?? null)); setSlot(null); setNote(''); }} />}

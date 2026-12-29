@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { classLabel } from '../lib/base';
-import { equiper, preparer, type Compte, type Etape, type Objet, type Personnage } from '../lib/coffre';
+import { equiper, preparer, type Compte, type Etape, type ModAPoser, type Objet, type Personnage } from '../lib/coffre';
 import { actualiser } from '../hooks/useCompte';
 import { Icon } from './Icon';
 
@@ -9,22 +9,36 @@ export function Vignette({ o, taille = 48 }: { o: Objet; taille?: number }) {
   return <span className={`block shrink-0 overflow-hidden rounded border ${o.exotique ? 'border-gold/70' : 'border-line'}`} style={{ width: taille, height: taille }}>{o.icone && <img src={o.icone} alt="" width={taille} height={taille} loading="lazy" />}</span>;
 }
 
+/** Noms, coûts et emplacements des mods ; ceux qui n'ont pas de place fixe (raid, réglages) sont laissés au joueur. */
+async function lireMods(mods: number[][]): Promise<ModAPoser[][]> {
+  const { plugs } = (await import('../data/plugs.json')).default as unknown as { plugs: Record<string, [string, string, number, number?, number?]> };
+  return mods.map((l, slot) => l.flatMap((hash) => { const p = plugs[hash]; return p?.[2] === 0 && (p[4] === 0 || p[4] === slot) ? [{ hash, nom: p[0], cout: p[3] ?? 0, general: p[4] === 0 }] : []; }));
+}
+
 /** Bouton « Équiper » : annonce les déplacements, puis montre chaque étape. */
-export function Equiper({ compte, perso, choix, pouvoirs = [], bloque }: { compte: Compte; perso: Personnage; choix: Objet[]; pouvoirs?: number[]; bloque?: string }) {
+export function Equiper({ compte, perso, choix, pouvoirs = [], mods = [], bloque }: { compte: Compte; perso: Personnage; choix: Objet[]; pouvoirs?: number[]; /** Mods voulus, par emplacement. */ mods?: number[][]; bloque?: string }) {
   const [etapes, setEtapes] = useState<Etape[]>([]);
   const [etat, setEtat] = useState<'pret' | 'cours' | 'fini'>('pret');
+  const [avecMods, setAvecMods] = useState(true);
   const [arret, setArret] = useState<string | null>(null);
   const { aVenir, sortis } = preparer(compte, perso.id, choix);
-  const rien = choix.every((o) => o.perso === perso.id && o.equipe) && !pouvoirs.length;
+  const aMods = choix.some((o) => mods[o.slot]?.length);
+  const rien = choix.every((o) => o.perso === perso.id && o.equipe) && !pouvoirs.length && !(aMods && avecMods);
   const lancer = async () => {
     setEtapes([]); setArret(null); setEtat('cours');
-    try { await equiper(compte, perso.id, choix, pouvoirs, (e) => setEtapes((l) => [...l, e])); } catch (e) { setArret((e as Error).message); }
+    try { await equiper(compte, perso.id, choix, pouvoirs, (e) => setEtapes((l) => [...l, e]), aMods && avecMods ? await lireMods(mods) : []); } catch (e) { setArret((e as Error).message); }
     await actualiser();
     setEtat('fini');
   };
   const rates = etapes.filter((e) => !e.ok).length;
   return (
     <div>
+      {aMods && (
+        <label className="mb-3 flex cursor-pointer items-start gap-2.5 text-sm">
+          <input type="checkbox" checked={avecMods} disabled={etat === 'cours'} onChange={(e) => setAvecMods(e.target.checked)} className="mt-0.5 h-5 w-5 shrink-0 accent-gold" />
+          <span>Poser aussi les mods d'armure du build<span className="block text-ink-3">Ils prennent la place de ceux qui sont sur ces pièces. Compte une demi-minute.</span></span>
+        </label>
+      )}
       <button type="button" className="btn btn-primary h-11 w-full px-5" disabled={etat === 'cours' || !!bloque || rien} onClick={() => void lancer()}>
         {etat === 'cours' ? 'Équipement en cours…' : rien ? 'Déjà équipé' : `Équiper sur mon ${classLabel(perso.classe)}`}
       </button>

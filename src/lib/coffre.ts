@@ -8,11 +8,16 @@ import type { StatKey } from './stats';
 
 type Def = [nom: string, icone: string, slot: number, rarete: number, type: number, classe: number, degats: number, set: number];
 const data = raw as unknown as { types: string[]; sets: string[]; objets: Record<string, Def>; doctrines: Record<string, number[][]>; equipements: Record<'noms' | 'icones' | 'couleurs', Record<string, string>> };
-const image = (i?: string) => (i ? `https://www.bungie.net${i.startsWith('/') ? i : `/common/destiny2_content/icons/${i}`}` : null);
+export const image = (i?: string) => (i ? `https://www.bungie.net${i.startsWith('/') ? i : `/common/destiny2_content/icons/${i}`}` : null);
 
 export const SLOTS = ['Cinétique', 'Énergétique', 'Puissante', 'Casque', 'Gants', 'Torse', 'Jambes', 'Objet de classe', 'Doctrine'] as const;
 export const DOCTRINE = 8;
-const CLASSES: ClassKey[] = ['titan', 'chasseur', 'arcaniste'];
+export const CLASSES: ClassKey[] = ['titan', 'chasseur', 'arcaniste'];
+/** Ce que dit le jeu d'un objet, même s'il n'est pas dans le coffre du joueur. */
+export function modeleObjet(hash: number) {
+  const d = data.objets[hash];
+  return d ? { hash, nom: d[0], icone: image(d[1]), slot: d[2], exotique: d[3] === 6, type: data.types[d[4]] ?? '', classe: CLASSES[d[5]] ?? null, element: d[2] < 3 ? DEGATS[d[6]] ?? null : null, set: data.sets[d[7]] ?? null } : null;
+}
 const DEGATS: Record<number, string> = { 1: 'Cinétique', 2: 'Cryo-électrique', 3: 'Solaire', 4: 'Abyssal', 6: 'Stase', 7: 'Filobscur' };
 const STAT_HASH: Record<StatKey, number> = { armes: 2996146975, sante: 392767087, classe: 1943323491, grenade: 1735777505, super: 144602215, melee: 4244567218 };
 
@@ -23,20 +28,21 @@ export interface Objet {
   /** Personnage qui l'a (null : dans le coffre). */
   perso: string | null; equipe: boolean; deplacable: boolean; verrouille: boolean;
 }
-export interface EquipementJeu { index: number; nom: string; icone: string | null; fond: string | null; objets: Objet[] }
-export interface Personnage { id: string; classe: ClassKey; puissance: number; embleme: string | null; equipements: EquipementJeu[] }
+export interface EquipementJeu { index: number; nom: string; icone: string | null; fond: string | null; objets: Objet[]; /** Mods, attributs et pouvoirs gardés par le jeu, par objet. */ plugs: Record<string, number[]> }
+export interface Personnage { id: string; classe: ClassKey; puissance: number; embleme: string | null; equipements: EquipementJeu[]; artefact: { id: string; hash: number } | null; /** Stats affichées dans le jeu, fragments compris. */ stats: Partial<Record<StatKey, number>> | null }
 export interface Compte { type: number; id: string; pseudo: string; persos: Personnage[]; objets: Objet[] }
 
 interface Brut { itemHash: number; itemInstanceId?: string; bucketHash: number; state: number; transferStatus: number }
 interface Profil {
-  characters: { data: Record<string, { characterId: string; classType: number; light: number; emblemBackgroundPath?: string; dateLastPlayed: string }> };
+  characters: { data: Record<string, { characterId: string; classType: number; light: number; emblemBackgroundPath?: string; dateLastPlayed: string; stats?: Record<string, number> }> };
   profileInventory: { data?: { items: Brut[] } };
   characterInventories: { data?: Record<string, { items: Brut[] }> };
   characterEquipment: { data?: Record<string, { items: Brut[] }> };
-  characterLoadouts?: { data?: Record<string, { loadouts: { nameHash: number; iconHash: number; colorHash: number; items: { itemInstanceId: string }[] }[] }> };
+  characterLoadouts?: { data?: Record<string, { loadouts: { nameHash: number; iconHash: number; colorHash: number; items: { itemInstanceId: string; plugItemHashes?: number[] }[] }[] }> };
   itemComponents: { instances: { data?: Record<string, { damageType: number; primaryStat?: { value: number } }> }; stats: { data?: Record<string, { stats: Record<string, { value: number }> }> } };
 }
 const COURRIER = 215593132;
+const ARTEFACT = 1506418338;
 
 export async function lireCompte(): Promise<Compte> {
   const m = await appel<{ destinyMemberships: { membershipType: number; membershipId: string; crossSaveOverride: number; displayName: string; bungieGlobalDisplayName?: string }[]; primaryMembershipId?: string }>('/User/GetMembershipsForCurrentUser/');
@@ -66,12 +72,25 @@ export async function lireCompte(): Promise<Compte> {
   const parId = new Map(objets.map((o) => [o.id, o]));
   const persos = Object.values(p.characters.data).sort((a, b) => b.dateLastPlayed.localeCompare(a.dateLastPlayed)).map((c): Personnage => ({
     id: c.characterId, classe: CLASSES[c.classType], puissance: c.light, embleme: image(c.emblemBackgroundPath),
+    artefact: (p.characterEquipment.data?.[c.characterId]?.items ?? []).filter((b) => b.bucketHash === ARTEFACT && b.itemInstanceId).map((b) => ({ id: b.itemInstanceId!, hash: b.itemHash }))[0] ?? null,
+    stats: c.stats ? Object.fromEntries(Object.entries(STAT_HASH).map(([k, h]) => [k, c.stats![h] ?? 0])) : null,
     equipements: (p.characterLoadouts?.data?.[c.characterId]?.loadouts ?? []).map((l, index) => ({
       index, nom: data.equipements.noms[l.nameHash] ?? `Équipement ${index + 1}`, icone: image(data.equipements.icones[l.iconHash]), fond: image(data.equipements.couleurs[l.colorHash]),
       objets: l.items.flatMap((i) => parId.get(i.itemInstanceId) ?? []).sort((a, b) => a.slot - b.slot),
+      plugs: Object.fromEntries(l.items.map((i) => [i.itemInstanceId, i.plugItemHashes ?? []])),
     })).filter((l) => l.objets.length > 0),
   }));
   return { type: moi.membershipType, id: moi.membershipId, pseudo: moi.bungieGlobalDisplayName || moi.displayName, persos, objets };
+}
+
+/** Mods, attributs et pouvoirs posés en ce moment sur ces objets. Un fragment sans emplacement actif n'est pas compté. */
+export async function reglagesDe(c: Compte, ids: string[]): Promise<Record<string, number[]>> {
+  const l = await Promise.all(ids.map(async (id) => {
+    const r = await appel<{ sockets: { data?: { sockets: { plugHash?: number; isEnabled?: boolean }[] } } }>(`/Destiny2/${c.type}/Profile/${c.id}/Item/${id}/?components=305`);
+    const doctrine = c.objets.some((o) => o.id === id && o.slot === DOCTRINE);
+    return [id, (r.sockets.data?.sockets ?? []).flatMap((s) => (s.plugHash && (!doctrine || s.isEnabled !== false) ? [s.plugHash] : []))] as const;
+  }));
+  return Object.fromEntries(l);
 }
 
 /* ---------- Équiper ---------- */
@@ -97,7 +116,7 @@ export function preparer(c: Compte, perso: string, choix: Objet[]) {
 }
 
 /** Amène les objets sur le personnage puis les équipe. `dire` reçoit chaque étape au fur et à mesure. */
-export async function equiper(c: Compte, perso: string, choix: Objet[], pouvoirs: number[], dire: (e: Etape) => void) {
+export async function equiper(c: Compte, perso: string, choix: Objet[], pouvoirs: number[], dire: (e: Etape) => void, mods: ModAPoser[][] = []) {
   const deplacer = (o: Objet, versCoffre: boolean, qui: string) => appel('/Destiny2/Actions/Items/TransferItem/', { itemReferenceHash: o.hash, stackSize: 1, transferToVault: versCoffre, itemId: o.id, characterId: qui, membershipType: c.type }).then(pause);
   const prets: Objet[] = [];
   const { sortis } = preparer(c, perso, choix);
@@ -130,16 +149,54 @@ export async function equiper(c: Compte, perso: string, choix: Objet[], pouvoirs
   for (const o of prets.sort((a, b) => Number(a.exotique) - Number(b.exotique))) {
     await essayer(`Équiper ${o.nom}`, () => appel('/Destiny2/Actions/Items/EquipItem/', { itemId: o.id, characterId: perso, membershipType: c.type }).then(pause));
   }
+  for (const o of choix) if (mods[o.slot]?.length) await poserMods(c, perso, o, mods[o.slot], essayer);
   const doctrine = choix.find((o) => o.slot === DOCTRINE);
   // Sur une autre doctrine que celle du build, on ne touche à rien.
   if (doctrine && pouvoirs.length && accepte(doctrine, pouvoirs)) await regler(c, perso, doctrine, pouvoirs, essayer);
 }
 
+/** Un mod voulu sur une pièce. general : il va dans le premier emplacement, commun à toutes les pièces. */
+export interface ModAPoser { hash: number; nom: string; cout: number; general: boolean }
+/** Emplacement de mod vide, pour chaque pièce. */
+const SANS_MOD: Record<number, number> = { 3: 1078080765, 4: 3820147479, 5: 1803434835, 6: 2269836811, 7: 3200810407 };
+const ENERGIE = 10;
+let coutDe: ((h: number) => number) | null = null;
+const lireCouts = async () => { const p = (await import('../data/plugs.json')).default.plugs as unknown as Record<string, [string, string, number, number?]>; return (h: number) => p[h]?.[3] ?? 0; };
+
+/** Pose les mods d'une armure. Ceux déjà en place ne bougent pas ; les moins chers passent d'abord, pour ne jamais dépasser l'énergie de la pièce. */
+async function poserMods(c: Compte, perso: string, o: Objet, voulus: ModAPoser[], essayer: (t: string, f: () => Promise<unknown>) => Promise<boolean>) {
+  await essayer(`Mods : ${o.nom}`, async () => {
+    const cout = coutDe ??= await lireCouts();
+    const actuel = (await reglagesBruts(c, o.id)).slice(0, 4);
+    const plan: { i: number; hash: number; ecart: number; nom: string }[] = [];
+    const reste = [...voulus];
+    const retirer = (h: number) => { const k = reste.findIndex((m) => m.hash === h); if (k >= 0) reste.splice(k, 1); return k >= 0; };
+    const libres = actuel.flatMap((h, i) => (h && !retirer(h) ? [i] : []));
+    const general = reste.find((m) => m.general);
+    if (general && libres[0] === 0) plan.push({ i: 0, hash: general.hash, nom: general.nom, ecart: general.cout - cout(actuel[0]) });
+    const places = libres.filter((i) => i > 0);
+    const propres = reste.filter((m) => !m.general);
+    const refuses = propres.slice(places.length).map((m) => m.nom);
+    propres.slice(0, places.length).forEach((m, k) => plan.push({ i: places[k], hash: m.hash, nom: m.nom, ecart: m.cout - cout(actuel[places[k]]) }));
+    // Un ancien mod en trop ne part que s'il prend l'énergie dont les nouveaux ont besoin.
+    if (actuel.reduce((n, h) => n + cout(h), 0) + plan.reduce((n, p) => n + p.ecart, 0) > ENERGIE) for (const i of places.slice(propres.length)) if (cout(actuel[i])) plan.push({ i, hash: SANS_MOD[o.slot], nom: '', ecart: -cout(actuel[i]) });
+    for (const p of plan.sort((a, b) => a.ecart - b.ecart)) {
+      try { await inserer(c, perso, o.id, p.i, p.hash); } catch (e) { if (e instanceof ErreurBungie && ['WebAuthRequired', 'Reseau', 'SystemDisabled'].includes(e.statut)) throw e; if (p.nom) refuses.push(p.nom); }
+    }
+    if (refuses.length) throw new Error(`À placer à la main : ${refuses.join(', ')}. Pas encore débloqué, pas assez d'énergie, ou refusé par le jeu.`);
+  });
+}
+const reglagesBruts = async (c: Compte, id: string) => (await appel<{ sockets: { data?: { sockets: { plugHash?: number }[] } } }>(`/Destiny2/${c.type}/Profile/${c.id}/Item/${id}/?components=305`)).sockets.data?.sockets.map((s) => s.plugHash ?? 0) ?? [];
+/** Le jeu refuse deux réglages à moins d'une demi-seconde. */
+const inserer = async (c: Compte, perso: string, id: string, socketIndex: number, plugItemHash: number) => {
+  await appel('/Destiny2/Actions/Items/InsertSocketPlugFree/', { plug: { socketIndex, socketArrayType: 0, plugItemHash }, itemId: id, characterId: perso, membershipType: c.type });
+  await new Promise((r) => setTimeout(r, 500));
+};
+
 /** Place les pouvoirs, aspects et fragments voulus dans une doctrine. */
 async function regler(c: Compte, perso: string, d: Objet, voulus: number[], essayer: (t: string, f: () => Promise<unknown>) => Promise<boolean>) {
   await essayer('Régler la doctrine', async () => {
-    const r = await appel<{ sockets: { data?: { sockets: { plugHash?: number }[] } } }>(`/Destiny2/${c.type}/Profile/${c.id}/Item/${d.id}/?components=305`);
-    const actuel = r.sockets.data?.sockets.map((s) => s.plugHash ?? 0) ?? [];
+    const actuel = await reglagesBruts(c, d.id);
     const places = data.doctrines[d.hash] ?? [];
     // Dans l'ordre des emplacements : les aspects passent avant les fragments, dont ils fixent le nombre.
     const reste = new Set(voulus);
@@ -155,8 +212,7 @@ async function regler(c: Compte, perso: string, d: Objet, voulus: number[], essa
       if (!plug) continue;
       reste.delete(plug);
       try {
-        await appel('/Destiny2/Actions/Items/InsertSocketPlugFree/', { plug: { socketIndex: p.i, socketArrayType: 0, plugItemHash: plug }, itemId: d.id, characterId: perso, membershipType: c.type });
-        await new Promise((r2) => setTimeout(r2, 500));
+        await inserer(c, perso, d.id, p.i, plug);
       } catch (e) { if (e instanceof ErreurBungie && e.statut === 'WebAuthRequired') throw e; rates++; }
     }
     if (rates) throw new Error(`${rates} pouvoir${rates > 1 ? 's' : ''}, aspect${rates > 1 ? 's' : ''} ou fragment${rates > 1 ? 's' : ''} à placer à la main : pas encore débloqué${rates > 1 ? 's' : ''}, ou refusé${rates > 1 ? 's' : ''} par le jeu.`);

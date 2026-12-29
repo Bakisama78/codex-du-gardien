@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router';
 import { BarreCompte, Connexion } from '../components/Connexion';
 import { Equiper, Vignette } from '../components/Equiper';
+import { Partager } from '../components/Partager';
 import { PageHeader } from '../components/PageHeader';
 import { actualiser, useCompte } from '../hooks/useCompte';
 import { useEquipements, type Equipement } from '../hooks/useEquipements';
@@ -51,9 +52,10 @@ function Garde({ e, compte, perso }: { e: Equipement; compte: Compte; perso: Per
       <h3 className="text-xl font-bold">{e.nom}</h3>
       <div className="flex flex-wrap gap-1.5">{objets.map((o) => <span key={o.id} title={o.nom}><Vignette o={o} taille={44} /><span className="sr-only">{o.nom}</span></span>)}</div>
       {perdus.length > 0 && <p className="text-sm text-gold">Plus dans ton coffre : {perdus.map((o) => o.nom).join(', ')}.</p>}
-      <Equiper compte={compte} perso={perso} choix={objets} pouvoirs={e.pouvoirs} />
+      <Equiper compte={compte} perso={perso} choix={objets} pouvoirs={e.pouvoirs} mods={e.mods} />
       <div className="flex flex-wrap gap-2">
         <Link to={`/builder?equipement=${e.id}`} className="btn h-9">Modifier</Link>
+        <Partager compte={compte} perso={perso} nom={e.nom} objets={objets} pouvoirs={e.pouvoirs} />
         {sur ? <><button type="button" className="btn h-9 border-[#FF8A80]/60" onClick={() => supprimer(e.id)}>Supprimer pour de bon</button><button type="button" className="btn btn-ghost h-9" onClick={() => setSur(false)}>Garder</button></>
           : <button type="button" className="btn btn-ghost h-9" onClick={() => setSur(true)}>Supprimer</button>}
       </div>
@@ -76,6 +78,7 @@ function DuJeu({ l, compte, perso }: { l: EquipementJeu; compte: Compte; perso: 
       </h3>
       <div className="flex flex-1 flex-wrap content-start gap-1.5">{l.objets.map((o) => <span key={o.id} title={o.nom}><Vignette o={o} taille={44} /><span className="sr-only">{o.nom}</span></span>)}</div>
       <button type="button" className="btn" disabled={etat.cours} onClick={() => void lancer()}>{etat.cours ? 'Équipement en cours…' : 'Équiper'}</button>
+      <Partager compte={compte} perso={perso} nom={l.nom} objets={l.objets} plugs={l.plugs} />
       <p role="status" className={`text-sm ${etat.ok ? 'text-planete' : 'text-[#FF8A80]'}`}>{etat.texte}</p>
     </li>
   );

@@ -1,8 +1,23 @@
 import { objectOf, type CreatorBuild } from './builds';
-import { DOCTRINE, doctrinePour, type Objet } from './coffre';
+import { DOCTRINE, doctrinePour, SLOTS, type Objet } from './coffre';
+import type { ClassKey } from './base';
 import { STAT_KEYS, type StatKey } from './stats';
 
-/* Refaire le build d'un créateur avec ce que le joueur possède. */
+/* Refaire un build avec ce que le joueur possède : celui d'un créateur, ou celui reçu d'un ami. */
+
+export interface Modele {
+  classe: ClassKey;
+  /** emplacement : -1 quand il n'est pas connu. */
+  armes: { hash: number; nom: string; emplacement: number; exotique: boolean; type: string; element: string | null }[];
+  armure: { hash: number; nom: string } | null;
+  sets: { nom: string; n: number }[];
+  /** De la plus importante à la moins importante. */
+  stats: { stat: StatKey; valeur: number }[];
+  pouvoirs: number[];
+  doctrine: string;
+  /** Mods d'armure voulus, pour chacun des neuf emplacements. */
+  mods: number[][];
+}
 
 export type Choix = (Objet | null)[];
 export const VIDE: Choix = Array.from({ length: 9 }, () => null);
@@ -21,26 +36,37 @@ export const setsPortes = (c: Choix) => {
 
 export const pouvoirsDe = (b: CreatorBuild) => { const d = b.doctrine; return [...d.super, ...d.classe, ...d.saut, ...d.melee, ...d.grenade, ...d.aspects, ...d.fragments]; };
 
+/** Les mods de l'auteur ; ses mods généraux, donnés sans leur pièce, sont répartis du casque à l'objet de classe. */
+function modsDuBuild(b: CreatorBuild): number[][] {
+  const generaux = b.generaux.flatMap((g) => Array.from({ length: g.n }, () => g.h));
+  return [[], [], [], ...(['casque', 'gants', 'torse', 'jambes', 'classe'] as const).map((k, i) => [...(generaux[i] ? [generaux[i]] : []), ...(b.mods[k] ?? [])]), []];
+}
+
+export function modeleDuBuild(b: CreatorBuild): Modele {
+  return {
+    classe: b.classe, sets: b.sets, stats: b.stats, pouvoirs: pouvoirsDe(b), doctrine: b.doctrine.nom, mods: modsDuBuild(b), armure: { hash: b.armure, nom: objectOf(b.armure).nom },
+    armes: b.armes.map((h) => { const o = objectOf(h); return { hash: h, nom: o.nom, emplacement: ['Cinétique', 'Énergétique', 'Puissante'].indexOf(o.emplacement ?? ''), exotique: !!o.slug, type: o.genre ?? '', element: o.element ?? null }; }),
+  };
+}
+
 export interface Composition { choix: Choix; manque: { nom: string; slot: string; remplace: string | null }[]; sets: { nom: string; voulu: number; eu: number }[] }
-export function composer(b: CreatorBuild, objets: Objet[]): Composition {
+export function composer(b: Modele, objets: Objet[]): Composition {
   const miens = objets.filter((o) => !o.classe || o.classe === b.classe);
   const meilleur = (l: Objet[]) => [...l].sort((x, y) => y.puissance - x.puissance)[0] ?? null;
   let choix = VIDE;
   const manque: Composition['manque'] = [];
-  const armes = b.armes.map((h) => ({ h, o: objectOf(h) })).sort((x, y) => Number(!!y.o.slug) - Number(!!x.o.slug));
-  for (const { h, o } of armes) {
+  for (const o of [...b.armes].sort((x, y) => Number(y.exotique) - Number(x.exotique))) {
     // Une arme rééditée a un autre numéro mais le même nom.
-    const eu = meilleur(miens.filter((x) => x.slot < 3 && (x.hash === h || x.nom === o.nom)));
+    const eu = meilleur(miens.filter((x) => x.slot < 3 && (x.hash === o.hash || x.nom === o.nom)));
     if (eu) { choix = poser(choix, eu.slot, eu); continue; }
-    const slot = ['Cinétique', 'Énergétique', 'Puissante'].indexOf(o.emplacement ?? '');
-    const proche = slot < 0 || o.slug ? null : meilleur(miens.filter((x) => x.slot === slot && !x.exotique && x.type === o.genre && x.element === (o.element ?? null)));
+    const slot = o.emplacement;
+    const proche = slot < 0 || o.exotique ? null : meilleur(miens.filter((x) => x.slot === slot && !x.exotique && x.type === o.type && x.element === o.element));
     if (proche) choix = poser(choix, slot, proche);
-    manque.push({ nom: o.nom, slot: o.emplacement ?? 'Arme', remplace: proche?.nom ?? null });
+    manque.push({ nom: o.nom, slot: SLOTS[slot] ?? 'Arme', remplace: proche?.nom ?? null });
   }
   const poids = (o: Objet) => b.stats.reduce((n, s, i) => n + (o.stats?.[s.stat] ?? 0) * (3 - i), 0);
-  const nomExo = objectOf(b.armure).nom;
-  const exo = miens.filter((x) => x.exotique && x.slot >= 3 && x.slot < DOCTRINE && (x.hash === b.armure || x.nom === nomExo)).sort((x, y) => poids(y) - poids(x))[0];
-  if (exo) choix = poser(choix, exo.slot, exo); else manque.push({ nom: nomExo, slot: 'Armure exotique', remplace: null });
+  const exo = !b.armure ? undefined : miens.filter((x) => x.exotique && x.slot >= 3 && x.slot < DOCTRINE && (x.hash === b.armure!.hash || x.nom === b.armure!.nom)).sort((x, y) => poids(y) - poids(x))[0];
+  if (exo) choix = poser(choix, exo.slot, exo); else if (b.armure) manque.push({ nom: b.armure.nom, slot: 'Armure exotique', remplace: null });
   // Les autres pièces : d'abord les bonus de set du build, puis les stats dans l'ordre voulu.
   const libres = [3, 4, 5, 6, 7].filter((s) => s !== exo?.slot);
   const candidats = libres.map((s) => {
@@ -60,7 +86,7 @@ export function composer(b: CreatorBuild, objets: Objet[]): Composition {
   };
   essayer(0, []);
   for (const o of top) choix = poser(choix, o.slot, o);
-  const doctrine = doctrinePour(miens, pouvoirsDe(b));
-  if (doctrine) choix = poser(choix, DOCTRINE, doctrine); else manque.push({ nom: b.doctrine.nom, slot: 'Doctrine', remplace: null });
+  const doctrine = doctrinePour(miens, b.pouvoirs);
+  if (doctrine) choix = poser(choix, DOCTRINE, doctrine); else manque.push({ nom: b.doctrine, slot: 'Doctrine', remplace: null });
   return { choix, manque, sets: b.sets.map((v) => ({ nom: v.nom, voulu: v.n, eu: top.filter((o) => o.set === v.nom).length })) };
 }

@@ -3,7 +3,7 @@ import type { Objet } from '../lib/coffre';
 import { useLocalStorage } from './useLocalStorage';
 
 /** Build composé par le joueur avec son coffre, gardé sur cet appareil. */
-export interface Equipement { id: string; nom: string; classe: ClassKey; build: string | null; objets: Pick<Objet, 'id' | 'nom' | 'icone' | 'slot' | 'exotique'>[]; pouvoirs: number[] }
+export interface Equipement { id: string; nom: string; classe: ClassKey; build: string | null; objets: Pick<Objet, 'id' | 'nom' | 'icone' | 'slot' | 'exotique'>[]; pouvoirs: number[]; /** Mods voulus par emplacement (absent : enregistré avant leur ajout). */ mods?: number[][] }
 const AUCUN: Equipement[] = [];
 export function useEquipements() {
   const [liste, setListe] = useLocalStorage<Equipement[]>('d2a:equipements', AUCUN);

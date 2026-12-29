@@ -19,6 +19,7 @@ export const PAGES = {
   '/builds': () => import('../pages/BuildsPage').then((m) => ({ Component: m.BuildsPage })),
   '/builds/:slug': () => avec(import('../pages/BuildPage').then((m) => ({ Component: m.BuildPage })), chargerBonus(), chargerActivites()),
   '/builder': () => import('../pages/BuilderPage').then((m) => ({ Component: m.BuilderPage })),
+  '/partage': () => avec(import('../pages/SharedPage').then((m) => ({ Component: m.SharedPage })), chargerBonus()),
   '/mes-builds': () => import('../pages/MyBuildsPage').then((m) => ({ Component: m.MyBuildsPage })),
   '/raids-et-donjons': () => import('../pages/RaidsPage').then((m) => ({ Component: m.RaidsPage })),
   '/raids-et-donjons/:slug': () => import('../pages/RaidGuidePage').then((m) => ({ Component: m.RaidGuidePage, loader: m.loader, shouldRevalidate: m.shouldRevalidate })),
