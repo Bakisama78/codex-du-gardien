@@ -37,6 +37,8 @@ export const STATS = Object.fromEntries(STAT_KEYS.map((k) => [k, { key: k, nom: 
 const nf = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 1 });
 const n2 = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 2 });
 const pct = (v: number) => `+${nf.format(v)} %`;
+/** Énergie de grenade ou de mêlée gagnée en plus qu'à 0 point : le jeu multiplie les gains par 0,4 à 0 et par 0,9 à 100. */
+const energie = (points: number) => pct((points * 0.005 * 100) / 0.4);
 /** Lecture d'un tableau relevé de 10 en 10, de 100 à 200. */
 const table = (t: number[], v: number) => { const x = Math.max(0, Math.min(10, (v - 100) / 10)); const i = Math.min(9, Math.floor(x)); return t[i] + (t[i + 1] - t[i]) * (x - i); };
 const SHIELD = [0, 4, 7.3, 10.1, 12.4, 14.2, 15.8, 17, 18.1, 19.1, 20];
@@ -56,11 +58,11 @@ export function statLines(k: StatKey, value: number): StatLine[] {
       { label: 'Chance de munitions en plus à chaque brique', valeur: b ? `${nf.format(b)} %` : 'à partir de 101', plus: true },
     ];
     case 'melee': return [
-      { label: "Multiplicateur des gains d'énergie de mêlée", valeur: `×${n2.format(0.4 + a * 0.005)}` },
+      { label: 'Énergie de mêlée gagnée (frags, orbes, effets)', valeur: energie(a) },
       { label: 'Dégâts de mêlée (simple, chargée et glaive)', valeur: b ? pct(b * 0.3) : 'à partir de 101', plus: true },
     ];
     case 'grenade': return [
-      { label: "Multiplicateur des gains d'énergie de grenade", valeur: `×${n2.format(0.4 + a * 0.005)}` },
+      { label: 'Énergie de grenade gagnée (frags, orbes, effets)', valeur: energie(a) },
       { label: 'Dégâts de grenade', valeur: b ? pct(b * 0.65) : 'à partir de 101', plus: true },
     ];
     case 'super': return [
@@ -91,10 +93,10 @@ export function statReason(k: StatKey, value: number): string {
       : 'rechargement, maniement et +15 % de dégâts contre les ennemis normaux et élites.';
     case 'melee': return b
       ? `${pct(b * 0.3)} de dégâts de mêlée, multipliés avec tous les autres bonus, et les gains d'énergie au plus haut.`
-      : "gains d'énergie de mêlée au plus haut (×0,9 au lieu de ×0,4 à zéro).";
+      : "125 % d'énergie de mêlée en plus à chaque frag, orbe ou effet qui en donne.";
     case 'grenade': return b
       ? `${pct(b * 0.65)} de dégâts de grenade et les gains d'énergie au plus haut.`
-      : "gains d'énergie de grenade au plus haut (×0,9 au lieu de ×0,4 à zéro).";
+      : "125 % d'énergie de grenade en plus à chaque frag, orbe ou effet qui en donne.";
     case 'super': return b
       ? `${pct(b * 0.45)} de dégâts de Super et 90 % d'énergie en plus à chaque frag et chaque orbe.`
       : "90 % d'énergie de Super en plus à chaque frag et chaque orbe.";
