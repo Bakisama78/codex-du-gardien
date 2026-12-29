@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { artifactAdviceFor, canAdd, loadoutFor, MAX_TOTAL, placeInSlots, SLOT_MAX_TIER, type Artifact, type ArtifactMod } from '../lib/artifact';
+import { artifactAdviceFor, canAdd, contexteElement, loadoutFor, MAX_TOTAL, placeInSlots, SLOT_MAX_TIER, type Artifact, type ArtifactMod } from '../lib/artifact';
 import { ELEMENT_COLORS } from '../lib/exotics';
 import { ArtifactBuffs } from './BuffList';
 
@@ -33,7 +33,7 @@ export function ArtifactGrid({ artifact, element, montrer }: { artifact: Artifac
   };
   const suggest = () => {
     if (!element) return;
-    const advice = artifactAdviceFor({ element, type: '' }).find((a) => a.artifact.slug === artifact.slug);
+    const advice = artifactAdviceFor(contexteElement(element), []).find((a) => a.artifact.slug === artifact.slug);
     if (!advice) return;
     setChosen(loadoutFor(advice).flatMap((slots, tier) => slots.map((s) => keyOf(tier, s.mod))));
     setMessage(`Sélection proposée pour l'élément ${element}. Les places sans attribut ${element} sont complétées par des attributs polyvalents.`);

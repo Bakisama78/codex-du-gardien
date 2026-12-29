@@ -1,15 +1,13 @@
 import { Link } from 'react-router';
 import type { ClassKey } from '../lib/base';
-import { DOCTRINE_COLORS, DOCTRINES, planDoctrine, type DoctrinePlan as Plan } from '../lib/doctrines';
+import { DOCTRINE_COLORS, DOCTRINES, pourquoi, type DoctrinePlan as Plan } from '../lib/doctrines';
 import { PowerCard } from '../pages/DoctrinesPage';
 
-/** Doctrine conseillée pour un build : Super, compétences, deux aspects et fragments liés au perk de l'exotique. */
-export function DoctrinePlan({ classe, element, text, why, id, source = "ce que dit l'exotique", plan: given, artifactName, recommended, chosen, onChoose }: { classe: ClassKey; element: string | null; text: string; why?: string; id: string; /** D'où viennent les mots du choix (« ce que dit l'exotique »…). */ source?: string; /** Plan déjà calculé avec l'artefact (buildSynergy). */ plan?: Plan | null; artifactName?: string; /** Doctrine conseillée, et choix d'une autre doctrine par le joueur. */ recommended?: string | null; chosen?: string | null; onChoose?: (element: string | null) => void }) {
-  const plan = given !== undefined ? given : planDoctrine(classe, element, text, why);
+/** Doctrine conseillée pour un build : Super, compétences, deux aspects et fragments, chacun avec sa raison. */
+export function DoctrinePlan({ classe, plan, armure, id, recommended, chosen, onChoose }: { classe: ClassKey; plan: Plan | null; /** Nom de l'armure exotique du build. */ armure?: string; id: string; /** Doctrine conseillée, et choix d'une autre doctrine par le joueur. */ recommended?: string | null; chosen?: string | null; onChoose?: (element: string | null) => void }) {
   if (!plan) return null;
   const { doctrine } = plan;
   const color = DOCTRINE_COLORS[doctrine.element];
-  const note = (hits: string[]) => (hits.length ? `Lié à : ${hits.join(', ')}` : undefined);
   const abilities = [
     { label: 'Super', pick: plan.super },
     { label: 'Grenade', pick: plan.grenade },
@@ -24,12 +22,11 @@ export function DoctrinePlan({ classe, element, text, why, id, source = "ce que 
             {doctrine.icon && <img src={doctrine.icon} alt="" className="h-8 w-8" />}
             {chosen ? 'Doctrine choisie' : 'Doctrine conseillée'} · <span style={{ color }}>{doctrine.nom}</span>
           </h3>
-          <p className="text-sm text-ink-3">
-            {doctrine.element} : {plan.why}.{plan.words.length ? ` Choix guidés par ${source} : ${plan.words.join(', ')}.` : ` Rien de précis dans ${source} : choix de base de la doctrine.`}{artifactName ? ` Aspects et fragments départagés pour aller avec l'artefact ${artifactName}.` : ''}
-          </p>
+          <p className="text-sm text-ink-3">{doctrine.element} : {plan.why}.</p>
         </div>
         <Link to={`/doctrines?classe=${classe}&doctrine=${encodeURIComponent(doctrine.element)}`} className="btn btn-ghost h-9 text-sm">Voir toute la doctrine</Link>
       </div>
+      {plan.alerte && <p role="alert" className="rounded-lg border border-[#FFB86B]/50 bg-[#FFB86B]/10 p-3 text-sm text-[#FFB86B]">{plan.alerte}</p>}
       {onChoose && (
         <div role="group" aria-label="Changer de doctrine" className="flex flex-wrap items-center gap-2">
           <span className="text-sm text-ink-3">Ta doctrine préférée :</span>
@@ -52,20 +49,20 @@ export function DoctrinePlan({ classe, element, text, why, id, source = "ce que 
         {abilities.map((a) => (
           <li key={a.label} className="flex flex-col gap-1">
             <p className="label">{a.label}</p>
-            <PowerCard item={a.pick!.item} color={color} note={note(a.pick!.hits)} />
+            <PowerCard item={a.pick!.item} color={color} note={pourquoi(a.pick!, armure)} />
           </li>
         ))}
       </ul>
       <div>
         <p className="label mb-1">Aspects (2)</p>
         <ul className="grid gap-3 md:grid-cols-2">
-          {plan.aspects.map((a) => <li key={a.item.hash}><PowerCard item={a.item} color={color} note={note(a.hits)} /></li>)}
+          {plan.aspects.map((a) => <li key={a.item.hash}><PowerCard item={a.item} color={color} note={pourquoi(a, armure)} /></li>)}
         </ul>
       </div>
       <div>
-        <p className="label mb-1">Fragments ({plan.fragments.length} sur {plan.slots} emplacements)</p>
+        <p className="label mb-1">Fragments ({plan.fragments.length} sur {plan.emplacements} emplacements)</p>
         <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-          {plan.fragments.map((f) => <li key={f.item.hash}><PowerCard item={f.item} color={color} note={note(f.hits)} /></li>)}
+          {plan.fragments.map((f) => <li key={f.item.hash}><PowerCard item={f.item} color={color} note={pourquoi(f, armure)} /></li>)}
         </ul>
       </div>
     </section>

@@ -1,10 +1,10 @@
 import { Link } from 'react-router';
-import { artifactAdviceFor, loadoutFor, type ArtifactAdvice } from '../lib/artifact';
+import { loadoutFor, type ArtifactAdvice } from '../lib/artifact';
 import { ArtifactBuffs } from './BuffList';
 
 /** Artefact conseillé pour une arme (selon son élément et son type) et ses meilleurs attributs. */
-export function ArtifactPicks({ weapon, advice, doctrineName }: { weapon: { element: string | null; type: string }; /** Conseil déjà calculé avec la doctrine (buildSynergy). */ advice?: ArtifactAdvice[]; doctrineName?: string }) {
-  const [best, second] = advice ?? artifactAdviceFor(weapon);
+export function ArtifactPicks({ advice, doctrineName }: { advice: ArtifactAdvice[]; doctrineName?: string }) {
+  const [best, second] = advice;
   if (!best || !best.score) return null;
   return (
     <section aria-labelledby="artefact-conseil" className="panel flex flex-col gap-2 p-5 text-sm">
@@ -30,8 +30,9 @@ export function ArtifactPicks({ weapon, advice, doctrineName }: { weapon: { elem
                 <li key={mod.nomEn} className="flex gap-2.5">
                   {mod.icon && <img src={mod.icon} alt="" className="h-9 w-9 shrink-0 rounded border border-line bg-surface" />}
                   <div className="min-w-0">
-                    <p className="font-semibold text-ink">{mod.nom} <span className="text-xs font-normal text-ink-3">· {raisons.length ? `pour ${raisons.join(' et ')}` : 'polyvalent'}</span></p>
+                    <p className="font-semibold text-ink">{mod.nom}</p>
                     <p className="text-xs text-ink-2">{mod.description}</p>
+                    {raisons[0] && <p className="text-xs text-[#5FD3A6]">{raisons[0]}</p>}
                     <ArtifactBuffs nomEn={mod.nomEn} />
                   </div>
                 </li>

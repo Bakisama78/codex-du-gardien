@@ -12,7 +12,7 @@ import { PageHeader } from '../components/PageHeader';
 import { useGuardian } from '../hooks/useStore';
 import { ArmorImage } from '../components/ArmorImage';
 import { ClassToggle } from '../components/ClassToggle';
-import { ElementBadge } from '../components/WeaponBuild';
+import { ElementBadge } from '../components/ElementBadge';
 import { Icon } from '../components/Icon';
 import { ExoticHighlights } from '../components/BuffList';
 import { FacetChip, FacetRow } from '../components/Facets';

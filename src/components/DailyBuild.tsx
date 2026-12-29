@@ -4,7 +4,8 @@ import { useGuardian } from '../hooks/useStore';
 import { classLabel, pieceLabel, type ClassKey } from '../lib/base';
 import { CHAMPIONS } from '../lib/champions';
 import { DOCTRINE_COLORS } from '../lib/doctrines';
-import { recommendFor, WEAPONS } from '../lib/exotics';
+import { WEAPONS } from '../lib/exotics';
+import { armuresPour, premiereArmure } from '../lib/recos';
 import { buildSynergy } from '../lib/synergy';
 import { ClassToggle } from './ClassToggle';
 
@@ -20,10 +21,10 @@ export function DailyBuild() {
   const [decalage, setDecalage] = useState(0);
   const { weapon, armor, plan, advice, champions } = useMemo(() => {
     const weapon = POOL[(jour() + decalage * 37) % POOL.length];
-    const armor = recommendFor(weapon).armorsByClass[cls][0];
-    const element = weapon.element && weapon.element !== 'Cinétique' ? weapon.element : armor?.element ?? null;
-    const text = [...weapon.perks.map((p) => `${p.nom} ${p.description}`), armor ? `${armor.armor.perk.nom} ${armor.armor.perk.description}` : ''].join(' ');
-    return { weapon, armor, ...buildSynergy({ classe: cls, element, text, weapon: { element: weapon.element, type: weapon.type }, exotic: weapon }) };
+    const armures = armuresPour(weapon, cls);
+    const armor = premiereArmure(armures);
+    const esprits = armures.cartes.find((x) => x.armure === armor)?.esprits?.flatMap((e) => e.esprit.liens);
+    return { weapon, armor, ...buildSynergy({ classe: cls, armure: armor, arme: weapon, esprits }) };
   }, [cls, decalage]);
 
   return (
@@ -56,8 +57,8 @@ export function DailyBuild() {
             </div>
             <div>
               <dt className="label">Armure exotique</dt>
-              <dd className="mt-1 font-display text-xl font-bold">{armor?.armor.nom ?? 'Au choix'}</dd>
-              {armor && <dd className="mt-1 text-sm text-ink-2">{pieceLabel(armor.armor.piece)} de {classLabel(cls)}</dd>}
+              <dd className="mt-1 font-display text-xl font-bold">{armor?.nom ?? 'Au choix'}</dd>
+              {armor && <dd className="mt-1 text-sm text-ink-2">{pieceLabel(armor.piece)} de {classLabel(cls)}</dd>}
             </div>
             <div>
               <dt className="label">Artefact</dt>

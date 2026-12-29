@@ -49,7 +49,7 @@ const NEEDS: Record<string, StatKey[]> = {
 const FONTS: Record<string, StatKey> = { 'Source de Super': 'super', 'Source de grenade': 'grenade', 'Source de mêlée': 'melee', 'Source de classe': 'classe', "Source d'armes": 'armes', 'Source de santé': 'sante' };
 /** Mods qui font des orbes de puissance, d'où vient la charge d'armure. */
 const ORBS = new Set(['Main lourde', 'Puissance de feu', 'Faucheur', 'Préservation de puissance']);
-const PICKUPS = ['Feux follets', 'Brèche abyssale', 'Pistes ioniques', 'cristaux de stase', 'Enchevêtrements'];
+const PICKUPS: Record<string, string> = { follet: 'Feux follets', breche: 'Brèches abyssales', ionique: 'Pistes ioniques', eclat: 'Éclats de stase', enchevetrement: 'Enchevêtrements' };
 const EL_NAME: Record<string, string> = { Cinétique: 'cinétiques', 'Cryo-électrique': 'cryo-électriques', Solaire: 'solaires', Abyssal: 'abyssales', Stase: 'stasiques', Filobscur: 'filobscures' };
 const CLOSE = ['Épée', 'Fusil à pompe', 'Glaive'];
 /** Ce que rapporte une copie de plus, pour les mods que les créateurs doublent vraiment. */
@@ -66,7 +66,8 @@ export interface ModContext {
   doctrine: string | null;
   /** Élément du Super équipé : les mods « harmoniques » prennent cet élément et coûtent moins cher. */
   superElement?: string | null;
-  words: string[];
+  /** Les effets que le build utilise vraiment (clés de src/data/liens/themes.ts). */
+  effets: ReadonlySet<string>;
   /** Ce qui fait les dégâts du build, et les stats visées dans l'ordre. */
   focus: Focus;
   goals: StatKey[];
@@ -82,7 +83,6 @@ export interface ModContext {
  */
 export function modPlan(o: ModContext): ModPlan {
   const { weapons, goals, focus } = o;
-  const words = new Set(o.words);
   const exotic = weapons.find((w) => w.exotique) ?? null;
   const best = (score: (w: ModWeapon) => number) => [...weapons].filter((w) => w.element && score(w) > 0).sort((a, b) => score(b) - score(a))[0] ?? null;
   const cares = (w: ModWeapon) => (w.exotique ? 2 : 0);
@@ -137,8 +137,8 @@ export function modPlan(o: ModContext): ModPlan {
     }
     if (/munitions lourdes/.test(fold(m.nom))) { const h = weapons.some((w) => w.munition === 'Lourde'); if (!h) return null; score += exotic?.munition === 'Lourde' && /^Détecteur/.test(m.nom) ? 4.5 : 0; raisons.push('arme lourde du build'); }
     if (/munitions speciales/.test(fold(m.nom)) || m.nom === 'Coup de grâce spécial') { if (!weapons.some((w) => w.munition === 'Spéciale')) return null; score += exotic?.munition === 'Spéciale' && !/pour tous/.test(m.nom) ? 4 : 0; raisons.push('arme spéciale du build'); }
-    if (m.nom === 'Charge élémentaire') { const p = PICKUPS.filter((x) => words.has(x)); if (!p.length) return null; score += 3; raisons.push(p.join(', ')); }
-    if (m.nom === 'Rempart de proximité' || /^Coup de grâce (rempart|sain|bienveillant)/.test(m.nom)) { if (words.has('coups de grâce') && focus === 'melee') { score += 1.5; raisons.push('coups de grâce'); } }
+    if (m.nom === 'Charge élémentaire') { const p = Object.keys(PICKUPS).filter((x) => o.effets.has(x)); if (!p.length) return null; score += 3; raisons.push(p.map((x) => PICKUPS[x]).join(', ')); }
+    if (m.nom === 'Rempart de proximité' || /^Coup de grâce (rempart|sain|bienveillant)/.test(m.nom)) { if (o.effets.has('grace') && focus === 'melee') { score += 1.5; raisons.push('coups de grâce'); } }
     if (m.nom === 'Lames lumineuses' && !weapons.some((w) => w.type === 'Épée')) return null;
     if (m.nom === 'Lames lumineuses') { score += exotic?.type === 'Épée' ? 6 : 1; raisons.push('épée du build'); }
     if (m.nom === 'Résistance aux dégâts de mêlée') { if (focus === 'melee' || CLOSE.includes(exotic?.type ?? '')) { score += 1.5; raisons.push('combat au contact'); } else return null; }

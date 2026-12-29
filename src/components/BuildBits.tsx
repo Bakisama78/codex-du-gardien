@@ -2,7 +2,7 @@ import { Link } from 'react-router';
 import { OBTAIN, obtainKey, sortieLabel, type Sortie } from '../lib/exotics';
 import { activityLabel, type Legendary } from '../lib/legendaries';
 import { lootHref } from '../lib/loot';
-import { ElementBadge } from './WeaponBuild';
+import { ElementBadge } from './ElementBadge';
 
 /** Comment obtenir un exotique : catégorie, texte du jeu et extension de sortie. */
 export function ObtainInfo({ source, sortie }: { source: string | null; sortie: Sortie | null }) {

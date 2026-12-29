@@ -570,7 +570,17 @@ function priority(kind, x) {
   return { f, s: rankStats(pts).slice(0, 3), n: 0 };
 }
 const hard = (b) => ['grand-maitre', 'ultime'].includes(b.niveau[1]);
+/* Pouvoirs que les créateurs équipent, par doctrine : départage deux pouvoirs qui servent aussi bien l'un que l'autre. */
+const NOM_POUVOIR = new Map(JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'data', 'doctrines.json'), 'utf8')).flatMap((d) => ['supers', 'melees', 'grenades', 'capaciteClasse', 'sauts', 'aspects', 'fragments'].flatMap((k) => d[k].map((i) => [i.hash, i.nomEn]))));
+const pouvoirs = {};
+for (const b of builds) {
+  const p = (pouvoirs[b.doctrine.slug] ??= { n: 0 });
+  p.n++;
+  for (const k of ['super', 'melee', 'grenade', 'classe', 'saut', 'aspects', 'fragments']) for (const h of b.doctrine[k] ?? []) { const nom = NOM_POUVOIR.get(h); if (nom) p[nom] = (p[nom] ?? 0) + 1; }
+}
+
 const priorites = {
+  pouvoirs,
   // Ce que font les créateurs de la stat Santé : dans leurs trois objectifs ? retirée par les réglages d'armure de palier 5 ?
   mesures: {
     total: builds.length, sante: builds.filter((b) => b.stats.some((s) => s.stat === 'sante')).length,

@@ -51,11 +51,13 @@ if (key) {
 const name = out('git config user.name');
 const email = out('git config user.email');
 fs.rmSync(path.join(DIST, '.git'), { recursive: true, force: true });
-sh('git init -q -b gh-pages', DIST);
-sh(`git -c user.name="${name}" -c user.email="${email}" add -A`, DIST);
-sh(`git -c user.name="${name}" -c user.email="${email}" commit -q -m "Publication du site"`, DIST);
-sh(`git push -f "${remote}" gh-pages`, DIST);
-fs.rmSync(path.join(DIST, '.git'), { recursive: true, force: true });
+// L'historique de la publication est gardé dans .cache : seuls les fichiers changés sont renvoyés à GitHub.
+const DEPOT = path.join(ROOT, '.cache', 'gh-pages.git');
+const git = `git --git-dir="${DEPOT}" --work-tree="${DIST}" -c core.autocrlf=false -c gc.auto=0 -c user.name="${name}" -c user.email="${email}"`;
+if (!fs.existsSync(DEPOT)) sh(`git init -q --bare -b gh-pages "${DEPOT}"`);
+sh(`${git} add -A`, DIST);
+sh(`${git} commit -q --allow-empty -m "Publication du site"`, DIST);
+sh(`${git} push -f "${remote}" gh-pages`, DIST);
 
 const owner = remote.replace(/\.git$/, '').split(/[/:]/).slice(-2, -1)[0];
 console.log(`\nPublié sur la branche gh-pages. Adresse : https://${owner.toLowerCase()}.github.io/${repo}/`);

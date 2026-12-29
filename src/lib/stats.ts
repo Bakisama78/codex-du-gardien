@@ -20,9 +20,12 @@ const data = raw as unknown as {
   armes: Record<string, Priority>;
   armures: Record<string, Priority>;
   builds: BuildRef[];
+  pouvoirs: Record<string, Record<string, number>>;
 };
 export const CREATOR_FACTS = data.mesures;
 export const priorityOf = (kind: 'arme' | 'armure', slug: string): Priority | null => (kind === 'arme' ? data.armes : data.armures)[slug] ?? null;
+/** Combien de builds équipent chaque pouvoir, par doctrine. */
+export const HABITUDES = data.pouvoirs;
 /** Tous les builds de créateurs, en version courte (titre, classe, activités, exotiques). */
 export const BUILD_REFS = data.builds;
 /** Builds de créateurs qui portent cet exotique (les plus récents d'abord). */
@@ -153,22 +156,21 @@ export interface StatPlan {
 }
 /** Avec cinq pièces de palier 5 du même archétype, améliorées, et cinq mods généraux sur la première stat. */
 export const GOALS = [200, 125, 100] as const;
-const WORD_STAT: Record<string, StatKey> = { grenades: 'grenade', mêlée: 'melee', Super: 'super', 'compétence de classe': 'classe' };
 
-/** Complète un début d'ordre à trois stats : ce que la doctrine utilise, puis les habitudes des créateurs pour cette classe. */
-export function completeOrder(start: StatKey[], classe: ClassKey, focus: Focus, words: string[] = []): StatKey[] {
+/** Complète un début d'ordre à trois stats : celles que le build utilise le plus (`utiles`), puis les habitudes des créateurs pour cette classe. */
+export function completeOrder(start: StatKey[], classe: ClassKey, focus: Focus, utiles: readonly StatKey[] = []): StatKey[] {
   const order = [...new Set(start)];
   const habit = data.habitudes[classe][focus];
-  // Mot de la doctrine et habitude des créateurs ensemble d'abord, puis l'habitude seule.
-  for (const k of [...habit.filter((h) => words.some((w) => WORD_STAT[w] === h)), ...habit, ...STAT_KEYS.filter((s) => s !== 'sante')]) {
+  // Ce que le build utilise et que les créateurs montent aussi, puis l'habitude seule.
+  for (const k of [...habit.filter((h) => utiles.includes(h)), ...habit, ...STAT_KEYS.filter((s) => s !== 'sante')]) {
     if (order.length >= 3) break;
     if (!order.includes(k)) order.push(k);
   }
   return order.slice(0, 3);
 }
 
-export function statPlan(o: { classe: ClassKey; focus: Focus; order: StatKey[]; words?: string[]; createurs?: number }): StatPlan {
-  const wanted = completeOrder(o.order, o.classe, o.focus, o.words);
+export function statPlan(o: { classe: ClassKey; focus: Focus; order: StatKey[]; utiles?: readonly StatKey[]; createurs?: number }): StatPlan {
+  const wanted = completeOrder(o.order, o.classe, o.focus, o.utiles);
   const archetype = archetypeFor(wanted);
   const buts = archetype.ordre.map((stat, i) => ({ stat, valeur: GOALS[i], raison: statReason(stat, GOALS[i]) }));
   // La Santé part en premier (c'est ce que font les créateurs), sauf si le build la vise.

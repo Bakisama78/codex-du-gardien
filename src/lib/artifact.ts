@@ -1,6 +1,9 @@
 import raw from '../data/artefact.json';
-import { asset, fold } from './base';
-import { WORD_BY_LABEL } from './doctrines';
+import { THEMES } from '../data/liens/themes';
+import type { Lien } from '../data/liens/types';
+import { asset } from './base';
+import { dire, type Piece } from './liens';
+import { attributsPour } from './montage';
 
 /** Les 7 artefacts du « Monument des Triomphes » (généré par `npm run artefact`). */
 export interface ArtifactMod {
@@ -41,43 +44,29 @@ export const ARTIFACTS: Artifact[] = data.artefacts.map((a) => ({
   colonnes: a.colonnes.map((c) => ({ ...c, mods: c.mods.map((m) => ({ ...m, icon: asset(m.icon) })) })),
 }));
 
-export interface ArtifactPick { mod: ArtifactMod; colonne: number; raisons: string[] }
+export interface ArtifactPick { mod: ArtifactMod; colonne: number; score: number; raisons: string[] }
 export interface ArtifactAdvice { artifact: Artifact; score: number; picks: ArtifactPick[]; /** Types d'arme du build : un attribut réservé à un autre type d'arme n'est jamais proposé. */ types: string[] }
+
+/** Un build dont on ne connaît que l'élément : tous ses effets, et une arme de cet élément. */
+export const contexteElement = (element: string): Piece[] => {
+  const cles = Object.entries(THEMES).filter(([, t]) => t.element === element).map(([k]) => k);
+  return [{ nom: '', liens: cles.flatMap((k): Lien[] => [['d', k, '', 2], ['v', k, '', 2]]), arme: { slug: '', type: '', element: element === 'Prismatique' ? null : element, munition: null } }];
+};
 
 /** Vrai si l'attribut sert avec ces armes (attribut sans type d'arme, ou type présent dans le build). */
 export const fitsWeapons = (mod: ArtifactMod, types: string[]) => !mod.armes.length || mod.armes.some((t) => types.includes(t));
 
 /**
- * Artefacts classés pour une arme : un artefact gagne des points s'il met en avant l'élément ou le type
- * de l'arme, et pour chaque attribut lié à cet élément ou à ce type.
+ * Artefacts classés pour un build : chaque attribut est noté selon ce qu'il apporte aux exotiques, aux armes
+ * et à la doctrine déjà choisis. La note de l'artefact est celle des sept attributs qu'on peut vraiment équiper.
  */
-export function artifactAdviceFor(weapon: { element: string | null; type: string; doctrine?: string | null; words?: string[]; /** Autres armes du build (légendaires conseillées…). */ types?: string[] }): ArtifactAdvice[] {
-  const types = [...new Set([weapon.type, ...(weapon.types ?? [])].filter(Boolean))];
-  const doctrine = weapon.doctrine && weapon.doctrine !== weapon.element ? weapon.doctrine : null;
-  const words = (weapon.words ?? []).map((label) => WORD_BY_LABEL.get(label)).filter((w): w is NonNullable<typeof w> => !!w);
+export function artifactAdviceFor(contexte: Piece[], types: string[]): ArtifactAdvice[] {
   return ARTIFACTS.map((artifact) => {
-    const picks: (ArtifactPick & { score: number })[] = [];
-    artifact.colonnes.forEach((c, colonne) => {
-      for (const mod of c.mods) {
-        // « Tir soutenu » (fusil automatique), « Munitions incendiaires pour fusil » (fusil de précision)… : inutiles sans cette arme.
-        if (!fitsWeapons(mod, types)) continue;
-        const raisons: string[] = [];
-        let score = 0;
-        if (weapon.element && mod.elements.includes(weapon.element)) { raisons.push(`élément ${weapon.element}`); score += 3; }
-        // La doctrine compte aussi : un attribut « quand vous avez votre doctrine abyssale équipée »…
-        if (doctrine && mod.elements.includes(doctrine)) { raisons.push(`doctrine ${doctrine}`); score += 3; }
-        const t = mod.armes.find((x) => types.includes(x));
-        if (t) { raisons.push(t.toLowerCase()); score += t === weapon.type ? 2 : 1; }
-        // …et les effets que la doctrine conseillée utilise (Volatil, Amplificateur, gel, grenades…).
-        const f = fold(mod.description);
-        const shared = words.filter((w) => w.re.test(f));
-        if (shared.length) { raisons.push(shared.map((w) => w.label).join(', ')); score += shared.reduce((n, w) => n + Math.min(w.weight, 2), 0); }
-        if (score) picks.push({ mod, colonne, raisons, score });
-      }
-    });
-    picks.sort((a, b) => b.score - a.score || a.colonne - b.colonne);
-    const bonus = (weapon.element && artifact.elements.includes(weapon.element) ? 4 : 0) + (doctrine && artifact.elements.includes(doctrine) ? 3 : 0) + (artifact.armes.includes(weapon.type) ? 4 : 0);
-    return { artifact, picks, types, score: bonus + picks.slice(0, 7).reduce((n, p) => n + p.score, 0) };
+    const picks = attributsPour(artifact.colonnes, contexte).filter((p) => fitsWeapons(p.mod, types)).map((p) => ({ mod: p.mod, colonne: p.colonne, score: p.score, raisons: p.raisons.slice(0, 1).map(dire) }));
+    const tiers: number[] = [];
+    let score = 0;
+    for (const p of picks) if (canAdd(tiers, p.colonne)) { tiers.push(p.colonne); score += Math.min(p.score, 12); }
+    return { artifact, picks, types, score };
   }).sort((a, b) => b.score - a.score);
 }
 

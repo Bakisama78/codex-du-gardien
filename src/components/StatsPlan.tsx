@@ -33,7 +33,7 @@ export function StatsPlan({ plan, id, raisons, origine, armure }: { plan: StatPl
           <p className="text-sm text-ink-3">
             Ce build fait ses dégâts avec : <span className="font-semibold text-ink-2">{FOCUS_LABELS[plan.focus].toLowerCase()}</span>.{' '}
             {origine ?? (plan.createurs > 0
-              ? `Ordre tiré de ${plan.createurs === 1 ? 'un build de créateur' : `${plan.createurs} builds de créateurs`} avec cet exotique.`
+              ? `Ordre tiré ${plan.createurs === 1 ? "d'un build de créateur" : `de ${plan.createurs} builds de créateurs`} avec cet exotique.`
               : "Ordre déduit de ce que l'exotique renforce et des habitudes des créateurs pour ce style.")}
           </p>
         </div>

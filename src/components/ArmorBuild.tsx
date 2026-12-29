@@ -1,24 +1,23 @@
 import { useMemo, useState } from 'react';
-import { Link } from 'react-router';
-import { altText, classLabel, coverPiece, pieceLabel } from '../lib/data';
-import { recommendForArmor, suggestCombo, type ExoticArmor } from '../lib/exotics';
+import { classLabel, pieceLabel } from '../lib/data';
+import type { ExoticArmor } from '../lib/exotics';
+import { liensArmure } from '../lib/liens';
+import { armesPour } from '../lib/recos';
+import { CarteAffinite, DonneEtSert, SetsListe } from './Affinites';
 import { legendaryWeapons } from '../lib/legendaries';
 import { usePageTitle } from '../hooks/usePageTitle';
 import { ArmorImage } from './ArmorImage';
 import { ArtifactPicks } from './ArtifactPicks';
-import { FamilyBadge, MetaBadge } from './Badges';
-import { ElementBadge } from './WeaponBuild';
 import { LegendaryList, ObtainInfo } from './BuildBits';
-import { ChampionBadge } from './ChampionBadge';
 import { ModsPlan } from './ModsPlan';
 import { ChampionPlan, FarmFilter } from './ChampionPlan';
 import { FARM_FILTERS, type FarmKey } from '../lib/championPlan';
 import { DoctrinePlan } from './DoctrinePlan';
 import { DOCTRINE_COLORS } from '../lib/doctrines';
 import { buildSynergy, loadoutOf } from '../lib/synergy';
-import { buildsUsing, priorityOf } from '../lib/stats';
+import { buildsUsing } from '../lib/stats';
 import { ActivityPrep } from './ActivityPrep';
-import { ExoticBuffs, ExoticHighlights } from './BuffList';
+import { ExoticBuffs } from './BuffList';
 import { CreatorBuilds } from './CreatorBuilds';
 import { Partie, Sommaire } from './Sommaire';
 import { StatsPlan } from './StatsPlan';
@@ -26,26 +25,26 @@ import { StatsPlan } from './StatsPlan';
 /** Build proposé autour d'une armure exotique : arme exotique, armes légendaires, artefact, sets, doctrine. */
 export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
   usePageTitle(armor.nom);
-  const reco = useMemo(() => recommendForArmor(armor), [armor]);
-  const [pick, setPick] = useState(0);
-  const weapon = reco.weapons[Math.min(pick, reco.weapons.length - 1)];
-  const doctrine = reco.element ?? (weapon?.weapon.element && weapon.weapon.element !== 'Cinétique' ? weapon.weapon.element : null);
-  const types = reco.types.length ? reco.types : weapon ? [weapon.weapon.type] : [];
-  const combo = suggestCombo(reco.sets);
+  const reco = useMemo(() => armesPour(armor), [armor]);
+  const [pick, setPick] = useState<string | null>(null);
+  const choix = reco.cartes.find((x) => x.arme.slug === pick) ?? reco.cartes[0];
+  const arme = choix?.arme ?? null;
+  const objet = armor.piece === 'objet-de-classe';
+  const reclame = [...new Set(liensArmure(armor.slug).flatMap(([s, k]) => (s === 'v' ? k.split('|').flatMap((x) => (x.startsWith('t:') ? [x.slice(2).split('+')[0]] : [])) : [])))];
+  const types = reclame.length ? reclame : arme ? [arme.type] : [];
   const cls = armor.classe;
-  const docText = `${armor.perk.nom} ${armor.perk.description}`;
-  const docWhy = reco.element ? "élément cité par l'armure" : doctrine ? "élément de l'arme exotique conseillée" : undefined;
   const [choice, setChoice] = useState<{ key: string; el: string | null }>({ key: '', el: null });
   const [farm, setFarm] = useState<FarmKey>('tout');
   const choiceKey = armor.slug;
   const forced = choice.key === choiceKey ? choice.el : null;
   const typeKey = types.join();
-  const syn = useMemo(() => buildSynergy({ classe: cls, element: doctrine, force: forced, text: docText, why: docWhy, farm, weapon: { element: weapon?.weapon.element ?? null, type: types[0] ?? '' }, exotic: weapon?.weapon ?? null, types, priority: priorityOf('armure', armor.slug) }), [cls, doctrine, forced, docText, docWhy, farm, weapon, typeKey, armor.slug]); // eslint-disable-line react-hooks/exhaustive-deps
-  const { plan, advice, champions, recommended, mods, stats } = syn;
+  const syn = useMemo(() => buildSynergy({ classe: cls, armure: armor, arme, esprits: choix?.esprits?.flatMap((e) => e.esprit.liens), force: forced, farm, types }), [cls, armor, arme, choix, forced, farm, typeKey]); // eslint-disable-line react-hooks/exhaustive-deps
+  const { plan, advice, champions, recommended, mods, stats, sets } = syn;
+  const combo = sets.combo;
+  const doctrine = plan?.doctrine.element ?? null;
   const loadout = useMemo(() => loadoutOf(syn), [syn]);
-  const legendaries = useMemo(() => legendaryWeapons({ types, element: forced ?? doctrine, only: FARM_FILTERS.find((f) => f.key === farm)?.cats ?? null, limit: 6 }), [types.join(), doctrine, forced, farm]); // eslint-disable-line react-hooks/exhaustive-deps
+  const legendaries = useMemo(() => legendaryWeapons({ types, element: doctrine, only: FARM_FILTERS.find((f) => f.key === farm)?.cats ?? null, limit: 6 }), [types.join(), doctrine, forced, farm]); // eslint-disable-line react-hooks/exhaustive-deps
   const legNames = champions.slots.flatMap((s) => (s.legendary ? [s.legendary] : []));
-  const artifactName = advice[0]?.score ? advice[0].artifact.nom : undefined;
 
   return (
     <section aria-labelledby="armure-titre" className="flex flex-col gap-6">
@@ -59,13 +58,11 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
               <span className="rounded-md bg-surface-2 px-2 py-1 text-ink-2">{pieceLabel(armor.piece)} exotique{armor.piece === 'gants' || armor.piece === 'jambes' ? 's' : ''}</span>
               <span className="rounded-md bg-surface-2 px-2 py-1 text-ink-2">{classLabel(cls)}</span>
             </div>
-            <p className="text-sm"><span className="font-semibold text-gold">{armor.perk.nom}</span> <span className="text-ink-2">— {armor.perk.description}</span></p>
+            {objet
+              ? <p className="text-sm text-ink-2">Il tombe avec deux esprits au hasard, un par colonne : chacun reprend l'effet d'une armure exotique. Il ne marche qu'en doctrine Prismatique.</p>
+              : <p className="text-sm"><span className="font-semibold text-gold">{armor.perk.nom}</span> <span className="text-ink-2">: {armor.perk.description}</span></p>}
             <ObtainInfo source={armor.source} sortie={armor.sortie} />
-            {(reco.element || reco.types.length > 0 || reco.themes.length > 0) && (
-              <p className="text-sm text-[#5FD3A6]">
-                Ce que l'armure appelle : {[reco.element && `doctrine ${reco.element}`, ...reco.types.map((t) => t.toLowerCase()), ...reco.themes.map((t) => t.label)].filter(Boolean).join(', ')}.
-              </p>
-            )}
+            <DonneEtSert liens={liensArmure(armor.slug)} />
           </div>
         </div>
       </div>
@@ -79,16 +76,16 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
       <Partie id="en-bref"><div className="panel flex flex-col gap-4 border-gold/40 p-5">
         <h3 className="text-2xl font-bold">La combinaison en bref</h3>
         <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          <Item label="Doctrine" value={plan ? `${plan.doctrine.element} · ${plan.doctrine.nom}` : 'Au choix'} hint={plan ? `Super : ${plan.super.item.nom} ; aspects : ${plan.aspects.map((a) => a.item.nom).join(' + ')}` : "l'armure ne cite pas d'élément"} color={plan ? DOCTRINE_COLORS[plan.doctrine.element] : undefined} />
-          <Item label="Arme exotique" value={weapon?.weapon.nom ?? 'Au choix'} hint={weapon ? weapon.reasons.map((r) => r.text).join(', ') : "aucune arme exotique n'est citée"} />
+          <Item label="Doctrine" value={plan ? `${plan.doctrine.element} · ${plan.doctrine.nom}` : 'Au choix'} hint={plan ? `Super : ${plan.super.item.nom} ; aspects : ${plan.aspects.map((a) => a.item.nom).join(' et ')}` : ''} color={plan ? DOCTRINE_COLORS[plan.doctrine.element] : undefined} />
+          <Item label="Arme exotique" value={arme?.nom ?? 'Au choix'} hint={choix?.raisons[0] ? choix.raisons[0].a[0] ?? choix.raisons[0].b[0] : choix ? 'joués ensemble par des créateurs' : "aucune arme exotique n'a de lien propre avec elle"} />
           <Item label="Armes légendaires" value={legNames.length ? legNames.map((l) => l.nom).join(' + ') : 'Au choix'} hint={champions.missing.length ? 'complète selon les champions de l’activité' : 'avec l’exotique : Barrière, Surchargé et Implacable couverts'} />
-          <Item label={combo?.mix ? 'Sets · 2 + 2' : 'Set · 4 pièces'} value={combo ? (combo.mix && combo.second ? `${combo.main.set.nom} + ${combo.second.set.nom}` : combo.main.set.nom) : 'Au choix'} hint={combo ? combo.main.reasons.map((r) => r.text).join(', ') : "aucun set n'a d'effet lié"} />
+          <Item label={combo?.mix ? 'Sets · 2 + 2' : 'Set · 4 pièces'} value={combo ? (combo.deux ? `${combo.un.set.nom} + ${combo.deux.set.nom}` : combo.un.set.nom) : 'Au choix'} hint={combo?.mix ? 'deux bonus 2 pièces' : combo ? 'bonus 2 et 4 pièces actifs' : "aucun set n'a d'effet lié"} />
         </ul>
       </div></Partie>
 
-      <Partie id="doctrine"><DoctrinePlan classe={cls} element={doctrine} text={docText} why={docWhy} plan={plan} artifactName={artifactName} recommended={recommended} chosen={forced} onChoose={(el) => setChoice({ key: choiceKey, el })} id="armure-doctrine" /></Partie>
+      <Partie id="doctrine"><DoctrinePlan classe={cls} plan={plan} armure={armor.nom} recommended={recommended} chosen={forced} onChoose={(el) => setChoice({ key: choiceKey, el })} id="armure-doctrine" /></Partie>
 
-      {!!advice[0]?.score && <Partie id="artefact"><ArtifactPicks weapon={{ element: plan?.doctrine.element ?? doctrine, type: types[0] ?? '' }} advice={advice} doctrineName={plan?.doctrine.nom} /></Partie>}
+      {!!advice[0]?.score && <Partie id="artefact"><ArtifactPicks advice={advice} doctrineName={plan?.doctrine.nom} /></Partie>}
 
       <Partie id="champions"><ChampionPlan plan={champions} id="armure-champions" farm={farm} onFarm={setFarm} /></Partie>
 
@@ -103,30 +100,16 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
       {/* Armes exotiques */}
       <section id="armes" tabIndex={-1} className="partie outline-none" aria-labelledby="armure-armes">
         <h3 id="armure-armes" className="mb-3 text-2xl font-bold">Armes exotiques qui vont avec</h3>
-        {reco.weapons.length === 0 ? (
-          <p className="panel p-4 text-sm text-ink-3">Le texte de l'armure ne cite ni type d'arme, ni élément, ni effet d'arme : choisis l'arme exotique que tu préfères.</p>
-        ) : (
+        {reco.cartes.length > 0 && (
           <ul className="grid gap-3 md:grid-cols-2">
-            {reco.weapons.map((w, i) => (
-              <li key={w.weapon.slug}>
-                <div className={`panel flex gap-3 p-3 ${weapon?.weapon.slug === w.weapon.slug ? 'border-gold/60 bg-surface-2' : ''}`}>
-                  <ArmorImage src={w.weapon.icon} alt="" ratio="aspect-square" className="w-16 shrink-0 rounded-md" />
-                  <div className="min-w-0 flex-1">
-                    <p className="font-display text-lg leading-tight font-bold">{w.weapon.nom}</p>
-                    <p className="mt-0.5 flex flex-wrap items-center gap-1.5 text-xs text-ink-3">{w.weapon.type} <ElementBadge element={w.weapon.element} /> <ChampionBadge slug={w.weapon.slug} /></p>
-                    <p className="mt-1 text-xs text-[#5FD3A6]">Pourquoi : {w.reasons.map((r) => r.text).join(' ; ')}.</p>
-                    <p className="mt-1 text-xs text-ink-3">Obtenir : {w.weapon.source ?? 'non indiqué'}</p>
-                    <ExoticHighlights kind="arme" item={w.weapon} n={2} />
-                    <div className="mt-2 flex flex-wrap gap-3 text-xs">
-                      <button type="button" className="font-semibold text-gold underline-offset-2 hover:underline" aria-pressed={weapon?.weapon.slug === w.weapon.slug} onClick={() => setPick(i)}>
-                        {weapon?.weapon.slug === w.weapon.slug ? 'Choisie pour le build' : 'Choisir pour le build'}
-                      </button>
-                      <Link to={`/envie?arme=${w.weapon.slug}`} className="text-ink-3 underline underline-offset-2 hover:text-gold">Fiche de l'arme</Link>
-                    </div>
-                  </div>
-                </div>
-              </li>
-            ))}
+            {reco.cartes.map((a) => <CarteAffinite key={a.arme.slug} aff={a} montre="arme" choisi={a.arme === arme} onChoisir={() => setPick(a.arme.slug)} />)}
+          </ul>
+        )}
+        {reco.cartes.length === 0 && <p className="panel p-4 text-sm text-ink-3">Aucune arme exotique n'a de lien propre avec cette armure : prends celle que tu préfères.</p>}
+        {(reco.familles.length > 0 || reco.partout) && (
+          <ul className="mt-3 flex flex-col gap-1 text-sm text-ink-2">
+            {reco.familles.map((f) => <li key={f}>Les autres armes en profitent aussi : {f}.</li>)}
+            {reco.partout && <li>Avec n'importe quelle arme : {reco.partout}.</li>}
           </ul>
         )}
       </section>
@@ -142,35 +125,10 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
       {/* Sets */}
       <section id="sets" tabIndex={-1} className="partie outline-none" aria-labelledby="armure-sets">
         <h3 id="armure-sets" className="mb-3 text-2xl font-bold">Sets d'armure légendaires en synergie</h3>
-        {reco.sets.length === 0 ? (
-          <p className="panel p-4 text-sm text-ink-3">Aucun set ne cite l'élément, les armes ou les effets de cette armure.</p>
-        ) : (
-          <ol className="grid gap-3 md:grid-cols-2">
-            {reco.sets.map((s, i) => {
-              const { piece, img } = coverPiece(s.set.slug, cls);
-              return (
-                <li key={s.set.slug}>
-                  <Link to={`/sets/${s.set.slug}?classe=${cls}`} className="group panel flex gap-3 p-3 transition-colors duration-150 hover:border-ink-3/40">
-                    <ArmorImage src={img?.screenshot} alt={altText(s.set.nom, piece, cls)} ratio="aspect-[4/3]" className="w-28 shrink-0 rounded-md" />
-                    <div className="min-w-0">
-                      <div className="flex flex-wrap items-center gap-2">
-                        <span className="font-display text-sm font-bold text-ink-3">#{i + 1}</span>
-                        <FamilyBadge family={s.set.family} />
-                        {s.set.meta_s_plus && <MetaBadge />}
-                      </div>
-                      <p className="font-display text-lg leading-tight font-bold group-hover:text-gold">{s.set.nom}</p>
-                      <p className="text-xs text-ink-3">Où : {s.set.activite} · {s.set.build}</p>
-                      <p className="mt-1 text-xs text-[#5FD3A6]">Pourquoi : {s.reasons.map((r) => r.text).join(' ; ')}.</p>
-                    </div>
-                  </Link>
-                </li>
-              );
-            })}
-          </ol>
-        )}
+        <SetsListe sets={sets.liste} classe={cls} vide="Aucun set n'a de bonus qui serve vraiment ce build : prends les statistiques d'abord." />
       </section>
 
-      <p className="text-xs text-ink-3">Associations calculées à partir des textes du jeu (élément, types d'armes et effets cités par l'armure) : une base de départ, pas un classement méta.</p>
+      <p className="text-xs text-ink-3">Deux pièces sont associées quand l'une donne ce dont l'autre se sert, d'après les effets mesurés dans le jeu, ou quand des créateurs les jouent ensemble. Ce n'est pas un classement des meilleures armes.</p>
     </section>
   );
 }

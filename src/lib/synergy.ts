@@ -3,10 +3,15 @@ import { artifactAdviceFor, loadoutFor, type ArtifactAdvice } from './artifact';
 import { championPlan, type ChampionPlan, type FarmKey } from './championPlan';
 import { CHAMPIONS, type ChampionKey } from './champions';
 import type { ClassKey } from './base';
-import { DOCTRINES, planDoctrine, wordsIn, type Doctrine, type DoctrinePlan } from './doctrines';
-import type { ExoticWeapon } from './exotics';
+import { LIENS_ARTEFACTS } from '../data/liens/artefacts';
+import type { Lien } from '../data/liens/types';
+import { DOCTRINES, type Doctrine, type DoctrineItem, type DoctrinePlan } from './doctrines';
+import type { ExoticArmor, ExoticWeapon } from './exotics';
+import { liensActifs, liensArme, liensArmure, type Piece } from './liens';
 import { ammoOf, modPlan, type ModPlan, type ModWeapon } from './mods';
-import { statPlan, type Priority, type StatPlan } from './stats';
+import { classerDoctrines, composerDoctrine, pieceDe, pouvoirsDe, type Montage } from './montage';
+import { armureMarche, setsPour, type SetsPour } from './recos';
+import { BUILD_REFS, HABITUDES, priorityOf, statPlan, type Focus, type Priority, type StatKey, type StatPlan } from './stats';
 import { equippedStuns } from './tools';
 
 /** Élément d'un pouvoir : celui de la doctrine, ou, en Prismatique, celui de la doctrine d'où il vient (null : propre à Prismatique). */
@@ -42,64 +47,110 @@ export function loadoutOf(s: Synergy): Loadout {
 
 export interface Synergy {
   plan: DoctrinePlan | null; advice: ArtifactAdvice[]; champions: ChampionPlan; recommended: string | null; mods: ModPlan; stats: StatPlan;
-  /** Effets de jeu utilisés par l'exotique et la doctrine (« Radiance », « Volatil », « grenades »…). */
-  words: string[];
+  sets: SetsPour;
+  /** Ce que donnent et utilisent les pièces du build, pour noter une pièce de plus. */
+  contexte: Piece[];
+}
+
+/** Ce que vise le build, quand les exotiques ne suffisent pas à le dire. Sans nom : ces pièces n'apparaissent pas dans les raisons. */
+const BUTS: Record<Focus, Lien[]> = {
+  arme: [['v', 'munition|radiance|orbe', '', 1]],
+  melee: [['v', 'coup|melee', '', 2]],
+  grenade: [['v', 'grenade|grenades', '', 2]],
+  super: [['v', 'super|orbe', '', 2]],
+  classe: [['v', 'classe', '', 2]],
+};
+const STAT_DE: [StatKey, RegExp][] = [['grenade', /\bgrenades?\b/], ['melee', /\b(melee|coup)\b/], ['super', /\b(super|orbe)\b/], ['classe', /\bclasse\b/]];
+
+/** Les stats que les pièces du build utilisent le plus, dans l'ordre. */
+function statsUtiles(contexte: Piece[]): StatKey[] {
+  const pts = STAT_DE.map(([k, re]) => ({ k, n: contexte.reduce((n, p) => n + p.liens.reduce((m, l) => m + (re.test(l[1]) ? (l[3] ?? 2) * (p.part ?? 1) : 0), 0), 0) }));
+  return pts.filter((x) => x.n >= 4).sort((a, b) => b.n - a.n).map((x) => x.k);
+}
+
+/** L'ordre de stats suit l'armure exotique quand des créateurs la jouent, sinon l'arme. */
+export function prioriteDe(armure: ExoticArmor | null, arme: ExoticWeapon | null): Priority | null {
+  const a = armure ? priorityOf('armure', armure.slug) : null;
+  const w = arme ? priorityOf('arme', arme.slug) : null;
+  return a?.n ? a : w?.n ? w : a ?? w;
 }
 
 /**
- * Doctrine, armes anti-champion et artefact choisis ensemble, pour qu'ils aillent dans le même sens :
- * 1. une première doctrine d'après l'exotique (pouvoirs cités, thèmes du perk), ou celle choisie par le joueur ;
+ * Compose un build autour de ses exotiques, dans l'ordre où un joueur le ferait :
+ * 1. la doctrine où l'armure marche et qui nourrit le mieux les deux exotiques ;
  * 2. deux armes légendaires qui, avec l'exotique, étourdissent les trois types de Champion ;
- * 3. l'artefact et ses attributs d'après l'élément, la doctrine, les effets qu'elle utilise
- *    (Volatil, Amplificateur, gel, grenades…) et les types d'arme du build ;
- * 4. la doctrine finale, qui départage ses aspects et fragments en faveur des effets que l'artefact renforce ;
- * 5. les stats à pousser (celles des créateurs qui jouent cet exotique, sinon celles que l'exotique et la doctrine utilisent) ;
- * 6. les mods d'armure et d'arme pour ces armes, cette doctrine et ces stats.
+ * 3. l'artefact et ses attributs, d'après tout ce qui est déjà posé ;
+ * 4. les fragments définitifs, qui tiennent compte des armes et de l'artefact ;
+ * 5. les stats, les sets et les mods qui servent cet ensemble.
  */
 export function buildSynergy(o: {
   classe: ClassKey;
-  /** Élément voulu pour la doctrine (null : Prismatique, sauf pouvoir cité ailleurs). */
-  element: string | null;
+  armure: ExoticArmor | null;
+  arme: ExoticWeapon | null;
+  /** Objet de classe : les liens de ses deux esprits. */
+  esprits?: readonly Lien[];
   /** Doctrine choisie par le joueur : prise telle quelle. */
   force?: string | null;
-  /** Textes de l'exotique (perks). */
-  text: string;
-  why?: string;
-  /** Arme principale du build : élément et type, pour l'artefact. */
-  weapon: { element: string | null; type: string };
-  /** Arme exotique du build (pour compléter les Champions), et types d'arme voulus. */
-  exotic?: ExoticWeapon | null;
+  /** Ce que le joueur demande en plus (style du guide). */
+  envie?: Lien[];
   types?: string[];
-  /** Provenance voulue des armes légendaires. */
   farm?: FarmKey;
-  /** Stats que cet exotique appelle (src/data/priorites.json). */
   priority?: Priority | null;
 }): Synergy {
-  const auto = planDoctrine(o.classe, o.element, o.text, o.why);
-  const first = o.force ? planDoctrine(o.classe, o.force, o.text, 'la doctrine que tu as choisie', '', true) : auto;
-  const docEl = first?.doctrine.element ?? null;
-  const champions = championPlan({ exotic: o.exotic ?? null, element: docEl, types: o.types, farm: o.farm });
-  const legTypes = champions.slots.flatMap((s) => (s.legendary ? [s.legendary.type] : []));
-  const chosen = first ? [first.super, first.grenade, first.melee, first.classe, ...first.aspects, ...first.fragments].filter(Boolean).map((p) => p!.item.description).join(' ') : '';
-  const words = [...new Set([...wordsIn(o.text), ...wordsIn(chosen)].map((w) => w.label))];
-  const weaponEl = o.weapon.element && o.weapon.element !== 'Cinétique' ? o.weapon.element : docEl === 'Prismatique' ? null : docEl;
-  const advice = artifactAdviceFor({ element: weaponEl, type: o.weapon.type, doctrine: docEl, words, types: [...(o.types ?? []), ...legTypes] });
-  const top = advice[0];
-  const artText = top && top.score ? loadoutFor(top).flat().map((s) => s.mod.description).join(' ') : '';
-  const plan = first ? planDoctrine(o.classe, docEl, o.text, first.why, artText, true) : null;
-  // 5. Stats : l'ordre de l'exotique, complété par ce que la doctrine utilise.
-  const picks = plan ? [plan.super, plan.grenade, plan.melee, plan.classe, ...plan.aspects, ...plan.fragments].filter((p) => !!p) : [];
-  const finalWords = [...new Set([...wordsIn(o.text), ...wordsIn(picks.map((p) => p.item.description).join(' '))].map((w) => w.label))];
-  const focus = o.priority?.f ?? 'arme';
-  const stats = statPlan({ classe: o.classe, focus, order: o.priority?.s ?? ['armes'], words: finalWords, createurs: o.priority?.n ?? 0 });
-  // 6. Mods d'armure et d'arme pour ces armes, cette doctrine et ces stats.
+  const { armure, arme } = o;
+  const priority = o.priority ?? prioriteDe(armure, arme);
+  const focus = priority?.f ?? 'arme';
+  const base: Piece[] = [
+    ...(armure ? [{ nom: armure.nom, liens: o.esprits ?? liensActifs(liensArmure(armure.slug), arme ? [arme] : []) }] : []),
+    ...(arme ? [{ nom: arme.nom, liens: liensArme(arme.slug), arme, part: armure ? 0.7 : 1 }] : []),
+    { nom: '', liens: o.envie ?? BUTS[focus], part: 0.6 },
+  ];
+
+  // 1. Doctrine.
+  const joues: Record<string, number> = {};
+  for (const b of BUILD_REFS) if (b.classe === o.classe && armure && b.exos.includes(`armure:${armure.slug}`)) joues[b.element] = (joues[b.element] ?? 0) + 1;
+  const rang = classerDoctrines<DoctrineItem>({ classe: o.classe, toutes: DOCTRINES, armure: armure?.slug ?? null, contexte: base, habitudes: HABITUDES, element: arme?.element, joues });
+  const conseil = rang[0] ?? null;
+  const voulue = o.force ? DOCTRINES.find((d) => d.classe === o.classe && d.element === o.force) ?? null : null;
+  const doctrine = (voulue ?? conseil?.doctrine ?? null) as Doctrine | null;
+  if (!doctrine) return { plan: null, advice: [], champions: championPlan({ exotic: arme, element: null, types: o.types, farm: o.farm }), recommended: null, mods: modPlan({ doctrine: null, effets: new Set(), focus, goals: ['armes'], weapons: [] }), stats: statPlan({ classe: o.classe, focus, order: priority?.s ?? ['armes'] }), sets: { liste: [], combo: null }, contexte: base };
+  const marche = !armure || armureMarche(armure, doctrine);
+  const premier = composerDoctrine({ doctrine, toutes: DOCTRINES, armure: armure?.slug ?? null, contexte: base, habitudes: HABITUDES[doctrine.slug] });
+
+  // 2. Armes contre les Champions.
+  const champions = championPlan({ exotic: arme, element: doctrine.element, types: o.types, farm: o.farm });
+  const legendaires: Piece[] = champions.slots.flatMap((s) => (s.legendary ? [{ nom: s.legendary.nom, liens: [], arme: { slug: '', type: s.legendary.type, element: s.legendary.element, munition: ammoOf(s.legendary.type, s.emplacement) }, part: 0.4 }] : []));
+
+  // 3. Artefact.
+  const pouvoirs = (m: Montage<DoctrineItem>, part: number) => pouvoirsDe(m).map((c) => pieceDe(c.item, part));
+  const types = [...new Set([...(arme ? [arme.type] : []), ...(o.types ?? []), ...legendaires.map((l) => l.arme!.type)])];
+  const advice = artifactAdviceFor([...base, ...legendaires, ...pouvoirs(premier, 0.6)], types);
+  const attributs: Piece[] = advice[0]?.score ? loadoutFor(advice[0]).flat().map((s) => ({ nom: s.mod.nom, liens: LIENS_ARTEFACTS[s.mod.nomEn] ?? [], part: 0.25 })) : [];
+
+  // 4. Fragments définitifs.
+  const final = composerDoctrine({ doctrine, toutes: DOCTRINES, armure: armure?.slug ?? null, contexte: [...base, ...legendaires, ...attributs], habitudes: HABITUDES[doctrine.slug] });
+  const plan: DoctrinePlan = {
+    ...final, doctrine,
+    why: voulue ? 'la doctrine que tu as choisie' : raisonDoctrine(doctrine.element, conseil!, rang.length, armure, arme),
+    ...(marche ? {} : { alerte: `${armure!.nom} ne sert à rien avec cette doctrine : ${rang.length ? `joue-la en ${rang.slice(0, 2).map((r) => r.doctrine.element).join(' ou en ')}` : 'choisis une autre armure'}.` }),
+  };
+
+  // 5. Stats, sets et mods.
+  const contexte: Piece[] = [...base, ...legendaires, ...pouvoirs(final, 0.5)];
+  const stats = statPlan({ classe: o.classe, focus, order: priority?.s ?? ['armes'], utiles: statsUtiles(contexte), createurs: priority?.n ?? 0 });
   const mods = modPlan({
-    doctrine: plan?.doctrine.element ?? docEl,
-    superElement: superElementOf(plan),
-    words: finalWords,
-    focus,
-    goals: stats.buts.map((b) => b.stat),
-    weapons: buildWeapons(champions),
+    doctrine: doctrine.element, superElement: superElementOf(plan), focus,
+    effets: new Set([...contexte, ...attributs].flatMap((p) => p.liens.flatMap((l) => l[1].split('|')))),
+    goals: stats.buts.map((b) => b.stat), weapons: buildWeapons(champions),
   });
-  return { plan, advice, champions, recommended: auto?.doctrine.element ?? null, mods, stats, words: finalWords };
+  return { plan, advice, champions, recommended: conseil?.doctrine.element ?? null, mods, stats, sets: setsPour(contexte), contexte };
+}
+
+function raisonDoctrine(element: string, c: { prefere: boolean; joues: number }, possibles: number, armure: ExoticArmor | null, arme: ExoticWeapon | null): string {
+  if (armure && possibles === 1) return `la seule où ${armure.nom} fonctionne`;
+  if (armure && c.prefere) return `l'élément de ${armure.nom}`;
+  if (armure && c.joues) return `c'est là que les créateurs jouent ${armure.nom}`;
+  if (arme?.element === element) return `le même élément que ${arme.nom}`;
+  if (armure || arme) return `celle dont les pouvoirs servent le mieux ${[armure?.nom, arme?.nom].filter(Boolean).join(' et ')}`;
+  return 'la plus souple pour ce style';
 }

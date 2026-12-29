@@ -4,7 +4,7 @@ import { altText, coverPiece, SET_BY_SLUG, type ClassKey } from '../lib/data';
 import { LOOT_WEAPONS, WORLD_WEAPONS } from '../lib/loot';
 import { ArmorImage } from './ArmorImage';
 import { AvailabilityBadge } from './Badges';
-import { ElementBadge } from './WeaponBuild';
+import { ElementBadge } from './ElementBadge';
 
 /** Sets d'armure d'une activité. */
 export function SetList({ slugs, cls }: { slugs: string[]; cls: ClassKey }) {

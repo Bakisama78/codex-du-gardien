@@ -1,17 +1,17 @@
 import { useMemo, useRef, useState, useEffect } from 'react';
 import { Link } from 'react-router';
-import { altText, CLASSES, classLabel, coverPiece, fold, PIECES, pieceLabel, type ClassKey } from '../lib/data';
-import { ARMORS, ELEMENT_COLORS, ELEMENTS, elementIn, WEAPON_SLOTS, sortieLabel, WEAPON_TYPES, WEAPONS, type ExoticArmor, type ExoticWeapon } from '../lib/exotics';
-import { ACTIVITIES, DOCTRINES, quizPriority, quizResult, STYLES, type ActivityKey, type Doctrine, type Pick, type QuizAnswers, type StyleKey } from '../lib/quiz';
+import { CLASSES, classLabel, fold, PIECES, pieceLabel, type ClassKey } from '../lib/data';
+import { ARMORS, ELEMENT_COLORS, ELEMENTS, WEAPON_SLOTS, sortieLabel, WEAPON_TYPES, WEAPONS, type ExoticArmor, type ExoticWeapon } from '../lib/exotics';
+import { elementArmure } from '../lib/recos';
+import { ACTIVITIES, DOCTRINES, envieDe, quizPriority, quizResult, quizSets, STYLES, type ActivityKey, type Doctrine, type Pick, type QuizAnswers, type StyleKey } from '../lib/quiz';
 import { loadoutFor } from '../lib/artifact';
-import { availabilityOf, STATUS_COLOR } from '../lib/availability';
 import { useGuardian, useOwnedExotics } from '../hooks/useStore';
 import type { ActivityChoice } from '../hooks/useActivity';
 import { useLocalStorage } from '../hooks/useLocalStorage';
 import { PageHeader } from '../components/PageHeader';
 import { ArmorImage } from '../components/ArmorImage';
 import { LegendaryList } from '../components/BuildBits';
-import { FamilyBadge } from '../components/Badges';
+import { SetsListe } from '../components/Affinites';
 import { Icon } from '../components/Icon';
 import { DoctrinePlan } from '../components/DoctrinePlan';
 import { buildSynergy, loadoutOf } from '../lib/synergy';
@@ -143,7 +143,7 @@ function OwnedPicker({ classe }: { classe: ClassKey }) {
   const [sel, setSel] = useState<Record<string, string[]>>({});
   const facets: Record<string, (x: ExoticArmor | ExoticWeapon) => string | null> = kind === 'armes'
     ? { doctrine: (x) => (x as ExoticWeapon).element ?? null, emplacement: (x) => (x as ExoticWeapon).emplacement ?? null, type: (x) => (x as ExoticWeapon).type }
-    : { doctrine: (x) => elementIn(`${(x as ExoticArmor).perk.nom} ${(x as ExoticArmor).perk.description}`), piece: (x) => (x as ExoticArmor).piece };
+    : { doctrine: (x) => elementArmure(x as ExoticArmor), piece: (x) => (x as ExoticArmor).piece };
   const keys = Object.keys(facets);
   const okFor = (x: ExoticArmor | ExoticWeapon, k: string) => !sel[k]?.length || sel[k].includes(facets[k](x) ?? '');
   const byText = list.filter((x) => !q || fold(`${x.nom} ${x.nomEn ?? ''}`).includes(fold(q)));
@@ -228,11 +228,11 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
     ? legendaryWeapons({ types: [ans.arme], element: r.element, only: farmCats, limit: 6 })
     : legendaryWeapons({ types: [], element: r.element, only: farmCats, limit: 40 }).filter((l) => l.type !== exoType).slice(0, 6));
   // Doctrine et artefact choisis ensemble (cohérents l'un avec l'autre).
-  const docText = [style.label, style.hint, r.armure ? `${r.armure.item.perk.nom} ${r.armure.item.perk.description}` : '', ...(r.armeExo?.item.perks ?? []).map((p) => `${p.nom} ${p.description}`)].join(' ');
   // Le style choisi donne la première stat ; l'armure exotique complète si les créateurs la jouent dans ce style.
   const priority = quizPriority(ans.style, r.armure ? priorityOf('armure', r.armure.item.slug) : null);
-  const syn = buildSynergy({ classe: cls, element: ans.doctrine, text: docText, why: 'la doctrine que tu as choisie', weapon: { element: r.armeExo?.item.element ?? null, type: ans.arme ?? r.armeExo?.item.type ?? '' }, exotic: r.armeExo?.item ?? null, types: ans.arme ? [ans.arme] : [], farm, priority });
-  const artefact = syn.advice[0]?.score ? syn.advice[0] : r.artefact;
+  const syn = buildSynergy({ classe: cls, armure: r.armure?.item ?? null, arme: r.armeExo?.item ?? null, esprits: r.esprits?.flatMap((e) => e.esprit.liens), force: ans.doctrine, envie: envieDe(ans), types: ans.arme ? [ans.arme] : [], farm, priority });
+  const artefact = syn.advice[0]?.score ? syn.advice[0] : null;
+  const sets = quizSets(ans, syn.contexte);
 
   return (
     <div className="flex flex-col gap-8">
@@ -281,15 +281,11 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
       {/* Doctrine */}
       <section id="doctrine" tabIndex={-1} aria-labelledby="res-doc" className="partie flex flex-col gap-2 outline-none">
         <h2 id="res-doc" className="text-3xl font-bold">Ta doctrine</h2>
-        <p className="text-sm text-ink-3">Ce qu'il faut équiper dans ta doctrine {ans.doctrine} : choisi d'après ton style ({style.label.toLowerCase()}) et ce que disent tes exotiques.</p>
+        <p className="text-sm text-ink-3">Ce qu'il faut équiper dans ta doctrine {ans.doctrine} : choisi d'après ton style ({style.label.toLowerCase()}) et ce que réclament tes exotiques.</p>
         <DoctrinePlan
           classe={cls}
-          element={ans.doctrine}
-          text={docText}
           plan={syn.plan}
-          artifactName={artefact?.artifact.nom}
-          why="la doctrine que tu as choisie"
-          source="ton style de jeu et tes exotiques"
+          armure={r.armure?.item.nom}
           id="res-doc-plan"
         />
       </section>
@@ -322,27 +318,7 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
       {/* Sets */}
       <section id="armures" tabIndex={-1} aria-labelledby="res-sets" className="partie outline-none">
         <h2 id="res-sets" className="mb-3 text-3xl font-bold">Armures légendaires et où les trouver</h2>
-        <ol className="grid gap-3 md:grid-cols-2">
-          {r.sets.map(({ set: s, reasons }) => {
-            const { piece, img } = coverPiece(s.slug, cls);
-            const av = availabilityOf(s);
-            return (
-              <li key={s.slug}>
-                <Link to={`/sets/${s.slug}?classe=${cls}`} className="group panel flex h-full gap-3 p-3 transition-colors hover:border-ink-3/40">
-                  <ArmorImage src={img?.screenshot} alt={altText(s.nom, piece, cls)} ratio="aspect-[4/3]" className="w-28 shrink-0 rounded-md" />
-                  <div className="min-w-0">
-                    <FamilyBadge family={s.family} />
-                    <p className="font-display text-lg leading-tight font-bold group-hover:text-gold">{s.nom}</p>
-                    <p className="text-xs text-ink-2">Où : {av.where}</p>
-                    <p className="text-xs font-semibold" style={{ color: STATUS_COLOR[av.status] }}>{av.short}</p>
-                    <p className="mt-1 text-xs text-ink-3">{s.bonus4Fr} : {s.bonus4_effet}</p>
-                    {reasons.length > 0 && <p className="mt-1 text-xs text-[#5FD3A6]">Pourquoi : {reasons.slice(0, 2).join(' ; ')}.</p>}
-                  </div>
-                </Link>
-              </li>
-            );
-          })}
-        </ol>
+        <SetsListe sets={sets} classe={cls} vide="Aucun set n'a de bonus qui serve vraiment ce build : prends d'abord les bonnes statistiques." />
       </section>
 
       {/* Réglages */}
@@ -355,7 +331,7 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
         </section>
       )}
 
-      <p className="text-xs text-ink-3">Conseils calculés à partir des textes du jeu et de tes réponses : une base pour démarrer vite, pas un classement méta. Tes exotiques cochés restent enregistrés dans ce navigateur.</p>
+      <p className="text-xs text-ink-3">Conseils tirés de tes réponses et des effets mesurés dans le jeu : une base pour démarrer vite, pas un classement des meilleurs builds. Tes exotiques cochés restent enregistrés dans ce navigateur.</p>
     </div>
   );
 }
@@ -373,7 +349,7 @@ function ExoCard<T extends ExoticArmor | ExoticWeapon>({ title, pick, kind }: { 
         <p className="text-xs text-ink-3">{sub}</p>
         <p className={`mt-1 text-xs font-semibold ${pick.possede ? 'text-[#5FD3A6]' : 'text-gold'}`}>{pick.possede ? 'Tu l’as déjà' : 'À obtenir'}</p>
         {!pick.possede && <p className="text-xs text-ink-2">Où : {x.source ?? 'source non indiquée'}{sortieLabel(x.sortie) ? ` · ${sortieLabel(x.sortie)}` : ''}</p>}
-        {pick.reasons.length > 0 && <p className="mt-1 text-xs text-[#5FD3A6]">Pourquoi : {pick.reasons.join(', ')}.</p>}
+        {pick.reasons.length > 0 && <p className="mt-1 text-xs text-[#5FD3A6]">Pourquoi : {pick.reasons.join(' ; ')}.</p>}
         <ExoticHighlights kind={kind} item={x} />
         <span className="mt-1 inline-flex items-center gap-1 text-xs font-semibold text-gold">Voir son build <Icon name="arrowRight" size={12} /></span>
       </div>

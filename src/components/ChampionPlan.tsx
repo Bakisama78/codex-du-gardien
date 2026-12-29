@@ -3,7 +3,7 @@ import { CHAMPIONS, championByKey, type ChampionKey } from '../lib/champions';
 import { FARM_FILTERS, type ChampionPlan as Plan, type ChampionWeapon, type FarmKey } from '../lib/championPlan';
 import { activityLabel } from '../lib/legendaries';
 import { lootHref } from '../lib/loot';
-import { ElementBadge } from './WeaponBuild';
+import { ElementBadge } from './ElementBadge';
 import { ChampionBadge } from './ChampionBadge';
 
 function KeyBadge({ k }: { k: ChampionKey }) {

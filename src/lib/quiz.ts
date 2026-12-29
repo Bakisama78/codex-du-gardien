@@ -1,11 +1,13 @@
-import { fold, SETS, type ArmorSet, type ClassKey, type FamilyKey } from './data';
-import { ARMORS, elementIn, typesIn, WEAPONS, weaponProfile, type ExoticArmor, type ExoticWeapon } from './exotics';
-import { searchByIntent } from './search';
-import { legendaryWeapons, type Legendary } from './legendaries';
-import { artifactAdviceFor, type ArtifactAdvice } from './artifact';
-import type { LootCategory } from './loot';
+import type { Lien } from '../data/liens/types';
+import type { ArmorSet, ClassKey, FamilyKey } from './data';
 import { availabilityOf } from './availability';
-import type { Priority } from './stats';
+import { DOCTRINES as TOUTES } from './doctrines';
+import { ARMORS, WEAPONS, type ExoticArmor, type ExoticWeapon } from './exotics';
+import { legendaryWeapons, type Legendary } from './legendaries';
+import { liensArme, liensArmure, noter, type CoupleEsprit, type Piece } from './liens';
+import type { LootCategory } from './loot';
+import { affinite, armureMarche, elementArmure, setsPour, type SetNote } from './recos';
+import { BUILD_REFS, type Priority } from './stats';
 
 /* Questionnaire « Guide pour les nuls » : réponses -> build complet (exotiques, légendaires, sets, artefact). */
 
@@ -21,13 +23,13 @@ export const ACTIVITIES = [
 export type ActivityKey = (typeof ACTIVITIES)[number]['key'];
 
 export const STYLES = [
-  { key: 'survie', label: 'Survivre', hint: 'Soins, boucliers, résistance', words: 'survie', re: /soin|sante|bouclier|resistan|regener|survie|surbouclier|restauration/ },
-  { key: 'boss', label: 'Gros dégâts sur les boss', hint: 'DPS, munitions lourdes', words: 'DPS boss', re: /boss|puissant|champion|lourde|degats? (accrus|supplementaires|bonus)/ },
-  { key: 'grenade', label: 'Grenades', hint: 'Recharge et puissance des grenades', words: 'grenades', re: /grenade/ },
-  { key: 'melee', label: 'Mêlée', hint: 'Coups de poing, corps à corps', words: 'mêlée', re: /melee/ },
-  { key: 'super', label: 'Super', hint: 'Avoir sa Super plus souvent', words: 'super', re: /\bsuper\b/ },
-  { key: 'armes', label: 'Jouer aux armes', hint: 'Rechargement, précision, munitions', words: 'armes précision', re: /recharg|precision|munition|chargeur|degats? d.arme|kills? a l.arme/ },
-  { key: 'equipe', label: "Aider l'équipe", hint: 'Orbes, bonus aux alliés', words: 'orbes équipe', re: /allie|equipe|orbe/ },
+  { key: 'survie', label: 'Survivre', hint: 'Soins, boucliers, résistance', liens: [['v', 'sante|resist|surbouclier|devoration|restauration|soin|givre|maille|invisible', '', 3]] as Lien[] },
+  { key: 'boss', label: 'Gros dégâts sur les boss', hint: 'DPS, munitions lourdes', liens: [['v', 'munition|affaibli|radiance', '', 2]] as Lien[] },
+  { key: 'grenade', label: 'Grenades', hint: 'Recharge et puissance des grenades', liens: [['v', 'grenade|grenades', '', 3], ['d', 'grenade|grenades', '', 2]] as Lien[] },
+  { key: 'melee', label: 'Mêlée', hint: 'Coups de poing, corps à corps', liens: [['v', 'coup|melee', '', 3], ['d', 'coup|melee', '', 2]] as Lien[] },
+  { key: 'super', label: 'Super', hint: 'Avoir sa Super plus souvent', liens: [['v', 'super|orbe', '', 3], ['d', 'super|orbe', '', 2]] as Lien[] },
+  { key: 'armes', label: 'Jouer aux armes', hint: 'Rechargement, précision, munitions', liens: [['v', 'munition|recharge|plein|radiance', '', 3], ['d', 'grace|precision', '', 2]] as Lien[] },
+  { key: 'equipe', label: "Aider l'équipe", hint: 'Orbes, bonus aux alliés', liens: [['v', 'orbe|affaibli|suppression|surbouclier|radiance', '', 2]] as Lien[] },
 ] as const;
 export type StyleKey = (typeof STYLES)[number]['key'];
 
@@ -69,45 +71,54 @@ export interface QuizResult {
   /** Autres exotiques qui vont avec les réponses (3 de chaque), hors ceux déjà proposés. */
   autresArmures: Pick<ExoticArmor>[];
   autresArmes: Pick<ExoticWeapon>[];
-  sets: { set: ArmorSet; reasons: string[] }[];
+  /** Objet de classe : les esprits à chercher avec cette arme. */
+  esprits?: CoupleEsprit[];
   legendaires: Legendary[];
   /** Type des armes légendaires proposées, ou null (types variés pour compléter l'exotique). */
   legendairesType: string | null;
-  artefact: ArtifactAdvice | null;
   element: string | null;
 }
 
-const elementOk = (doctrine: Doctrine, el: string | null) => doctrine === 'Prismatique' || el === doctrine;
+/** Ce que le joueur demande, comme une pièce de build : son style, son type d'arme et sa doctrine. */
+export const envieDe = (ans: QuizAnswers): Lien[] => STYLES.find((s) => s.key === ans.style)!.liens;
+const demande = (ans: QuizAnswers): Piece => ({
+  nom: '', liens: envieDe(ans),
+  arme: { slug: '', type: ans.arme ?? '', element: ans.doctrine === 'Prismatique' ? null : ans.doctrine, munition: ans.style === 'boss' ? 'Lourde' : null },
+});
+/** Un exotique que des créateurs jouent passe devant un autre aussi utile. */
+const jouee = (kind: 'arme' | 'armure', slug: string) => Math.min(6, BUILD_REFS.filter((b) => b.exos.includes(`${kind}:${slug}`)).length) * 0.6;
 
 function scoreArmor(a: ExoticArmor, ans: QuizAnswers): Pick<ExoticArmor> {
-  const text = `${a.perk.nom} ${a.perk.description}`;
-  const f = fold(text);
-  const style = STYLES.find((s) => s.key === ans.style)!;
-  const reasons: string[] = [];
-  let score = 0;
-  const el = elementIn(text);
-  if (ans.doctrine === 'Prismatique' ? /prismatique/.test(f) : el === ans.doctrine) { score += 4; reasons.push(`doctrine ${ans.doctrine}`); }
-  else if (el && ans.doctrine !== 'Prismatique') score -= 2;
-  if (style.re.test(f)) { score += 3; reasons.push(style.label.toLowerCase()); }
-  if (ans.arme && typesIn(text).includes(ans.arme)) { score += 3; reasons.push(`renforce le ${ans.arme.toLowerCase()}`); }
-  return { item: a, score, reasons, possede: ans.possedes.includes(a.slug) };
+  const possede = ans.possedes.includes(a.slug);
+  const doctrine = TOUTES.find((d) => d.classe === ans.classe && d.element === ans.doctrine);
+  // Une armure qui réclame une autre doctrine ne sert à rien ici, même si le joueur l'a.
+  if (doctrine && !armureMarche(a, doctrine)) return { item: a, score: 0, reasons: [], possede };
+  const el = elementArmure(a);
+  const { score, raisons } = noter(liensArmure(a.slug), [demande(ans)]);
+  const accord = el === ans.doctrine ? 6 : el && ans.doctrine !== 'Prismatique' ? -5 : 0;
+  const reasons = [...raisons.slice(0, 2).map((r) => r.b[0]), ...(el === ans.doctrine ? [`faite pour la doctrine ${ans.doctrine}`] : [])];
+  return { item: a, score: score ? score + accord + jouee('armure', a.slug) : 0, reasons, possede };
 }
 
 function scoreWeapon(w: ExoticWeapon, ans: QuizAnswers, armor: ExoticArmor | null): Pick<ExoticWeapon> {
-  const style = STYLES.find((s) => s.key === ans.style)!;
   const reasons: string[] = [];
   let score = 0;
-  if (ans.arme && w.type === ans.arme) { score += 5; reasons.push(`ton type d'arme (${w.type.toLowerCase()})`); }
-  if (w.element && w.element !== 'Cinétique' && elementOk(ans.doctrine, w.element) && ans.doctrine !== 'Prismatique') { score += 3; reasons.push(`élément ${w.element}`); }
-  const perks = fold(w.perks.map((p) => `${p.nom} ${p.description}`).join(' '));
-  if (style.re.test(perks)) { score += 2; reasons.push(style.label.toLowerCase()); }
-  if (armor) {
-    const t = `${armor.perk.nom} ${armor.perk.description}`;
-    if (typesIn(t).includes(w.type)) { score += 3; reasons.push(`va avec ${armor.nom}`); }
-    else if (weaponProfile(w).themes.some((th) => th.theme.target.test(fold(t)))) score += 1;
+  if (ans.arme && w.type === ans.arme) { score += 12; reasons.push("ton type d'arme"); }
+  if (ans.doctrine !== 'Prismatique' && w.element === ans.doctrine) { score += 5; reasons.push(`élément ${w.element}`); }
+  const duo = armor ? affinite(w, armor) : null;
+  if (duo) {
+    score += Math.min(duo.score, 16) * 0.7;
+    const r = duo.raisons[0];
+    if (r) reasons.push(`avec ${armor!.nom}, ${r.a[0] ?? r.b[0]}`);
+    else if (duo.builds.length) reasons.push(`jouée avec ${armor!.nom} par des créateurs`);
   }
-  if (ans.activite === 'pvp' && w.munition === 'Lourde') score -= 2;
-  return { item: w, score, reasons, possede: ans.possedes.includes(w.slug) };
+  const style = noter(liensArme(w.slug), [{ nom: '', liens: envieDe(ans) }]);
+  score += style.score * 0.5;
+  const seule = style.raisons[0]?.b[0];
+  if (seule && !reasons.some((x) => x.endsWith(seule))) reasons.push(seule);
+  if (ans.style === 'boss' && w.munition === 'Lourde') score += 6;
+  if (ans.activite === 'pvp' && w.munition === 'Lourde') score -= 4;
+  return { item: w, score: score > 0 ? score + jouee('arme', w.slug) : 0, reasons: reasons.slice(0, 3), possede: ans.possedes.includes(w.slug) };
 }
 
 const ranked = <T,>(list: Pick<T>[]) => list.filter((p) => p.score > 0).sort((a, b) => b.score - a.score);
@@ -129,16 +140,6 @@ export function quizResult(ans: QuizAnswers): QuizResult {
   const armeExoAObtenir = topWeapon && armeExo && topWeapon.item.slug !== armeExo.item.slug && !topWeapon.possede ? topWeapon : null;
 
   const activity = ACTIVITIES.find((a) => a.key === ans.activite)!;
-  const style = STYLES.find((s) => s.key === ans.style)!;
-  const query = [style.words, ans.doctrine === 'Prismatique' ? '' : ans.doctrine, ans.arme ?? ''].filter(Boolean).join(' ');
-  const families = activity.families as readonly FamilyKey[];
-  const sets = searchByIntent(query)
-    .filter((m) => availabilityOf(m.set).status !== 'indisponible')
-    .map((m) => ({ set: m.set, reasons: m.reasons, score: m.score * (families.includes(m.set.family) ? 1.5 : 1) }))
-    .sort((a, b) => b.score - a.score)
-    .slice(0, 4);
-  const fallback = sets.length ? sets : SETS.filter((s) => families.includes(s.family) && s.meta_s_plus).slice(0, 4).map((s) => ({ set: s, reasons: ['set méta'], score: 1 }));
-
   // Élément pour l'artefact et les légendaires : la doctrine, sinon (Prismatique) celui de l'arme exotique.
   const element = ans.doctrine !== 'Prismatique' ? ans.doctrine : armeExo?.item.element ?? null;
   const exoType = armeExo?.item.type;
@@ -147,13 +148,16 @@ export function quizResult(ans: QuizAnswers): QuizResult {
     ? legendaryWeapons({ types: [ans.arme], element, categories: [...activity.loot], limit: 6 })
     : legendaryWeapons({ types: [], element, categories: [...activity.loot], limit: 40 }).filter((l) => l.type !== exoType).slice(0, 6));
   const legendairesType = ans.arme && ans.arme !== exoType ? ans.arme : null;
-  const artefact = artifactAdviceFor({ element, type: ans.arme ?? exoType ?? '' })[0] ?? null;
 
   const autresArmures = others(armors, [armure, armureAObtenir]);
   const autresArmes = others(weapons, [armeExo, armeExoAObtenir]);
 
-  return { armure, armureAObtenir, armeExo, armeExoAObtenir, autresArmures, autresArmes, sets: fallback.map(({ set, reasons }) => ({ set, reasons })), legendaires, legendairesType, artefact, element };
+  return { armure, armureAObtenir, armeExo, armeExoAObtenir, autresArmures, autresArmes, esprits: armure && armeExo ? affinite(armeExo.item, armure.item)?.esprits : undefined, legendaires, legendairesType, element };
 }
 
-/** Élément du texte d'une armure, pour l'afficher. */
-export const armorElement = (a: ExoticArmor) => elementIn(`${a.perk.nom} ${a.perk.description}`);
+/** Les sets qui servent ce build, ceux de l'activité choisie d'abord. */
+export function quizSets(ans: QuizAnswers, contexte: Piece[]): SetNote[] {
+  const families = ACTIVITIES.find((a) => a.key === ans.activite)!.families as readonly FamilyKey[];
+  const poids = (s: ArmorSet) => (availabilityOf(s).status === 'indisponible' ? 0 : families.includes(s.family) ? 1.5 : 1);
+  return setsPour(contexte, poids).liste.slice(0, 4);
+}

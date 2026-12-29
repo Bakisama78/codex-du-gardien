@@ -6,8 +6,8 @@ import { PageHeader } from '../components/PageHeader';
 import { ClassToggle } from '../components/ClassToggle';
 import { Icon } from '../components/Icon';
 import { ArtifactPicks } from '../components/ArtifactPicks';
-import { artifactAdviceFor } from '../lib/artifact';
-import { wordsIn } from '../lib/doctrines';
+import { artifactAdviceFor, contexteElement } from '../lib/artifact';
+import { pieceDe } from '../lib/montage';
 import { PowerBuffs } from '../components/BuffList';
 
 /** Onglet « Doctrine » : chaque sous-classe de chaque classe, avec sa Super, ses capacités, aspects et fragments. */
@@ -27,10 +27,7 @@ export function DoctrinesPage() {
   const doctrine = doctrineOf(cls, element);
   const color = DOCTRINE_COLORS[element];
   // Artefact qui renforce cette doctrine : élément, attributs « doctrine … » et effets de ses aspects et fragments.
-  const advice = doctrine ? artifactAdviceFor({
-    element: element === 'Prismatique' ? null : element, type: '', doctrine: element,
-    words: [...new Set(wordsIn([...doctrine.aspects, ...doctrine.fragments].map((i) => i.description).join(' ')).map((w) => w.label))],
-  }) : [];
+  const advice = doctrine ? artifactAdviceFor([...contexteElement(element), ...[...doctrine.aspects, ...doctrine.fragments].map((i) => pieceDe(i, 0.4))], []) : [];
   const artefact = !q && advice[0]?.score > 0;
   const match = (i: DoctrineItem) => !q || fold(`${i.nom} ${i.nomEn} ${i.description}`).includes(fold(q));
 
@@ -105,7 +102,7 @@ export function DoctrinesPage() {
               </section>
             );
           })}
-          {artefact && <div id="doc-artefact" className="scroll-mt-20"><ArtifactPicks weapon={{ element, type: '' }} advice={advice} doctrineName={doctrine.nom} /></div>}
+          {artefact && <div id="doc-artefact" className="scroll-mt-20"><ArtifactPicks advice={advice} doctrineName={doctrine.nom} /></div>}
           {q && KIND_LABELS.every(({ key }) => !doctrine[key].some(match)) && <p className="text-ink-3">Rien ne correspond à « {q} » dans cette doctrine.</p>}
         </div>
       )}

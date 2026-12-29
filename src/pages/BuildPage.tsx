@@ -8,15 +8,17 @@ import { BackLink } from '../components/PageHeader';
 import { RichText } from '../components/RichText';
 import { Partie, Sommaire } from '../components/Sommaire';
 import { StatsPlan } from '../components/StatsPlan';
-import { ElementBadge } from '../components/WeaponBuild';
+import { ElementBadge } from '../components/ElementBadge';
 import { ARTIFACTS, artifactAdviceFor, loadoutFor } from '../lib/artifact';
 import { buildActivity, levelRange } from '../lib/buildRefs';
 import { buildBySlug, BUILDS, dimUrl, loadoutOfBuild, objectOf, videoUrl, weaponsOf, type CreatorBuild } from '../lib/builds';
 import { CHAMPIONS } from '../lib/champions';
 import { classLabel, fold } from '../lib/base';
 import { usePageTitle } from '../hooks/usePageTitle';
-import { DOCTRINE_COLORS, DOCTRINES, wordsIn } from '../lib/doctrines';
-import { ARMORS } from '../lib/exotics';
+import { DOCTRINE_COLORS, DOCTRINES } from '../lib/doctrines';
+import { liensActifs, liensArme, liensArmure } from '../lib/liens';
+import { pieceDe } from '../lib/montage';
+import { ARMORS, WEAPONS } from '../lib/exotics';
 import { activityLabel, UNIQUE_LEGENDARIES } from '../lib/legendaries';
 import { lootHref } from '../lib/loot';
 import { archetypeFor, STAT_KEYS, STATS, type StatPlan } from '../lib/stats';
@@ -279,10 +281,10 @@ function Mods({ b }: { b: CreatorBuild }) {
 function Artifact({ b, loadout }: { b: CreatorBuild; loadout: ReturnType<typeof loadoutOfBuild> }) {
   const { artifact, loads, own } = useMemo(() => {
     const doc = loadout.doctrine;
-    const texts = doc ? [...doc.supers, ...doc.grenades, ...doc.melees, ...doc.capaciteClasse, ...doc.aspects, ...doc.fragments].filter((i) => loadout.equipes.includes(i.nomEn)).map((i) => i.description).join(' ') : '';
-    const main = loadout.armes.find((a) => a.exotique) ?? loadout.armes[0];
-    const el = main?.element && main.element !== 'Cinétique' ? main.element : doc?.element === 'Prismatique' ? null : doc?.element ?? null;
-    const advice = artifactAdviceFor({ element: el, type: main?.type ?? '', doctrine: doc?.element ?? null, words: wordsIn(texts).map((w) => w.label), types: loadout.armes.map((a) => a.type) });
+    const armure = ARMORS.find((a) => a.hash === b.armure);
+    const pouvoirs = doc ? [...doc.supers, ...doc.grenades, ...doc.melees, ...doc.capaciteClasse, ...doc.aspects, ...doc.fragments].filter((i) => loadout.equipes.includes(i.nomEn)) : [];
+    const armes = loadout.armes.map((a) => ({ a, slug: a.exotique ? WEAPONS.find((w) => w.nom === a.nom)?.slug ?? '' : '' })).map(({ a, slug }) => ({ nom: a.nom, liens: liensArme(slug), arme: { slug, type: a.type, element: a.element, munition: a.munition }, part: a.exotique ? 0.7 : 0.4 }));
+    const advice = artifactAdviceFor([...(armure ? [{ nom: armure.nom, liens: liensActifs(liensArmure(armure.slug), armes.map((a) => a.arme)) }] : []), ...armes, ...pouvoirs.map((p) => pieceDe(p, 0.6))], loadout.armes.map((a) => a.type));
     const mine = b.artefact ? advice.find((a) => a.artifact.slug === b.artefact) : undefined;
     const pick = mine ?? advice[0];
     return { artifact: pick?.artifact ?? ARTIFACTS.find((a) => a.slug === b.artefact), loads: pick ? loadoutFor(pick) : [], own: !!b.artefact };
