@@ -1,0 +1,1 @@
+import{b as e,x as t}from"./index-CGshiIbL.js";function n({text:n}){return t(e.Fragment,{children:n.split(/(\{[^}]+\})/).map((e,n)=>e.startsWith(`{`)?t(`span`,{className:`font-semibold text-ink`,children:e.slice(1,-1)},n):e)})}var r=e=>e.replace(/[{}]/g,``);export{r as n,n as t};
