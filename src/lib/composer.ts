@@ -61,6 +61,6 @@ export function composer(b: CreatorBuild, objets: Objet[]): Composition {
   essayer(0, []);
   for (const o of top) choix = poser(choix, o.slot, o);
   const doctrine = doctrinePour(miens, pouvoirsDe(b));
-  if (doctrine) choix = poser(choix, DOCTRINE, doctrine);
+  if (doctrine) choix = poser(choix, DOCTRINE, doctrine); else manque.push({ nom: b.doctrine.nom, slot: 'Doctrine', remplace: null });
   return { choix, manque, sets: b.sets.map((v) => ({ nom: v.nom, voulu: v.n, eu: top.filter((o) => o.set === v.nom).length })) };
 }

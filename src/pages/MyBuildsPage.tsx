@@ -5,6 +5,7 @@ import { Equiper, Vignette } from '../components/Equiper';
 import { PageHeader } from '../components/PageHeader';
 import { actualiser, useCompte } from '../hooks/useCompte';
 import { useEquipements, type Equipement } from '../hooks/useEquipements';
+import { useGuardian } from '../hooks/useStore';
 import { classLabel } from '../lib/base';
 import { equiperDuJeu, type Compte, type EquipementJeu, type Personnage } from '../lib/coffre';
 
@@ -12,13 +13,14 @@ import { equiperDuJeu, type Compte, type EquipementJeu, type Personnage } from '
 export function MyBuildsPage() {
   const { compte } = useCompte();
   const { liste } = useEquipements();
+  const { guardian } = useGuardian();
   const [voulu, setVoulu] = useState<string | null>(null);
   if (!compte) return (
     <Connexion titre="Mes builds" points={['Retrouver les équipements enregistrés sur chacun de tes personnages.', 'Garder les builds que tu composes dans le Constructeur.', 'Les équiper dans le jeu en un clic.']}>
       {liste.length > 0 && <p className="mt-6 text-ink-2">Tu as {liste.length} build{liste.length > 1 ? 's' : ''} enregistré{liste.length > 1 ? 's' : ''} sur cet appareil. {liste.length > 1 ? 'Ils' : 'Il'} t'attend{liste.length > 1 ? 'ent' : ''} après la connexion.</p>}
     </Connexion>
   );
-  const perso = compte.persos.find((p) => p.id === voulu) ?? compte.persos[0];
+  const perso = compte.persos.find((p) => p.id === voulu) ?? compte.persos.find((p) => p.classe === guardian) ?? compte.persos[0];
   if (!perso) return <div className="mx-auto max-w-[1400px] px-4 py-16 sm:px-6"><PageHeader title="Mes builds">Aucun personnage trouvé sur ce compte.</PageHeader></div>;
   const miens = liste.filter((e) => e.classe === perso.classe);
   return (

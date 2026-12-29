@@ -131,7 +131,8 @@ export async function equiper(c: Compte, perso: string, choix: Objet[], pouvoirs
     await essayer(`Équiper ${o.nom}`, () => appel('/Destiny2/Actions/Items/EquipItem/', { itemId: o.id, characterId: perso, membershipType: c.type }).then(pause));
   }
   const doctrine = choix.find((o) => o.slot === DOCTRINE);
-  if (doctrine && pouvoirs.length) await regler(c, perso, doctrine, pouvoirs, essayer);
+  // Sur une autre doctrine que celle du build, on ne touche à rien.
+  if (doctrine && pouvoirs.length && accepte(doctrine, pouvoirs)) await regler(c, perso, doctrine, pouvoirs, essayer);
 }
 
 /** Place les pouvoirs, aspects et fragments voulus dans une doctrine. */
@@ -162,8 +163,7 @@ async function regler(c: Compte, perso: string, d: Objet, voulus: number[], essa
   });
 }
 
-/** Doctrine du joueur qui accepte le plus de ces pouvoirs. */
-export function doctrinePour(objets: Objet[], pouvoirs: number[]) {
-  const note = (o: Objet) => pouvoirs.filter((h) => data.doctrines[o.hash]?.some((l) => l.includes(h))).length;
-  return objets.filter((o) => o.slot === DOCTRINE).map((o) => ({ o, n: note(o) })).sort((a, b) => b.n - a.n)[0]?.o ?? null;
-}
+/** Vrai si cette doctrine peut recevoir tous ces pouvoirs. */
+const accepte = (o: Objet, pouvoirs: number[]) => pouvoirs.every((h) => data.doctrines[o.hash]?.some((l) => l.includes(h)));
+/** Doctrine du joueur faite pour ces pouvoirs (null : pas débloquée). */
+export const doctrinePour = (objets: Objet[], pouvoirs: number[]) => objets.find((o) => o.slot === DOCTRINE && accepte(o, pouvoirs)) ?? null;

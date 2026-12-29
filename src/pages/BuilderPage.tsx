@@ -6,6 +6,7 @@ import { Icon } from '../components/Icon';
 import { PageHeader } from '../components/PageHeader';
 import { useCompte } from '../hooks/useCompte';
 import { useEquipements, type Equipement } from '../hooks/useEquipements';
+import { useGuardian } from '../hooks/useStore';
 import { classLabel, fold } from '../lib/base';
 import { buildBySlug, BUILDS, type CreatorBuild } from '../lib/builds';
 import { DOCTRINE, SLOTS, type Compte, type Objet, type Personnage } from '../lib/coffre';
@@ -17,12 +18,13 @@ export function BuilderPage() {
   const { compte } = useCompte();
   const [params, setParams] = useSearchParams();
   const { liste } = useEquipements();
+  const { guardian } = useGuardian();
   const [voulu, setVoulu] = useState<string | null>(null);
   if (!compte) return <Connexion titre="Constructeur" points={['Voir les armes et les armures de ton coffre et de tes personnages.', 'Refaire un build de créateur avec ce que tu possèdes vraiment.', "L'équiper dans le jeu en un clic."]} />;
   const build = buildBySlug(params.get('build') ?? '') ?? null;
   const garde = liste.find((x) => x.id === params.get('equipement')) ?? null;
   const classe = garde?.classe ?? build?.classe;
-  const perso = compte.persos.find((p) => p.id === voulu && (!classe || p.classe === classe)) ?? compte.persos.find((p) => !classe || p.classe === classe);
+  const perso = compte.persos.find((p) => p.id === voulu && (!classe || p.classe === classe)) ?? compte.persos.find((p) => p.classe === (classe ?? guardian)) ?? (classe ? undefined : compte.persos[0]);
   // Changer pour une autre classe abandonne le build demandé, qui n'est pas pour elle.
   const choisir = (id: string) => {
     setVoulu(id);
@@ -40,10 +42,13 @@ export function BuilderPage() {
   );
 }
 
+/** Les doctrines ne changent pas de personnage : seules les siennes comptent. */
+const aMoi = (compte: Compte, perso: Personnage) => compte.objets.filter((o) => o.slot !== DOCTRINE || o.perso === perso.id);
+
 function depart(compte: Compte, perso: Personnage, build: CreatorBuild | null, garde: Equipement | null): Choix {
   let c = VIDE;
   for (const o of compte.objets) if (o.perso === perso.id && o.equipe) c = c.map((x, i) => (i === o.slot ? o : x));
-  const pose = garde ? garde.objets.flatMap((g) => compte.objets.find((o) => o.id === g.id) ?? []) : build ? composer(build, compte.objets).choix.filter((o) => !!o) : [];
+  const pose = garde ? garde.objets.flatMap((g) => compte.objets.find((o) => o.id === g.id) ?? []) : build ? composer(build, aMoi(compte, perso)).choix.filter((o) => !!o) : [];
   for (const o of pose) c = poser(c, o.slot, o);
   return completer(c, compte, perso);
 }
@@ -56,7 +61,7 @@ function Atelier({ compte, perso, build, garde, onBuild }: { compte: Compte; per
   const [ids, setIds] = useState(() => depart(compte, perso, build, garde).map((o) => o?.id ?? null));
   // Après « Actualiser », les mêmes objets sont relus à leur nouvelle place.
   const choix: Choix = useMemo(() => { const m = new Map(compte.objets.map((o) => [o.id, o])); return ids.map((id) => (id ? m.get(id) ?? null : null)); }, [ids, compte]);
-  const bilan = useMemo(() => (build && !garde ? composer(build, compte.objets) : null), [build, garde, compte]);
+  const bilan = useMemo(() => (build && !garde ? composer(build, aMoi(compte, perso)) : null), [build, garde, compte, perso]);
   const [slot, setSlot] = useState<number | null>(null);
   const [nom, setNom] = useState(garde?.nom ?? build?.titre ?? '');
   const [note, setNote] = useState('');
@@ -87,7 +92,7 @@ function Atelier({ compte, perso, build, garde, onBuild }: { compte: Compte; per
           <section className="rounded-lg border border-gold/40 p-4 text-sm" aria-label="Ce qui te manque">
             <h2 className="text-xl font-bold">Ce qui te manque pour ce build</h2>
             <ul className="mt-2 flex flex-col gap-1 text-ink-2">
-              {bilan.manque.map((m) => <li key={m.nom}><span className="font-semibold text-ink">{m.nom}</span> ({m.slot.toLowerCase()}){m.remplace ? ` : remplacé par ${m.remplace}, même type et même élément.` : ' : rien de proche dans ton coffre, l\'emplacement garde une autre pièce.'}</li>)}
+              {bilan.manque.map((m) => <li key={m.nom}><span className="font-semibold text-ink">{m.nom}</span> ({m.slot.toLowerCase()}){m.slot === 'Doctrine' ? ` : ton ${classLabel(perso.classe)} ne l'a pas. Débloque-la dans le jeu ; en attendant, le site garde ta doctrine actuelle sans toucher à ses réglages.` : m.remplace ? ` : remplacé par ${m.remplace}, même type et même élément.` : ' : rien de proche dans ton coffre, l\'emplacement garde une autre pièce.'}</li>)}
               {bilan.sets.filter((s) => s.eu < s.voulu).map((s) => <li key={s.nom}><span className="font-semibold text-ink">{s.nom}</span> : {s.eu} pièce{s.eu > 1 ? 's' : ''} sur {s.voulu}.</li>)}
             </ul>
           </section>
@@ -111,7 +116,7 @@ function Atelier({ compte, perso, build, garde, onBuild }: { compte: Compte; per
             </ul>
           </section>
         ))}
-        {build && <p className="text-sm text-ink-3">Les pouvoirs, aspects et fragments du build sont placés en même temps. Les mods d'armure et l'artefact restent à mettre dans le jeu : <Link to={`/builds/${build.slug}#mods`} className="text-ink-2 underline underline-offset-4 hover:text-gold">voir la liste</Link>.</p>}
+        {build && !bilan?.manque.some((m) => m.slot === 'Doctrine') && <p className="text-sm text-ink-3">Les pouvoirs, aspects et fragments du build sont placés en même temps. Les mods d'armure et l'artefact restent à mettre dans le jeu : <Link to={`/builds/${build.slug}#mods`} className="text-ink-2 underline underline-offset-4 hover:text-gold">voir la liste</Link>.</p>}
       </div>
 
       <aside className="panel flex flex-col gap-5 p-4 lg:sticky lg:top-20 lg:self-start">
