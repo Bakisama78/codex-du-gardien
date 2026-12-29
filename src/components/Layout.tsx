@@ -66,9 +66,9 @@ export function Layout() {
         </div>
       </header>
 
-      <ScrollRestoration getKey={(l) => (l.key === 'default' ? l.pathname + l.search + l.hash : l.key)} />
+      <ScrollRestoration getKey={(l) => (l.key === 'default' ? l.pathname + l.search : l.key)} />
       {onglet && onglet.pages.length > 0 && <SousOnglets onglet={onglet} page={page} exact={page?.to.split('?')[0] === pathname} />}
-      <main id="contenu" tabIndex={-1} className="flex-1 outline-none">
+      <main id="contenu" tabIndex={-1} className="flex-1 outline-none lg:scroll-mt-14">
         <Outlet context={{ chercher } satisfies Contexte} />
       </main>
 
@@ -100,7 +100,7 @@ function OngletHaut({ o, actif, exact }: { o: Onglet; actif: boolean; exact: boo
 function SousOnglets({ onglet, page, exact }: { onglet: Onglet; page?: PageNav; exact: boolean }) {
   return (
     <nav aria-label={`Pages de l'onglet ${onglet.label}`} className="border-b border-line bg-surface/50">
-      <ul className="mx-auto flex max-w-[1400px] overflow-x-auto px-1.5 sm:px-3.5">
+      <ul className="defile mx-auto flex max-w-[1400px] overflow-x-auto px-1.5 sm:px-3.5">
         {onglet.pages.map((p) => {
           const actif = p === page;
           return (

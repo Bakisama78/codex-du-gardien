@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react';
-import { Link, useLocation } from 'react-router';
+import { useState } from 'react';
+import { Link } from 'react-router';
 import { altText, coverPiece, DESTINATIONS, FAMILY_COLORS, type ArmorSet, type ClassKey, type DestinationGroup } from '../lib/data';
 import { PageHeader } from '../components/PageHeader';
 import { ClassToggle } from '../components/ClassToggle';
@@ -13,11 +13,6 @@ export function DestinationsPage() {
   const { defaultClass } = useGuardian();
   const [picked, setCls] = useState<ClassKey | null>(null);
   const cls = picked ?? defaultClass;
-  const { hash } = useLocation();
-  // Arrivée depuis une fiche set (« /destinations#la-lune ») : on descend jusqu'à la planète.
-  useEffect(() => {
-    if (hash) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView();
-  }, [hash]);
   return (
     <div className="mx-auto max-w-[1400px] px-4 py-8 sm:px-6 sm:py-10">
       <PageHeader title="Où trouver les armures">

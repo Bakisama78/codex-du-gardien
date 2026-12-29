@@ -1,11 +1,11 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { useLocation, useNavigate } from 'react-router';
+import { useNavigate } from 'react-router';
+import { montrer, rejoindre } from '../lib/ancres';
 
 /** Suit l'étape affichée à l'écran et permet d'en rejoindre une autre d'un clic. */
 export function useStepNav(ids: string[]) {
   const [courante, setCourante] = useState<string | null>(null);
   const navigate = useNavigate();
-  const { search } = useLocation();
   const cle = ids.join('|');
   const attente = useRef<string | null>(null);
 
@@ -39,27 +39,17 @@ export function useStepNav(ids: string[]) {
     };
   }, [cle]);
 
-  const montrer = useCallback((id: string) => {
-    const el = document.getElementById(id);
-    if (!el) return false;
-    const doux = Math.abs(el.getBoundingClientRect().top) < 2600 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    el.scrollIntoView({ behavior: doux ? 'smooth' : 'auto', block: 'start' });
-    (document.getElementById(`${id}-titre`) ?? el).focus({ preventScroll: true });
-    return true;
-  }, []);
-
   /** Rejoint une étape ; si un filtre la cache, `sansFiltre` donne l'adresse où elle est visible. */
   const aller = useCallback((id: string, sansFiltre?: string) => {
-    const visible = !!document.getElementById(id);
-    navigate({ search: visible ? search : sansFiltre ?? '', hash: `#${id}` }, { replace: true, preventScrollReset: true });
-    if (visible) montrer(id);
-    else attente.current = id;
-  }, [navigate, search, montrer]);
+    if (rejoindre(id)) return;
+    attente.current = id;
+    navigate({ search: sansFiltre ?? '', hash: `#${id}` }, { replace: true, preventScrollReset: true });
+  }, [navigate]);
 
   // Étape demandée alors qu'elle était filtrée : on la rejoint dès qu'elle est affichée.
   useEffect(() => {
     if (attente.current && montrer(attente.current)) attente.current = null;
-  }, [cle, montrer]);
+  }, [cle]);
 
   return { courante, aller };
 }

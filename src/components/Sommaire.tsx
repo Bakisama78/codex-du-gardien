@@ -12,7 +12,7 @@ export function Sommaire({ parties }: { parties: [id: string, nom: string][] }) 
   const [absentes, setAbsentes] = useState('');
   useEffect(() => { setAbsentes(parties.filter(([id]) => !document.getElementById(id)).map(([id]) => id).join('|')); });
   const visibles = parties.filter(([id]) => !absentes.split('|').includes(id));
-  const { courante, aller } = useStepNav(visibles.map(([id]) => id));
+  const { courante } = useStepNav(visibles.map(([id]) => id));
 
   const liste = useRef<HTMLUListElement>(null);
   useEffect(() => {
@@ -26,7 +26,7 @@ export function Sommaire({ parties }: { parties: [id: string, nom: string][] }) 
       <ul ref={liste} className="defile relative flex overflow-x-auto px-1.5 sm:px-3.5 lg:px-0">
         {visibles.map(([id, nom]) => (
           <li key={id} className="shrink-0">
-            <a href={`#${id}`} aria-current={courante === id ? 'location' : undefined} onClick={(e) => { e.preventDefault(); aller(id); }}
+            <a href={`#${id}`} aria-current={courante === id ? 'location' : undefined}
               className="relative block px-2.5 py-3.5 text-sm leading-none font-medium whitespace-nowrap text-ink-2 transition-colors duration-150 hover:text-ink aria-[current]:text-gold lg:px-3">
               {nom}
               {courante === id && <span aria-hidden="true" className="absolute inset-x-2.5 bottom-0 h-0.5 bg-gold lg:inset-x-3" />}

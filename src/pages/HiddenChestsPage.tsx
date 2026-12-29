@@ -1,5 +1,4 @@
-import { useEffect } from 'react';
-import { Link, useLocation, useSearchParams } from 'react-router';
+import { Link, useSearchParams } from 'react-router';
 import { Icon } from '../components/Icon';
 import { usePageTitle } from '../hooks/usePageTitle';
 import { useProgress } from '../hooks/useProgress';
@@ -15,8 +14,6 @@ const total = (t: EtapeType) => GUIDES.reduce((n, g) => n + compter(g.etapes, t)
 /** Tous les coffres cachés et toutes les effigies, à cocher activité par activité. */
 export function HiddenChestsPage() {
   const [params, setParams] = useSearchParams();
-  const { hash } = useLocation();
-  useEffect(() => { if (hash) document.getElementById(hash.slice(1))?.scrollIntoView(); }, [hash]);
   const { fait, basculer } = useProgress();
   const vue = VUES.find((v) => v.key === params.get('vue')) ?? VUES[0];
   usePageTitle(vue.label);

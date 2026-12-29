@@ -196,6 +196,7 @@
 @media (width >= 64rem) { .partie { scroll-margin-top: 7.75rem; } }
 /* Listes qui défilent sur le côté : pas de barre de défilement sous les mots. */
 .defile { scrollbar-width: none; }
+.defile :focus-visible { outline-offset: -3px; }
 
 /* Pages en travaux : un coffre dont les objets arrivent un à un, encore dans l'ombre. */
 .coffre {
