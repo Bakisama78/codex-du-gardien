@@ -9,7 +9,7 @@ import { useEquipements, type Equipement } from '../hooks/useEquipements';
 import { useGuardian } from '../hooks/useStore';
 import { classLabel, fold } from '../lib/base';
 import { buildBySlug, BUILDS, type CreatorBuild } from '../lib/builds';
-import { DOCTRINE, SLOTS, type Compte, type Objet, type Personnage } from '../lib/coffre';
+import { DOCTRINE, doctrinePour, SLOTS, type Compte, type Objet, type Personnage } from '../lib/coffre';
 import { composer, poser, pouvoirsDe, setsPortes, totaux, VIDE, type Choix } from '../lib/composer';
 import { STAT_KEYS, STATS } from '../lib/stats';
 
@@ -62,6 +62,13 @@ function Atelier({ compte, perso, build, garde, onBuild }: { compte: Compte; per
   // Après « Actualiser », les mêmes objets sont relus à leur nouvelle place.
   const choix: Choix = useMemo(() => { const m = new Map(compte.objets.map((o) => [o.id, o])); return ids.map((id) => (id ? m.get(id) ?? null : null)); }, [ids, compte]);
   const bilan = useMemo(() => (build && !garde ? composer(build, aMoi(compte, perso)) : null), [build, garde, compte, perso]);
+  // Les builds dont le personnage n'a pas la doctrine sortent de la liste, sauf celui qu'on vient d'ouvrir.
+  const { possibles, caches } = useMemo(() => {
+    const miens = aMoi(compte, perso); const l = BUILDS.filter((b) => b.classe === perso.classe);
+    const ok = new Set(l.filter((b) => doctrinePour(miens, pouvoirsDe(b))));
+    return { possibles: l.filter((b) => ok.has(b) || b === build), caches: l.filter((b) => !ok.has(b) && b !== build) };
+  }, [compte, perso, build]);
+  const verrous = [...new Set(caches.map((b) => b.element))];
   const [slot, setSlot] = useState<number | null>(null);
   const [nom, setNom] = useState(garde?.nom ?? build?.titre ?? '');
   const [note, setNote] = useState('');
@@ -85,8 +92,9 @@ function Atelier({ compte, perso, build, garde, onBuild }: { compte: Compte; per
           <span className="label">Partir d'un build de créateur</span>
           <select className="input h-11" value={build?.slug ?? ''} onChange={(e) => onBuild(e.target.value)}>
             <option value="">Mon équipement actuel</option>
-            {BUILDS.filter((b) => b.classe === perso.classe).map((b) => <option key={b.slug} value={b.slug}>{b.titre} ({b.element}, {b.createur})</option>)}
+            {possibles.map((b) => <option key={b.slug} value={b.slug}>{b.titre} ({b.element}, {b.createur})</option>)}
           </select>
+          {verrous.length > 0 && <span className="text-sm text-ink-3">{caches.length} build{caches.length > 1 ? 's' : ''} en {verrous.join(' et ')} {caches.length > 1 ? 'reviendront' : 'reviendra'} ici quand ton {classLabel(perso.classe)} aura débloqué {verrous.length > 1 ? 'ces doctrines' : 'cette doctrine'}.</span>}
         </label>
         {bilan && (bilan.manque.length > 0 || bilan.sets.some((s) => s.eu < s.voulu)) && (
           <section className="rounded-lg border border-gold/40 p-4 text-sm" aria-label="Ce qui te manque">
