@@ -8,6 +8,7 @@ import { Icon } from '../components/Icon';
 import { ArtifactPicks } from '../components/ArtifactPicks';
 import { artifactAdviceFor, contexteElement } from '../lib/artifact';
 import { pieceDe } from '../lib/montage';
+import { Statuts } from '../components/Statuts';
 import { PowerBuffs } from '../components/BuffList';
 
 /** Onglet « Doctrine » : chaque sous-classe de chaque classe, avec sa Super, ses capacités, aspects et fragments. */
@@ -78,6 +79,7 @@ export function DoctrinesPage() {
             </div>
             <nav aria-label={`Pouvoirs de la doctrine ${doctrine.nom}`} className="min-w-0">
               <ul className="flex flex-wrap gap-2">
+                {!q && <li><a href="#doc-statuts" className="chip">Qui donne quoi</a></li>}
                 {KIND_LABELS.map(({ key, label }) => {
                   const n = doctrine[key].filter(match).length;
                   return n > 0 && <li key={key}><a href={`#doc-${key}`} className="chip">{label}<span className="text-ink-3">{n}</span></a></li>;
@@ -86,6 +88,8 @@ export function DoctrinesPage() {
               </ul>
             </nav>
           </div>
+
+          {!q && <Statuts key={doctrine.slug} doctrine={doctrine} color={color} />}
 
           {KIND_LABELS.map(({ key, label, hint }) => {
             const items = doctrine[key].filter(match);
