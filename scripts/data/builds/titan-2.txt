@@ -1,0 +1,370 @@
+// Fiches des builds Titan (2/2) : Prismatique, Solaire, Stase.
+// Format : voir scripts/builds-data.mjs.
+
+# 373 | Consécration et Caresse du ver
+act: grand-maitre nuit-noire
+niv: expert grand-maitre
+p: Nuit noire Grand-maître terminée en douze minutes
+foc: melee
+st: Mêlée 200 (dégâts de tous les coups et recharge de la mêlée) ; Super 70 ({Glacial Quake}) ; Santé 70 (tenir au contact)
+> {Consecration} frappe en deux vagues : la première brûle, la seconde embrase. {Wormgod Caress} et {Knockout} multiplient l'ensemble.
+- Tue deux ou trois mineurs au glaive ou à la mêlée pour monter la Caresse.
+- Glisse, lance {Consecration}, puis écrase le sol : la seconde vague déclenche un embrasement.
+- Un bouclier brisé ou une cible blessée active {Knockout} : enchaîne.
+- Trois mods {mod:Heavy Handed} créent les orbes, donc tes bonus élémentaires ({~Purpose}).
+! Les cumuls maximaux ne durent que trois secondes : attaque le gros en dernier, juste après les petits.
+= melee: {Wormgod Caress} 400 ; {Knockout} 160 ; @
+
+# 365 | Le mur aux Crocs de tueur
+act: grand-maitre nuit-noire solo
+niv: expert grand-maitre
+p: Nuit noire Grand-maître, 50 points sous l'activité
+foc: arme
+st: Armes 200 ({Slayer's Fang} et ses munitions spéciales) ; Santé 70 (récupérer plus vite) ; Mêlée 70 ({Shield Throw})
+> {No Backup Plans} augmente tes fusils à pompe tant que tu portes une protection, et chaque frag la prolonge. {Slayer's Fang} affaiblit en plus la cible.
+- Donne-toi une protection : {Diamond Lance} (Armure de givre), orbe ({~Purpose}) ou bouclier.
+- Un frag à {Slayer's Fang} augmente les tirs de précision suivants et l'affaiblissement.
+- Touche à la mêlée pour Radiance ({~Dawn}), puis reprends le fusil.
+- {Knockout} te soigne sur chaque frag de mêlée.
+! Tout se joue à moins de dix mètres. Le {Thruster} sert à revenir à couvert, pas à charger.
+= arme: {No Backup Plans} 35 ; {Slayer's Fang} 15 ; {Slayer's Fang} 15 ; {~Dawn} 20 ; @
+
+# 453 | Le Titan préféré d'Esoterickk
+act: grand-maitre solo nuit-noire
+niv: maitrise grand-maitre
+p: Nuit noire Grand-maître en solo, 50 points sous l'activité
+foc: melee
+st: Mêlée 200 (dégâts et retour du {Shield Throw}) ; Grenade 100 ({Glacier Grenade} : mur et gel) ; Classe 70 ({Drengr's Lash} suspend)
+> Un build complet : suspension, gel, bouclier qui rebondit et {Barrow-Dyad} pour les cibles solides. Il a une réponse à presque tout.
+- Barricade : {Drengr's Lash} suspend la ligne de front.
+- {Shield Throw} sur les cibles suspendues ou gelées : {~Courage} en augmente les dégâts.
+- {Glacier Grenade} pour couper un couloir, puis tir à travers.
+- La Transcendance arrive vite : garde-la pour les Champions.
+! Équipement très polyvalent, mais sans explosion de dégâts : les boss demandent de la patience.
+esp: conseil {Spirit of the Abeyant} + {Spirit of Scars} (fouets en plus, et soin sur chaque frag de l'élément du Super)
+= melee: {Knockout} 160 ; {~Courage} 50 ; @
+
+# 388 | Cent cinquante mille en un souffle
+act: boss raid grand-maitre
+niv: normal grand-maitre
+p: Phase de dégâts mesurée par l'auteur : plus de 7 000 par seconde ; montré aussi en Grand-maître
+foc: super
+st: Super 200 ({Twilight Arsenal} et ses trois haches) ; Armes 200 ({Truth} juste après) ; Mêlée 70 (Radiance par la mêlée)
+> Deux temps : les haches, renforcées par les orbes ramassés avant, puis {Truth}, renforcée par la fin du Super.
+- Super chargé, ramasse des orbes pour monter {Spirit of the Star-Eater}.
+- Touche à la mêlée pour Radiance ({~Dawn}), puis lance les trois haches : elles affaiblissent la cible.
+- À la fin du Super, {Spirit of the Eternal Warrior} donne la surcharge d'arme maximale pendant trente secondes.
+- Tire {Truth} sans attendre : trois roquettes, puis celle qui t'est rendue.
+! Sans orbes au sol, la moitié du bonus disparaît. Demande à l'équipe d'en laisser avant la phase.
+esp: auteur {Spirit of the Eternal Warrior} + {Spirit of the Star-Eater}
+= super: {Spirit of the Star-Eater} 50 "avec assez d'orbes ramassés (maximum pour ce Super)" ; @
+= arme: {Spirit of the Eternal Warrior} 25 ; {~Dawn} 20 ; @
+
+# 285 | Le tyran des Champions bloqueurs
+act: grand-maitre nuit-noire
+niv: expert grand-maitre
+p: Nuit noire Grand-maître contre les Champions bloqueurs, 50 points sous l'activité
+foc: arme
+st: Armes 200 (dégâts, et bonus de {2p:Iron Battalion Set}) ; Mêlée 100 (Radiance régulière) ; Grenade 100 ({Unbreakable} vit sur la grenade)
+> {The Huckleberry} se recharge à chaque frag et accélère sans cesse. {Peacekeepers} double ses dégâts, Radiance perce les boucliers des Champions.
+- Commence par un mineur : chaque frag remplit le chargeur et augmente les dégâts.
+- Garde la détente enfoncée : la cadence monte pendant que {Peacekeepers} s'accumule.
+- {Shield Throw} donne Radiance ({~Dawn}) : tes balles percent alors les boucliers des Bloqueurs.
+- {2p:Techsec} triple les dégâts cinétiques sur les boucliers des combattants.
+! Ne lâche pas les frags : trois secondes et demie sans tuer et tout retombe.
+= arme: {The Huckleberry} 66 ; {Peacekeepers} 100 ; {2p:Iron Battalion Set} 12 ; {~Dawn} 20 ; @
+
+# 211 | Champions en un seul coup
+act: grand-maitre nuit-noire
+niv: expert grand-maitre
+p: Montré par l'auteur contre des Champions, en un coup
+foc: melee
+st: Mêlée 200 (dégâts du coup de tonnerre) ; Armes 70 ({arme:Bastion}) ; Classe 70 ({Thruster} pour se replacer)
+> {arme:Bastion} prépare, {Thunderclap} exécute, {Point-Contact Cannon Brace} frappe tout le monde autour. Une séquence, un Champion de moins.
+- Gèle la cible avec {Diamond Lance} ou la {Glacier Grenade}.
+- Rafale complète de {arme:Bastion} : le prochain coup de mêlée est multiplié.
+- {Thunderclap} chargé à fond sur la cible gelée : {~Courage} ajoute encore la moitié.
+- Les éclairs infligent Secousse à tous les voisins ; leurs frags rendent de la mêlée.
+! La séquence demande cinq secondes et beaucoup de munitions spéciales. Une seule cible à la fois.
+= melee: {arme:Bastion} 300 ; {Knockout} 160 ; {~Courage} 50 ; @
+
+# 110 | Le Titan lance-missiles
+act: quotidien nuit-noire boss
+niv: normal maitrise
+p: Présenté par l'auteur en contenu courant
+foc: arme
+st: Classe 200 (chaque Barricade ou {Thruster} tire six micro-missiles) ; Armes 100 ({The Hothead}) ; Super 100 ({Thundercrash})
+> {Hazardous Propulsion} tire des missiles à chaque compétence de classe et augmente tes roquettes. {Quicksilver Storm} en lance aussi.
+- Tue en précision pour recharger les tubes, puis utilise {Thruster} face à la cible.
+- Six missiles qui touchent donnent le bonus maximal aux lance-roquettes pendant dix secondes.
+- Enchaîne aussitôt avec {The Hothead}.
+- Les grenades de {Quicksilver Storm} nettoient le reste.
+! Les missiles partent devant toi : oriente-toi avant de te propulser.
+= arme[The Hothead]: {Hazardous Propulsion} 35 ; @
+
+# 269 | Khvostov, un seul bouton
+act: grand-maitre nuit-noire quotidien
+niv: normal grand-maitre
+p: Présenté par l'auteur en Nuit noire Grand-maître
+foc: arme
+st: Armes 200 (dégâts et rechargement) ; Classe 100 (une Barricade, trois fouets, tout est suspendu) ; Super 70 ({Hammer of Sol})
+> {Khvostov 7G-0X} nettoie en ricochant, {Abeyant Leap} suspend tout ce qui approche. Le build le plus simple de la liste, et l'un des plus sûrs.
+- Barricade face au groupe : Suspension et Maille tissée.
+- Tire sans relâcher : une balle sur sept ricoche, les orbes ajoutent des rebonds.
+- Ramasse les orbes : {4p:Atheon's Memory} en fournit régulièrement, et {~Purpose} te donne Restauration.
+- {Frenzied Blade} sectionne les cibles solides et crée des orbes.
+! Peu de dégâts sur un boss seul : prévois {Refurbished A499} ou un allié spécialisé.
+= arme: @
+
+# 213 | Garde illimitée
+act: conquetes grand-maitre nuit-noire
+niv: expert grand-maitre
+p: Présenté par l'auteur comme sa meilleure création
+foc: arme
+st: Armes 200 (dégâts et munitions de l'épée) ; Super 100 ({Thundercrash}) ; Grenade 70 ({Unbreakable})
+> {Stronghold} permet de bloquer sans fin, et un coup après avoir bloqué te soigne longtemps. Avec {4p:Sage Protector}, garder l'épée levée augmente aussi ses dégâts.
+- Lève la garde un peu plus d'une seconde, encaisse, puis frappe : Restauration et bonus de dégâts.
+- Une parade parfaite de la {Praxic Blade} annule complètement le coup.
+- Chaque coup d'épée rend de l'énergie de grenade et de classe.
+- {Drengr's Lash} suspend ce qui arrive en nombre.
+! Le dos n'est pas protégé. Place-toi contre un mur avant de lever la garde.
+= arme: {Praxic Blade} 15 ; {4p:Sage Protector} 10 ; @
+
+# 102 | Le coup de genou, contenu Ultime
+act: nuit-noire grand-maitre
+niv: maitrise ultime
+p: Nuit noire Ultime (Berceau du mal)
+foc: melee
+st: Mêlée 200 (coup de genou, glaive et {Thunderclap}) ; Armes 70 (munitions du glaive) ; Grenade 70 (cristaux et {Diamond Lance})
+> {Praxic Vestment} percute, aveugle et augmente la stat Mêlée. {Knockout} et {Vexcalibur} prennent le relais au sol.
+- Décolle près du groupe : les ennemis proches sont Épuisés.
+- Percute le Champion implacable : l'aveuglement l'étourdit.
+- Au sol, frappe au glaive sous {Knockout} : chaque frag soigne.
+- {Diamond Lance} au sol donne de l'Armure de givre à l'équipe avant de repartir.
+! Le carburant remonte lentement sans frag. Garde-en assez pour ressortir.
+= melee: {Knockout} 160 ; {Vexcalibur} 20 ; @
+
+# 77 | Bastion solaire, seul en Ultime
+act: conquetes solo grand-maitre
+niv: maitrise ultime
+p: Conquête Ultime La Lame-Lumière, en solo
+foc: arme
+st: Armes 200 (dégâts et munitions de la {Praxic Blade}) ; Grenade 70 ({Healing Grenade}) ; Super 70 ({Hammer of Sol} et ses Taches solaires)
+> Bloquer, frapper, se soigner : {Stronghold} donne Restauration, les Taches solaires la prolongent, {4p:Swordmaster} réduit les dégâts de moitié après chaque blocage.
+- Lève la garde face au Champion, puis rends les coups.
+- Un frag sur une cible brûlée laisse une Tache solaire : reste dedans ({Sol Invictus}).
+- Ramasse ton {Throwing Hammer} : il te soigne et rend la mêlée.
+- {Refurbished A499} traite les Champions bloqueurs à distance.
+! Lent mais très sûr. Ne poursuis jamais un ennemi hors de ton couvert.
+= arme: {Praxic Blade} 15 ; @
+
+# 415 | Gjallarhorn à volonté
+act: grand-maitre solo nuit-noire
+niv: maitrise grand-maitre
+p: Nuit noire Grand-maître en solo, 50 points sous l'activité
+foc: arme
+st: Armes 200 (dégâts et surtout briques lourdes plus généreuses) ; Classe 70 ({Shieldburst}) ; Grenade 70 ({Healing Grenade})
+> Tout est réglé pour faire tomber des munitions lourdes : la stat Armes, les mods de recherche et un {Gjallarhorn} qui ne s'arrête presque jamais.
+- Deux mods {mod:Heavy Ammo Finder} : tue avec {Mint Retrograde} pour faire venir les briques.
+- Tire {Gjallarhorn} sur les groupes solides ; les missiles cherchent tout seuls.
+- {Precious Scars} te donne Restauration sur chaque frag solaire.
+- Pose la Barricade explosive ({Shieldburst}) pour repousser et brûler.
+! Tout dépend des briques lourdes. Avec le modificateur de pénurie de munitions, change de build.
+= arme: {Radiant} 20 ; @
+
+# 21 | Le chemin des flammes
+act: grand-maitre nuit-noire boss
+niv: normal grand-maitre
+p: Nuit noire Grand-maître, 50 points sous l'activité
+foc: arme
+st: Armes 200 ({Dragon's Breath}, {Yeartide Apex} et {The Path of Burning Steps}) ; Grenade 100 ({Healing Grenade}) ; Super 100 ({Hammer of Sol})
+> Les frags solaires font monter trois jauges à la fois : {Roaring Flames}, {The Path of Burning Steps} et le carburant de {Dragon's Breath}.
+- Lance le marteau ({Throwing Hammer}), ramasse-le, recommence : Radiance ({~Torches}) et cumuls.
+- Plante {Dragon's Breath} sur la cible solide : elle brûle, puis tout s'embrase.
+- Reste dans tes Taches solaires : Restauration et compétences plus rapides.
+- Les embrasements frappent plus fort et plus large ({~Eruption}).
+! Le carburant monte seul avec le temps : ne tire pas la roquette trop tôt.
+= arme: {The Path of Burning Steps} 12,4 ; {Dragon's Breath} 28,6 ; {Radiant} 20 ; @
+
+# 75 | Le marteau des Profondeurs
+act: donjon solo boss
+niv: normal maitrise
+p: Fantômes des Profondeurs terminé en solo sans mourir
+foc: super
+st: Super 200 (dégâts du {Hammer of Sol}) ; Mêlée 125 ({Throwing Hammer} et {Roaring Flames}) ; Grenade 70 ({Healing Grenade})
+> {Hallowfire Heart} recharge tout tant que le Super est prêt, et chaque frag de compétence en augmente les dégâts. {Tractor Cannon} affaiblit le boss.
+- Garde le Super chargé et nettoie la salle au marteau : les cumuls montent.
+- Un tir de {Tractor Cannon} sur le boss, puis {Hammer of Sol}.
+- Vise les pieds : les Taches solaires te soignent et prolongent le Super.
+- Une bonne part du Super revient à la fin selon tes cumuls.
+! Les cumuls durent vingt secondes : lance le Super avant qu'ils ne retombent.
+= super: {Hallowfire Heart} 150 ; {Roaring Flames} 73 ; {Tractor Cannon} 30 ; @
+
+# 478 | Le Super qui n'est pas un Coup de tonnerre
+act: boss raid donjon
+niv: normal maitrise
+p: Démonstration de dégâts sur un boss
+foc: super
+st: Armes 200 ({Prometheus Lens} avant le Super) ; Super 125 ({Burning Maul}) ; Classe 70 (couvert)
+> {Burning Maul} dure bien plus longtemps avec {Sol Invictus}. {Hallowfire Heart} et {Roaring Flames} en multiplient chaque coup.
+- Monte {Roaring Flames} avec trois frags de compétence solaire.
+- Radiance avec un coup de mêlée ({~Torches}), puis lance le Super au contact.
+- Reste dans les Taches solaires pour prolonger et te soigner.
+- {4p:Iron Battalion Set} rend une partie du Super sur les frags.
+! Un Super de mêlée demande un boss accessible au sol. Contre les autres, garde {Hammer of Sol}.
+= super: {Hallowfire Heart} 150 ; {Roaring Flames} 73 ; @
+
+# 399 | La Barricade nucléaire
+act: nuit-noire quotidien donjon
+niv: normal maitrise
+p: Présenté par l'auteur en contenu courant et difficile
+foc: classe
+st: Classe 200 (dégâts de {Shieldburst} et recharge de la Barricade) ; Grenade 70 ({Healing Grenade} entre deux Barricades) ; Armes 70 (munitions)
+> {Arbor Warden} accélère la Barricade et permet d'en lancer une au milieu des ennemis. Avec {Shieldburst}, chaque Barricade est une bombe solaire.
+- Laisse la Barricade encaisser : à pleine charge, l'explosion est plus forte et envoie trois vagues.
+- Lance la grenade-barricade sur le groupe ; après trois orbes, elle en crée trois.
+- Les Blessures solaires accélèrent la compétence de classe ({~Singeing}) : recommence.
+- {Khvostov 7G-0X} fournit les orbes entre deux explosions.
+! La grenade-barricade prend la place de la {Healing Grenade} tant que la Barricade n'est pas rechargée : lance-la vite pour retrouver tes soins.
+= classe: {Shieldburst} 50 "Barricade à pleine charge" ; @
+
+# 321 | Trois vagues par Barricade
+act: quotidien nuit-noire
+niv: normal expert
+p: Présenté par l'auteur comme son meilleur build Solaire de Titan
+foc: classe
+st: Classe 200 (dégâts et recharge de la Barricade) ; Mêlée 100 ({Throwing Hammer}) ; Grenade 70 ({Thermite Grenade})
+> {Khepri's Horn} fait partir trois vagues de chaque Barricade, {Shieldburst} en ajoute à l'explosion. Un frag solaire rend de l'énergie de classe : ça ne s'arrête plus.
+- Pose la Barricade en direction du groupe : trois vagues, Blessures solaires, Tache solaire.
+- Tue les cibles brûlées pour récupérer la compétence de classe.
+- Le marteau entretient {Roaring Flames} ; les frags explosent encore ({4p:Seventh Seraph}).
+- {Skyburner's Oath} pose des Blessures solaires à distance.
+! Les vagues partent au sol : inutiles contre les ennemis volants.
+= classe: {Shieldburst} 50 "Barricade à pleine charge" ; @
+
+# 231 | Déchirer et brûler
+act: nuit-noire quotidien
+niv: normal maitrise
+p: Présenté par l'auteur dans les assauts de l'Avant-garde
+foc: arme
+st: Classe 150 (Barricades explosives) ; Armes 150 ({The Lament} et ses munitions) ; Grenade 70 ({Healing Grenade})
+> {The Lament} soigne à chaque coup, double ses dégâts une fois lancée et perce les boucliers. {Stronghold} ajoute une garde sans fin et Restauration.
+- Fais tourner la lame, frappe sept à neuf fois, puis place l'attaque lourde.
+- Bloque entre deux séries : {2p:Swordmaster} épuise les ennemis que tu touches.
+- Donner Soin à un allié accélère toutes tes compétences ({~Benevolence}).
+- Les frags solaires prolongent Restauration ({~Empyrean}).
+! L'épée consomme beaucoup de munitions lourdes : ne la sors que contre des cibles solides.
+= arme: {The Lament} 109 ; @
+
+# 44 | Final Ice, la glace d'Aztecross
+act: nuit-noire grand-maitre quotidien
+niv: normal grand-maitre
+p: Vidéo d'Aztecross, démonstration en contenu difficile
+foc: arme
+st: Mêlée 125 ({Shiver Strike} et {Howl of the Storm}) ; Super 125 (Sources et orbes) ; Classe 100 ({Icefall Mantle} : Armure de givre immédiate)
+> {Ice Breaker} fabrique ses munitions avec tes frags, et embrase ou explose dès qu'elle touche une cible gelée ou un cristal. {Icefall Mantle} te protège instantanément.
+- Glisse et frappe avec {Howl of the Storm} : le groupe est gelé, huit cristaux apparaissent.
+- Un tir d'{Ice Breaker} dans la glace : explosion solaire, embrasement, frags en chaîne.
+- Compétence de classe dès que tu prends des dégâts : Armure de givre au maximum.
+- Ramasse les éclats pour la grenade, la mêlée et la santé.
+! {Icefall Mantle} remplace la Barricade : tu perds le couvert, pas la protection.
+= melee: {Howl of the Storm} 50 ; @
+
+# 47 | Le Béhémoth qui bat la Lame-Lumière seul
+act: conquetes solo grand-maitre
+niv: maitrise ultime
+p: Conquête Ultime La Lame-Lumière, en solo, par Aztecross
+foc: arme
+st: Super 150 (assez pour enchaîner les Super stasiques) ; Grenade 125 ({Shatter Grenade} : gel sur commande) ; Mêlée 100 ({Shiver Strike} et la Caresse)
+> {4p:Exodus Down} change les charges d'armure en forte résistance, {Wormgod Caress} augmente tes armes, {Ice Breaker} fait exploser la glace.
+- Tue à la mêlée ou au coup de grâce pour lancer {Wormgod Caress} : tes armes frappent plus fort.
+- Gèle, puis tire {Ice Breaker} sur la cible gelée : une balle sur deux est rendue avec le catalyseur.
+- Dépense ou gagne plusieurs charges d'armure d'un coup : la résistance grimpe ({4p:Exodus Down}).
+- Les éclats rendent de la mêlée ({~Hunger}) et prolongent l'Armure de givre ({~Rime}).
+! Le bonus d'arme de la Caresse ne se cumule pas avec Radiance ni avec une Source de radiance.
+= arme: {Wormgod Caress} 35
+
+# 50 | Brise-glace, version aboutie
+act: grand-maitre nuit-noire conquetes
+niv: avance ultime
+p: Version améliorée par Aztecross de son build de Conquête Ultime
+foc: arme
+st: Super 150 (Super stasique plus souvent) ; Grenade 100 ({Shatter Grenade}) ; Mêlée 100 ({Shiver Strike} et la Caresse)
+> La même idée, mieux huilée : six charges d'armure ({mod:Charged Up}), une mêlée qui se rembourse ({mod:Melee Kickstart}) et {Bitter End} pour les boss.
+- Monte les charges d'armure avec les orbes et les éclats ({mod:Elemental Charge}).
+- {Shiver Strike} consomme des charges : la mêlée revient plus vite et {4p:Exodus Down} te protège.
+- Gèle, tire {Ice Breaker}, ramasse les éclats, recommence.
+- Variante : {Whisper of Impetus} à la place de {~Shards} recharge toutes tes armes à chaque mêlée chargée réussie.
+! Demande un peu d'entraînement : le bon rythme alterne une mêlée, un tir, un ramassage.
+= arme: {Wormgod Caress} 35
+
+# 309 | Conquête sur Mars, sans mourir
+act: conquetes solo grand-maitre
+niv: maitrise grand-maitre
+p: Conquête Grand-maître Braquage sur Mars, en solo ; guide de l'auteur
+foc: melee
+st: Mêlée 150 ({Shiver Strike} et {Howl of the Storm}) ; Super 125 (Super stasique) ; Classe 100 ({Icefall Mantle} et drones de {4p:Dark Age})
+> Le build de survie par excellence : {Icefall Mantle} pour l'Armure de givre, {4p:Dark Age} pour les soins, et {Gjallarhorn} pour les moments graves.
+- Frappe cinq fois à la mêlée pour charger {2p:Dark Age}, puis utilise la compétence de classe : un drone te soigne.
+- Gèle en glissant, puis glisse encore pour tout briser ({Cryoclasm}).
+- Briser à la mêlée rend de l'Armure de givre ({~Fractures}).
+- {Gjallarhorn} dès qu'un mini-boss arrive avec sa suite.
+! Tu n'as pas de Barricade avec {Icefall Mantle} : utilise tes cristaux comme couvert.
+= melee: {Howl of the Storm} 50 ; @
+
+# 85 | Tremblement glaciaire, les deux Conquêtes Ultimes
+act: conquetes solo grand-maitre boss
+niv: maitrise ultime
+p: Les deux Conquêtes Ultimes terminées en solo
+foc: super
+st: Super 200 ({Glacial Quake}, au centre du build) ; Mêlée 100 (la mêlée crée les cristaux et le Super) ; Classe 70 (couvert)
+> {Glacial Quake} multiplie les dégâts stasiques contre les cibles gelées, {Synthoceps} augmente encore le Super au milieu de trois ennemis. Les Champions fondent.
+- Monte ton Super à la mêlée : deux mods {mod:Hands-On} en rendent à chaque frag.
+- Lance {Glacial Quake} au milieu du groupe, frappe au sol pour geler, puis frappe encore.
+- {Fighting Lion} coûte des munitions principales : utilise-le sans compter entre deux Super.
+- Les frags sur cibles gelées explosent davantage ({~Fissures}, {4p:Seventh Seraph}).
+! Garde le Super pour les Champions et les Lumières : sans lui, les dégâts retombent beaucoup.
+= super: {Synthoceps} 50 ; {Glacial Quake} 310 ; @
+
+# 3 | Le bouclier de Séraphin, version glace
+act: conquetes solo grand-maitre
+niv: maitrise ultime
+p: Conquête Ultime Opération : Bouclier de Séraphin, en solo
+foc: melee
+st: Super 200 (énergie de Super à chaque frag de mêlée) ; Mêlée 100 ({Shiver Strike}) ; Grenade 70 ({Glacier Grenade})
+> {Synthoceps} et {Howl of the Storm} se multiplient : au milieu de trois ennemis, un coup de poing gelé fait des dégâts énormes et rend du Super.
+- Glisse dans le groupe : {Howl of the Storm} gèle tout.
+- Brise la glace à {Ice Breaker} ou d'un second coup de poing.
+- Trois mods {mod:Hands-On} et trois {mod:Heavy Handed} : Super et orbes à chaque frag de mêlée chargée.
+- Un frag de cible gelée laisse un orbe ({~Bonds}).
+! Il faut trois ennemis proches pour {Synthoceps}. En face d'un ennemi seul, tire.
+= melee: {Synthoceps} 165 ; {Howl of the Storm} 50 ; @
+
+# 433 | Missiles de glace en série
+act: nuit-noire quotidien
+niv: normal maitrise
+p: Présenté par l'auteur en contenu courant et difficile
+foc: arme
+st: Grenade 200 ({Shatter Grenade} et cristaux à volonté) ; Classe 70 (Barricade de tir) ; Armes 70 ({Verglas Curve})
+> {Cadmus Ridge Lancecap} offre une Pointe de diamant toutes les sept secondes, et l'Armure de givre en multiplie les dégâts. {Verglas Curve} recharge le tout.
+- Derrière une {Rally Barricade}, trois tirs de précision donnent la Pointe de diamant.
+- Monte l'Armure de givre en ramassant les éclats : la Pointe frappe jusqu'à près de six fois plus fort.
+- Tire toutes les flèches de grêle d'un coup au jugé pour créer des cristaux.
+- Brise : la grenade revient plus vite ({~Shards}).
+! Sans Armure de givre, la Pointe de diamant reste modeste : ramasse d'abord, tire ensuite.
+= Pointe de diamant: {Cadmus Ridge Lancecap} 480
+= arme: {Verglas Curve} 50
+
+# 229 | Mur de cristaux
+act: nuit-noire quotidien
+niv: normal maitrise
+p: Présenté par l'auteur en contenu courant
+foc: melee
+st: Mêlée 150 ({Shiver Strike}) ; Grenade 125 ({Shatter Grenade}) ; Super 100 (trois mods {mod:Dynamo})
+> {Hoarfrost-Z} change la Barricade en mur de glace : un couvert, un piège et une bombe à la fois.
+- Pose le mur devant un groupe : les ennemis proches gèlent.
+- Brise-le d'un coup de {Shiver Strike} ou à l'arme : tout explose, la grenade se recharge ({~Shards}).
+- Tes armes principales frappent bien plus fort les cibles gelées ({~Rending}).
+- {Anarchy} s'occupe des cibles solides pendant que tu casses la glace.
+! Ton propre mur te bloque aussi : garde une issue.
+= melee: {Howl of the Storm} 50 ; @

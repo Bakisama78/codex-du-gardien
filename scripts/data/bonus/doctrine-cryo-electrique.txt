@@ -1,0 +1,217 @@
+// Doctrine Cryo-électrique. « # mot:Anglais | Nom français » = mot-clé du jeu ; sinon nom anglais d'un aspect, fragment, grenade, mêlée ou Super.
+// Type rech : recharge de base, avant les stats.
+
+# mot:Amplified | Amplificateur
+rd | Résistance aux dégâts | 15 % | 15 s ; après 4 frags cryo-électriques mineurs, 2 majeurs ou 1 mini-boss en 6 s
+man | Maniement | +30 | mobilité +50, glissade plus longue
+effet | Boost de vitesse après 2,5 s de sprint | oui | saut +25 %, résistance 15 %
+
+# mot:Bolt Charge | Charge éclair
+dgt | Décharge à 10 cumuls | 675 | au prochain coup de compétence ou de mêlée
+emel | Énergie de mêlée par cumul gagné | +2,5 % | 25 % pour 10 cumuls
+effet | Cumul gagné en tirant | tous les 15 % du chargeur | touches à moins de 5 s d'écart
+
+# mot:Ionic Trace | Piste ionique
+eall | Énergie de grenade et de mêlée | +12,5 % | classe : +15 %
+
+# mot:Blind | Cécité
+effet | L'ennemi ne peut plus attaquer | 10 s |
+champ | Étourdit les Champions implacables | oui |
+
+# mot:Jolt | Secousse
+dgt | Éclair en chaîne | 119 | à 12 m, tous les 115 dégâts infligés à la cible (0,8 s de délai) ; dure 10 s
+champ | Étourdit les Champions surchargés | oui | avec les dégâts de l'éclair
+
+# Spark of Amplitude
+effet | Orbe de puissance tous les 2 frags rapides sous Amplificateur | 2,5 % de Super | toutes les 10 s
+
+# Spark of Beacons
+effet | Explosion aveuglante | 6 m | frag à l'arme cryo-électrique spéciale ou lourde, sous Amplificateur
+
+# Spark of Brilliance
+effet | Explosion aveuglante | 6 m | frag de précision sur une cible aveuglée
+stat | Super | +10 |
+
+# Spark of Discharge
+effet | Piste ionique | 3 frags mineurs, 2 majeurs ou 1 mini-boss | frags à l'arme cryo-électrique ; ramasser une Piste donne 1 Charge éclair
+stat | Mêlée | −10 |
+
+# Spark of Feedback
+melee | Dégâts du coup suivant | +100 % | dans les 5 s après avoir reçu un coup de mêlée
+stat | Santé | +10 |
+
+# Spark of Focus
+ecla | Régénération de classe en sprintant | +150 % | après 1,25 s
+stat | Armes, Santé ou Classe | −10 | Chasseur, Titan, Arcaniste
+
+# Spark of Frequency
+man | Rechargement après un coup de mêlée | +50 | 5,25 s ; stabilité +15
+effet | Charge éclair gagnée sous Amplificateur | +1 de plus | à chaque source
+
+# Spark of Haste
+stat | Santé en sprintant | +50 | après 1 s
+
+# Spark of Instinct
+dgt | Décharge en santé critique | 46 | inflige Secousse à moins de 8 m, toutes les 15 s
+
+# Spark of Ions
+effet | Piste ionique | toutes les 10 s | frag sur une cible sous Secousse ou par Charge éclair
+
+# Spark of Magnitude
+effet | Grenades prolongées | 5 éclairs, 8 impulsions, ou une salve en plus | électrique, à impulsion, de l'orage
+
+# Spark of Momentum
+effet | Charge éclair en glissant sur des munitions | +3 | recharge aussi l'arme
+
+# Spark of Recharge
+egre | Régénération de grenade et de mêlée en santé critique | +400 % | jusqu'au retour complet du bouclier
+
+# Spark of Resistance
+rd | Résistance avec 3 ennemis à moins de 15 m | jusqu'à 25 % | 15 % avec une autre résistance, Armure de givre ou Maille tissée ; inactif en Super
+stat | Mêlée | +10 |
+
+# Spark of Shock
+effet | Tes grenades cryo-électriques infligent Secousse | oui |
+stat | Grenade | −10 |
+
+# Spark of Volts
+effet | Un coup de grâce donne Amplificateur et 1 Charge éclair | oui |
+stat | Classe | +10 |
+
+# Ascension
+capa | Dégâts du saut | 181 | inflige Secousse à moins de 10 m ; Amplificateur pour toi et tes alliés ; +65 % à 200 en Classe
+
+# Flow State
+ecla | Régénération de classe sous Amplificateur | +200 % |
+man | Rechargement sous Amplificateur | +50 |
+rd | Résistance pendant l'esquive | 32 % | 10 % en Super
+
+# Lethal Current
+dgt | Onde après l'esquive, au prochain coup de mêlée | 195 | à moins de 6 m, dans les 10 s ; inflige Secousse, portée de mêlée 7 m
+
+# Tempest Strike
+melee | Dégâts de l'onde en glissant | 739 | jusqu'à 22 m ; inflige Secousse, profite de Coups combinés
+rd | Résistance après l'attaque | 75 % | environ 4 s
+
+# Juggernaut
+soin | Bouclier frontal en sprintant | 50 PV | 75 sous Amplificateur ; compétence de classe pleine, 1 Charge éclair par coup bloqué
+rd | Résistance aux explosions | 60 % | tant que le bouclier tient
+
+# Knockout
+melee | Dégâts de mêlée | +160 % | 6 s, après avoir brisé un bouclier ou blessé une cible sous 30 % de santé
+soin | Santé rendue par frag de mêlée | 50 / 75 / 100 PV | mineur / majeur / mini-boss ; donne aussi Amplificateur
+
+# Storm's Keep
+effet | Charge éclair avec la compétence de classe | +4 | +6 avec le Propulseur ; +1 toutes les 0,6 s derrière la Barricade
+effet | La Charge éclair se décharge aussi avec tes armes | oui | derrière la Barricade
+
+# Touch of Thunder
+grenade | Dégâts de la Grenade à impulsion | jusqu'à +25 % | crée une Piste ionique par seconde
+effet | Grenade électrique | +1 charge | inflige Secousse, 5 Charges éclair par éclair
+effet | Grenade de l'orage : orage mobile | 4 s | 158 dégâts par éclair, 11 fois
+effet | Grenade aveuglante : seconde explosion | 684 |
+
+# Arc Soul
+dgt | Dégâts par tir | 69 | rafales de 3, 100 tirs par minute ; 225 sous Amplificateur ; 15 s
+ecla | Régénération de classe près d'alliés | +40 / 80 / 120 % | 1 à 3 alliés
+
+# Electrostatic Mind
+effet | Piste ionique par frag de compétence cryo-électrique | toutes les secondes | aussi sur une cible affectée ; ramasser une Piste donne Amplificateur
+
+# Ionic Sentry
+dgt | Éclair de la sentinelle | 202 par seconde | 15 s ; 6 points de frag (arme 1, compétence 2), aveugle à moins de 5 m
+effet | Charge éclair par éclair qui touche | +1 |
+
+# Lightning Surge
+dgt | Foudre à l'arrivée de la glissade | 761 | inflige Secousse, donne Amplificateur et 1 Charge éclair par ennemi
+
+# Combination Blow
+melee | Dégâts de mêlée | +133 / 266 / 400 % | 1 à 3 frags de mêlée, 20 s
+soin | Santé rendue par frag de mêlée | 80 / 60 / 40 PV | selon les cumuls ; 100 PV au premier
+ecla | Énergie de classe sur frag | +100 % |
+rech | Recharge de base | 58,1 s |
+
+# Disorienting Blow
+dgt | Dégâts | 162 + 976 | aveugle 8,5 s à moins de 9,6 m, donne Amplificateur et 2 Charges éclair
+rech | Recharge de base | 118,8 s |
+
+# Ballistic Slam
+dgt | Dégâts | de 210 à 1 000 | selon la hauteur, sur 8 m
+effet | Par ennemi touché | +3 % de Super et 3 Charges éclair |
+rech | Recharge de base | 164,6 s |
+
+# Seismic Strike
+dgt | Dégâts | 1 073 + 391 | aveugle 8 s à moins de 6 m, 10 s à 10 m sous Amplificateur
+rech | Recharge de base | 131,7 s |
+
+# Thunderclap
+dgt | Dégâts | 703, doublés après 2 s de charge | jusqu'à 16 m
+rd | Résistance pendant l'attaque | 80 % |
+rech | Recharge de base | 131,7 s |
+
+# Ball Lightning
+dgt | Dégâts | 271 + 117 | 714 au total sous Amplificateur
+rech | Recharge de base | 164,6 s |
+
+# Chain Lightning
+dgt | Dégâts | 390 puis 265 en chaîne | 5 rebonds, doublés sous Amplificateur ; inflige Secousse, 2 charges
+rech | Recharge de base | 131,7 s |
+
+# Arcbolt Grenade
+dgt | Dégâts | 521 | 4 ennemis max
+rech | Recharge de base | 151,5 s |
+
+# Flashbang Grenade
+dgt | Dégâts | 684 | aveugle à moins de 10 m
+rech | Recharge de base | 131,7 s |
+
+# Flux Grenade
+dgt | Dégâts | 901 | 1 500 collée sur un ennemi
+rech | Recharge de base | 105,4 s |
+
+# Lightning Grenade
+dgt | Dégâts | 4 × 373 | un éclair toutes les 1,67 s
+rech | Recharge de base | 219,5 s |
+
+# Pulse Grenade
+dgt | Dégâts | 156 puis 249 par impulsion | 5 impulsions, 1 245 au total
+rech | Recharge de base | 175,6 s |
+
+# Skip Grenade
+dgt | Dégâts | 552 | avec les 4 projectiles
+rech | Recharge de base | 151,5 s |
+
+# Storm Grenade
+dgt | Dégâts | 440 + 311 | sur 7 m
+rech | Recharge de base | 175,6 s |
+
+# Arc Staff
+dgt | Coup léger / lourd / paume | 864 / 1 264 / 2 950 | 20 s
+rd | Résistance aux dégâts | 90 % |
+rech | Recharge de base | 556 s |
+
+# Gathering Storm
+dgt | Lancer, explosion, foudre | 544 + 608 + 1 350 | puis 446 toutes les 0,7 s pendant 8 s ; inflige Secousse
+rech | Recharge de base | 500 s |
+
+# Storm's Edge
+dgt | Dégâts par lancer | 2 × 1 440 | 3 lancers, sur 6 m
+rech | Recharge de base | 625 s |
+
+# Fists of Havoc
+dgt | Coup léger / lourd | 499 / 1 619 | 25 s ; plus des répliques de 273
+rd | Résistance aux dégâts | 90 % |
+rech | Recharge de base | 556 s |
+
+# Thundercrash
+dgt | Impact | 180 + 8 260 | sur 10 m
+rech | Recharge de base | 556 s |
+
+# Chaos Reach
+dgt | Dégâts par impact | 378 toutes les 0,13 s | 4 s ; rend jusqu'à 30 % de Super en l'arrêtant tôt
+rech | Recharge de base | 455 s |
+
+# Stormtrance
+dgt | Éclairs | 178 toutes les 0,34 s | 16 s ; jusqu'à +65 % en continu
+dgt | Au lancement | 690 + 5 × 440 | inflige Secousse
+rech | Recharge de base | 556 s |

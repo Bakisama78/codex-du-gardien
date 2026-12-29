@@ -1,6 +1,6 @@
 import raw from '../data/champions.json';
 import monde from '../data/monde.json';
-import { asset } from './data';
+import { asset } from './base';
 
 /** Capacités anti-champion intrinsèques des exotiques (généré par `npm run champions`). */
 export type ChampionKey = 'barriere' | 'surcharge' | 'implacable';

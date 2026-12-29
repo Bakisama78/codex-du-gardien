@@ -1,11 +1,20 @@
 import raw from '../data/mods.json';
-import { asset, fold } from './data';
-import { WORD_BY_LABEL } from './doctrines';
+import { asset, fold } from './base';
+import { STATS, type Focus, type StatKey } from './stats';
 
 /** Mods d'armure et d'arme (générés par `npm run mods` depuis le manifest Bungie). */
-export interface Mod { hash: number; nom: string; description: string; cout: number; icon: string | null; epee?: boolean }
+export interface Mod {
+  hash: number; nom: string; description: string; cout: number; icon: string | null; epee?: boolean;
+  /** Famille déclinée par élément (« siphon », « pillage »…) et élément de cette version (« Harmonique » : celui du Super équipé). */
+  fam?: string; el?: string;
+  /** Plusieurs copies s'ajoutent (avec un effet de plus en plus faible). */
+  cumul?: boolean;
+  /** Part des builds de créateurs relevés qui portent ce mod, en %. */
+  pop: number;
+}
 export type ModSlot = 'casque' | 'gants' | 'torse' | 'jambes' | 'classe';
-const data = raw as unknown as { verifie: string; armure: Record<ModSlot | 'general', Mod[]>; armes: Mod[] };
+type Share = Record<Focus | 'tous', number>;
+const data = raw as unknown as { verifie: string; familles: Record<string, Share>; armure: Record<ModSlot | 'general', Mod[]>; armes: Mod[] };
 const withIcon = (m: Mod): Mod => ({ ...m, icon: asset(m.icon) });
 export const ARMOR_MODS = Object.fromEntries(Object.entries(data.armure).map(([k, v]) => [k, v.map(withIcon)])) as Record<ModSlot | 'general', Mod[]>;
 export const WEAPON_MODS = data.armes.map(withIcon);
@@ -16,33 +25,10 @@ export const MOD_SLOTS: { key: ModSlot; label: string }[] = [
   { key: 'jambes', label: 'Jambes' },
   { key: 'classe', label: 'Objet de classe' },
 ];
+/** Énergie d'une pièce améliorée (11 pour une pièce de palier 5). */
+export const PIECE_ENERGY = 10;
 
-/** Comment les textes des mods nomment chaque élément (« armes solaires », « armes stasiques »…). */
-const ELEMENT_RE: Record<string, RegExp> = {
-  Cinétique: /\bcinetiques?\b/,
-  'Cryo-électrique': /\bcryo-electriques?\b/,
-  Solaire: /\bsolaires?\b/,
-  Abyssal: /\babyssa(l|le|les|ux)\b/,
-  Stase: /\bstasiques?\b/,
-  Filobscur: /\bfilobscur(e|es|s)?\b/,
-};
-const RESIST = /^Résistance (cryo|solaire|abyssale|stasique|filobscure|harmonique)/;
-/** Mods défensifs ou polyvalents, utiles dans presque tous les builds. */
-const BASE: Record<string, number> = {
-  'Amortisseur de commotion': 3, 'Résistance aux dégâts à distance': 3, 'Résistance aux dégâts de mêlée': 1.5, Rechargé: 1,
-  'Attraction puissante': 2, 'Déjà mieux': 1, 'Unité par unité': 1, 'Coup de grâce sain': 1, Faucheur: 1.5, 'Forme physique améliorée': 0.5,
-};
-/** Mot du thème qui fait choisir la stat de chaque mod général (« Mod de grenade »…). */
-const STATS: { nom: string; label: string; word: string }[] = [
-  { nom: 'Mod de grenade', label: 'Grenade', word: 'grenades' },
-  { nom: 'Mod de mêlée', label: 'Mêlée', word: 'corps à corps' },
-  { nom: 'Mod de Super', label: 'Super', word: 'Super' },
-  { nom: 'Mod de classe', label: 'Classe', word: 'capacité de classe' },
-  { nom: "Mods d'arme", label: 'Armes', word: "kills à l'arme" },
-  { nom: 'Mod de santé', label: 'Santé', word: 'soins' },
-];
-
-export interface ModPick { mod: Mod; raisons: string[] }
+export interface ModPick { mod: Mod; raisons: string[]; /** Copies du même mod sur la pièce. */ n: number }
 export interface ArmorModPlan { slot: ModSlot; label: string; general: ModPick | null; mods: ModPick[]; cout: number }
 export interface WeaponModPick { arme: string; type: string; mod: Mod | null; alt: Mod | null; raison: string }
 export interface ModPlan { armure: ArmorModPlan[]; armes: WeaponModPick[]; stats: string[] }
@@ -53,67 +39,152 @@ const SPECIAL = ['Fusil à pompe', 'Fusil de précision', 'Fusil à fusion', 'Gl
 export const ammoOf = (type: string, emplacement: string | null) =>
   emplacement === 'Puissante' ? 'Lourde' : SPECIAL.includes(type) ? 'Spéciale' : 'Principale';
 
+/** Mods liés à une compétence : utiles seulement si le build s'en sert. */
+const NEEDS: Record<string, StatKey[]> = {
+  Manuel: ['melee'], 'Main lourde': ['melee'], 'Frappe concentrée': ['melee', 'classe'], "Récupérateur d'impact": ['melee', 'grenade'], Tonique: ['melee'], Rayonnement: ['melee'], 'Réamorçage de mêlée': ['melee'],
+  'Cendres utiles': ['grenade'], 'Puissance de feu': ['grenade'], 'Détonation renforçante': ['grenade', 'classe'], "Transfert d'élan": ['grenade', 'melee'], Innervation: ['grenade'], Bombardier: ['grenade'], 'Réamorçage de grenade': ['grenade'], 'Lanceur puissant': ['grenade'],
+  Isolation: ['classe'], 'Réamorçage utilitaire': ['classe'],
+};
+/** « Source de X » : +20 / 40 / 50 dans la stat tant qu'il reste de la charge d'armure (plafond 200). */
+const FONTS: Record<string, StatKey> = { 'Source de Super': 'super', 'Source de grenade': 'grenade', 'Source de mêlée': 'melee', 'Source de classe': 'classe', "Source d'armes": 'armes', 'Source de santé': 'sante' };
+/** Mods qui font des orbes de puissance, d'où vient la charge d'armure. */
+const ORBS = new Set(['Main lourde', 'Puissance de feu', 'Faucheur', 'Préservation de puissance']);
+const PICKUPS = ['Feux follets', 'Brèche abyssale', 'Pistes ioniques', 'cristaux de stase', 'Enchevêtrements'];
+const EL_NAME: Record<string, string> = { Cinétique: 'cinétiques', 'Cryo-électrique': 'cryo-électriques', Solaire: 'solaires', Abyssal: 'abyssales', Stase: 'stasiques', Filobscur: 'filobscures' };
+const CLOSE = ['Épée', 'Fusil à pompe', 'Glaive'];
+/** Ce que rapporte une copie de plus, pour les mods que les créateurs doublent vraiment. */
+const second = (m: Mod): number => {
+  if (!m.cumul) return 0;
+  if (m.fam === 'surcharge') return 0.6;
+  if (FONTS[m.nom] || m.nom === 'Main lourde' || m.nom === 'Manuel' || m.nom === 'Puissance de feu') return 0.45;
+  if (m.fam === 'resistance' || /^Détecteur/.test(m.nom)) return 0.4;
+  return 0;
+};
+
+export interface ModContext {
+  weapons: ModWeapon[];
+  doctrine: string | null;
+  /** Élément du Super équipé : les mods « harmoniques » prennent cet élément et coûtent moins cher. */
+  superElement?: string | null;
+  words: string[];
+  /** Ce qui fait les dégâts du build, et les stats visées dans l'ordre. */
+  focus: Focus;
+  goals: StatKey[];
+  /** Élément de la menace de l'activité choisie, s'il y en a une. */
+  threat?: string | null;
+}
+
 /**
- * Mods d'armure pièce par pièce, d'après les armes du build (éléments, munitions) et ce que la doctrine
- * utilise (grenades, mêlée, Super, orbes…). Chaque pièce : un mod général (stat) et deux mods propres à la pièce.
- * Mods d'arme : un mod par arme légendaire selon son type, et « Charge d'étourdissement » pour celles qui
- * étourdissent un Champion.
+ * Mods d'armure pièce par pièce : un mod général (+10 dans la stat à monter) et trois mods propres à la pièce,
+ * dans la limite d'énergie. Le choix part de ce que portent les builds de créateurs qui jouent dans le même style,
+ * puis ne garde que ce qui sert ici : élément et munitions des armes, compétences utilisées, stats visées.
+ * Mods d'arme : un mod par arme légendaire selon son type, et « Charge d'étourdissement » contre les Champions.
  */
-export function modPlan(o: { weapons: ModWeapon[]; doctrine: string | null; words: string[]; /** Thèmes cités par l'exotique : ils décident des stats en premier. */ focus?: string[] }): ModPlan {
-  // « cibles puissantes » se confond avec « orbes de puissance » dans les textes des mods.
-  const words = o.words.filter((l) => l !== 'cibles puissantes').map((l) => WORD_BY_LABEL.get(l)).filter((w): w is NonNullable<typeof w> => !!w);
-  const focus = new Set(o.focus ?? []);
-  const elCount = new Map<string, number>();
-  for (const w of o.weapons) if (w.element) elCount.set(w.element, (elCount.get(w.element) ?? 0) + (w.exotique ? 2 : 1));
-  const ammo = new Set(o.weapons.map((w) => w.munition));
-  const used = new Set<string>();
-  const elementalNames = new Set<string>();
-
-  const score = (m: Mod): ModPick & { score: number; elemental: boolean } => {
-    const f = fold(`${m.nom} ${m.description}`);
-    const raisons: string[] = [];
-    let s = BASE[m.nom] ?? 0;
-    if (RESIST.test(m.nom)) s -= 5;
-    // Un mod qui cite trois éléments ou plus n'est lié à aucun en particulier.
-    const named = Object.entries(ELEMENT_RE).filter(([, re]) => re.test(f)).map(([el]) => el);
-    const elemental = named.length > 0 && named.length < 3;
-    if (elemental) for (const [el, n] of elCount) if (named.includes(el)) { s += 2 + Math.min(n, 2); raisons.push(`armes ${el.toLowerCase()}`); }
-    if (o.doctrine && /siphon/.test(f) && ELEMENT_RE[o.doctrine]?.test(f)) { s += 1; }
-    if (/munitions lourdes/.test(f)) { if (ammo.has('Lourde')) { s += 7; raisons.push('arme lourde'); } else s -= 3; }
-    if (/munitions speciales/.test(f)) { if (ammo.has('Spéciale')) { s += 5; raisons.push('arme spéciale'); } else s -= 3; }
-    const hit = /^Résistance/.test(m.nom) ? [] : words.filter((w) => w.re.test(f));
-    if (hit.length) { s += hit.reduce((n, w) => n + Math.min(w.weight, 2), 0); raisons.push(...hit.map((w) => w.label)); }
-    if (!raisons.length && BASE[m.nom]) raisons.push('défense / polyvalent');
-    // Un mod qui nomme un élément absent du build ne sert à rien.
-    if (elemental && !named.some((el) => elCount.has(el))) s -= 6;
-    return { mod: m, raisons, score: s, elemental };
+export function modPlan(o: ModContext): ModPlan {
+  const { weapons, goals, focus } = o;
+  const words = new Set(o.words);
+  const exotic = weapons.find((w) => w.exotique) ?? null;
+  const best = (score: (w: ModWeapon) => number) => [...weapons].filter((w) => w.element && score(w) > 0).sort((a, b) => score(b) - score(a))[0] ?? null;
+  const cares = (w: ModWeapon) => (w.exotique ? 2 : 0);
+  /* L'arme que chaque famille de mods doit servir. */
+  const target: Record<string, { w: ModWeapon | null; pour: string }> = {
+    siphon: { w: best((w) => (w.munition === 'Principale' ? 3 : w.munition === 'Spéciale' ? 1 : 0) + cares(w) / 4), pour: 'nettoie les groupes' },
+    surcharge: { w: best((w) => 1 + cares(w) * 2 + (w.munition === 'Lourde' ? 2 : w.munition === 'Spéciale' ? 1 : 0)), pour: 'fait les gros dégâts' },
+    pillage: { w: best((w) => (w.munition === 'Principale' ? 0 : 1 + cares(w) + (w.munition === 'Lourde' ? 0.5 : 0))), pour: 'réserves plus vite pleines' },
+    generation: { w: best((w) => (w.munition === 'Principale' ? 0 : 1 + cares(w) + (w.munition === 'Lourde' ? 0.5 : 0))), pour: 'munitions plus fréquentes' },
+    ravitailleur: { w: best((w) => 1 + cares(w)), pour: 'rechargement plus court' },
+    dexterite: { w: best((w) => 1 + cares(w)), pour: "changement d'arme plus rapide" },
+    ciblage: { w: best((w) => 1 + cares(w)), pour: 'visée plus facile' },
+    visee: { w: best((w) => 1 + cares(w)), pour: 'moins de sursaut' },
+    etui: { w: best((w) => (w.munition === 'Principale' ? 0 : 1 + cares(w))), pour: 'se recharge dans son étui' },
   };
+  const share = (k: string) => (data.familles[k]?.[focus] ?? 0) / 10;
+  const resist = o.threat ? [o.threat] : ['Cryo-électrique', 'Solaire', 'Abyssal'];
 
-  // Stats des mods généraux : celles que le thème appelle, puis Santé et Armes.
-  const statRank = STATS.map((st) => ({ st, n: (focus.has(st.word) ? 10 : 0) + (words.find((w) => w.label === st.word)?.weight ?? 0) }))
-    .sort((a, b) => b.n - a.n);
-  const wanted = [...new Set([...statRank.filter((x) => x.n > 0).map((x) => x.st), STATS[5], STATS[4]])].slice(0, 3);
-  const generalFor = (i: number) => {
-    const st = wanted[[0, 0, 1, 1, 2][i] % wanted.length];
-    const mod = ARMOR_MODS.general.find((m) => m.nom === st.nom);
-    return mod ? { mod, raisons: [st === STATS[5] && !words.some((w) => w.label === 'soins') ? 'survie' : `stat ${st.label}`] } : null;
-  };
-
-  const armure = MOD_SLOTS.map(({ key, label }, i) => {
-    const ranked = ARMOR_MODS[key].map(score).filter((p) => p.score > 0).sort((a, b) => b.score - a.score);
-    const mods: ModPick[] = [];
-    for (const p of ranked) {
-      // Pas deux mods de la même famille (deux « Ciblage », deux « Siphon »…) sur la même pièce.
-      const family = p.mod.nom.split(' ')[0];
-      // Un seul mod lié à un élément par pièce, pour laisser la place aux munitions, à la défense et aux compétences.
-      if (mods.length >= 2 || used.has(p.mod.nom) || mods.some((m) => m.mod.nom.split(' ')[0] === family)) continue;
-      if (p.elemental && mods.some((m) => elementalNames.has(m.mod.nom)) && ranked.some((q) => !q.elemental && !used.has(q.mod.nom) && q !== p)) continue;
-      if (p.elemental) elementalNames.add(p.mod.nom);
-      mods.push({ mod: p.mod, raisons: p.raisons });
-      used.add(p.mod.nom);
+  /** Intérêt d'un mod pour ce build ; null : inutile ici. */
+  const rate = (m: Mod): { score: number; raisons: string[] } | null => {
+    if (m.fam === 'resistance') {
+      const el = m.el === 'Harmonique' ? o.superElement ?? '' : m.el!;
+      const at = resist.indexOf(el);
+      if (at < 0) return null;
+      return { score: (o.threat ? 9 : 5 - at * 0.6) + (m.el === 'Harmonique' ? 0.3 : 0), raisons: [o.threat ? "menace de l'activité" : 'élément courant en activité difficile'] };
     }
-    const general = generalFor(i);
-    return { slot: key, label, general, mods, cout: (general?.mod.cout ?? 0) + mods.reduce((n, m) => n + m.mod.cout, 0) };
+    if (m.fam) {
+      const t = target[m.fam];
+      const el = m.el === 'Harmonique' ? o.superElement : m.el;
+      if (!t?.w || t.w.element !== el) return null;
+      const small = m.el === 'Harmonique' ? 0.6 : 0;
+      return { score: share(m.fam) + small, raisons: [`${t.w.nom} : ${t.pour}`, ...(small ? ["version moins chère : même élément que ton Super"] : [])] };
+    }
+    let score = share(m.nom);
+    // Presque aucun créateur ne le porte dans ce style : pas un conseil pour débuter.
+    if (score < 0.4 && !(m.nom === 'Lames lumineuses' && exotic?.type === 'Épée')) return null;
+    const raisons: string[] = [];
+    const font = FONTS[m.nom];
+    if (font) {
+      const at = goals.indexOf(font);
+      if (at < 0) return null;
+      // La première stat atteint déjà le plafond avec les mods généraux.
+      score += [0, 3.5, 2.5][at];
+      raisons.push(`+20 en ${STATS[font].nom} tant qu'il reste de la charge d'armure`);
+    }
+    const needs = NEEDS[m.nom];
+    if (needs) {
+      const hits = needs.filter((k) => goals.includes(k));
+      if (!hits.includes(needs[0])) return null;
+      score += (goals[0] === needs[0] ? 3 : 1.2) + (hits.length > 1 ? 0.8 : 0);
+      raisons.push(hits.map((k) => STATS[k].nom.toLowerCase()).join(' et '));
+    }
+    if (/munitions lourdes/.test(fold(m.nom))) { const h = weapons.some((w) => w.munition === 'Lourde'); if (!h) return null; score += exotic?.munition === 'Lourde' && /^Détecteur/.test(m.nom) ? 4.5 : 0; raisons.push('arme lourde du build'); }
+    if (/munitions speciales/.test(fold(m.nom)) || m.nom === 'Coup de grâce spécial') { if (!weapons.some((w) => w.munition === 'Spéciale')) return null; score += exotic?.munition === 'Spéciale' && !/pour tous/.test(m.nom) ? 4 : 0; raisons.push('arme spéciale du build'); }
+    if (m.nom === 'Charge élémentaire') { const p = PICKUPS.filter((x) => words.has(x)); if (!p.length) return null; score += 3; raisons.push(p.join(', ')); }
+    if (m.nom === 'Rempart de proximité' || /^Coup de grâce (rempart|sain|bienveillant)/.test(m.nom)) { if (words.has('coups de grâce') && focus === 'melee') { score += 1.5; raisons.push('coups de grâce'); } }
+    if (m.nom === 'Lames lumineuses' && !weapons.some((w) => w.type === 'Épée')) return null;
+    if (m.nom === 'Lames lumineuses') { score += exotic?.type === 'Épée' ? 6 : 1; raisons.push('épée du build'); }
+    if (m.nom === 'Résistance aux dégâts de mêlée') { if (focus === 'melee' || CLOSE.includes(exotic?.type ?? '')) { score += 1.5; raisons.push('combat au contact'); } else return null; }
+    if (m.nom === 'Amortisseur de commotion') { score += 1; raisons.push('dégâts de zone, sources de la plupart des morts'); }
+    // Réservés aux builds bien précis, ou qui n'aident que les alliés.
+    if (/^(Surcharge de surbouclier|Amis puissants|Lumière rayonnante|Munitions (lourdes|spéciales) pour tous)$/.test(m.nom)) return null;
+    if (/^(Dynamo|Distribution|Attraction puissante|Faucheur)$/.test(m.nom)) { score += goals.includes('classe') ? 0.8 : 0; raisons.push('se déclenche avec la compétence de classe'); }
+    if (/^(Dilatation du temps|Unité par unité|Rechargé)$/.test(m.nom)) raisons.push("charge d'armure, pour les « Sources » et surcharges");
+    if (!raisons.length && score >= 1) raisons.push('présent dans beaucoup de builds de créateurs');
+    return score > 0.4 ? { score, raisons } : null;
+  };
+
+  /* Mod général : +10 dans la première stat, la même sur toutes les pièces (c'est elle qui doit atteindre 200). */
+  const generalOf = (stat: StatKey) => ARMOR_MODS.general.find((m) => m.cout === 3 && fold(m.nom).endsWith({ armes: 'arme', sante: 'sante', classe: 'classe', grenade: 'grenade', super: 'super', melee: 'melee' }[stat])) ?? null;
+
+  const armure = MOD_SLOTS.map(({ key, label }) => {
+    const mod = generalOf(goals[0]);
+    const general: ModPick | null = mod ? { mod, raisons: [`stat ${STATS[goals[0]].nom}`], n: 1 } : null;
+    const budget = PIECE_ENERGY - (general?.mod.cout ?? 0);
+    const rated = ARMOR_MODS[key].map((m) => ({ m, r: rate(m) })).filter((x): x is { m: Mod; r: { score: number; raisons: string[] } } => !!x.r).sort((a, b) => b.r.score - a.r.score);
+    // Une seule version par famille et par élément (la moins chère d'abord quand elles se valent).
+    const pool: typeof rated = [];
+    for (const x of rated) {
+      const same = pool.find((p) => x.m.fam && p.m.fam === x.m.fam && (x.m.el === 'Harmonique' ? o.superElement : x.m.el) === (p.m.el === 'Harmonique' ? o.superElement : p.m.el));
+      if (!same && pool.length < 11) pool.push(x);
+    }
+    // Meilleure combinaison de trois mods dans l'énergie restante.
+    let win: { picks: number[]; score: number; cost: number } = { picks: [], score: -1, cost: 0 };
+    const walk = (from: number, picks: number[], score: number, cost: number) => {
+      if (score > win.score + 1e-9 || (Math.abs(score - win.score) < 1e-9 && cost < win.cost)) win = { picks, score, cost };
+      if (picks.length === 3) return;
+      for (let i = from; i < pool.length; i++) {
+        const { m, r } = pool[i];
+        const copies = picks.filter((p) => p === i).length;
+        if ((copies && !second(m)) || copies > 1 || cost + m.cout > budget) continue;
+        const sameRole = picks.some((p) => p !== i && ORBS.has(pool[p].m.nom) && ORBS.has(m.nom)) ? 0.6 : 1;
+        walk(i, [...picks, i], score + r.score * (copies ? second(m) : 1) * sameRole, cost + m.cout);
+      }
+    };
+    walk(0, [], 0, 0);
+    const mods: ModPick[] = [];
+    for (const i of win.picks) {
+      const prev = mods.find((x) => x.mod === pool[i].m);
+      if (prev) prev.n++; else mods.push({ mod: pool[i].m, raisons: pool[i].r.raisons, n: 1 });
+    }
+    return { slot: key, label, general, mods, cout: (general?.mod.cout ?? 0) + win.cost };
   });
 
   const byName = (n: string) => WEAPON_MODS.find((m) => m.nom === n) ?? null;
@@ -126,13 +197,14 @@ export function modPlan(o: { weapons: ModWeapon[]; doctrine: string | null; word
     [/Glaive/, 'Recharge améliorée', 'recharge plus rapide'],
     [/./, 'Ajustement du ciblage', 'meilleure acquisition de cible'],
   ];
-  const armes = o.weapons.map((w) => {
+  const armes = weapons.map((w) => {
     if (w.exotique) return { arme: w.nom, type: w.type, mod: null, alt: null, raison: "les armes exotiques n'ont pas d'emplacement de mod d'arme" };
     const [, nom, raison] = TYPE_MOD.find(([re]) => re.test(w.type))!;
     return { arme: w.nom, type: w.type, mod: byName(nom), alt: w.champion ? byName("Charge d'étourdissement") : byName('Recharge améliorée'), raison };
   });
 
-  return { armure, armes, stats: wanted.map((s) => s.label) };
+  return { armure, armes, stats: goals.map((k) => STATS[k].nom) };
 }
 
 export const MODS_VERIFIED = data.verifie;
+export { EL_NAME as ELEMENT_PLURAL };

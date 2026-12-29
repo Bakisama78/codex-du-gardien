@@ -1,0 +1,30 @@
+// Stats à pousser en premier pour les exotiques qu'aucun créateur relevé n'utilise et que le calcul automatique lit mal.
+// slug | ce qui fait les dégâts (arme, melee, grenade, super, classe) | trois stats, dans l'ordre
+// Titan
+berceau-du-phenix | melee | melee grenade classe
+bouclier-dantee | classe | classe armes grenade
+heaume-de-splendeur-de-loreley | classe | classe super armes
+masque-du-silencieux | grenade | grenade melee classe
+mk-44-ecartez-vous | classe | classe armes melee
+remparts-de-citan | classe | classe armes grenade
+ursa-furiosa | super | super grenade armes
+// Chasseur
+etreinte-dathrys | melee | melee armes classe
+facade-de-cyrtarachne | grenade | grenade armes classe
+g1vr-ee5 | grenade | grenade classe melee
+les-bombardiers | classe | classe armes grenade
+traqueur-dennemi | arme | armes grenade melee
+// Arcaniste
+bras-de-ronces | classe | classe grenade armes
+brasse-soleil | grenade | grenade melee super
+couronne-des-tempetes | grenade | grenade melee super
+eperon-prometheen | classe | classe armes super
+etoile-solaire-dechue | grenade | grenade melee super
+eunoia | classe | classe grenade super
+filaments-secants | classe | classe armes grenade
+oeil-dun-autre-monde | grenade | grenade melee classe
+poignee-necrotique | melee | melee armes grenade
+vision-du-guide | grenade | grenade super classe
+// Vus chez un ou deux créateurs seulement : l'exotique repose sur la Barricade.
+givre-z | classe | classe melee super
+manteau-de-glace | melee | melee super classe

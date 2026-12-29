@@ -1,0 +1,287 @@
+// Attributs d'armes légendaires, suite (E à R).
+
+# Explosive Head
+arme | Dégâts au corps d'un arc | +15 % | la moitié du tir explose, sur 3 m
+
+# Explosive Light
+arme | Dégâts du tir suivant un orbe | +60 % (lance-grenades), +25 % (lance-roquettes) | 6 charges
+
+# Explosive Payload
+arme | Dégâts au corps | +15 % | la moitié du tir explose, sur 3 m
+
+# Eye of the Storm
+man | Maniement et précision quand ton bouclier baisse | jusqu'à +30 |
+
+# Feeding Frenzy
+man | Rechargement par frags rapides | +10 à 100 | 5 cumuls, 3,5 s
+
+# Field Prep
+man | Rechargement accroupi | +50 | production de munitions +20
+
+# Firefly
+dgt | Explosion solaire sur frag de précision | 104 | sur 6,5 m ; rechargement +50
+
+# Firing Line
+arme | Dégâts de précision près de 2 alliés | +20 % | à moins de 15 m
+
+# Firmly Planted
+man | Stabilité et maniement accroupi | +20 et +30 |
+
+# Flash Counter
+dgt | Onde désorientante en parant à l'épée | 110 | toutes les 2,5 s
+
+# Focused Fury
+arme | Dégâts de l'arme après 35 % du chargeur en tirs de précision | +25 % | 10,5 s
+
+# Fourth Time's The Charm
+mun | Munitions rendues par 4 tirs de précision rapides | +2 |
+
+# Fragile Focus
+man | Portée tant que ton bouclier tient | +20 |
+
+# Frenzy
+arme | Dégâts de l'arme en combat continu | +15 % | après 12 s ; maniement et rechargement +100
+
+# Full Auto Trigger System
+man | Cadence du fusil à pompe en tir maintenu | +11 % |
+
+# Full Choke
+man | Dispersion en visant | −5 % | dégâts de précision −7,3 %
+
+# Full Court
+arme | Dégâts d'explosion selon la distance | jusqu'à +35 % | après 1,1 s de vol
+
+# Gear Shift
+arme | Dégâts de l'arme en rechargeant après un frag ou sous Amplificateur | +15 / 20 / 25 / 30 / 35 % | 5 cumuls, 15 s
+
+# Genesis
+mun | Munitions rendues en touchant un bouclier du même élément | +1 par touche | recharge en le brisant
+
+# Golden Tricorn
+arme | Dégâts de l'arme sur un frag | +15 % | 7 s
+arme | Avec ensuite un frag à la grenade ou à la mêlée du même élément | +50 % | 10,5 s
+
+# Grave Robber
+effet | Une mêlée chargée recharge l'arme | 100 % | toutes les 3 s
+
+# Gutshot Straight
+arme | Dégâts au corps en visant | +20 % | +10 % pour fusil à impulsion, pistolet, pistolet-mitrailleur et fusil à rayon
+
+# Harmony
+arme | Dégâts de l'arme après un frag avec une autre arme | +20 % | 7 s
+
+# Hatchling
+effet | Brindille sur frag de précision ou 3 frags rapides | 1 |
+
+# Headseeker
+arme | Dégâts de précision après une touche au corps | +6 à 10 % | 0,55 s
+
+# Headstone
+effet | Cristal de stase sur frag de précision | 1 | toutes les 4,5 s
+
+# Heal Clip
+soin | Soin ×2 en rechargeant après un frag | 120 PV | Soin ×1 aux alliés à moins de 15 m
+
+# Heating Up
+man | Stabilité et recul par frag | +15 puis +30 | 2 cumuls, 5,5 s
+
+# High Ground
+arme | Dégâts de l'arme par frag, ou en tirant de plus haut | +10 / 17,5 / 25 % | 7 s
+
+# High-Impact Reserves
+arme | Dégâts de l'arme sous la moitié du chargeur | +12 à 25,6 % | plus le chargeur est vide, plus c'est fort
+
+# Hip-Fire Grip
+man | Précision à la hanche | stabilité +30 | dispersion −30 %
+
+# Immovable Object
+man | Énergie de glaive par touche en bloquant immobile | +90 % |
+
+# Impact Casing
+arme | Dégâts d'impact des roquettes | +10 % |
+
+# Impromptu Ammunition
+mun | Progression vers les briques sur un frag | +15 % spéciales, +10 % lourdes | 5 s
+
+# Impulse Amplifier
+man | Vitesse du projectile et rechargement | +15 % et +20 |
+
+# Incandescent
+effet | Blessures solaires autour de la cible éliminée | 30, 40 pour une cible majeure et plus | sur 4 m, 8 m
+
+# Invisible Hand
+man | Stabilité après des tirs ratés | +20 | 2,5 s
+
+# Iron Gaze
+man | Aide à la visée | +20 | portée −20
+
+# Iron Grip
+man | Stabilité | +20 | rechargement −20
+
+# Iron Reach
+man | Portée | +20 | stabilité −20
+
+# Jolting Feedback
+effet | Secousse par touches rapides | 3 à 18 touches selon l'arme | moins sous Amplificateur
+
+# Keep Away
+man | Portée et rechargement sans ennemi à 15 m | +10 et +30 |
+
+# Kickstart
+arme | Dégâts de l'arme en glissant après un sprint | +15 % | 1,3 s ; charge 15 % plus rapide
+
+# Kill Clip
+arme | Dégâts de l'arme en rechargeant après un frag | +25 % | 5 s
+
+# Killing Tally
+arme | Dégâts de l'arme par frag, jusqu'au rechargement | +10 / 20 / 30 % |
+
+# Killing Wind
+man | Maniement et portée sur un frag | +50 et +15 | 5,5 s ; mobilité +50
+
+# Kinetic Tremors
+dgt | 3 ondes cinétiques par touches répétées | 3 × 90 | sur 6 m, +33 % sur mini-boss et boss ; 3 à 14 touches
+
+# Lasting Impression
+arme | Dégâts d'explosion des roquettes retardées | +35 % | explosent après 3 s
+
+# Lead from Gold
+mun | Munitions spéciales par brique lourde | 25 % de la réserve |
+
+# Lead from Light
+mun | Progression vers les briques spéciales après un orbe | +25 % | 5 frags
+
+# Light Touch
+man | Maniement et rechargement sous Amplificateur, Radiance ou Dévoration | +30 |
+
+# Lone Wolf
+man | Aide à la visée et vitesse de visée | +5, +10 si aucun allié à 15 m |
+
+# Loose Change
+man | Rechargement en infligeant un effet élémentaire | +50 | 9 s ; aide à la visée +20
+
+# Lucky Shot
+mun | Munitions rendues par tir de précision | +1 | 7 s, après un frag de précision et un rechargement
+
+# Magnificent Howl
+arme | Dégâts des tirs suivant un rechargement | +50 % | un tir par frag de précision, 10 max
+
+# Master of Arms
+arme | Dégâts de l'arme par frag avec n'importe quelle arme | +15 puis 25 % | 7 s puis 4 s
+
+# Mega Kill Clip
+arme | Dégâts de l'arme en rechargeant après des frags | +40 % | 2 s plus 2 s par frag, 17 s max
+
+# Meganeura
+dgt | Explosion sur frag de précision | 378 / 530 / 634 | 3 cumuls de tirs de précision ; arme principale
+
+# Melee Momentum
+man | Énergie de glaive par frag de mêlée | +17 à 50 % |
+
+# Moving Target
+man | Aide à la visée en visant | +10 |
+
+# Mulligan
+mun | Chance de récupérer un tir raté | 35 % | 20 % pour les armes spéciales et lourdes
+
+# Multikill Clip
+arme | Dégâts de l'arme en rechargeant après des frags | +16,7 / 33,3 / 50 % | 1, 2 ou 3 frags ; 5 s
+
+# No Distractions
+man | Résistance au sursaut en visant | 35 % | après 1 s
+
+# Offhand Strike
+man | Précision à la hanche sur un frag | dispersion −80 % | 7 s
+
+# One For All
+arme | Dégâts de l'arme après avoir touché 3 ennemis | +35 % | 10 s
+
+# One-Two Punch
+melee | Dégâts du coup de mêlée suivant un tir complet | +150 % (fusil à pompe), +75 % (revolver) | dans les 3 s, 12 plombs
+
+# Onslaught
+man | Cadence par frag | +20 / 40 / 60 % | 3 cumuls, 4,5 s
+
+# Opening Shot
+man | Portée et aide à la visée du premier tir | +25 et +20 | la moitié pour une arme spéciale
+
+# Osmosis
+effet | La grenade recharge la moitié de l'arme et change son élément | 50 % |
+
+# Outlaw
+man | Rechargement sur frag de précision | +70 | 5 s
+
+# Overclocked Heatsink
+arme | Dégâts de l'arme à chaleur | +2 % | refroidissement −10
+
+# Overflow
+mun | Chargeur en ramassant une brique spéciale ou lourde | +100 % | le double de la taille normale
+
+# Paracausal Affinity
+arme | Dégâts de l'arme après un frag du même alignement | +20 % | 7 s ; Lumière ou Ténèbres
+
+# Perfect Float
+man | Efficacité aérienne en combat continu | +30 | 10 s ; sursaut −35 %
+
+# Permeability
+effet | La compétence de classe recharge la moitié de l'arme et change son élément | 50 % |
+
+# Perpetual Motion
+man | Stabilité, maniement et rechargement en mouvement | +10 puis +20 | après 2 s puis 10 s
+
+# Physic
+effet | L'arme de soutien donne le bonus de son élément | 5 s |
+
+# Precision Instrument
+arme | Dégâts de précision par touche | +4 à 25 % | 6 cumuls
+
+# Proximity Power
+stat | Mêlée par frag près d'un ennemi | +15 par cumul, +45 max | 10 s
+
+# Pugilist
+emel | Énergie de mêlée par frag | +10 % | 20 % pour fusil à fusion, à pompe, sniper et glaive
+
+# Pulse Monitor
+effet | Recharge l'arme quand le bouclier tombe à 30 % | 100 % | maniement +50
+
+# Quickdraw
+man | Maniement en sortant l'arme | +100 | 1 s
+
+# Rampage
+arme | Dégâts de l'arme par frag | +11 / 22 / 33 % | 3 cumuls, 4,5 s
+
+# Rangefinder
+man | Zoom et portée | +10 % et +10 |
+
+# Rapid Hit
+man | Rechargement et stabilité par tir de précision | jusqu'à +60 et +25 | 5 cumuls, 2 s
+
+# Reaper's Tithe
+arme | Dégâts de l'arme après des frags simultanés | +20 / 30 / 40 % | 2, 3 ou 4 ennemis ; 15 s
+
+# Reciprocity
+soin | Santé rendue en soignant un allié à l'arme de soutien | 3 PV par tir |
+
+# Recombination
+arme | Dégâts du tir suivant, par frag élémentaire | +10 % par cumul, +100 % max | +50 % max sur les autres types d'armes
+
+# Reconstruction
+effet | Recharge l'arme toute seule | 25 % toutes les 6 s | jusqu'au double du chargeur
+
+# Recycled Energy
+eall | Énergie de la compétence la moins chargée en rechargeant après des frags | 5,7 à 20 % | 1 à 5 frags
+
+# Redirection
+arme | Dégâts contre les cibles majeures et plus | +33 % par cumul, +100 % max | 2 cumuls par touche sur un ennemi mineur
+
+# Relentless Strikes
+mun | Munition d'épée par 3 coups chargés | +1 |
+
+# Replenishing Aegis
+effet | Bloquer au glaive recharge l'arme | 10 % | toutes les 1,8 s
+
+# Repulsor Brace
+soin | Surbouclier abyssal sur frag d'une cible affectée par un effet abyssal | 45 PV | 8 s
+
+# Reservoir Burst
+arme | Dégâts de l'arme chargeur plein | +30 % | un frag explose

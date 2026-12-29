@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { artifactAdviceFor, canAdd, loadoutFor, MAX_TOTAL, placeInSlots, SLOT_MAX_TIER, type Artifact, type ArtifactMod } from '../lib/artifact';
 import { ELEMENT_COLORS } from '../lib/exotics';
+import { ArtifactBuffs } from './BuffList';
 
 const color = (e: string) => ELEMENT_COLORS[e] ?? '#C9B8FF';
 const stars = (n: number) => '★'.repeat(n + 1);
@@ -10,9 +11,12 @@ const keyOf = (tier: number, m: ArtifactMod) => `${tier}:${m.nomEn}`;
  * Grille de l'artefact comme en jeu : 3 rangées de 7 attributs (★ en bas, ★★★ en haut)
  * et 7 emplacements : 1-2 pour ★, 3-5 pour ★ ou ★★, 6-7 pour tous. Cliquer un attribut l'active ou le retire.
  */
-export function ArtifactGrid({ artifact, element }: { artifact: Artifact; element: string | null }) {
+export function ArtifactGrid({ artifact, element, montrer }: { artifact: Artifact; element: string | null; /** Attribut (nom anglais) à montrer en arrivant. */ montrer?: string | null }) {
   const [chosen, setChosen] = useState<string[]>([]);
-  const [focus, setFocus] = useState<{ tier: number; mod: ArtifactMod } | null>(null);
+  const [focus, setFocus] = useState<{ tier: number; mod: ArtifactMod } | null>(() => {
+    const tier = montrer ? artifact.colonnes.findIndex((c) => c.mods.some((m) => m.nomEn === montrer)) : -1;
+    return tier < 0 ? null : { tier, mod: artifact.colonnes[tier].mods.find((m) => m.nomEn === montrer)! };
+  });
   const [message, setMessage] = useState('');
 
   const tiersOf = (keys: string[]) => keys.map((k) => Number(k.split(':')[0]));
@@ -77,7 +81,7 @@ export function ArtifactGrid({ artifact, element }: { artifact: Artifact; elemen
                     <li key={m.nomEn}>
                       <button type="button" onClick={() => toggle(tier, m)} onMouseEnter={() => setFocus({ tier, mod: m })} onFocus={() => setFocus({ tier, mod: m })}
                         aria-pressed={on} aria-label={`${m.nom} (palier ${stars(tier)})`} title={m.nom}
-                        className={`relative aspect-square w-full rounded border transition-[opacity,border-color] ${on ? 'border-gold ring-2 ring-gold/60' : 'border-[#3fb7c4]/50 hover:border-[#7fe3ec]'} ${dim(m) && !on ? 'opacity-30' : ''}`}>
+                        className={`relative aspect-square w-full rounded border transition-[opacity,border-color] ${on ? 'border-gold ring-2 ring-gold/60' : focus?.mod.nomEn === m.nomEn ? 'border-[#7fe3ec] ring-2 ring-[#7fe3ec]/50' : 'border-[#3fb7c4]/50 hover:border-[#7fe3ec]'} ${dim(m) && !on ? 'opacity-30' : ''}`}>
                         {m.icon && <img src={m.icon} alt="" className="h-full w-full rounded" />}
                       </button>
                     </li>
@@ -107,6 +111,7 @@ export function ArtifactGrid({ artifact, element }: { artifact: Artifact; elemen
               </div>
             </div>
             <p className="text-sm text-ink-2">{focus.mod.description}</p>
+            <ArtifactBuffs nomEn={focus.mod.nomEn} />
             {(focus.mod.elements.length > 0 || focus.mod.armes.length > 0) && (
               <p className="flex flex-wrap gap-1.5 text-xs">
                 {focus.mod.elements.map((e) => <span key={e} className="rounded-full border px-1.5" style={{ borderColor: `${color(e)}80`, color: color(e) }}>{e}</span>)}

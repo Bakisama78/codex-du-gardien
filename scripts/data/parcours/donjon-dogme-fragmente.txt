@@ -1,0 +1,107 @@
+# Guide du donjon Dogme fragmenté.
+intro La Pyramide de Rhulk, dans le Monde du trône. Un donjon d'énigmes : des glyphes à reconnaître, des rayons de lumière à diriger et des roues à tourner.
+prep Une salle derrière la première bannière montre tous les glyphes : approche-toi d'un glyphe et son nom s'affiche. Prends deux minutes, tu y gagneras une heure.
+prep Rayon de lumière : pars toujours de la cible et remonte vers la source. Place toutes les lentilles avant d'allumer.
+prep Une lentille déjà allumée casse au troisième quart de tour. Éteinte, tu peux la tourner autant que tu veux.
+prep Les lentilles se ramassent sur les gros ennemis marqués « porteur de lentille ».
+source Vaexil, guide vérifié en août 2026 | https://vaexil.tv/destiny2/guides/dungeons/sundered-doctrine
+source Next Stage, en français | https://www.next-stage.fr/2026/10/destiny-2-dogme-fragmente-donjon-guide-butin-foreuse-finale.html
+source Total Apex, guide 2026 | https://totalapexentertainment.com/destiny-2-sd-guide/
+source Destinypedia | https://www.destinypedia.com/Sundered_Doctrine
+video 9XL4qKfaaTc
+video bN1kVAGUGfw | en
+
+## chemin | L'entrée cachée | Opening route
+but Entrer dans la Pyramide et rejoindre l'Énigme.
+- Avance, tourne à gauche, passe devant le camp de recherche et traverse le pont.
+- La grande porte est fermée : grimpe sur sa gauche et passe par l'ouverture.
+- Tue les Subjugueurs. Au fond à droite, monte sur le bloc qui descend.
+- En bas, deux lumières rouges sur le mur du fond : une petite cascade cache un passage. Laisse-toi tomber.
+- Avant de lancer le combat, va voir la salle des glyphes.
+
+## affrontement | L'Énigme | Solve the Riddle
+but Trouver les glyphes qui manquent dans une phrase et y envoyer un rayon.
+role Un joueur lit et annonce, un joueur pose les lentilles, un joueur nettoie et tue le Porte-vérité.
+- Une phrase de trois glyphes s'affiche au centre, avec un trou.
+- Tue le Porte-vérité, un Faucheur marqué : il montre le glyphe qui manque.
+- Cherche ce glyphe dans une des quatre salles autour.
+- Trace le chemin de la cible jusqu'à une des trois sources du centre. Pose les lentilles, tourne-les, vérifie, puis allume.
+- Première manche : un glyphe. Deuxième : deux. Troisième : trois, donc un rayon par source.
+mort Mauvaise cible ? Un Tourmenteur arrive. Tuez-le d'abord, puis reprenez l'énigme.
+astuce Quelques vérités de l'histoire du jeu : le Gardien vénère le Voyageur, la Ruche vénère le Ver, la Pyramide donne les Ténèbres. En cas de doute, tue le Porte-vérité.
+schema dogme-rayon
+video QfjsnnrvLqA
+
+## chemin | Le labyrinthe et les boules à pointes | First traversal
+but Rejoindre la Serrure zoétique.
+- Le passage s'ouvre sous le coffre. Traverse le labyrinthe jusqu'à une grande salle, puis sors par la porte de droite.
+- Laisse-toi glisser dans le long puits en pente.
+- Couloir aux boules à pointes : regarde un passage complet, puis avance de niche en niche.
+- Au bout, une porte montre deux glyphes. Tourne les deux roues pour les afficher : c'est l'entraînement du combat suivant.
+
+## coffre | Les trois prismes du labyrinthe | Premier coffre
+ou Dans le labyrinthe, juste après l'Énigme.
+- Prends la première à gauche, puis encore à gauche. Descends l'escalier et tire sur le prisme de gauche.
+- Remonte, va tout droit jusqu'au bout et tire sur le deuxième prisme, à droite.
+- Avance, laisse-toi tomber et accroupis-toi pour passer.
+- Tourne à droite, prends la deuxième à gauche, la première à droite, puis deux fois à gauche. Troisième prisme, à gauche.
+- Reviens au milieu : une porte s'est ouverte sur le coffre.
+video fbC54p2FCxo
+
+## affrontement | La Serrure zoétique | Zoetic Lockset
+but Régler quatre roues pour que les Vigies lisent trois fois « Arrêter », puis « Frag ».
+role Un joueur annonce la prochaine lecture, un joueur tourne les roues, un joueur nettoie.
+- Quatre Vigies, une par roue. Chacune lit le glyphe de sa roue, et l'effet se produit.
+- Arrêter : pas de renforts. Ruche : deux Ogres. Connaissance : des Prêtresses qui donnent des éclats. Communier : des projectiles qui te suivent. Frag : les dégâts commencent.
+- Tue une Prêtresse et ramasse son éclat. Un éclat avance la roue d'un cran, deux de deux crans, trois de trois crans.
+- La roue tourne dans le mauvais sens ? Tire sur le prisme au-dessus pour l'inverser.
+- Les glyphes lus se verrouillent sur le grand panneau, de droite à gauche. Vise Arrêter, Arrêter, Arrêter, puis Frag.
+dps Les quatre Vigies partagent la même barre de vie. Tire sur celle dont l'œil est ouvert et change dès qu'elle se ferme.
+solo Ne pense qu'à la prochaine lecture. Trois « Arrêter » de suite te laissent respirer.
+schema dogme-serrure
+
+## chemin | Le squelette du ver | Second traversal
+but Ouvrir la sortie et rejoindre Kerrev.
+- Une Vigie morte devient une boule : pousse-la dans le trou près du coffre pour ouvrir la porte.
+- Avance dans les salles aux ossements de vers géants.
+- Salle aux deux cibles, Ver et Entrer : deux rayons à diriger, un pour chacune.
+- Porte à tirer : elle ne reste pas ouverte. Tire dessus et passez vite.
+- Monte, retourne-toi vers la porte et saute dans l'ouverture du haut.
+
+## effigie | Sur le crâne du ver | Raider's Effigy
+ou Après la Serrure zoétique, sur la tête du squelette de ver couché, avant la salle aux deux rayons.
+video xVffqKD12cY
+
+## coffre | La bouche du ver debout | Deuxième coffre
+ou Dans la salle aux deux cibles, Ver et Entrer.
+- Grimpe sur la plateforme du centre.
+- Passe sur le petit rebord du haut, à droite depuis l'entrée.
+- Entre dans la bouche du squelette de ver dressé.
+video fbC54p2FCxo
+
+## affrontement | Kerrev, l'Illisible | Kerrev, the Erased
+but Éclairer les trois glyphes du mensonge et laisser dans le noir ceux de la vérité.
+role Un joueur lit le grand panneau et active la console, un joueur dans la salle de gauche, un joueur dans celle de droite.
+- Le panneau montre deux colonnes de trois glyphes : une vérité et un mensonge.
+- Tue le Porte-vérité, dans la salle de gauche ou de droite : le glyphe qu'il montre appartient à la vérité.
+- Dans chaque salle, tue un Psion de Filobscur (Weaver) pour avoir un bonus de quelques secondes, puis casse les liens de Filobscur qui bloquent les lentilles.
+- Salle de gauche : Témoin, Ruche, Gardien, Pyramide, Voyageur. Salle de droite : Ver, Savathûn, Ténèbres, Lumière.
+- Au centre : Vénérer, Frag, Boire. À l'étage du dessous : Arrêter. Pour « Donner », regarde aux deux endroits.
+- Vérifiez les six glyphes à voix haute : le mensonge tout allumé, la vérité toute éteinte.
+- Tous derrière un gros pilier, puis activez la console. Une onde brûle la salle.
+dps Le bouclier de Kerrev tombe. Reste près d'un abri : il attire et suspend. Une seconde brûlure arrive à la fin, retourne derrière un pilier.
+schema dogme-verite
+
+## bonus | Le Labyrinthe submergé | Drowning Labyrinth
+but La quête secrète : neuf vers cachés, trois codes, puis le choix de ton équipement et le catalyseur de la Foreuse finale.
+- Termine le donjon une fois et prends la quête auprès d'Ikora. Les codes s'entrent au camp de recherche, au début.
+- Chaque série se fait dans l'ordre : trois vers, un code, un objectif caché, puis Kerrev dans la même partie.
+- Vers 1 : sous le pont du camp, escalier de droite, Spectre sorti. Vers 2 : grande salle après le labyrinthe, porte à tirer du côté opposé à la sortie. Vers 3 : salle aux deux cibles, ouverture à côté de la cible Ver.
+- Code 1 : Témoin, Donner, Ténèbres. Objectif : dans la grande salle, tue les Vigies et dépose la connaissance au fond.
+- Vers 4 : avant l'Énigme, mur de côté de la première descente rouge. Vers 5 : long puits en pente, rebord à droite près de la sortie. Vers 6 : première salle au ver géant, porte à tirer deux étages plus haut.
+- Code 2 : Ruche, Chagrin, Ver. Objectif : dans la salle du ver géant, porte le ver explosif jusqu'au mur derrière la dernière Vigie.
+- Vers 7 : salle inondée avant la cascade, mur à droite. Vers 8 : couloir aux boules, tout en haut au fond. Vers 9 : salle après les deux rayons, une plaque différente des autres au bord.
+- Code 3 : Gardien, Connaissance, Flotte. Objectif : une dernière énigme de rayon dans la grande salle.
+- Reste après la mort de Kerrev : une chambre s'ouvre derrière le coffre.
+note Le catalyseur ne tombe que si tu as déjà la Foreuse finale.
+video qhpFPlZbZcs

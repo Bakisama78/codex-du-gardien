@@ -1,28 +1,41 @@
 import { useMemo, useRef, useState, useEffect } from 'react';
-import { Link, useNavigate } from 'react-router';
+import { Link } from 'react-router';
 import { altText, CLASSES, classLabel, coverPiece, fold, PIECES, pieceLabel, type ClassKey } from '../lib/data';
-import { ARMORS, ELEMENT_COLORS, ELEMENTS, elementIn, WEAPON_SLOTS, sortieLabel, suggestCombo, WEAPON_TYPES, WEAPONS, type ExoticArmor, type ExoticWeapon } from '../lib/exotics';
-import { ACTIVITIES, DOCTRINES, quizResult, STYLES, type ActivityKey, type Doctrine, type Pick, type QuizAnswers, type StyleKey } from '../lib/quiz';
+import { ARMORS, ELEMENT_COLORS, ELEMENTS, elementIn, WEAPON_SLOTS, sortieLabel, WEAPON_TYPES, WEAPONS, type ExoticArmor, type ExoticWeapon } from '../lib/exotics';
+import { ACTIVITIES, DOCTRINES, quizPriority, quizResult, STYLES, type ActivityKey, type Doctrine, type Pick, type QuizAnswers, type StyleKey } from '../lib/quiz';
 import { loadoutFor } from '../lib/artifact';
 import { availabilityOf, STATUS_COLOR } from '../lib/availability';
-import { EMPTY_SLOTS, useDraft, useGuardian, useOwnedExotics } from '../hooks/useStore';
+import { useGuardian, useOwnedExotics } from '../hooks/useStore';
+import type { ActivityChoice } from '../hooks/useActivity';
 import { useLocalStorage } from '../hooks/useLocalStorage';
-import { PageHeader } from '../components/Layout';
+import { PageHeader } from '../components/PageHeader';
 import { ArmorImage } from '../components/ArmorImage';
 import { LegendaryList } from '../components/BuildBits';
 import { FamilyBadge } from '../components/Badges';
 import { Icon } from '../components/Icon';
 import { DoctrinePlan } from '../components/DoctrinePlan';
-import { buildSynergy } from '../lib/synergy';
+import { buildSynergy, loadoutOf } from '../lib/synergy';
+import { priorityOf } from '../lib/stats';
+import { ActivityPrep } from '../components/ActivityPrep';
 import { ModsPlan } from '../components/ModsPlan';
+import { Partie, Sommaire } from '../components/Sommaire';
+import { StatsPlan } from '../components/StatsPlan';
 import { ChampionPlan, FarmFilter } from '../components/ChampionPlan';
 import { FARM_FILTERS, type FarmKey } from '../lib/championPlan';
 import { legendaryWeapons } from '../lib/legendaries';
+import { ExoticHighlights } from '../components/BuffList';
 
 interface Draft { classe: ClassKey | null; doctrine: Doctrine | null; activite: ActivityKey | null; style: StyleKey | null; arme: string | null | undefined }
 const EMPTY: Draft = { classe: null, doctrine: null, activite: null, style: null, arme: undefined };
 const STEPS = ['Classe', 'Doctrine', 'Activité', 'Style', "Type d'arme", 'Tes exotiques'] as const;
 const DOCTRINE_COLOR: Record<string, string> = { ...ELEMENT_COLORS, Prismatique: '#F2A6E8' };
+/** Activité préparée par défaut selon la réponse au questionnaire (le joueur peut en changer). */
+const QUIZ_ACTIVITY: Record<ActivityKey, ActivityChoice> = {
+  decouverte: { kind: 'mission', tier: 'entrainement', mission: null },
+  pve: { kind: 'nuit-noire', tier: 'grand-maitre', mission: null },
+  raid: { kind: 'raid', tier: 'normal', mission: null },
+  pvp: { kind: 'mission', tier: 'normal', mission: null },
+};
 
 /** Questionnaire « Guide pour les nuls » : quelques questions, puis un build complet et où trouver chaque pièce. */
 export function QuizPage() {
@@ -47,8 +60,8 @@ export function QuizPage() {
 
   return (
     <div className="mx-auto max-w-[900px] px-4 py-8 sm:px-6 sm:py-10">
-      <PageHeader eyebrow="Guide pour les nuls" title="Ton build en 6 questions">
-        Réponds à quelques questions : on te propose les exotiques, les armes et armures légendaires et l'artefact qui vont ensemble, et surtout où les trouver.
+      <PageHeader title="Guide pour les nuls">
+        Six questions, et tu as ton build : les exotiques, les armes, les armures et l'artefact qui vont ensemble, et surtout où les trouver.
       </PageHeader>
 
       <ol className="mb-6 flex flex-wrap gap-1.5" aria-label="Étapes">
@@ -204,9 +217,6 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
   const { owned } = useOwnedExotics();
   const ans: QuizAnswers = { classe: draft.classe!, doctrine: draft.doctrine!, activite: draft.activite!, style: draft.style!, arme: draft.arme ?? null, possedes: owned };
   const r = useMemo(() => quizResult(ans), [JSON.stringify(ans)]); // eslint-disable-line react-hooks/exhaustive-deps
-  const [, setBuilder] = useDraft();
-  const navigate = useNavigate();
-  const combo = r.armure ? suggestCombo(r.sets.map((s) => ({ set: s.set, score: 1, reasons: [] })), { armor: r.armure.item, score: 1, reasons: [], element: null }) : null;
   const cls = ans.classe;
   const style = STYLES.find((s) => s.key === ans.style)!;
   const act = ACTIVITIES.find((a) => a.key === ans.activite)!;
@@ -219,20 +229,15 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
     : legendaryWeapons({ types: [], element: r.element, only: farmCats, limit: 40 }).filter((l) => l.type !== exoType).slice(0, 6));
   // Doctrine et artefact choisis ensemble (cohérents l'un avec l'autre).
   const docText = [style.label, style.hint, r.armure ? `${r.armure.item.perk.nom} ${r.armure.item.perk.description}` : '', ...(r.armeExo?.item.perks ?? []).map((p) => `${p.nom} ${p.description}`)].join(' ');
-  const syn = buildSynergy({ classe: cls, element: ans.doctrine, text: docText, why: 'la doctrine que tu as choisie', weapon: { element: r.armeExo?.item.element ?? null, type: ans.arme ?? r.armeExo?.item.type ?? '' }, exotic: r.armeExo?.item ?? null, types: ans.arme ? [ans.arme] : [], farm });
+  // Le style choisi donne la première stat ; l'armure exotique complète si les créateurs la jouent dans ce style.
+  const priority = quizPriority(ans.style, r.armure ? priorityOf('armure', r.armure.item.slug) : null);
+  const syn = buildSynergy({ classe: cls, element: ans.doctrine, text: docText, why: 'la doctrine que tu as choisie', weapon: { element: r.armeExo?.item.element ?? null, type: ans.arme ?? r.armeExo?.item.type ?? '' }, exotic: r.armeExo?.item ?? null, types: ans.arme ? [ans.arme] : [], farm, priority });
   const artefact = syn.advice[0]?.score ? syn.advice[0] : r.artefact;
-
-  const openBuilder = () => {
-    if (!combo) return;
-    setBuilder({ classe: cls, slots: { ...EMPTY_SLOTS, ...combo.slots }, exotique: r.armure?.item.slug ?? null, arme: r.armeExo?.item.slug ?? null });
-    navigate('/builder');
-  };
 
   return (
     <div className="flex flex-col gap-8">
       <div className="flex flex-col gap-2">
-        <p className="label text-gold">Guide pour les nuls · ton build</p>
-        <h1 ref={headingRef} tabIndex={-1} className="text-4xl leading-none font-bold outline-none sm:text-5xl">{classLabel(cls)} {ans.doctrine}</h1>
+        <h1 ref={headingRef} tabIndex={-1} className="text-5xl leading-none font-bold outline-none sm:text-6xl">Ton build : {classLabel(cls)} {ans.doctrine}</h1>
         <p className="flex flex-wrap gap-2 text-sm text-ink-2">
           {[
             { t: act.label, s: 2 }, { t: style.label, s: 3 }, { t: ans.arme ?? "Type d'arme : peu importe", s: 4 }, { t: `${owned.length} exotique${owned.length > 1 ? 's' : ''} coché${owned.length > 1 ? 's' : ''}`, s: 5 },
@@ -243,9 +248,11 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
         </p>
       </div>
 
+      <Sommaire parties={[['exotiques', 'Exotiques'], ['doctrine', 'Doctrine'], ['artefact', 'Artefact'], ['armes', 'Armes légendaires'], ['champions', 'Champions'], ['armures', 'Armures'], ['stats', 'Stats'], ['mods', 'Mods'], ['activite', 'Selon l\'activité']]} />
+
       {/* Exotiques */}
-      <section aria-labelledby="res-exo" className="flex flex-col gap-3">
-        <h2 id="res-exo" className="text-3xl font-bold">1. Tes exotiques</h2>
+      <section id="exotiques" tabIndex={-1} aria-labelledby="res-exo" className="partie flex flex-col gap-3 outline-none">
+        <h2 id="res-exo" className="text-3xl font-bold">Tes exotiques</h2>
         <div className="grid gap-3 md:grid-cols-2">
           <ExoCard title="Armure exotique" pick={r.armure} kind="armure" />
           <ExoCard title="Arme exotique" pick={r.armeExo} kind="arme" />
@@ -272,8 +279,8 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
       </section>
 
       {/* Doctrine */}
-      <section aria-labelledby="res-doc" className="flex flex-col gap-2">
-        <h2 id="res-doc" className="text-3xl font-bold">2. Ta doctrine</h2>
+      <section id="doctrine" tabIndex={-1} aria-labelledby="res-doc" className="partie flex flex-col gap-2 outline-none">
+        <h2 id="res-doc" className="text-3xl font-bold">Ta doctrine</h2>
         <p className="text-sm text-ink-3">Ce qu'il faut équiper dans ta doctrine {ans.doctrine} : choisi d'après ton style ({style.label.toLowerCase()}) et ce que disent tes exotiques.</p>
         <DoctrinePlan
           classe={cls}
@@ -287,18 +294,34 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
         />
       </section>
 
+      {artefact && (
+        <section id="artefact" tabIndex={-1} aria-labelledby="res-art" className="partie panel flex flex-col gap-3 p-5 outline-none">
+          <h2 id="res-art" className="text-3xl font-bold">Ton artefact</h2>
+          <div className="flex items-center gap-3">
+            {artefact.artifact.icon && <img src={artefact.artifact.icon} alt="" className="h-12 w-12 rounded border border-line" />}
+            <div>
+              <p className="font-display text-xl font-bold">{artefact.artifact.nom}</p>
+              <p className="text-sm text-ink-3">{artefact.artifact.origine}</p>
+            </div>
+          </div>
+          <p className="text-ink-2">Attributs à activer : {loadoutFor(artefact).flat().map((s) => s.mod.nom).join(', ')}.</p>
+          {syn.plan && <p className="text-sm text-[#5FD3A6]">Choisi pour aller avec ta doctrine {syn.plan.doctrine.nom}, ses aspects et ses fragments.</p>}
+          <Link to={`/artefact?a=${artefact.artifact.slug}${r.element ? `&element=${encodeURIComponent(r.element)}` : ''}`} className="self-start font-semibold text-gold underline-offset-2 hover:underline">Voir la grille de l'artefact</Link>
+        </section>
+      )}
+
       {/* Armes légendaires */}
-      <section aria-labelledby="res-leg">
-        <h2 id="res-leg" className="mb-1 text-3xl font-bold">3. Armes légendaires et où les trouver</h2>
+      <section id="armes" tabIndex={-1} aria-labelledby="res-leg" className="partie outline-none">
+        <h2 id="res-leg" className="mb-1 text-3xl font-bold">Armes légendaires et où les trouver</h2>
         <p className="mb-3 text-sm text-ink-3">Armes de raid, de donjon, de Conquête, du butin du monde ou des vendeurs{r.legendairesType ? ` (${r.legendairesType.toLowerCase()})` : ", d'autres types que ton arme exotique pour compléter"}{r.element ? `, de préférence ${r.element}` : ''}.</p>
-        {ans.activite !== 'pvp' && <div className="mb-4 flex flex-col gap-4"><ChampionPlan plan={syn.champions} id="res-champions" farm={farm} onFarm={setFarm} /><ModsPlan plan={syn.mods} id="res-mods" /></div>}
         <div className="mb-3"><FarmFilter farm={farm} onFarm={setFarm} /></div>
         <LegendaryList weapons={legendaires} empty={ans.activite === 'pvp' ? "Pour le JcJ, regarde aussi Seigneur Shaxx et Saint-14 à la Tour." : 'Aucune arme de cette provenance ne correspond à ces réponses : choisis « Toutes ».'} />
       </section>
+      {ans.activite !== 'pvp' && <Partie id="champions"><ChampionPlan plan={syn.champions} id="res-champions" farm={farm} onFarm={setFarm} /></Partie>}
 
       {/* Sets */}
-      <section aria-labelledby="res-sets">
-        <h2 id="res-sets" className="mb-3 text-3xl font-bold">4. Armures légendaires et où les trouver</h2>
+      <section id="armures" tabIndex={-1} aria-labelledby="res-sets" className="partie outline-none">
+        <h2 id="res-sets" className="mb-3 text-3xl font-bold">Armures légendaires et où les trouver</h2>
         <ol className="grid gap-3 md:grid-cols-2">
           {r.sets.map(({ set: s, reasons }) => {
             const { piece, img } = coverPiece(s.slug, cls);
@@ -322,28 +345,16 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
         </ol>
       </section>
 
-      {/* Artefact */}
-      {artefact && (
-        <section aria-labelledby="res-art" className="panel flex flex-col gap-3 p-5">
-          <h2 id="res-art" className="text-3xl font-bold">5. Artefact</h2>
-          <div className="flex items-center gap-3">
-            {artefact.artifact.icon && <img src={artefact.artifact.icon} alt="" className="h-12 w-12 rounded border border-line" />}
-            <div>
-              <p className="font-display text-xl font-bold">{artefact.artifact.nom}{artefact.artifact.actif && <span className="ml-2 text-xs text-gold">actif sur ton compte</span>}</p>
-              <p className="text-xs text-ink-3">{artefact.artifact.origine}</p>
-            </div>
-          </div>
-          <p className="text-sm text-ink-2">Attributs à activer : {loadoutFor(artefact).flat().map((s) => s.mod.nom).join(', ')}.</p>
-          {syn.plan && <p className="text-xs text-[#5FD3A6]">Choisi pour aller avec ta doctrine {syn.plan.doctrine.nom} et ses aspects et fragments (section 2).</p>}
-          <Link to={`/artefact?a=${artefact.artifact.slug}${r.element ? `&element=${encodeURIComponent(r.element)}` : ''}`} className="text-sm font-semibold text-gold underline-offset-2 hover:underline">Voir la grille de l'artefact</Link>
+      {/* Réglages */}
+      {ans.activite !== 'pvp' && (
+        <section aria-labelledby="res-reglages" className="flex flex-col gap-4">
+          <h2 id="res-reglages" className="text-3xl font-bold">Stats, mods et préparation</h2>
+          <Partie id="stats"><StatsPlan plan={syn.stats} id="res-stats" origine={syn.stats.createurs ? undefined : `Ordre choisi pour ton style : ${style.label.toLowerCase()}.`} /></Partie>
+          <Partie id="mods"><ModsPlan plan={syn.mods} id="res-mods" /></Partie>
+          <Partie id="activite"><ActivityPrep loadout={loadoutOf(syn)} id="res-activite" initial={QUIZ_ACTIVITY[ans.activite]} /></Partie>
         </section>
       )}
 
-      {combo && (
-        <button type="button" className="btn btn-primary self-start" onClick={openBuilder}>
-          Ouvrir ce build dans le constructeur <Icon name="arrowRight" size={16} />
-        </button>
-      )}
       <p className="text-xs text-ink-3">Conseils calculés à partir des textes du jeu et de tes réponses : une base pour démarrer vite, pas un classement méta. Tes exotiques cochés restent enregistrés dans ce navigateur.</p>
     </div>
   );
@@ -363,6 +374,7 @@ function ExoCard<T extends ExoticArmor | ExoticWeapon>({ title, pick, kind }: { 
         <p className={`mt-1 text-xs font-semibold ${pick.possede ? 'text-[#5FD3A6]' : 'text-gold'}`}>{pick.possede ? 'Tu l’as déjà' : 'À obtenir'}</p>
         {!pick.possede && <p className="text-xs text-ink-2">Où : {x.source ?? 'source non indiquée'}{sortieLabel(x.sortie) ? ` · ${sortieLabel(x.sortie)}` : ''}</p>}
         {pick.reasons.length > 0 && <p className="mt-1 text-xs text-[#5FD3A6]">Pourquoi : {pick.reasons.join(', ')}.</p>}
+        <ExoticHighlights kind={kind} item={x} />
         <span className="mt-1 inline-flex items-center gap-1 text-xs font-semibold text-gold">Voir son build <Icon name="arrowRight" size={12} /></span>
       </div>
     </Link>

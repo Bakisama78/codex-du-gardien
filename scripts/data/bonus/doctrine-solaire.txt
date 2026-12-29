@@ -1,0 +1,237 @@
+// Doctrine Solaire (même format que doctrine-cryo-electrique.txt).
+
+# mot:Radiant | Radiance
+arme:emp | Dégâts d'arme | +20 % | 10 s, 15 s max ; +30 % contre les Champions ; vaut aussi pour le Pistolet d'or
+champ | Tes armes percent les boucliers | oui | étourdit les Champions bloqueurs
+
+# mot:Restoration | Restauration
+soin | Santé rendue en continu | 35 PV par seconde (×1), 50 PV par seconde (×2) | jamais interrompue ; 15 s max
+
+# mot:Cure | Soin
+soin | Santé rendue d'un coup | 60 / 120 / 240 PV | Soin ×1, ×2, ×3 ; toutes les secondes au plus
+
+# mot:Scorch | Blessures solaires
+dgt | Dégâts par battement | de 3 à 8,6 | selon les cumuls (1 à 80), toutes les 0,56 s
+effet | Embrasement | à 100 cumuls | +20 % de dégâts hors boss
+
+# mot:Ignition | Embrasement
+dgt | Explosion | 676 | sur 8 m, sans perte avec la distance ; toutes les 1,6 s sur une même cible
+champ | Étourdit les Champions implacables | oui |
+
+# mot:Firesprite | Feu follet
+egre | Énergie de grenade | +12,5 % |
+
+# Ember of Ashes
+effet | Blessures solaires infligées | +50 % | 40 deviennent 60
+
+# Ember of Beams
+effet | Tes projectiles de Super solaire pistent mieux | oui |
+stat | Super | +10 |
+
+# Ember of Benevolence
+eall | Régénération de grenade, mêlée et classe | +300 % | 7 s, après avoir donné Soin, Radiance ou Restauration à un allié, ou l'avoir réanimé
+stat | Grenade | −10 |
+
+# Ember of Blistering
+egre | Énergie de grenade par frag à l'embrasement | 8 / 12,3 / 16,5 / 25 % | selon le rang de l'ennemi
+
+# Ember of Char
+effet | Blessures solaires autour d'un embrasement | 40 |
+stat | Grenade | +10 |
+
+# Ember of Combustion
+effet | Embrasement et Feu follet sur frag au Super solaire | oui |
+stat | Mêlée | +10 |
+
+# Ember of Empyrean
+duree | Restauration et Radiance prolongées par frag solaire | +1,5 / 2,25 / 3 / 6 s | selon le rang ; 15 s max
+stat | Santé | −10 |
+
+# Ember of Eruption
+effet | Rayon des embrasements | +25 % | 10 m au lieu de 8
+stat | Mêlée | +10 |
+
+# Ember of Mercy
+soin | Restauration ×1 en ramassant un Feu follet | 2 s | 5 s en réanimant un allié, à moins de 9 m
+stat | Santé | +10 |
+
+# Ember of Resolve
+soin | Soin ×1 sur frag à la grenade | oui |
+
+# Ember of Searing
+emel | Énergie de mêlée par frag sur cible sous Blessures solaires | 8 / 15 / 17,5 / 25 % | selon le rang ; crée aussi un Feu follet
+stat | Classe | +10 |
+
+# Ember of Singeing
+ecla | Régénération de classe après avoir infligé Blessures solaires | +400 % | 3 s, toutes les 4,5 s
+
+# Ember of Solace
+duree | Durée de Restauration et de Radiance sur toi | +50 % |
+
+# Ember of Tempering
+stat | Santé | +20 / 40 / 60 | 1 à 3 frags à l'arme solaire, 8 s ; toi et tes alliés à moins de 15 m
+effet | Feu follet par frag à l'arme solaire | oui | tant que l'effet est actif
+stat | Classe | −10 |
+
+# Ember of Torches
+effet | Radiance sur coup de mêlée chargée | 8 s | toi et tes alliés à moins de 8 m
+stat | Grenade | −10 |
+
+# Ember of Wonder
+effet | Orbe de puissance tous les 2 frags rapides à l'embrasement | 2,5 % de Super | toutes les 10 s
+stat | Santé | +10 |
+
+# Crackshot
+capa | Dégâts des 3 tirs de l'esquive | 354 chacun | 20 Blessures solaires ; Radiance : +20 % ; +65 % à 200 en Classe
+soin | Soin ×1 si les 3 tirs touchent | oui |
+
+# Gunpowder Gamble
+dgt | Dégâts de l'embrasement du bâton explosif | +50 % | encore +50 % en tirant dessus, plus 9 éclats de 80
+effet | Charge | 6 points | arme 1, embrasement 3, compétence 4, Super 6
+
+# Knock 'Em Down
+emel | Énergie de mêlée sur frag de mêlée chargée sous Radiance | +100 % |
+super | Déluge de lames | +3 couteaux par volée | 12 160 dégâts au lieu de 8 512
+rd | As de la gâchette : résistance | +15 % | Tireur d'élite : durée 16 s au lieu de 12
+
+# On Your Mark
+stat | Armes | +5 par cumul, +50 max | 10 cumuls, 12 s ; toi et tes alliés à moins de 15 m
+man | Rechargement | +4,5 par cumul, +45 max |
+soin | Restauration ×1 par frag à 10 cumuls | 3 s |
+
+# Roaring Flames
+melee | Dégâts de mêlée solaire | +67 / 133 / 200 % | 1 à 3 cumuls, 20 s ; frags de compétence solaire ou d'embrasement
+grenade | Dégâts de grenade et de Super solaires | +20 / 44 / 73 % | selon les cumuls
+effet | Blessures solaires par coup de mêlée simple | 30 | compte comme une mêlée chargée
+
+# Sol Invictus
+egre | Régénération de grenade et de mêlée | +150 % | 5 s après une Tache solaire
+soin | Restauration ×1 dans une Tache solaire | 5 s |
+super | Consommation du Super | −40 % |
+effet | Tache solaire | 12 s | frag de compétence solaire ou sur cible sous Blessures solaires
+
+# Consecration
+dgt | Seconde vague | 486 | déclenche un embrasement sur une cible sous Blessures solaires ; la première en inflige 40
+rd | Résistance pendant l'attaque | 25 % |
+
+# Shieldburst
+capa | Dégâts d'explosion de la Barricade | 550, +50 % à pleine charge | 50 Blessures solaires ; +65 % à 200 en Classe
+dgt | 3 vagues solaires à pleine charge | 141 chacune |
+
+# Heat Rises
+emel | Énergie de mêlée par frag en l'air | 20 / 25 / 35 / 50 % | selon le rang
+soin | Soin ×2 en consommant la grenade | oui | ×3 avec la Grenade de soin ; toi et tes alliés à moins de 9 m
+duree | Montée de chaleur | 15 s | +5 à 15 s par frag en l'air, 30 s max
+
+# Hellion
+grenade | Dégâts par projectile | 217 | un toutes les 1,35 s pendant 20 s, jusqu'à 32 m ; 30 Blessures solaires
+
+# Icarus Dash
+soin | Soin ×1 en l'air | oui | 3 frags mineurs rapides, 2 majeurs ou 1 boss
+effet | Recharge du bond | 4 s | 8 m ; 2 bonds avec Montée de chaleur
+
+# Touch of Flame
+effet | Grenade de soin : Soin ×2 et Restauration ×2 | 4 s |
+dgt | Grenade à fusion : seconde explosion | 851 | sur 8 m
+effet | Grenade solaire | 6 s au lieu de 4 | plus des orbes de magma de 125
+effet | Grenade à décharges | 5 cibles, 12 m | au lieu de 4 cibles et 8,5 m
+
+# Knife Trick
+dgt | Dégâts | 3 × 257 | 1 002 si les 3 touchent en précision ; 60 Blessures solaires
+rech | Recharge de base | 118,8 s |
+
+# Lightweight Knife
+dgt | Dégâts | 408 (×1,5 en précision) | 2 charges ; un tir de précision donne Radiance 10 s
+rech | Recharge de base | 145,2 s |
+
+# Proximity Explosive Knife
+dgt | Dégâts | 306 + 405 | sur 6 m
+rech | Recharge de base | 161,3 s |
+
+# Weighted Throwing Knife
+dgt | Dégâts | 571 (×1,5 en précision) | embrasement sur une cible sous Blessures solaires ; un frag de précision rend la compétence de classe
+rech | Recharge de base | 197,9 s |
+
+# Hammer Strike
+dgt | Dégâts | 878 + 586 | 40 Blessures solaires ; un frag déclenche un embrasement
+rech | Recharge de base | 131,7 s |
+
+# Throwing Hammer
+dgt | Dégâts | 539 | jusqu'à +36 % à 35 m
+emel | Énergie de mêlée en ramassant le marteau | +121,5 % | et Soin ×1 s'il a touché
+rech | Recharge de base | 131,7 s |
+
+# Celestial Fire
+dgt | Dégâts | 3 × 150 | 30 Blessures solaires
+rech | Recharge de base | 162,6 s |
+
+# Incinerator Snap
+dgt | Dégâts | 5 × 90 | jusqu'à 100 Blessures solaires
+rech | Recharge de base | 119,8 s |
+
+# Firebolt Grenade
+dgt | Dégâts | 337 par cible | 4 cibles ; 20 Blessures solaires
+rech | Recharge de base | 83,8 s |
+
+# Fusion Grenade
+dgt | Dégâts | 738 | 40 Blessures solaires
+rech | Recharge de base | 95,8 s |
+
+# Healing Grenade
+soin | Soin ×1 puis Restauration ×1 | 4 s | à moins de 7,5 m
+rech | Recharge de base | 119,7 s |
+
+# Incendiary Grenade
+dgt | Dégâts | 814 | 1 202 à moins d'1 m ; 60 Blessures solaires
+rech | Recharge de base | 137,7 s |
+
+# Solar Grenade
+dgt | Dégâts | 63 puis 13 × 78 | 4 s ; jusqu'à 53 Blessures solaires
+rech | Recharge de base | 199,5 s |
+
+# Swarm Grenade
+dgt | Dégâts | 1 008 | avec les 9 drones ; 45 Blessures solaires
+rech | Recharge de base | 137,7 s |
+
+# Thermite Grenade
+dgt | Dégâts | 1 808 | si les 4 vagues touchent ; 40 Blessures solaires
+rech | Recharge de base | 159,6 s |
+
+# Tripmine Grenade
+dgt | Dégâts | 805 | 40 Blessures solaires
+rech | Recharge de base | 159,6 s |
+
+# Blade Barrage
+dgt | Total avec les 14 couteaux | 8 512 | 12 160 avec Assomme-les
+rech | Recharge de base | 455 s |
+
+# Golden Gun: Deadshot
+dgt | Dégâts par tir | 1 453 | 6 tirs, 12 s ; 40 Blessures solaires
+rech | Recharge de base | 556 s |
+
+# Golden Gun: Marksman
+dgt | Dégâts par tir | 1 574 (×2 en précision) | 3 tirs ; +45 % puis +90 % après chaque tir de précision
+rech | Recharge de base | 556 s |
+
+# Burning Maul
+dgt | Coup lourd | 276 | puis un cyclone ; 25 s, 42 s avec Soleil invaincu
+rech | Recharge de base | 500 s |
+
+# Hammer of Sol
+dgt | Marteau | 445 + 4 × 396 | 21 s
+rech | Recharge de base | 556 s |
+
+# Song of Flame
+stat | Grenade, Mêlée et Classe | +100 chacune | 25 s ; Radiance pour toi
+rd | Résistance des alliés à moins de 15 m | 30 % | et 15 % d'énergie par seconde
+rech | Recharge de base | 556 s |
+
+# Daybreak
+dgt | Projectile | 426 + 598 | 24 s ; 50 Blessures solaires
+rech | Recharge de base | 556 s |
+
+# Well of Radiance
+arme:emp | Dégâts d'arme dans l'aura | +25 % | 30 s, 40 s à 200 en Super ; Radiance 8 s en sortant
+soin | Santé rendue | 50 PV par seconde | 300 PV pour toi au lancement
+rd | Résistance aux dégâts | 20 % | 10 % contre les mini-boss et boss
+rech | Recharge de base | 455 s |

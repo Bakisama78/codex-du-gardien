@@ -1,5 +1,5 @@
 import data from '../data/doctrines.json';
-import { asset, fold, type ClassKey } from './data';
+import { asset, fold, type ClassKey } from './base';
 
 /* Doctrines (sous-classes) tirées du manifest : super, capacités, aspects, fragments. */
 
@@ -32,7 +32,9 @@ export interface Doctrine {
 }
 export type DoctrineKind = 'supers' | 'aspects' | 'fragments' | 'grenades' | 'melees' | 'capaciteClasse' | 'sauts' | 'transcendance';
 
-const withIcon = (i: DoctrineItem) => ({ ...i, icon: asset(i.icon) });
+/** Le jeu met une icône de touche en début de phrase ; sans elle, la phrase commence en minuscule. */
+const majuscules = (t: string) => t.replace(/([.!?]\s+)(\p{Ll})/gu, (_, fin: string, l: string) => fin + l.toUpperCase());
+const withIcon = (i: DoctrineItem) => ({ ...i, description: majuscules(i.description), icon: asset(i.icon) });
 export const DOCTRINES = (data as Doctrine[]).map((d) => ({
   ...d, icon: asset(d.icon),
   supers: d.supers.map(withIcon), grenades: d.grenades.map(withIcon), melees: d.melees.map(withIcon), capaciteClasse: d.capaciteClasse.map(withIcon),
@@ -47,8 +49,8 @@ export const KIND_LABELS: { key: DoctrineKind; label: string; hint: string }[] =
   { key: 'aspects', label: 'Aspects', hint: "Deux aspects ; chacun ouvre des emplacements de fragment." },
   { key: 'fragments', label: 'Fragments', hint: 'Autant que les emplacements donnés par les deux aspects.' },
   { key: 'grenades', label: 'Grenades', hint: '' },
-  { key: 'melees', label: 'Corps à corps', hint: '' },
-  { key: 'capaciteClasse', label: 'Capacité de classe', hint: '' },
+  { key: 'melees', label: 'Mêlées', hint: '' },
+  { key: 'capaciteClasse', label: 'Compétence de classe', hint: '' },
   { key: 'sauts', label: 'Sauts', hint: '' },
   { key: 'transcendance', label: 'Transcendance', hint: 'Propre à la doctrine Prismatique.' },
 ];
@@ -56,39 +58,48 @@ export const KIND_LABELS: { key: DoctrineKind; label: string; hint: string }[] =
 export const doctrineOf = (classe: ClassKey, element: string) => DOCTRINES.find((d) => d.classe === classe && d.element === element);
 
 /**
- * Vocabulaire commun aux perks d'exotiques et aux capacités de doctrine (textes du jeu en français, sans accents).
- * Sert à relier un exotique aux aspects, fragments et capacités qui parlent de la même chose.
+ * Vocabulaire commun aux perks d'exotiques et aux pouvoirs de doctrine (textes du jeu en français, sans accents).
+ * Sert à relier un exotique aux aspects, fragments et pouvoirs qui parlent de la même chose.
+ * Les mots sont ceux du jeu actuel : Radiance, Blessures solaires, Secousse, Cécité, Effilochage…
  */
 const WORDS: { label: string; re: RegExp; weight: number }[] = [
   { label: 'grenades', re: /grenade/, weight: 3 },
-  { label: 'corps à corps', re: /corps a corps|melee/, weight: 3 },
+  { label: 'mêlée', re: /corps a corps|melee/, weight: 3 },
   { label: 'Super', re: /\bsuper\b/, weight: 2 },
-  { label: 'capacité de classe', re: /capacite de classe|barricade|esquive|faille|rift/, weight: 3 },
-  { label: 'orbes de Lumière', re: /orbes?/, weight: 2 },
+  { label: 'compétence de classe', re: /(competence|capacite) de classe|barricade|esquive|\bfaille|propulseur/, weight: 3 },
+  { label: 'orbes de puissance', re: /\borbes?\b/, weight: 2 },
   { label: 'surbouclier', re: /surbouclier/, weight: 2 },
-  { label: 'soins', re: /restaur|soign|soin|guerison|regener|cicatris/, weight: 2 },
-  { label: 'Rayonnant', re: /rayonn/, weight: 3 },
-  { label: 'brûlure', re: /brul|embras|ignit|incandescen/, weight: 3 },
+  { label: 'soins', re: /restauration|soign|\bsoins?\b|guerison|cicatris|(restaur|regener)\w*( une (petite )?(partie|quantite))? (de )?(votre |la |plus de )?sante|regeneration de (la |votre )?sante/, weight: 2 },
+  { label: 'Radiance', re: /radiance|radieu/, weight: 3 },
+  { label: 'Blessures solaires', re: /blessures? solaires?|brul|embras/, weight: 3 },
+  { label: 'Feux follets', re: /feux? follets?/, weight: 3 },
   { label: 'Dévoration', re: /devor/, weight: 3 },
-  { label: 'Volatile', re: /volatil/, weight: 3 },
+  { label: 'Volatil', re: /volatil/, weight: 3 },
+  { label: 'Brèche abyssale', re: /breches? abyss/, weight: 3 },
   { label: 'invisibilité', re: /invisib/, weight: 3 },
   { label: 'affaiblissement', re: /affaibl/, weight: 2 },
-  { label: 'suppression', re: /suppress/, weight: 2 },
-  { label: 'Amplifié', re: /amplifi/, weight: 3 },
-  { label: 'aveuglement', re: /aveugl/, weight: 3 },
-  { label: 'ionique', re: /ioniq/, weight: 3 },
-  { label: 'choc', re: /\bchoc|electrocut|foudroy/, weight: 2 },
-  { label: 'gel', re: /gel(e|er|ent|ure)?\b|congel/, weight: 3 },
-  { label: 'ralentissement', re: /ralent/, weight: 2 },
-  { label: 'cristaux de Stase', re: /cristau|cristal|eclats? de stase/, weight: 3 },
-  { label: 'suspension', re: /suspen/, weight: 3 },
-  { label: 'déliement', re: /delie/, weight: 3 },
-  { label: 'sectionnement', re: /section/, weight: 3 },
-  { label: 'fils / sbires', re: /\bfils?\b|sbire|tisse/, weight: 2 },
+  { label: 'Suppression', re: /suppress|supprim|neutralis/, weight: 2 },
+  { label: 'Amplificateur', re: /amplifi/, weight: 3 },
+  { label: 'Cécité', re: /cecite|aveugl/, weight: 3 },
+  { label: 'Pistes ioniques', re: /ioniq/, weight: 3 },
+  { label: 'Secousse', re: /secousse|electrocut/, weight: 3 },
+  { label: 'Charge éclair', re: /charges? eclair/, weight: 3 },
+  { label: 'gel', re: /\bgel(e|er|ent|ez|es|ee|ees|ure)?\b|congel/, weight: 3 },
+  { label: 'Ralentissement', re: /ralent/, weight: 2 },
+  { label: 'cristaux de stase', re: /cristau|cristal|eclats? (de stase|stasique)/, weight: 3 },
+  { label: 'Armure de givre', re: /armure de givre/, weight: 3 },
+  { label: 'Suspension', re: /suspen/, weight: 3 },
+  { label: 'Effilochage', re: /effiloch/, weight: 3 },
+  { label: 'Sectionnement', re: /sectionn/, weight: 3 },
+  { label: 'Brindilles', re: /brindille/, weight: 3 },
+  { label: 'Enchevêtrements', re: /enchevetr/, weight: 3 },
+  { label: 'Maille tissée', re: /mailles? tissee/, weight: 2 },
   { label: 'grappin', re: /grappin/, weight: 3 },
   { label: 'Transcendance', re: /transcend/, weight: 3 },
+  { label: "charge d'armure", re: /charges? d.armure/, weight: 2 },
+  { label: 'coups de grâce', re: /coups? de grace/, weight: 2 },
   { label: 'précision', re: /precision|critique/, weight: 1 },
-  { label: 'kills à l’arme', re: /kills? (a|avec) (l'|une |votre )?arme|frags? (a|avec) (l'|une |votre )?arme|degats d'arme/, weight: 1 },
+  { label: "frags à l'arme", re: /frags? (a|avec) (l'|une |votre |cette )?arme|degats d'arme|degats des armes/, weight: 1 },
   { label: 'cibles puissantes', re: /puissant|champion|boss/, weight: 1 },
 ];
 

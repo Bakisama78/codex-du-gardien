@@ -1,0 +1,45 @@
+// Compétences de classe et bonus propres à chaque classe. « # classe:slug » = bonus permanent de la classe.
+
+# classe:titan | Titan
+melee | Dégâts de mêlée de base | +20 % |
+
+# classe:chasseur | Chasseur
+effet | Vitesse de sprint | 8,5 m/s | mobilité +70
+
+# classe:arcaniste | Arcaniste
+egre | Régénération de grenade | +10 % |
+grenade | Dégâts de grenade | +5 % |
+
+# Acrobat's Dodge
+arme:emp | Radiance pour toi et tes alliés à moins de 10 m | +20 % de dégâts d'arme | 10 s
+rech | Recharge de base | 56 s |
+
+# Gambler's Dodge
+emel | Énergie de mêlée rendue | 1 % par point de Mêlée | 100 % à 100 en Mêlée ; doublée à 15 m d'un ennemi
+rech | Recharge de base | 56 s |
+
+# Marksman's Dodge
+effet | Recharge toutes les armes | oui | récupère aussi les munitions à moins de 15 m
+rech | Recharge de base | 42 s |
+
+# Towering Barricade
+rd | Résistance dans la zone de la Barricade | 80 % | 500 PV, 20 s
+
+# Rally Barricade
+man | Rechargement | +100 | stabilité +30, portée +10 %
+rd | Résistance dans la zone de la Barricade | 80 % | 500 PV, 20 s
+
+# Thruster
+effet | Bond latéral | 8 m |
+rech | Recharge de base | 52,1 s |
+
+# Empowering Rift
+arme:emp | Dégâts d'arme dans la faille | +20 % | 15 s, 5 m
+egre | Régénération de grenade et de mêlée dans la faille | +260 % | classe : +230 %
+
+# Healing Rift
+soin | Santé rendue | 40 PV par seconde | 15 s ; surbouclier jusqu'à 15 PV
+
+# Phoenix Dive
+soin | Soin ×2 à l'atterrissage | 120 PV | toi et tes alliés à moins de 9 m
+rech | Recharge de base | 79,6 s |

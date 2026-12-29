@@ -1,0 +1,131 @@
+// Comment contrer (ou exploiter) chaque modificateur et chaque Fléau.
+// Modificateur : « Nom | thème | bon pour | mauvais pour | conseil » — Fléau : « fleau:Nom | conseil »
+// Thèmes : regle, ennemis, piege, defi, compromis, munitions, equipement, atout, faction
+// Étiquettes « bon / mauvais pour » : arme melee grenade super classe | precision explosion automatique lourde speciale principale | contact immobile vol
+// Les menaces, surcharges, antisurcharges et faims élémentaires sont rédigées par le script (une phrase par élément).
+// Chiffres : Destiny Data Compendium (relevé de décembre 2026). Phrases à l'infinitif, rédigées pour ce site.
+
+// ——— Règles de l'activité
+Réanimations limitées | regle | | | Chaque Champion éliminé rend un jeton de réanimation : les traiter en premier et garder un soin prêt plutôt que de dépenser les jetons.
+Calamité I | regle | | | Quelques ennemis portent un Fléau : les repérer à leur icône avant de foncer.
+Calamité II | regle | | | Les Fléaux deviennent réguliers : garder de quoi tuer vite un ennemi marqué à chaque salle.
+Calamité III | regle | | | Presque chaque groupe contient un Fléau : lire l'icône avant de tirer et décider qui tuer en premier.
+Combattants normaux | ennemis | | | Effectifs normaux : tout build passe, c'est l'endroit pour essayer.
+Combattants améliorés | ennemis | | | Davantage d'élites : prévoir une arme spéciale ou une compétence qui règle un ennemi solide à la fois.
+Combattants coriaces | ennemis | | | Élites et mini-boss en nombre : l'arme principale seule ne suffit plus, enchaîner affaiblissement puis gros dégâts.
+Combattants mortels | ennemis | | | Groupes énormes et résistants : contrôler d'abord (Cécité, gel, Suspension, Suppression), tuer ensuite.
+Bonus de temps | regle | | | Le score monte si l'activité se termine avant la fin du chrono : sans effet sur la difficulté.
+Dépassement du compte à rebours | regle | | | Garder le Super et les munitions lourdes pour la fuite finale, minutée.
+Cocotte-minute | regle | arme super | | Le temps est compté et tout s'arrête à zéro : préférer les dégâts à la survie, garder le Super pour le boss.
+Anéantissement | regle | | | Aucune réanimation : jouer à couvert, viser 100 de Santé ou plus, et garder une source de soin sur chaque joueur.
+Galvanisation I | ennemis | | | Les ennemis chancellent un peu moins : ne plus compter sur la seule bousculade pour couper une attaque.
+Galvanisation II | ennemis | | | Bousculer ne suffit plus : utiliser Cécité, gel, Suspension ou Ralentissement pour interrompre.
+Galvanisation III | ennemis | | | Seuls les tirs anti-implacable font encore chanceler les élites et plus gros : passer par les effets de contrôle des doctrines.
+Déluge | atout | melee grenade classe | | Des puits de compétence apparaissent sous les ennemis tués : avancer dedans pour recharger grenade, mêlée et classe.
+
+// ——— Équipement imposé
+Activité à matériel verrouillé | equipement | | | Armes, mods et doctrine sont figés une fois l'activité lancée : vérifier avant d'entrer les Champions, la menace élémentaire et les munitions lourdes.
+Sans interface | equipement | | | Plus de réticule d'état ni de compteur : choisir un build qui se joue sans surveiller des cumuls.
+Sans radar | defi | | contact | Nettoyer chaque salle avant d'avancer et garder un mur dans le dos : rien n'annonce un ennemi qui arrive de côté.
+Tir concentré | compromis | precision | explosion grenade | Les dégâts directs gagnent 20 à 40 %, les explosions et effets de zone perdent 30 à 50 % : préférer une arme à impact aux roquettes et aux grenades.
+Armes automatiques uniquement | equipement | automatique | | Préparer un ensemble dédié : seuls ces types d'armes sont autorisés.
+Armes à rafale uniquement | equipement | | | Préparer un ensemble dédié : seuls ces types d'armes sont autorisés.
+Armes explosives uniquement | equipement | explosion | | Préparer un ensemble dédié : seuls ces types d'armes sont autorisés.
+Armes médiévales uniquement | equipement | contact | | Préparer un ensemble dédié : seuls ces types d'armes sont autorisés.
+Armes du Far-West uniquement | equipement | | | Préparer un ensemble dédié : seuls ces types d'armes sont autorisés.
+Armes de précision uniquement | equipement | precision | | Préparer un ensemble dédié : seuls ces types d'armes sont autorisés.
+Arcs uniquement | equipement | | | Trois arcs, rien d'autre : c'est la doctrine qui doit faire les dégâts de zone.
+
+// ——— Pièges au sol et ennemis modifiés
+Ennemis subtils | piege | | precision | Au-delà de dix mètres, ils sont invisibles : avancer en jetant une grenade de zone et garder une arme efficace à courte portée.
+Contrefaçon | piege | | contact | Un faux butin explose trois secondes après l'approche : lui tirer dessus de loin et ne pas ramasser les objets par réflexe.
+Touche glaciale | piege | | melee contact | Chaque coup de mêlée ennemi ralentit trois secondes : tuer ou aveugler avant le contact, garder une compétence de déplacement pour se dégager.
+Chaude étape | piege | | contact | Les élites laissent une flaque de feu un peu plus de deux secondes : ne pas marcher tout de suite sur leur corps.
+Cabals : Pestilence | faction | | contact | Les Psions lâchent une grenade abyssale en mourant : les abattre à distance.
+Cabals : Terre brûlée | faction | | immobile | Grenades ennemies bien plus fréquentes : changer d'abri souvent et mettre l'Amortisseur de commotion sur le torse.
+Déchus : Arach-NON ! | faction | | contact | Les Vandales posent une mine en mourant : tirer dessus la désarme sans danger.
+Déchus : Collecteur solaire | faction | | | Les Collecteurs gagnent un bouclier solaire : une arme solaire le brise bien plus vite.
+Ruche : Feu de camp | faction | | contact | Les Acolytes laissent une flaque de feu : les tuer avant qu'ils n'atteignent l'abri.
+Ruche : Martyr | faction | | contact | Les Esclaves maudits encaissent davantage : les faire exploser de loin, au milieu des leurs.
+Infâmes : Rupture pourrissante | faction | | contact | Les Traqueurs libèrent un petit Ingrat qui explose : garder ses distances après chaque frag.
+Infâmes : Bouclier de pillard | faction | | | Les Pillards gagnent un bouclier abyssal : une arme abyssale le brise bien plus vite.
+Corrompus : Épitaphe | faction | | contact | Un geyser qui projette apparaît sur chaque Corrompu tué : ne jamais se tenir sur les corps, surtout près du vide.
+Corrompus : Déni | faction | | | Les Vandales reposent leur bulle sans arrêt : entrer dedans, ou percer avec une arme anti-bloqueur.
+Vex : Électrifiant | faction | | contact | Les Gobelins laissent une flaque cryo-électrique : tirer de loin et changer de place après chaque groupe.
+Supériorité aérienne | ennemis | | | Les ennemis volants frappent 30 % plus fort : les viser en premier.
+Promotion de champ de bataille | ennemis | | | Un ennemi qui tue est promu : 60 % de résistance et 10 % de dégâts en plus. La Suppression annule ce bonus un moment.
+
+// ——— Défis majeurs
+Antiaérien | defi | | vol | Les dégâts subis doublent en l'air : jouer au sol, sans build qui tire en vol.
+Explosions | defi | | | Les explosions ennemies font 25 % de dégâts en plus : l'Amortisseur de commotion devient prioritaire.
+Drain d'énergie | defi | | melee grenade classe | Les compétences rechargent 20 % moins vite : miser sur les gains par frag et par orbe plutôt que sur l'attente.
+Lent et discret | defi | | | Armes et compétences perdent 25 % de dégâts : garder un affaiblissement et un bonus de dégâts actifs en permanence.
+Canon de verre | defi | | | Le jeu annonce plus de dégâts subis pour le meilleur tireur ; les relevés de la communauté trouvent l'inverse. Ne pas bâtir son build dessus.
+Jeu des paires | defi | | | Un bouclier d'un autre élément encaisse 80 % des dégâts : porter les éléments annoncés pour l'activité.
+Tout en muscles | defi | | | La vie ne remonte plus seule et les soins sont réduits de 70 % : résister et ralentir plutôt que se soigner, et finir élites et mini-boss, qui lâchent presque toujours un orbe de soin.
+Gravité faible | compromis | vol | precision | Les sauts durent bien plus longtemps : bon pour tirer en vol, mauvais pour rester à couvert.
+
+// ——— Compromis
+Compensation Oscillation | compromis | | | Alterner l'arme énergétique et les deux autres : l'arme laissée de côté monte jusqu'à quatre fois ses dégâts, celle qu'on garde en main en perd jusqu'à 35 %.
+Compensation Hâte | compromis | contact melee | immobile precision | Rester lent plus de cinq secondes fait perdre de la vie, courir en rend : jouer mobile, sans rester planté dans une faille ou derrière une barricade.
+Compensation Boucliers volatils | compromis | | | 70 points de bouclier en plus, mais la santé critique te transforme en bombe : un soin, un Super ou un allié désamorce.
+Compensation Cristaux de foudre | compromis | grenade melee | | Avec un Super cryo-électrique ou stasique, grenade et mêlée reviennent plus de quatre fois plus vite ; compter 30 % de dégâts subis en plus de ces deux éléments.
+Compensation Supraconducteur cosmique | compromis | super | | Le Super cryo-électrique ou stasique revient plus vite, contre 20 % de dégâts élémentaires subis en plus.
+Compensation Des cendres aux cendres | compromis | | | Une arme solaire pose 40 Blessures solaires toutes les cinq secondes ; les ennemis solaires t'en posent 30.
+Compensation Accélération du combat | compromis | automatique | | Toucher souvent rend de l'énergie de compétence, mais la recharge de base est plus longue : prendre une arme à tir rapide.
+Compensation Danger proche | compromis | melee contact | precision | 30 % de dégâts en plus à moins de dix mètres, 30 % en moins au-delà : jouer un build de contact ou passer son tour.
+
+// ——— Munitions
+Pas de munitions de départ | munitions | principale | lourde speciale | On commence sans munitions spéciales ni lourdes : partir avec une arme principale qui tient seule et les mods « Détecteur de munitions ».
+Pénurie pour toutes les munitions | munitions | principale melee | lourde speciale | 20 % de munitions spéciales et lourdes en moins : compter sur l'arme principale et les compétences, garder les lourdes pour le boss.
+Pénurie pour les munitions lourdes | munitions | principale speciale | lourde | 20 % de munitions lourdes en moins : ne pas vider l'arme lourde sur les groupes.
+Pénurie pour les munitions spéciales | munitions | principale | speciale | 20 % de munitions spéciales en moins : prévoir une arme principale capable de tuer les élites.
+Munitions spéciales augmentées | atout | speciale | | 25 % de munitions spéciales en plus : l'occasion de jouer deux armes spéciales.
+
+// ——— Atouts au choix
+Interactions étourdissantes | atout | | | Les frags chargent un étourdissement, déclenché par l'interaction suivante : garder une réanimation ou un objectif pour le moment où tout un groupe arrive.
+Guérison de classe | atout | classe | | La compétence de classe rend 46 à 70 PV : l'option la plus sûre quand le build n'a pas de soin.
+À toute berzingue | atout | arme automatique | | Jusqu'à +100 % de dégâts après cent frags sans mourir : réservé aux builds qui survivent.
+As du grappin | atout | | grenade | La grenade est remplacée par un grappin à trois charges : à éviter si le build repose sur ses grenades.
+Pugnace | atout | melee | | Dégâts de mêlée doublés et recharge cinq fois plus rapide : le meilleur choix pour un build de mêlée.
+Manège de souffrance | atout | | | +30 % de dégâts sur un élément qui change toutes les trente secondes (cryo-électrique, solaire, abyssal) : porter au moins deux de ces éléments.
+Bourreau | atout | arme | | 15 % de dégâts en plus pour le joueur qui a le plus de frags : toujours actif en solo.
+Coups de grâce curatifs | atout | contact | | Chaque coup de grâce rend 70 PV à toute l'escouade proche.
+Grenadier | atout | grenade | | Dégâts de grenade doublés et recharge cinq fois plus rapide : le meilleur choix pour un build de grenade.
+Glissade solaire | atout | contact | | Sprinter puis glisser lance une vague solaire qui pose 60 Blessures solaires : ouvrir chaque salle avec.
+Glissade stasique | atout | contact | | Sprinter puis glisser crée des cristaux de stase : du gel gratuit pour les Implacables et les groupes.
+Réaction foudroyante | atout | contact melee | | Courir donne Amplificateur, et les dégâts de mêlée font alors tomber des éclairs autour de toi : parfait en première ligne.
+Éclaireur | atout | precision | | Frags de précision à l'arc, au fusil d'éclaireur ou au fusil de précision : des munitions spéciales régulières.
+Hypercritique | atout | precision | explosion | Les points faibles subissent 140 % de dégâts en plus : prendre une arme de précision.
+Pickpocket avec frag | atout | contact | | Chaque coup de grâce donne une grenade à fragmentation cinétique.
+Pickpocket filobscur | atout | contact | | Chaque coup de grâce donne une grenade filobscure.
+Pickpocket volatil | atout | contact | | Chaque coup de grâce donne une grenade abyssale.
+Cran | atout | | | Chaque mort rend plus résistant, jusqu'à 90 % : un filet de sécurité pour apprendre une activité.
+Subtilité experte | atout | precision | automatique | Les frags de précision à la suite rendent de plus en plus d'énergie de compétence, un frag imprécis casse la série.
+Poids lourd | atout | lourde | | Dégâts des armes lourdes doublés et moitié plus de munitions lourdes : le meilleur choix pour un build d'arme lourde.
+Tir décisif | atout | precision principale | | Trois tirs de précision à l'arme principale : +20 % de dégâts spéciaux et lourds et 20 % de résistance pendant quinze secondes.
+Fureur ! | atout | arme automatique | | 25 frags rapprochés donnent des munitions lourdes et quinze secondes de compétences presque continues : à prendre avec une arme qui nettoie.
+Supériorité aérienne (atout) | atout | vol | | 30 % de dégâts en plus en l'air : fait pour les builds qui tirent en vol.
+
+// ——— Fléaux
+fleau:Chausse-trappes | Il court vers toi et sème des flaques abyssales : reculer en tirant, sans rester dans la flaque ni tenter le coup de grâce (impossible).
+fleau:Cascade | Il envoie un cristal traqueur toutes les 6,5 secondes : garder un obstacle entre lui et toi, ne pas viser longtemps à découvert.
+fleau:Filage | Tout dégât hors point faible fait naître une Brindille hostile : viser la tête, éviter explosions et dégâts sur la durée.
+fleau:Ingratator | Il crée de petits Ingrats et en libère six en mourant : le tuer de loin, puis nettoyer avec une attaque de zone.
+fleau:Choc | Sa décharge touche ceux qu'il voit à moins de trente mètres : passer derrière un mur avant la fin de la charge. Suppression et invisibilité l'annulent.
+fleau:Rage | Plus il est blessé, plus il résiste (jusqu'à 90 %) et frappe fort (jusqu'à +70 %) : le garder pour un seul gros coup.
+fleau:Surboucliers | Il protège ses alliés à vingt mètres : le tuer en premier fait disparaître tous les surboucliers. La Suppression aussi.
+fleau:Drain | Il vide ta santé tant qu'il te voit, jusqu'à cinquante mètres : couper la vue. Suppression et invisibilité l'annulent.
+fleau:Mines | Quatre mines tombent à sa mort (50 à 200 dégâts) : le tuer de loin et tirer dessus. Avec Suppression, il n'en lâche pas.
+fleau:Matraquage | Immunisé tant qu'aucun coup de mêlée ne l'a touché : un coup, une épée ou un glaive suffit. Gel, Ralentissement et Suspension passent quand même.
+fleau:Guérison | Il soigne tout ce qui l'entoure à vingt mètres : le tuer en premier, ou couper le soin avec Suppression.
+fleau:Hypernova | À deux tiers de sa vie, il explose après sept secondes, sur quarante mètres : ne l'entamer que si on peut le finir, sinon se cacher.
+fleau:Voile | Il cache ses alliés à quatorze mètres, mais reste visible : le tuer en premier. L'aide à la visée marche encore sur les ennemis cachés.
+fleau:Protection active | Trois drones fragiles (100 PV) lui donnent 90 % de résistance : les abattre d'abord, une arme automatique suffit.
+fleau:Météores | Trois météores traqueurs toutes les vingt secondes : tirer dessus ou passer à l'abri. L'invisibilité empêche le ciblage.
+fleau:Étreinte | Ses tourelles filobscures tirent dix secondes et t'effilochent : les détruire ou changer d'abri.
+fleau:Zèle | Sa mort enrage tous ses voisins (35 % de résistance, plus de Cécité ni de Suppression possible) : le tuer en dernier ou à l'écart.
+fleau:Ralentissement | Son champ de stase ralentit dès l'entrée : rester à distance ou le supprimer avant d'approcher.
+fleau:Bouclier | Bouclier de face indestructible : le contourner pour tirer dans le dos, ou percer avec une arme anti-bloqueur.
+fleau:Médusa | Le regarder ralentit jusqu'au gel : tirer par à-coups et finir avec une grenade ou une mêlée lancée sans le fixer.
+fleau:Gravité | Un tir de mortier toutes les huit secondes attire puis explose sur neuf mètres : bouger dès l'impact. La Suppression l'en empêche.

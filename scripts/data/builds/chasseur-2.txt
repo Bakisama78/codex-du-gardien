@@ -1,0 +1,327 @@
+// Fiches des builds Chasseur (2/2) : Prismatique (fin), Solaire, Stase.
+
+# 439 | Le grappin qui tue en un coup
+act: grand-maitre nuit-noire
+niv: expert grand-maitre
+p: Nuit noire Grand-maître terminée en onze minutes
+foc: melee
+st: Grenade 200 (le coup de mêlée au grappin compte aussi comme une grenade, et le {Grapple} doit revenir sans cesse) ; Mêlée 100 (la mêlée revient entière avec l'esquive) ; Classe 100 (l'esquive recharge la boucle)
+> Tout converge vers un seul coup : {arme:Bastion} prépare la mêlée, {Combination Blow} la multiplie, {Grapple} la place au milieu du groupe.
+- Monte {Combination Blow} sur des ennemis mineurs : trois frags de mêlée pour le bonus maximal.
+- Tire une rafale complète de {arme:Bastion}, puis lance le grappin dans les trois secondes.
+- Frappe en plein vol : le coup de mêlée au grappin effiloche et touche tout le groupe.
+- Un frag sur une cible touchée par un effet élémentaire te rend invisible ({Stylish Executioner}) : repars.
+! Tu atterris au milieu des ennemis. Sans invisibilité ni frag, la sortie est difficile en Grand-maître.
+esp: conseil {Spirit of Inmost Light} + {Spirit of the Liar} (compétences rechargées plus vite, et coup suivant renforcé après une mêlée chargée)
+= melee: {arme:Bastion} 300 ; {Combination Blow} 400 ; {Stylish Executioner} 300
+
+# 298 | Khvostov, une balle sur sept
+act: conquetes nuit-noire quotidien
+niv: avance maitrise
+p: Montré par l'auteur en Conquête
+foc: arme
+st: Classe 200 (invisibilité, orbes à distance et Super par {mod:Dynamo}) ; Grenade 100 (le {Grapple} pour se replacer) ; Armes 100 (dégâts d'arme contre les ennemis courants)
+> Une balle de {Khvostov 7G-0X} sur sept frappe bien plus fort et ricoche. Chaque orbe ajoute des rebonds : plus il y a d'ennemis, plus l'arme est forte.
+- Tire en continu sur le groupe ; les ricochets cherchent la cible la plus proche.
+- Ramasse les orbes à distance avec l'esquive : ils nourrissent les rebonds.
+- Touche au {Snare Bomb} pour affaiblir et obtenir Radiance ({~Dawn}).
+- Les briques ramassées te soignent ({2p:Twofold Crown}), et {2p:Techsec} fait fondre les boucliers.
+! Les ricochets ne servent à rien sur une cible isolée : prends {21% Delirium} pour les boss.
+esp: conseil {Spirit of the Foetracer} + {Spirit of the Wormhusk} (surcharge d'arme après une compétence, soin à chaque esquive)
+= arme: {Shadowshot: Deadfall} 35 ; {~Dawn} 20 ; @
+
+# 352 | Microcosme juste après le Pistolet d'or
+act: conquetes solo boss
+niv: maitrise ultime
+p: Conquête Ultime Opération : Bouclier de Séraphin, en solo
+foc: arme
+st: Armes 200 (dégâts et munitions lourdes de {Microcosm}) ; Super 125 (chaque Super relance le bonus de l'arme) ; Classe 70 (esquive et leurre)
+> Lancer ton Super recharge {Microcosm} et augmente ses dégâts pendant vingt secondes. Le Super devient le point de départ de la phase de dégâts.
+- Nettoie avec {Compact Defender} et {Threat Level}, sans toucher aux munitions lourdes.
+- Sur la cible solide : {Snare Bomb} pour Radiance ({~Dawn}), puis Pistolet d'or.
+- Enchaîne aussitôt avec {Microcosm} : le chargeur est plein et le bonus actif.
+- Chaque frag au rayon rend un peu de Super.
+! Le bonus survit au changement d'arme mais ne dure que vingt secondes : n'attends pas pour tirer.
+esp: conseil {Spirit of the Dragon} + {Spirit of the Star-Eater} (maniement et munitions sur esquive, Super renforcé par les orbes)
+= arme: {Microcosm} 20 ; {~Dawn} 20 ; @
+
+# 360 | Le revolver qui soigne, l'esquive sans fin
+act: raid boss solo donjon
+niv: normal maitrise
+p: Montré par l'auteur dans le Panthéon et en solo
+foc: arme
+st: Armes 200 ({2p:Iron Battalion Set} augmente encore les armes principales) ; Grenade 100 ({Grapple} et Transcendance) ; Mêlée 100 (le {Snare Bomb} après chaque esquive)
+> {Crimson} te soigne à chaque frag, {Radiant Dance Machines} rend l'esquive à chaque frag à l'arme principale. Tu ne manques jamais ni de santé, ni d'esquive.
+- Élimine les mineurs à {Crimson} : un frag de précision remplit le chargeur.
+- Esquive pour poser un leurre ({Threaded Specter}) et récupérer le {Snare Bomb}.
+- La mêlée donne Radiance ({~Dawn}), à garder active en permanence.
+- Sur un boss, Pistolet d'or, puis {Refurbished A499} en couverture.
+! C'est un build d'arme principale : les Champions et mini-boss demandent ton Super ou {Refurbished A499}.
+= arme: {2p:Iron Battalion Set} 12 ; {~Dawn} 20 ; @
+
+# 344 | Missiles pour toute l'équipe
+act: grand-maitre nuit-noire raid
+niv: normal grand-maitre
+p: Nuit noire Grand-maître (Le Trafiquant d'armes), 50 points sous l'activité
+foc: arme
+st: Armes 200 ({Gjallarhorn} et {Veillantif-D}) ; Super 125 ({Shadowshot: Deadfall} avant chaque salve) ; Classe 70 (esquive et rechargement de l'équipe)
+> {Veillantif-D} tire des micro-missiles sur les groupes, {Gjallarhorn} règle le reste et donne ses missiles aux lance-roquettes légendaires de tes alliés.
+- Esquive régulièrement : {Speedloader Slacks} accélère le rechargement de toute l'équipe à proximité.
+- Attache la cible avec {Shadowshot: Deadfall}, puis tire {Gjallarhorn}.
+- La {Threaded Spike} sectionne : les ennemis touchés te blessent moins. Elle donne aussi Radiance ({~Dawn}).
+- Les explosions te blessent moins après un frag au missile ({2p:AION Adapter}).
+! {Gjallarhorn} brille en équipe. En solo, un lance-roquettes à dégâts purs fait parfois mieux sur une cible unique.
+= arme: {Shadowshot: Deadfall} 35 ; {~Dawn} 20 ; @
+
+# 118 | La lance de glace invisible
+act: nuit-noire quotidien donjon
+niv: normal maitrise
+p: Présenté par l'auteur en contenu courant et difficile
+foc: melee
+st: Mêlée 200 (tous les coups de glaive en profitent) ; Super 100 ({Shadowshot: Deadfall} regroupe les ennemis) ; Classe 100 (l'esquive recharge le glaive)
+> {Winterbite} est un glaive lourd : ses coups ralentissent et ses orbes gèlent. Avec {Triton Vice} et l'invisibilité, chaque coup devient énorme.
+- Tire un orbe de {Winterbite} dans le groupe : il gèle au passage.
+- Entre au contact ; à trois ennemis proches, {Triton Vice} s'active.
+- Un frag sur une cible touchée par un effet élémentaire te rend invisible ({Stylish Executioner}) : le coup suivant est multiplié.
+- {Shadowshot: Deadfall} fournit la cible affectée quand tu en manques.
+! Garde au moins une munition dans le chargeur : sans elle, {Winterbite} perd son bonus de mêlée.
+= melee: {Winterbite} 50 ; {Triton Vice} 200 ; {Stylish Executioner} 300 ; @
+
+# 49 | Le build Chasseur ultime d'Aztecross
+act: boss raid nuit-noire donjon
+niv: normal grand-maitre
+p: Présenté par Aztecross comme son meilleur build Chasseur
+foc: super
+st: Super 200 (objectif de l'auteur, atteint avec les mods {mod:Super Font}) ; Armes 150 (objectif de l'auteur) ; Classe 100 (objectif de l'auteur : au moins 100 pour les tirs de {Crackshot})
+> {Shards of Galanor} fait du Déluge de lames l'un des plus gros coups du jeu et en rend jusqu'à la moitié. Tu démarres faible, puis tu deviens presque intouchable.
+- Esquive : {Crackshot} tire trois projectiles, applique Blessures solaires et te soigne. {Acrobat's Dodge} donne Radiance.
+- Enchaîne les frags pour monter {On Your Mark} : la stat Armes grimpe pour toi et tes alliés.
+- Ramasse beaucoup d'orbes : les charges d'armure nourrissent tes Sources et {4p:Exodus Down} te protège.
+- Lance {Blade Barrage} au plus près : la moitié du Super revient, et le cycle repart.
+! Le build est faible au début d'un combat. Monte tes cumuls sur des mineurs avant d'attaquer une cible solide.
+= super: {Shards of Galanor} 25 ; @
+
+# 76 | Tirs en esquive : l'Héliostat en solo
+act: conquetes solo grand-maitre
+niv: maitrise grand-maitre
+p: Conquête Grand-maître Héliostat, en solo
+foc: classe
+st: Classe 200 (dégâts de {Crackshot} et esquives plus fréquentes) ; Grenade 125 ({Healing Grenade} : Soin et Restauration) ; Super 100 ({Blade Barrage} pour les Champions)
+> {Speedloader Slacks} rend de l'énergie de classe à chaque série de tirs, et chaque esquive tire trois projectiles solaires. L'esquive devient ton arme.
+- Tire {Corundum Hammer} : six balles réussies suffisent pour nourrir l'esquive.
+- Esquive face à la cible : dégâts, Blessures solaires, Soin, et Radiance pour les tirs suivants.
+- Les Blessures solaires accélèrent encore la recharge de l'esquive ({~Singeing}).
+- Les Feux follets te donnent Restauration ({~Mercy}) ; {Dragon's Breath} s'occupe des mini-boss.
+! Il faut toucher les trois projectiles pour être soigné : esquive vers la cible, pas à l'aveugle.
+= classe: {Crackshot} 20 "sous Radiance" ; @
+
+# 82 | Esquive et Lame praxique, seul en Ultime
+act: conquetes solo grand-maitre
+niv: maitrise ultime
+p: Conquête Ultime La Lame-Lumière, en solo
+foc: classe
+st: Classe 200 (dégâts et rythme de {Crackshot}) ; Grenade 100 (soin d'urgence) ; Super 100 ({Blade Barrage} pour les Lumières de la Ruche)
+> La même boucle d'esquive offensive, avec la {Praxic Blade} pour parer au contact et {Refurbished A499} contre les Champions bloqueurs.
+- Garde {Yeartide Apex} en main : ses tirs nourrissent l'esquive et ses explosions touchent le groupe.
+- Esquive dès que possible : {Crackshot} fait les dégâts, le Soin suit.
+- Bloque à l'épée quand une cible majeure te charge, puis rends trois coups et l'enchaînement final.
+- Ta survie vient des Feux follets ({~Mercy}), d'une Restauration plus longue ({~Solace}) et de la {Healing Grenade}.
+! Chaque erreur se paie en Ultime : ne quitte jamais un couvert sans esquive prête.
+= classe: {Crackshot} 20 "sous Radiance" ; @
+
+# 81 | Mille voix, mille esquives
+act: conquetes solo
+niv: expert maitrise
+p: Conquête Maîtrise Déréalisation, en solo
+foc: classe
+st: Classe 200 (l'esquive tire et recharge) ; Grenade 100 ({Healing Grenade}) ; Super 100 (énergie rendue par trois mods {mod:Dynamo})
+> Un build de fond : l'esquive nettoie, {mod:Dynamo} remplit le Super, et {One Thousand Voices} coupe les mini-boss en deux.
+- Enchaîne {Zaouli's Bane} et l'esquive offensive sur les groupes.
+- Esquive près d'un ennemi : trois mods {mod:Dynamo} rendent beaucoup de Super.
+- Charge {One Thousand Voices} à l'abri, puis balaie toute la ligne.
+- Restauration et Radiance durent plus longtemps grâce à {~Solace}.
+! {One Thousand Voices} doit se charger : tire depuis un angle sûr, jamais en réaction.
+= classe: {Crackshot} 20 "sous Radiance" ; @
+
+# 284 | Dualité seul, pour tout le monde
+act: donjon solo boss
+niv: normal expert
+p: Dualité terminée en solo sans mourir ; guide de l'auteur pour débuter
+foc: super
+st: Super 200 ({Blade Barrage} fait la phase de dégâts) ; Armes 100 (munitions et rechargement) ; Classe 100 (esquive et soin)
+> Un build simple et solide : {Blade Barrage} renforcé par {Knock 'Em Down} et {Shards of Galanor}, {Dragon's Breath} posé avant, des soins à chaque esquive.
+- En salle, esquive pour tirer trois projectiles et te soigner ({Crackshot}).
+- Avant le boss, tire {Dragon's Breath} : la roquette reste plantée et brûle seule.
+- Lance le Super au plus près : tous les couteaux doivent toucher.
+- Ramasse les orbes pour les Sources, puis recommence.
+! Les couteaux perdent beaucoup à distance : approche-toi, puis sors en esquivant.
+= super: {Shards of Galanor} 25 ; @
+
+# 383 | Lame praxique solaire, embrasements en série
+act: grand-maitre nuit-noire solo
+niv: expert grand-maitre
+p: Nuit noire Grand-maître, 50 points sous l'activité
+foc: arme
+st: Armes 200 (dégâts de la {Praxic Blade}) ; Grenade 100 ({Healing Grenade}) ; Super 100 ({Blade Barrage} sur les Champions)
+> Avec un Super solaire, la {Praxic Blade} inflige Blessures solaires. Les tirs de {Crackshot} en ajoutent, et tout finit en embrasement.
+- Frappe : trois coups, puis l'enchaînement final. Les Blessures solaires montent vite ({~Ashes}).
+- L'embrasement brûle ses voisins ({~Char}) sur un rayon plus large ({~Eruption}).
+- Un frag à pleine santé relance le surbouclier de {Fortune's Favor}, qui augmente les dégâts de l'épée.
+- L'esquive rend l'épée et te soigne si les trois tirs touchent.
+! Le surbouclier disparaît au premier gros coup : pare au lieu d'esquiver quand il est actif.
+= arme: {Praxic Blade} 15 ; {Fortune's Favor} 15 ; @
+
+# 438 | Le champ de mines solaires
+act: grand-maitre nuit-noire quotidien
+niv: normal grand-maitre
+p: Présenté par l'auteur en Nuit noire Grand-maître
+foc: grenade
+st: Grenade 200 (dégâts des mines et recharge presque continue) ; Super 100 ({Blade Barrage}) ; Classe 100 (esquive offensive et {4p:Dark Age})
+> {Young Ahamkara's Spine} rend de l'énergie à chaque compétence qui touche : une {Tripmine Grenade} collée, une esquive, une mêlée, et la mine est déjà revenue.
+- Colle la mine sur un ennemi solide ou sur le passage du groupe.
+- Esquive vers la cible : chaque projectile de {Crackshot} rend de l'énergie de grenade.
+- Lance {Knife Trick} : Radiance ({~Torches}) et encore de l'énergie.
+- Les embrasements s'enchaînent : {~Char} propage les Blessures solaires, {~Eruption} élargit l'explosion.
+! La mine n'explose qu'au passage d'un ennemi. Contre une cible en vol, colle-la directement dessus.
+= grenade: {Young Ahamkara's Spine} 14 ; @
+
+# 43 | Couteaux à l'infini
+act: grand-maitre nuit-noire quotidien
+niv: normal grand-maitre
+p: Nuit noire Grand-maître, 50 points sous l'activité
+foc: melee
+st: Mêlée 200 (dégâts et recharge des couteaux) ; Classe 100 (l'esquive rend toute la mêlée) ; Super 70 (Pistolet d'or contre les Champions)
+> {Ophidia Spathe} donne deux charges de couteaux et les renforce à chaque frag. {Knock 'Em Down} rend la mêlée quand tu tues sous Radiance.
+- Lance {Knife Trick} : la mêlée chargée donne Radiance ({~Torches}).
+- Tue au couteau pour monter le bonus de {Ophidia Spathe}, puis enchaîne : la charge revient.
+- Sur une cible solide, une salve complète de {arme:Bastion} multiplie le lancer suivant.
+- Esquive au contact pour récupérer la mêlée si la chaîne se casse.
+! Tout s'arrête si tu rates un frag. Garde l'esquive pour relancer la chaîne, pas pour fuir.
+= melee: {arme:Bastion} 300 ; {Ophidia Spathe} 200 ; @
+
+# 119 | L'artificier
+act: nuit-noire quotidien
+niv: normal maitrise
+p: Présenté par l'auteur en contenu courant et difficile
+foc: classe
+st: Classe 200 (dégâts des tirs en esquive) ; Armes 70 (munitions) ; Grenade 70 (soins)
+> {Caliban's Hand} déclenche un embrasement sur chaque frag au couteau explosif. {Gunpowder Gamble} et {Crackshot} ajoutent deux autres sources de feu.
+- Plante le {Proximity Explosive Knife} près du groupe : il brûle, explose, et un frag embrase.
+- La mêlée se recharge très vite tant que le couteau n'a pas explosé.
+- Lance le bâton de {Gunpowder Gamble} dans la foule, puis tire dessus pour l'aggraver.
+- Trois frags solaires rapides te soignent ({4p:Lustrous}).
+! Peu de dégâts sur une cible unique : garde {Blade Barrage} et {Refurbished A499} pour elle.
+= classe: {Crackshot} 20 "sous Radiance" ; @
+
+# 148 | Parasite affamé, deux esquives
+act: boss raid nuit-noire quotidien
+niv: normal maitrise
+p: Présenté par l'auteur comme son meilleur build Solaire toutes activités
+foc: arme
+st: Armes 200 (dégâts et munitions lourdes de {Parasite}) ; Classe 125 (deux charges d'esquive offensive) ; Mêlée 100 (les couteaux créent des orbes)
+> {Parasite} gagne des dégâts à chaque frag et peut tripler sa puissance. {The Sixth Coyote} double les esquives, donc les tirs de {Crackshot} et les soins.
+- Accumule les frags avec {Unsworn} et {Veillantif-D} : vingt cumuls pour le maximum.
+- Garde le tir pour le boss : sa puissance dépend des ennemis éliminés juste avant.
+- Esquive deux fois d'affilée pour enchaîner Soin et dégâts.
+- Donner Soin ou Radiance à un allié accélère toutes tes compétences ({~Benevolence}).
+! Le bonus se joue sur un tir : ne le gaspille pas sur un ennemi majeur.
+= arme: {Parasite} 200 ; @
+
+# 59 | Soleil et esquives en continu
+act: nuit-noire quotidien
+niv: normal expert
+p: Présenté par l'auteur en contenu courant et difficile
+foc: classe
+st: Classe 200 (dégâts et rythme de {Crackshot}) ; Armes 125 ({Sunshot} doit tuer pour rendre l'esquive) ; Grenade 70 (soins)
+> {Sunshot} fait exploser chaque ennemi tué, et {Radiant Dance Machines} rend l'esquive à chaque frag à l'arme principale. Une boucle très simple et très vivante.
+- Tue à {Sunshot} : explosion, Blessures solaires, énergie de classe.
+- Esquive vers le groupe suivant : trois tirs solaires, Soin, Radiance.
+- Les frags solaires prolongent Restauration et Radiance ({~Empyrean}).
+- {On Your Mark} augmente la stat Armes tant que tu tues.
+! Excellent contre la foule, plus limité contre les Champions : ajoute un embrasement (Implacables) ou une arme adaptée.
+= classe: {Crackshot} 20 "sous Radiance" ; @
+
+# 422 | La glace contre la Lame-Lumière, en solo
+act: conquetes solo grand-maitre
+niv: maitrise ultime
+p: Conquête Ultime La Lame-Lumière, en solo
+foc: arme
+st: Armes 200 ({Anarchy} et {Horror Story}) ; Mêlée 125 ({Withering Blade} gèle et ralentit) ; Classe 70 (résistance de {Winter's Shroud})
+> Le gel immobilise, l'Armure de givre encaisse, {Anarchy} fait les dégâts pendant que tu restes à couvert.
+- Lance {Withering Blade} : chaque rebond crée des cristaux grâce à {Mask of Fealty}, et la mêlée se recharge.
+- Ramasse les éclats : Armure de givre, santé et énergie de mêlée ({~Hunger}).
+- Pose les pièges d'{Anarchy} sur la cible gelée, puis change de couvert.
+- Avec {~Rime}, sept cumuls d'Armure de givre donnent ta meilleure résistance.
+! L'équipement publié ne précise pas le Super. Le Codex affiche {Silence and Squall}, à remplacer selon tes goûts.
+= arme: @
+
+# 295 | CODA : la glace sans Lame praxique
+act: conquetes solo grand-maitre
+niv: maitrise ultime
+p: Conquête Ultime terminée en solo, sans la {arme:Praxic Blade}
+foc: grenade
+st: Mêlée 125 ({4p:CODA} rend de la mêlée sur chaque frag cinétique) ; Classe 125 (esquive et résistance) ; Grenade 100 (cristaux et gel)
+> {4p:CODA} te protège quand tu alternes frags de Lumière et de Ténèbres, et recharge grenade et mêlée. {Salvation's Grip} brise tout ce qui est gelé.
+- Alterne {Adjudicator} et une compétence stasique : la résistance s'active et l'énergie revient.
+- Gèle avec {Withering Blade} ; les cristaux de {Mask of Fealty} remplissent la salle.
+- Tire {Salvation's Grip} dans les cristaux : tout se brise d'un coup.
+- La {Shatter Grenade} améliorée par {Touch of Winter} rend de l'énergie sur les cibles gelées.
+! La résistance de {4p:CODA} ne dure que cinq secondes : alterne sans arrêt tes types de frags.
+= arme: {Salvation's Grip} 25 ; @
+
+# 475 | Déréalisation en solo, version facile
+act: conquetes solo
+niv: expert maitrise
+p: Conquête Maîtrise Déréalisation, en solo ; guide de l'auteur
+foc: grenade
+st: Mêlée 150 ({Withering Blade} et ses cristaux) ; Classe 125 (esquive et orbes) ; Super 70 (secours)
+> {Alethonym} explose, fabrique des briques de munitions pour toi et ton équipe, et brise la glace. Un build confortable qui ne manque de rien.
+- Gèle avec {Withering Blade}, puis plonge avec {Shatterdive} : tout se brise et l'Armure de givre est pleine.
+- Ramasse les vestiges d'{Alethonym} pour créer des munitions spéciales, puis lourdes.
+- Les cristaux brisés accélèrent la grenade ({~Shards}).
+- Jette les Enchevêtrements qui apparaissent : {4p:Yearning Echo} en augmente fortement les dégâts.
+! {Shatterdive} te fait tomber au milieu des ennemis : gèle d'abord, plonge ensuite.
+= Explosion d'un Enchevêtrement: {4p:Yearning Echo} 350
+
+# 353 | Grenades glaciaires sans délai
+act: grand-maitre nuit-noire quotidien
+niv: avance grand-maitre
+p: Présenté par l'auteur en contenu Grand-maître
+foc: grenade
+st: Armes 200 ({Dead Messenger} brise les cristaux et recharge les munitions) ; Super 100 (secours) ; Classe 100 (chaque esquive soigne avec {Wormhusk Crown})
+> Briser un cristal accélère fortement la grenade ({~Shards}), et {4p:CODA} rend de l'énergie sur chaque frag à l'arme. La {Glacier Grenade} revient presque aussitôt.
+- Règle {Dead Messenger} en mode solaire : c'est l'élément des mods de l'auteur.
+- Lance la {Glacier Grenade} au milieu du groupe : sept cristaux avec {Touch of Winter}.
+- Brise-les avec {Dead Messenger} : l'explosion touche tout le monde et la grenade se recharge.
+- Ramasse les éclats pour l'Armure de givre ({Grim Harvest}).
+- En danger, esquive : {Wormhusk Crown} te soigne immédiatement.
+! La boucle s'arrête sans cristaux à briser. Garde toujours {Withering Blade} pour la relancer.
+= arme: {Dead Messenger} 30 ; surcharge 2 ; @
+
+# 370 | Lame praxique et armure de glace
+act: grand-maitre nuit-noire solo
+niv: expert ultime
+p: Nuit noire Grand-maître (Le Trafiquant d'armes), 50 points sous l'activité
+foc: arme
+st: Armes 200 (dégâts de l'épée) ; Classe 100 (soins de {4p:Dark Age} et résistance de {Winter's Shroud}) ; Grenade 70 (cristaux et éclats)
+> Trois couches de défense à la fois : Armure de givre renforcée par {~Rime}, surbouclier de {Fortune's Favor} et résistance de {Winter's Shroud}.
+- Chaque coup d'épée monte {2p:Dark Age} ; utilise ensuite l'esquive pour lancer un drone de soin.
+- La {Praxic Blade} ralentit avec un Super stasique : les cibles ralenties rendent de l'énergie de classe ({~Refraction}).
+- Brise tes cristaux avec {Shatterdive} pour remplir l'Armure de givre d'un coup.
+- Les frags sous Armure de givre créent des éclats ({~Chains}), qui viennent à toi ({~Conduction}).
+! Beaucoup de défense, mais une portée courte : lance la lame ou sors {Refurbished A499} pour les ennemis lointains.
+= arme: {Praxic Blade} 15 ; {Fortune's Favor} 15 ; @
+
+# 115 | Le sceptre qui gèle la salle
+act: nuit-noire quotidien grand-maitre
+niv: normal grand-maitre
+p: Présenté par l'auteur en contenu courant et difficile
+foc: arme
+st: Armes 200 (dégâts et briques spéciales pour {Ager's Scepter}) ; Classe 100 (chaque esquive renforce les armes stasiques) ; Grenade 70 (champ ralentissant)
+> La version tout stase du duo {Ager's Scepter} et {Mask of Bakris} : chaque frag gèle les voisins, chaque esquive augmente les dégâts.
+- Ralentis avec la {Duskfield Grenade}, puis tue au rayon : le gel se propage.
+- Tue des cibles gelées pour créer des orbes ({~Bonds}) et rendre l'esquive ({~Refraction}).
+- Esquive trois fois pour le bonus maximal de {Mask of Bakris}.
+- Super chargé, le catalyseur ouvre un mode bien plus puissant : réserve-le aux Champions.
+! L'arme consomme beaucoup. Laisse les mineurs isolés à {Psi Aeterna IV}.
+= arme: {Ager's Scepter} 80 ; {Mask of Bakris} 33 ; {Mask of Bakris} 10 ; @

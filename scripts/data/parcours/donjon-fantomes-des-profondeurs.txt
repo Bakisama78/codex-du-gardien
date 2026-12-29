@@ -1,0 +1,101 @@
+# Guide du donjon Fantômes des Profondeurs.
+intro Au fond de l'océan de Titan, la Ruche lumineuse essaie de ramener Oryx. Long, sombre, avec beaucoup de marche sous l'eau et des boss très résistants.
+prep Sous l'eau, un compteur de pression descend. Une bulle le remet à fond, mais elle disparaît un moment après usage : à trois, passez l'un après l'autre.
+prep Les ennemis de la Ruche lumineuse se relèvent. Écrase leur Spectre au corps à corps : tu gagnes un vestige, à porter à temps.
+prep Donnez un surnom à chaque rune (la table, les points, les lignes…) et gardez-le toute la partie.
+prep Une arme lourde qui fait beaucoup de dégâts sur la durée aide vraiment : les deux boss ont énormément de vie.
+source Vaexil, guide vérifié en août 2026 | https://vaexil.tv/destiny2/guides/dungeons/ghosts-of-the-deep
+source Total Apex, guide 2026 | https://totalapexentertainment.com/destiny-2-gotd-guide/
+source Destinypedia | https://www.destinypedia.com/Ghosts_of_the_Deep
+source Grindout, guide 2026 | https://grindout.com/destiny-2/guides/ghosts-of-the-deep
+video Rr86KlWlpJY | en
+
+## affrontement | Le rituel de la Ruche | Break the Ritual
+but Suivre une rune sur trois sites, puis rapporter un vestige à la bonne statue. Quatre fois.
+role Un joueur retient la rune, un porte le vestige, un nettoie le chemin du retour.
+- Tue les deux Chevaliers devant la porte, puis l'Ogre. Une traînée verte part au sol.
+- Suis-la jusqu'au premier groupe : une rune flotte au-dessus. Retiens-la avant de tuer.
+- Suis la traînée suivante, puis la troisième. C'est toujours la même rune.
+- Au dernier site, tue le Porteur de Lumière et écrase son Spectre : tu as le vestige, avec environ 80 secondes.
+- Rentre en passereau. Tue la Prêtresse près de la porte et touche l'illusion qu'elle laisse : les statues apparaissent.
+- Dépose le vestige sur la statue qui porte ta rune. Recommence trois fois.
+mort Une mauvaise statue tue le porteur. Si tu hésites, demande avant de déposer.
+
+## chemin | La plongée | Drilling Platform
+but Descendre de l'arcologie jusqu'au fond de l'océan.
+- Passe la porte, tourne à droite au bout, encore à droite, puis descends jusqu'en bas. Une des grilles a un trou.
+- Traverse les salles sèches en t'aidant des écrans et des rebords. Nettoie la Ruche pour ouvrir la suite.
+- Première entrée dans l'eau : passe par la porte entrouverte, puis avance de bulle en bulle.
+- Grand tube vertical : pose-toi sur les passerelles, ne descends pas d'un seul coup. La sortie est au niveau du deuxième ventilateur.
+- Plus bas, sors par l'ouverture à la lumière rouge.
+- Sur le fond de l'océan, suis les lampes et les bulles jusqu'à la grande falaise.
+mort Recharge toujours ta pression avant de fouiller un recoin.
+video wjHWTEZzyBk
+
+## coffre | Au-dessus de la grotte sèche | Premier coffre
+ou Sur le fond de l'océan, en bas de la grande falaise.
+- Descends la falaise jusqu'à la salle sèche de la Ruche. Elle a deux entrées.
+- Celle du haut arrive juste à côté du coffre.
+- Tu es passé par le bas ? Nettoie la salle, puis grimpe : le coffre est presque au-dessus de la porte.
+video 57BcWpAiquQ
+
+## chemin | L'épave | Explore the Wreckage
+but Rejoindre l'arène d'Ecthar.
+- Traverse l'eau, puis une zone sèche avec un grand gouffre : saute de l'autre côté.
+- Repasse par l'eau, monte les grands escaliers de la Ruche et grimpe en direction de la Vigie.
+- Mur percé de plusieurs trous : prends celui du haut, le deuxième en partant de la droite, puis tourne à droite.
+- Un dernier passage sous l'eau, et tu débouches près de la grande fontaine.
+
+## affrontement | Ecthar, Bouclier de Savathûn | Ecthar, the Shield of Savathûn
+but Toucher trois runes sous l'eau, puis activer trois statues.
+role Un joueur sous l'eau, un sur les Prêtresses et les vestiges, un pour nettoyer.
+- Tuez les Acolytes de la fontaine, puis les trois Chevaliers. Un Ogre arrive : tuez-le.
+- Touchez l'illusion près de la fontaine : trois runes s'allument sur les murs de gauche et de droite. Retenez-les.
+- Un joueur plonge par un trou du sol et ne touche que ces trois runes. Ecthar rôde en bas : cache-toi derrière les rochers.
+- Chaque rune fait venir une Prêtresse en haut. Tuez-la, écrasez son Spectre, déposez le vestige sur une des trois statues. L'ordre ne compte pas.
+- Trois statues : un grand Chevalier apparaît devant la fontaine. Tuez-le, il laisse une flaque.
+dps Restez dans la flaque pour casser le bouclier d'Ecthar. Ensuite, vous pouvez bouger.
+solo Une rune, une Prêtresse, un dépôt, puis la suivante. Tu n'as jamais plus d'un compte à rebours à surveiller.
+schema fantomes-ecthar
+video 7llJrf6kdMk
+
+## chemin | La salle des Vigies | Shrieker room
+but Traverser le vaisseau de la Ruche.
+- Prends le trou de droite, avance, remonte dans l'eau, tourne à gauche et redescends au sec.
+- Dans la longue salle aux plateformes, détruis les Vigies avant de sauter.
+- Un Ogre avance vers toi près d'un kiosque au toit rond. Bats-le ou contourne-le, puis descends vers le dernier combat.
+
+## coffre | Sur le toit du kiosque | Deuxième coffre
+ou Dans la salle des Vigies, juste avant de descendre vers Šimmumah.
+- Tue l'Ogre près du kiosque.
+- Grimpe sur le toit : le coffre est dessus.
+video 57BcWpAiquQ
+
+## effigie | Sur la poitrine d'Oryx | Raider's Effigy
+ou Dans la salle du dernier combat, posée sur la poitrine du corps d'Oryx. Prends-la avant de lancer le combat.
+video xVffqKD12cY
+
+## affrontement | Šimmumah ur-Nokru | Šimmumah ur-Nokru
+but Révéler trois runes sur le corps d'Oryx, rapporter trois vestiges, puis casser le bouclier.
+role Un joueur au centre pour les runes, un dans les salles sous l'eau, un pour nettoyer.
+- Écrasez le Spectre au centre, puis touchez l'illusion : trois endroits du corps sont reliés. Le cœur en fait toujours partie.
+- Va dans le cercle d'un des deux autres endroits, et tue le Chevalier Vorlog pendant que tu y es. Šimmumah s'y déplace.
+- Une lentille flotte : vise la marque au loin à travers elle. Une rune apparaît. Retenez « tête, table », par exemple.
+- Deuxième endroit, puis le cœur en dernier.
+- Trois portes inondées mènent à trois salles. Lis la rune, tue le Porteur de Lumière, écrase son Spectre et reviens.
+- Touchez encore l'illusion, et déposez chaque vestige à l'endroit qui porte la même rune.
+dps Au troisième dépôt, restez dans la flaque pour casser le bouclier. Ensuite, visez Šimmumah en bougeant. À la fin, écrasez son Spectre.
+mort Commencer par le cœur bloque tout : elle y est déjà. Toujours en dernier.
+astuce Gardez pour la fin l'endroit où vous voulez faire les dégâts.
+schema fantomes-oryx
+video d5rtCnGa0FM
+
+## bonus | Le Navigateur et son catalyseur | The Navigator
+but Le fusil à rayon tombe au hasard sur Šimmumah. Avec lui en main, trois statues cachées donnent le catalyseur, dans une seule partie.
+- À chaque fois : prends le vestige sur le tas de Spectres morts, porte-le à la statue, puis bats Thul-Ar.
+- Thul-Ar est protégé : lis sa rune, tue la créature qui porte la même, puis place-toi dans la flaque pour percer le bouclier.
+- Statue 1 : forêt du départ, après le premier affrontement. Spectres dans le passage sous les arbres tombés, statue en haut des rochers de droite.
+- Statue 2 : près du premier coffre caché, à côté de la grotte. Les Spectres sont dans la salle sèche suivante, à droite.
+- Statue 3 : salle des Vigies. Spectres à droite de l'entrée, statue en hauteur au-dessus de la porte du fond.
+- Il reste 700 ennemis à éliminer avec l'arme.
+video kxjQeQda-n8 | en

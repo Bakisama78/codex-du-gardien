@@ -1,5 +1,5 @@
 import raw from '../data/artefact.json';
-import { asset, fold } from './data';
+import { asset, fold } from './base';
 import { WORD_BY_LABEL } from './doctrines';
 
 /** Les 7 artefacts du « Monument des Triomphes » (généré par `npm run artefact`). */
@@ -68,7 +68,7 @@ export function artifactAdviceFor(weapon: { element: string | null; type: string
         if (doctrine && mod.elements.includes(doctrine)) { raisons.push(`doctrine ${doctrine}`); score += 3; }
         const t = mod.armes.find((x) => types.includes(x));
         if (t) { raisons.push(t.toLowerCase()); score += t === weapon.type ? 2 : 1; }
-        // …et les effets que la doctrine conseillée utilise (Volatile, Amplifié, gel, grenades…).
+        // …et les effets que la doctrine conseillée utilise (Volatil, Amplificateur, gel, grenades…).
         const f = fold(mod.description);
         const shared = words.filter((w) => w.re.test(f));
         if (shared.length) { raisons.push(shared.map((w) => w.label).join(', ')); score += shared.reduce((n, w) => n + Math.min(w.weight, 2), 0); }

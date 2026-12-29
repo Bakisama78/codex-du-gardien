@@ -9,35 +9,24 @@ import '@fontsource/rajdhani/700.css';
 import './index.css';
 import { Layout } from './components/Layout';
 import { HomePage } from './pages/HomePage';
-import { CatalogPage } from './pages/CatalogPage';
-import { SetPage } from './pages/SetPage';
-import { BuilderPage } from './pages/BuilderPage';
-import { MyBuildsPage } from './pages/MyBuildsPage';
-import { IntentPage } from './pages/IntentPage';
-import { DestinationsPage } from './pages/DestinationsPage';
-import { ExoticsPage } from './pages/ExoticsPage';
-import { LootPage } from './pages/LootPage';
-import { ArtifactPage } from './pages/ArtifactPage';
 import { NotFoundPage } from './pages/NotFoundPage';
-import { QuizPage } from './pages/QuizPage';
-import { DoctrinesPage } from './pages/DoctrinesPage';
+import { PAGES } from './lib/pages';
+
+// Après une mise en ligne, un onglet resté ouvert demande des fichiers qui n'existent plus : on recharge une fois.
+window.addEventListener('vite:preloadError', () => {
+  if (sessionStorage.getItem('d2a:recharge') === location.pathname) return;
+  sessionStorage.setItem('d2a:recharge', location.pathname);
+  location.reload();
+});
 
 const router = createBrowserRouter([
   {
     element: <Layout />,
+    hydrateFallbackElement: <div className="skeleton h-dvh" aria-label="Chargement" />,
     children: [
       { path: '/', element: <HomePage /> },
-      { path: '/sets', element: <CatalogPage /> },
-      { path: '/sets/:slug', element: <SetPage /> },
-      { path: '/builder', element: <BuilderPage /> },
-      { path: '/mes-builds', element: <MyBuildsPage /> },
-      { path: '/envie', element: <IntentPage /> },
-      { path: '/destinations', element: <DestinationsPage /> },
-      { path: '/exotiques', element: <ExoticsPage /> },
-      { path: '/butin', element: <LootPage /> },
-      { path: '/artefact', element: <ArtifactPage /> },
-      { path: '/guide', element: <QuizPage /> },
-      { path: '/doctrines', element: <DoctrinesPage /> },
+      ...Object.entries(PAGES).map(([path, lazy]) => ({ path, lazy })),
+      // Anciennes adresses, gardées pour les favoris.
       { path: '/ou-trouver', element: <Navigate to="/destinations" replace /> },
       { path: '/conquetes', element: <Navigate to="/butin?vue=conquetes" replace /> },
       { path: '*', element: <NotFoundPage /> },

@@ -10,6 +10,7 @@ import { SetCard } from '../components/SetCard';
 import { FamilyBadge, FavoriteButton, MetaBadge } from '../components/Badges';
 import { ArmorImage } from '../components/ArmorImage';
 import { Icon } from '../components/Icon';
+import { PageHeader } from '../components/PageHeader';
 
 const familyOrder = new Map(FAMILIES.map((f, i) => [f.key, i]));
 const haystack = new Map(SETS.map((s) => [s.slug, fold([s.nom, s.set, s.famille, s.source, s.activite, s.destination ?? '', s.build, s.bonus2Fr, s.bonus2_nom, s.bonus2_effet, s.bonus4Fr, s.bonus4_nom, s.bonus4_effet].join(' '))]));
@@ -44,10 +45,9 @@ export function CatalogPage() {
 
   return (
     <div className="mx-auto max-w-[1400px] px-4 py-8 sm:px-6 sm:py-10">
-      <div className="mb-6 flex flex-col gap-1">
-        <p className="label text-gold">Catalogue</p>
-        <h1 className="text-4xl leading-none font-bold sm:text-5xl">Sets d'armure</h1>
-      </div>
+      <PageHeader title="Sets d'armure">
+        {SETS.length} sets et leurs bonus à 2 et 4 pièces. Tu sais comment tu veux jouer mais pas quel set prendre ? <Link to="/envie" className="text-gold underline-offset-4 hover:underline">Décris ton envie</Link>.
+      </PageHeader>
 
       <div className="z-30 -mx-4 lg:sticky lg:top-14 mb-6 flex flex-col gap-3 border-b border-line/70 bg-bg/90 px-4 py-3 backdrop-blur-md sm:-mx-6 sm:px-6">
         <div className="flex flex-wrap items-center gap-2 sm:gap-3">

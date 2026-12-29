@@ -1,0 +1,391 @@
+// Attributs d'artefact. « # nom anglais de l'attribut ».
+
+# Press the Advantage
+man | Stabilité, maniement et rechargement après avoir brisé un bouclier | +20 | 10 s
+
+# Dielectric
+effet | Charge éclair par frag sur cible sous Secousse ou Cécité | +1 | Disque de données cryptées : aussi un orbe (7,15 % de Super) et 35 PV tous les 3 frags
+
+# Elemental Orbs: Arc
+dgt | Orbe cryo-électrique à lancer | 405 | tous les 5 à 6 frags à l'arme cryo-électrique ; inflige Secousse sur 8 m
+
+# Kinetic Synthesis
+mun | Brique cinétique à force de dégâts cinétiques | un tiers du chargeur + 1 | tous les 3 770 dégâts environ ; +5 % vers les briques spéciales et lourdes
+
+# Armorsmith
+melee | Dégâts de mêlée après avoir brisé un bouclier ou achevé un ennemi | +100 % | 6 s
+rd | Résistance aux dégâts | 10 % | 6 s
+
+# Kinetic Rupture
+effet | Point faible créé par tes tirs cinétiques | toutes les 4 s | étourdit les Implacables ; peut baisser les dégâts, à garder pour les Champions
+
+# Reload at Range
+man | Rechargement par tir de précision à l'arc ou au sniper | +10 par cumul, +50 max | 5 s
+
+# Counter Energy
+eall | Énergie de la compétence la moins chargée en étourdissant un Champion | +25 % |
+
+# Sniper's Meditation
+arme | Dégâts de sniper par touche | 2,8 / 5,7 / 9 / 12 / 15 % | 5 cumuls, 7 s ; 2 cumuls par touche avec un sniper lourd
+man | Stabilité et rechargement | jusqu'à +45 |
+
+# Riposte
+effet | Aucun effet mesuré par la communauté | — | l'attribut ne ferait rien
+
+# Combination Argent Blade
+arme | Dégâts d'épée après deux coups espacés | +15 % | 5 s ; vitesse de charge +100
+
+# Sword Storm Combo
+dgt | Lames autour de toi | 103 toutes les 0,53 s | 5 s, sur 6 m ; 3 coups légers puis un coup lourd
+
+# Power from Pain
+effet | Dévoration après 3 frags d'ennemis affaiblis | 5 s |
+
+# Singularity Blade
+deb | Affaiblissement par épée ou mêlée, avec un bonus abyssal actif | +15 % de dégâts subis | 6 s ; se propage à 4 m sur un frag
+
+# Void Infestation
+deb | Traqueur affaiblissant sur frag d'une cible affaiblie | +15 % de dégâts subis | 87 dégâts, à moins de 15 m
+
+# Fierce Proxemics
+eall | Énergie de grenade et de mêlée sur un coup de grâce | +25 % |
+
+# Blinding Jolts
+effet | Cécité autour d'une cible sous Secousse éliminée | 10 s | sur 8 m, toutes les 2 s
+
+# Tazer Tag
+dgt | Dégâts sur la durée après une mêlée cryo-électrique | environ 800 | 10 s ; inflige aussi Secousse
+
+# Rapid Remedy
+soin | Santé rendue par 3 frags rapides à la mitrailleuse | 15 PV | et la régénération démarre
+
+# Precision Equity
+effet | Orbe géant après 10 cumuls de frags de précision | 12,5 % de Super | mineur 1, majeur 2, mini-boss 5, Champion 10
+arme:surge | Dégâts d'arme en le ramassant | +17 % | 11 s
+
+# Sticker Shock
+grenade | Dégâts de grenade collée | +60 / 30 / 22,5 % | flux 60 %, fusion 30 %, magnétique 22,5 %
+dgt | Missiles sur un frag | 4 × 216 | toutes les 3 s
+
+# Fever and Chill
+arme:emp | Radiance par tirs de précision solaires rapides | +20 % de dégâts d'arme | 10 s
+effet | Armure de givre par tirs de précision stasiques rapides | +1 | toutes les 1,5 s
+
+# Threaded Blast
+dgt | Seconde explosion d'un Enchevêtrement détruit au Filobscur | 288 | sur 16 m
+
+# Radiant Shrapnel
+dgt | Éclat solaire sous Radiance | 54 + 289 | 20 Blessures solaires ; toutes les 0,8 s
+
+# Elemental Benevolence
+ecla | Énergie de classe en donnant un bonus élémentaire à un allié | +13 % | toutes les 3,5 s par allié
+
+# Cauterized Darkness
+deb | Dégâts solaires sur une cible sous Stase ou Filobscur | +75 % | 20 s, hors boss ; se cumule avec les affaiblissements
+
+# Shieldcrush
+melee | Dégâts de mêlée chargée sous Armure de givre, surbouclier abyssal ou Maille tissée | +50 % | recharge de mêlée +25 %
+grenade | Dégâts de grenade sous Amplificateur ou Radiance | +25 % | recharge de grenade +25 %
+
+# Frost Renewal
+effet | Onde qui gèle quand ton bouclier cède sous Armure de givre | 10 m | et +1 Armure de givre pour l'équipe
+
+# Elemental Daze
+dgt | Explosion en étourdissant un Champion à l'arme élémentaire | 315 | sur 5 m, avec l'effet de l'élément
+
+# Elemental Overdrive
+arme:libre | Dégâts des armes de l'élément du ramassable | +22 % | 7 s ; se multiplie avec les surcharges d'arme
+
+# Horde Shuttle
+effet | Brindille en blessant une cible effilochée à l'arme | tous les 10 % de sa santé | les Brindilles sectionnent
+
+# Shoulder to Shoulder
+rd | Résistance par tirs de précision près de 2 alliés | 25 % | 3 à 5 s
+
+# Tangled Web
+effet | Explosion de Suspension quand un Enchevêtrement apparaît | oui |
+
+# Refresh Threads
+eall | Énergie de la compétence la moins chargée par ramassable de l'élément du Super | +20 % |
+
+# Elemental Coalescence
+effet | Ramassable de l'élément du Super | tous les 4 à 12 frags | Feu follet et Brèche : 4 à 5 frags
+
+# Frigid Glare
+effet | Explosion qui gèle sur frag de précision stasique sous Armure de givre | 7 m |
+
+# Pack Tactics
+dgt | Dégâts des Brindilles | +15 puis 30 % | 10 s ; étourdit les Champions implacables
+
+# That Fresh Bullets Smell
+arme:surge | Dégâts d'arme cinétique en ramassant une brique | +17 %, +22 % pour une brique lourde | 10 s
+
+# Iron Lord's Vigor
+mun | Munitions d'épée après 3 frags rapides | +3 |
+
+# Semi-Auto Striker
+effet | Charge d'armure par tirs de précision rapides | +1 | 5 à l'éclaireur, 3 à l'arc, 2 au sniper ; si tu as moins de 2 charges
+
+# Energy Acceleration
+dgt | Onde cinétique des micromissiles | 120 | sur 7 m, toutes les 2 s ; étourdit les Champions implacables
+
+# Argent Quiver
+arme:libre | Dégâts des 3 flèches suivantes | +35 % | +25 % pour un arc lourd ; consomme 1 charge d'armure
+
+# Hold the Line
+soin | Santé rendue par frag au glaive ou à la mitrailleuse, entouré | 50 PV | 3 ennemis à moins de 15 m ; toutes les 2 s
+man | Stabilité et rechargement de ces armes | +35 |
+
+# Vile Weave
+rd | Tes Enchevêtrements sectionnent : dégâts infligés par la cible | −40 % | 10 s
+
+# Particle Reconstruction
+deb | Dégâts des fusils à fusion sur la cible, par touche | 5 / 10 / 16 / 22 / 28 % | 5 cumuls ; un affaiblissement de 30 % le remplace
+mun | Recharge du chargeur après une série de touches | 10 % |
+
+# Maligned Harvest
+deb | Onde affaiblissante après 4 effets Volatile | +15 % de dégâts subis | sur 8 m
+soin | Surbouclier abyssal en affaiblissant une cible | 25 PV | 10 s
+
+# Elemental Supercharger
+esup | Super par frag d'une cible épuisée ou sectionnée | 3,6 / 4,4 / 7 % | avec une arme de l'élément du Super
+
+# Volatile Marksman
+effet | Munitions volatiles par tirs de précision ou 3 frags rapides | 10 s |
+ecla | Énergie de classe par explosion Volatile | +10 % |
+
+# Flashover
+dgt | Dégâts de la Charge éclair | +50 % | 1 014 au lieu de 675 ; Amplificateur à 10 cumuls
+
+# Heavy Ordnance Regeneration
+rd | Résistance après 8 touches de mitrailleuse ou 2 roquettes | 25 % | 10,5 s
+eall | Régénération de grenade et de mêlée | +100 % | 10 s
+
+# Unraveling Orbs
+effet | Munitions effilochantes par orbe ou Enchevêtrement lancé | 14 s |
+
+# Defibrillating Blast
+effet | 10 cumuls de Charge éclair en étourdissant un Champion | oui | la décharge inflige Secousse
+soin | Santé rendue par décharge | 50 PV |
+
+# Photonic Flare
+effet | Cécité autour d'une cible sectionnée ou épuisée éliminée au cryo-électrique | 8 m | toutes les 5 s
+
+# No Bell
+melee | Dégâts de mêlée au glaive après avoir bloqué | +85 % | 6,5 s
+mun | Munitions de glaive spécial après 2 frags de mêlée | +2 | toutes les 2 s
+
+# Void Flux
+effet | Volatile autour d'une cible affaiblie éliminée à l'arme abyssale | 6 m | 15 m pour une cible majeure et plus ; toutes les 3 s
+
+# Elemental Siphon
+effet | Ramassable de l'élément du Super | tous les 3 frags rapides | arme cinétique ou de l'élément du Super
+esup | Super par ramassable (Tablette de la ruine) | +5 % | toutes les 2 s
+
+# Harsh Refraction
+arme | Dégâts de fusil à rayon sur cible affectée par le même élément | +50 % | 4 s ; 35 % pour Lodestar, 20 % pour Microcosme
+
+# Limit Break
+super | Dégâts du Super lancé avec un bonus de son élément ou en santé critique | +15 % | 7 s pour un Super en un coup
+
+# Perpetual Destruction
+mun | Roquettes gagnées par frags au lance-roquettes légendaire | +1 ou 2 | 4 frags mineurs, 3 majeurs ou 1 mini-boss ; rechargement +65
+
+# Gold From Lead
+mun | Munitions lourdes toutes les 7 briques spéciales | 8 % de la réserve |
+
+# To Shreds
+effet | Effilochage après 6 touches sur une cible sectionnée | oui |
+soin | Maille tissée et santé sur frag d'une cible sectionnée | 3 × 15 PV | Maille tissée 10 s, à moins de 10 m
+
+# Wind Chill
+effet | Armure de givre par touches stasiques rapides | +1 | et un éclat de stase sur une cible ralentie
+
+# Brain Freeze
+effet | Une cible gelée ralentit ses voisines | 40 | sur 4,5 m
+
+# Crystalline Converter
+effet | Cristaux de stase à la prochaine mêlée stasique | 1 / 2 / 3 | après 8, 12 ou 15 éclats ramassés
+
+# Hail the Storm
+dgt | Dégâts des brisures | +12,5 %, cristaux +25 % | 5 éclats traqueurs de 46 par cristal
+
+# Supernova
+deb | Onde affaiblissante après une Brèche abyssale | +15 % de dégâts subis | sur 8 m, au prochain dégât abyssal
+
+# Total Carnage
+rd | Résistance après avoir achevé une cible majeure et plus | 25 % | 11 s
+soin | Santé rendue | 100 PV |
+
+# Debilitating Wave
+dgt | Onde sur un coup de grâce | 180 | jusqu'à 20 m ; Cécité, Affaiblissement ou Ralentissement selon le Super
+
+# Conductive Cosmic Crystal
+deb | Dégâts de compétence cryo-électriques et abyssaux sur cible ralentie ou gelée | +5 % |
+
+# Weakened Clear
+deb | Affaiblissement au lance-grenades (boss, Champion, bouclier) | +15 % de dégâts subis | 20 s, toutes les 10 s ; recharge les armes rangées
+
+# Served Cold
+eall | Énergie en plus | +10 % | de classe par éclat de stase, de mêlée par Brèche abyssale
+
+# Trace Evidence
+effet | Piste ionique par tirs de précision ou 3 frags sur cibles affectées au cryo-électrique | toutes les 5 s | la ramasser donne 1 charge d'armure
+
+# Retinal Burn
+effet | Cécité par 2 tirs de précision cryo-électriques | 8,5 s | sur 7 m ; consomme 1 charge d'armure
+
+# Kinetic Impacts
+dgt | Onde cinétique au lance-grenades | 454 | sur 7 m, toutes les secondes ; étourdit les Champions implacables ; 300 pour les lance-grenades spéciaux
+
+# The Thick of It
+effet | Charge d'armure par 3 frags rapides, entouré | +1 | maniement +30
+
+# Curative Orbs
+soin | Santé rendue par orbe ou ramassable | 40 PV |
+effet | Orbe de puissance en brisant un bouclier | 7,15 % de Super |
+
+# Arc Compounding
+deb | Dégâts cryo-électriques sur les cibles aveuglées | +15 % | se cumule avec tout
+
+# Killing Breeze
+man | Mobilité par frags rapides | +40 | 7 s
+
+# Void Renewal
+effet | Brèche abyssale sous Dévoration | 6 frags mineurs, 3 majeurs ou 2 mini-boss | la ramasser recharge fusils à pompe et lance-grenades
+
+# Old God's Rite
+dgt | Portail abyssal après une Brèche | 8 × 334 | 540 par orbe sur les mineurs, 180 sur les mini-boss et boss
+
+# Prismatic Transfer
+arme:emp | Dégâts des alliés d'une autre doctrine quand tu lances ton Super | +20 % | 10 s, à moins de 30 m ; pas de cumul avec Radiance
+
+# Energy Diffusion Substrate
+rd | Résistance aux dégâts | 10 % | permanente contre les combattants
+
+# Blade Stamina
+mun | Munitions d'épée par 3 frags rapides | +3 |
+
+# Argent Blade
+arme:libre | Dégâts d'épée | +15 % | 5 s ; consomme 1 charge d'armure ; vitesse de charge +100
+
+# Creeping Chill
+effet | Onde ralentissante sur frag stasique d'une cible ralentie | 6 m |
+
+# Void Hegemony
+soin | Surbouclier abyssal par frag d'une cible affaiblie | 15 PV | 10 s
+
+# Expanding Abyss
+deb | Tes dégâts abyssaux sur une cible affaiblie | 15 % devient 25 % | 30 % devient 35 %, 35 % devient 40 %
+
+# Radiant Orbs
+arme:emp | Radiance en ramassant un orbe | +20 % de dégâts d'arme | 10 s ; Solaire ou Prismatique
+
+# Bad Amplitude
+effet | Secousse sur un Champion blessé par une compétence cryo-électrique | oui |
+
+# Transference
+capa | Dégâts de grenade et de mêlée en Transcendance | +10 % |
+effet | Transcendance rendue par frag à l'arme ensuite | +4,17 % | 50 % max
+
+# Incendiary Rifle Rounds
+effet | Blessures solaires par tir de précision au sniper solaire | 30 |
+
+# Solar Fulmination
+dgt | Seconde explosion des embrasements | 171 | sur 12 m
+
+# Sustained Fire
+rd | Résistance après 10 touches rapides au fusil automatique | 25 % | 6 s
+
+# Targeting Autoloader
+arme:libre | Dégâts de fusil automatique | 10 / 13 / 16 / 18 / 20 % | 5 cumuls, 15 s ; recharge 20 à 40 % du chargeur
+
+# Shock and Awe
+dgt | Éclair sur frag cryo-électrique sous Amplificateur | 126 | sur 8 m, inflige Secousse ; toutes les 5 s
+
+# Torch
+arme | Dégâts d'arme sous Radiance contre une cible sous Stase ou Filobscur | +5 % | +20 % contre cristaux et Enchevêtrements
+
+# Pillar of Ice
+effet | Cristal de stase sur frag d'une cible gelée | 1 | 2 sur un boss
+
+# Heart of the Flame
+super | Dégâts du Super solaire selon les alliés proches | +6 à 15 % environ | et Radiance à moins de 15 m
+
+# Revitalizing Blast
+effet | Embrasement en étourdissant un Champion | oui |
+
+# Rays of Precision
+effet | Embrasement sur frag de précision solaire sous Radiance | oui |
+
+# Anti-Champion Nosecone
+arme | Dégâts de lance-roquettes contre les Champions | +33 % |
+
+# Solo Operative
+arme:libre | Dégâts d'arme par frag de précision, seul | +1,2 % par cumul | +30 % à 25 cumuls ; perdus à la mort
+
+# Wished Into Being
+effet | 3 orbes de puissance sur un frag de compétence | 5,25 % de Super chacun | Super entre 60 et 99 % ; toutes les 30 s
+
+# Dragon's Bite
+effet | Le 3e bouclier brisé au Filobscur suspend, à la Stase gèle | oui |
+
+# Argent Ordnance
+arme:libre | Dégâts de lance-roquettes | +15 % | 4,5 s ; consomme 1 charge d'armure ; rechargement +100
+
+# Kindling Trigger
+effet | Blessures solaires par tes armes solaires sous Radiance | 30 | sur une cible qui n'en a pas ; pas dans une Source de radiance
+
+# Blast Radius
+effet | Charge d'armure par frags au lance-grenades ou au lance-roquettes | +1 |
+
+# Improved Unraveling
+dgt | Dégâts des fils de l'Effilochage | +15 % |
+
+# Strand Soldier
+effet | Munitions effilochantes en recevant Maille tissée | 10 s |
+
+# Conductive Cosmic Needle
+deb | Dégâts de compétence cryo-électriques et abyssaux par effet filobscur sur la cible | +5 % | 15,8 % avec 3 effets
+
+# Volatile Flow
+effet | Munitions volatiles par orbe ou Brèche abyssale | 9 s |
+
+# Suppressing Glaive
+effet | Le glaive inflige Suppression | 10 s | la mêlée consomme 10 % d'énergie du glaive
+
+# Unto the Breach
+effet | Brèche abyssale sur frag d'une cible affectée par un effet abyssal | oui |
+
+# Protective Breach
+soin | Surbouclier abyssal par Brèche abyssale | 45 PV | 10 s
+
+# Amped Up
+duree | Amplificateur | 20 s | au lieu de 15
+
+# Counter Charge
+effet | Charge d'armure en étourdissant un Champion | +1 |
+
+# Squad Goals
+effet | Un coup de grâce partage ton bonus élémentaire | 15 m | Amplificateur 15 s, Dévoration 5 s ou Maille tissée 10 s
+
+# Thunderous Retort
+super | Dégâts du Super cryo-électrique sous Amplificateur ou en santé critique | +30 % |
+
+# Bricks From Beyond
+mun | Progression vers une brique lourde tous les 3 frags majeurs à l'arme abyssale | +35 % | toi et tes alliés à moins de 15 m
+
+# Lightning Strikes Twice
+egre | Régénération de grenade après une grenade cryo-électrique | +130 % | 5 s, 20 s max avec des frags cryo-électriques
+
+# Overload Grenades
+champ | Tes grenades abyssales étourdissent les Champions surchargés | oui |
+
+# Passive Aggressive Guard
+rd | Résistance avec un glaive chargé en main | 50 % | contre les ennemis à moins de 20 m
+
+# Shatter Orbs
+effet | Orbe de puissance en brisant un bouclier | 7,15 % de Super |
+
+# Void Weapon Channeling
+arme:surge | Dégâts d'arme par compétence abyssale chargée, sur frag abyssal | +10 / 17 / 22 / 25 % | 11 s ; 1 à 4 compétences

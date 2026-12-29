@@ -1,0 +1,209 @@
+// Mods d'armure. Les valeurs « a / b / c » sont pour 1, 2 et 3 exemplaires du mod.
+// Un nom commençant par * vaut pour toutes les versions par élément (« *Weapon Surge » = Solar Weapon Surge, Void Weapon Surge…).
+
+# *Weapon Surge
+arme:surge | Dégâts des armes de l'élément | +10 / 17 / 22 % | tant que tu as de la charge d'armure ; un 4e niveau (+25 %) n'existe que par l'artefact ou un exotique
+
+# Weapons Font
+stat | Armes | +20 / 40 / 50 | tant que tu as de la charge d'armure
+
+# Super Font
+stat | Super | +20 / 40 / 50 | tant que tu as de la charge d'armure
+
+# Melee Font
+stat | Mêlée | +20 / 40 / 50 | tant que tu as de la charge d'armure
+
+# Grenade Font
+stat | Grenade | +20 / 40 / 50 | tant que tu as de la charge d'armure
+
+# Health Font
+stat | Santé | +20 / 40 / 50 | tant que tu as de la charge d'armure
+
+# Class Font
+stat | Classe | +20 / 40 / 50 | tant que tu as de la charge d'armure
+
+# Charged Up
+effet | Charge d'armure maximale | 4 / 5 / 6 | 3 sans le mod
+
+# Time Dilation
+duree | Une charge d'armure s'use toutes les | 15 / 18 / 20 s | 10 s sans le mod
+
+# Stacks on Stacks
+effet | Chaque source de charge d'armure en donne une de plus | +1 |
+
+# Elemental Charge
+effet | Charge d'armure par ramassables élémentaires | tous les 2 / 2 / 1 | Feux follets, Brèches et Enchevêtrements ; un peu plus pour les Pistes ioniques et les éclats
+
+# Shield Break Charge
+effet | Charge d'armure en brisant un bouclier de l'élément | +1 / 2 |
+
+# Powerful Friends
+effet | Charge d'armure aux alliés à moins de 18 m en ramassant un orbe | +1 |
+
+# Radiant Light
+effet | Charge d'armure aux alliés à moins de 21 m avec ton Super | +1 | +2 pour un allié d'une autre doctrine
+
+# Empowered Finish
+effet | Charge d'armure sur un coup de grâce sans charge | +1 |
+
+# *Siphon
+effet | Orbe de puissance tous les 2 frags rapides à l'arme de l'élément | 2,5 / 3,75 / 4,4 % de Super | toutes les 2 s
+
+# Heavy Handed
+effet | Orbe de puissance sur frag de mêlée chargée | 0,8 / 1,1 / 1,25 % de Super | toutes les 10 / 5 / 1 s
+
+# Firepower
+effet | Orbe de puissance sur frag à la grenade | 0,8 / 1,1 / 1,25 % de Super | toutes les 10 / 5 / 1 s
+
+# Reaper
+effet | Orbe de puissance sur le frag à l'arme qui suit la compétence de classe | 0,8 / 1,1 / 1,25 % de Super | dans les 10 s
+
+# Power Preservation
+effet | Orbe de puissance pour les alliés par frag au Super | 2,5 / 3,75 / 4,4 % de Super | toutes les 2 s
+
+# Hands-On
+esup | Super par frag de mêlée chargée | +1 / 1,4 / 1,6 % | 3 à 4,8 % sur une cible majeure, 5 à 8 % sur un mini-boss
+
+# Ashes to Assets
+esup | Super par frag à la grenade | +1 / 1,4 / 1,6 % | 3 à 4,8 % sur une cible majeure, 5 à 8 % sur un mini-boss
+
+# Dynamo
+esup | Super en utilisant la compétence de classe près d'un ennemi | +2,5 / 4 % | à moins de 15 m ; ×1,2 pour le Titan, ×2 pour l'Arcaniste
+
+# Distribution
+eall | Énergie de grenade, mêlée et classe avec la compétence de classe près d'un ennemi | +4 / 6 / 7 % | Super : +2 / 3 / 4 % ; ×1,2 pour le Titan, ×2 pour l'Arcaniste
+
+# Bomber
+egre | Énergie de grenade avec la compétence de classe | +12 / 17 / 20 % |
+
+# Outreach
+emel | Énergie de mêlée avec la compétence de classe | +12 / 17 / 20 % |
+
+# Bolstering Detonation
+ecla | Énergie de classe en blessant à la grenade | +12 / 17 / 20 % | toutes les 6 s
+
+# Focusing Strike
+ecla | Énergie de classe en blessant à la mêlée chargée | +12 / 17 / 20 % | toutes les 6 s
+
+# Impact Induction
+egre | Énergie de grenade en blessant à la mêlée chargée | +12 / 17 / 20 % | toutes les 6 s
+
+# Momentum Transfer
+emel | Énergie de mêlée en blessant à la grenade | +12 / 17 / 20 % | toutes les 6 s
+
+# Grenade Kickstart
+egre | Énergie de grenade en lançant la grenade | de 16 à 45 % | selon la charge d'armure consommée ; 28,4 % avec 3 charges et 1 mod
+
+# Melee Kickstart
+emel | Énergie de mêlée en utilisant la mêlée | de 16 à 45 % | selon la charge d'armure consommée ; 28,4 % avec 3 charges et 1 mod
+
+# Utility Kickstart
+ecla | Énergie de classe en utilisant la compétence de classe | de 16 à 45 % | selon la charge d'armure consommée ; 28,4 % avec 3 charges et 1 mod
+
+# Absolution
+eall | Énergie de grenade, mêlée et classe par orbe | +5 / 7,5 / 10 % |
+
+# Innervation
+egre | Énergie de grenade par orbe | +10 / 13 / 15 % |
+
+# Invigoration
+emel | Énergie de mêlée par orbe | +10 / 13 / 15 % |
+
+# Insulation
+ecla | Énergie de classe par orbe | +4 / 5 / 6 % |
+
+# Orbs of Restoration
+eall | Énergie de la compétence la moins chargée par orbe | +10 / 13 / 15 % |
+
+# Recuperation
+soin | Santé rendue par orbe | 16 / 21 / 21 PV | plus 15 ou 20 en Santé pendant 6 s à partir de 2 mods
+
+# Better Already
+soin | Un orbe lance la régénération | oui | plus 15 ou 20 en Santé pendant 6 s à partir de 2 mods
+
+# *Holster
+effet | Recharge l'arme rangée | 10 / 10 / 15 % du chargeur | toutes les 2,5 / 2 / 2 s
+
+# *Scavenger
+mun | Munitions en plus par brique pour l'élément | environ +1 | +7 pour une mitrailleuse, +10 % de la réserve pour un fusil à rayon
+
+# *Ammo Generation
+mun | Production de munitions pour l'élément | +20 / 40 / 50 | épées : +20 / 30 / 35 de réserve
+
+# Special Ammo Finder
+mun | Vitesse d'obtention des briques spéciales | ×1,25 / 1,4 / 1,5 |
+
+# Heavy Ammo Finder
+mun | Vitesse d'obtention des briques lourdes | ×1,33 / 1,66 / 2 |
+
+# Special Ammo Scout
+mun | Tes briques spéciales profitent aux alliés | 5 / 10 / 15 % de leur réserve | toutes les 3 s
+
+# Heavy Ammo Scout
+mun | Tes briques lourdes profitent aux alliés | 5 / 10 / 15 % de leur réserve | toutes les 3 s
+
+# *Loader
+man | Rechargement pour l'élément | +10 / 15 / 17 | et animation 15 % plus courte
+
+# *Dexterity
+man | Temps pour sortir ou ranger l'arme de l'élément | −20 / 25 / 30 % |
+
+# *Targeting
+man | Aide à la visée pour l'élément | +5 / 8 / 10 | visée 15 / 24 / 30 % plus rapide
+
+# Unflinching * Aim
+man | Résistance au sursaut en visant | 25 / 40 / 50 % | Clarity mesure 25 / 30 / 35 %
+
+# In-Flight Compensator
+man | Efficacité aérienne | +15 / 25 / 30 |
+
+# Fastball
+effet | Grenades lancées plus vite et plus loin | environ +25 % |
+
+# Enhanced Athletics
+man | Mobilité | +30 / 50 / 60 |
+
+# *Resistance
+rd | Dégâts de cet élément (ou de cette distance) | −15 / 25 / 30 % | des mods différents se multiplient entre eux
+
+# Concussive Dampener
+rd | Dégâts d'explosion | −15 / 25 / 30 % |
+
+# Emergency Reinforcement
+rd | Résistance en santé critique | 10 % | 6 / 9 / 12 / 15 s ; consomme au moins 3 charges d'armure
+
+# Lucent Blades
+man | Vitesse de charge des épées | +30 / 53 / 60 | glaive : +20 / 30 / 35 % d'énergie par projectile
+
+# Bulwark Finisher
+soin | Surbouclier abyssal sur un coup de grâce | 45 PV | 8 / 10 / 12 / 14 s ; consomme au moins 3 charges d'armure
+
+# Healthy Finisher
+soin | Santé et boucliers rendus sur un coup de grâce | 100 % | consomme 1 charge d'armure
+
+# Proximity Ward
+soin | Surbouclier pendant un coup de grâce | 200 PV |
+
+# Explosive Finisher
+egre | Énergie de grenade sur un coup de grâce | 70 / 80 / 90 / 100 % | selon 3, 4, 5 ou 6 charges d'armure consommées
+
+# One-Two Finisher
+emel | Énergie de mêlée sur un coup de grâce | 70 / 80 / 90 / 100 % | selon 3, 4, 5 ou 6 charges d'armure consommées
+
+# Utility Finisher
+ecla | Énergie de classe sur un coup de grâce | 70 / 80 / 90 / 100 % | selon 3, 4, 5 ou 6 charges d'armure consommées
+
+# Restorative Finisher
+eall | Énergie de la compétence la moins chargée sur un coup de grâce | +50 % | consomme 2 charges d'armure
+
+# Snapload Finisher
+effet | Recharge toutes les armes sur un coup de grâce | oui | consomme 1 charge d'armure
+
+# Special Finisher
+mun | Brique de munitions spéciales sur un coup de grâce | oui | pour toi et tes alliés ; consomme 3 charges d'armure
+
+# Benevolent Finisher
+effet | Orbe de puissance pour les alliés sur un coup de grâce | 7,15 % de Super | consomme 3 charges d'armure
+
+# Powerful Attraction
+effet | La compétence de classe ramasse les orbes à distance | 10 / 16 / 20 m |

@@ -1,0 +1,174 @@
+# Guide du raid Dernier vœu. Une étape commence par « ## type | titre | nom anglais ».
+# Types : chemin, affrontement, coffre, bonus. Mots-clés : but, role, -, dps, mort, astuce, defi, maitrise, solo, ou, note, schema.
+intro Le raid de la Cité des rêves : quatre combats, une salle à énigme, puis une course pour sortir le cœur de Riven. Tous les ennemis sont des Corrompus.
+prep Prends au moins une arme qui touche fort sans viser la tête : Kalli et Shuro Chi ont une tête minuscule.
+prep Les ennemis arrivent en masse : garde une arme de nettoyage (mitraillette, pistolet automatique) et un super qui balaie la salle pour Shuro Chi.
+prep Décidez avant de partir qui lit les symboles : trois affrontements sur six reposent dessus.
+source Vaexil, guide vérifié en août 2026 | https://vaexil.tv/destiny2/guides/raids/last-wish
+source Total Apex, guide 2026 | https://totalapexentertainment.com/destiny-2-lw-guide/
+source Destinypedia | https://www.destinypedia.com/Last_Wish
+source Grindout, août 2026 | https://grindout.com/destiny-2/guides/last-wish
+source GamingProMax, coffres 2026 | https://gamingpromax.com/destiny-2-all-tier-5-solo-loot-chests-in-the-last-wish/
+source PC Gamer, coffre du pont | https://www.pcgamer.com/destiny-2-forsaken-players-find-easy-new-way-to-loot-chest-in-the-last-wish-raid/
+source Prima Games, clé scintillante | https://primagames.com/tips/what-to-do-with-the-glittering-key-in-destiny-2-2023
+video tqUdcRl5UqE
+video fb4n93ulBIw | en
+
+## chemin | De l'entrée à la porte de Kalli | Opening
+but Trouver l'arène de Kalli.
+- Toute l'escouade entre dans la première salle, devant la grande porte éveillée. Un dialogue se lance, puis une ouverture apparaît dans le mur de gauche.
+- Passe par cette ouverture, grimpe sur les cristaux du côté gauche et saute de l'autre côté.
+- Continue tout droit : l'arène de Kalli est sur ta droite.
+
+## bonus | Le Mur des souhaits | Wall of Wishes
+but Se téléporter à une étape, ou débloquer une surprise. Il est accessible seul, sans combat.
+- Juste avant la porte de Kalli, repère les plateformes couvertes de mousse à gauche et monte jusqu'au mur de boutons.
+- Tire sur les boutons pour changer leurs symboles jusqu'à reproduire le code du vœu.
+- Monte sur la plaque du milieu seulement quand tout est bon : y marcher trop tôt remet le mur à zéro.
+astuce Vœu 4 : Shuro Chi. Vœu 5 : Morgeth. Vœu 6 : le Caveau. Vœu 7 : Riven. L'escouade meurt puis réapparaît au bon endroit : c'est normal.
+astuce Vœu 2 : fait apparaître le coffre à clé entre Morgeth et le Caveau. Vœu 1 : donne une clé éthérée pour les coffres de fin, une fois par compte.
+
+## affrontement | Kalli, la Corrompue | Kalli, the Corrupted
+but Purifier six plaques en même temps, tuer les six Chevaliers, puis viser Kalli au centre.
+role Six joueurs, une plaque chacun : neuf plaques entourent la salle, chacune avec un symbole au-dessus.
+- Autour du puits central, lis les trois paires de symboles. Seules les plaques qui portent ces symboles comptent : il y en a six sur neuf.
+- Placez-vous tous devant votre plaque et montez dessus au même moment.
+- La plaque est coupée en trois parts, deux sont couvertes de Corruption et vont exploser. Reste sur la part libre, puis change de part après chaque explosion.
+- Si Kalli se téléporte sur toi, tire-lui dessus avec ton arme principale : elle repart.
+- La plaque purifiée fait venir un Chevalier corrompu. Tue-le vite : c'est lui qui ouvre ta porte de secours.
+- Quand les six Chevaliers sont morts, tout le monde au centre.
+dps Kalli se tient au milieu. Quand elle charge son attaque, des portes s'ouvrent sous elle : une porte par joueur. Saute dedans, attends l'explosion, ressors et continue. Si elle survit, on recommence les plaques.
+mort Un Chevalier oublié, c'est une porte en moins : un joueur reste dehors et meurt.
+mort Monter sur une plaque dont le symbole n'est pas affiché au centre fait venir des Ogres.
+defi Rituel d'invocation | Purifie les neuf plaques, y compris les trois mauvaises. Chaque mauvaise plaque fait venir un Ogre.
+schema kalli
+
+## chemin | De Kalli au grand pont | De Kalli à Shuro Chi
+but Traverser le gouffre jusqu'à la grande porte de Shuro Chi.
+- La porte d'en face s'ouvre : passe-la et monte les marches.
+- Sur la droite, un trou te permet de sauter plus haut.
+- Avance jusqu'aux poutres du pont, traverse-les et saute de l'autre côté. Une chute te ramène en arrière.
+- Longe la gauche jusqu'à la grande porte : l'emplacement pour planter une bannière t'indique que tu es arrivé.
+
+## coffre | Sur le pilier du pont | Avant Shuro Chi
+ou Entre Kalli et Shuro Chi, à mi-hauteur du troisième pilier du pont.
+- Depuis la porte de Shuro Chi, fais demi-tour et prends à droite : une grotte de cristal, quelques arbres, puis une petite grotte. Tu arrives sous le pont.
+- Monte sur l'arc cassé qui soutient le pont et rejoins le deuxième pilier.
+- Avance vers le troisième pilier et laisse-toi tomber juste avant de l'atteindre : le coffre est sur un rebord, au-dessus d'un arbre mort.
+solo Oui, avec le vœu 4 au Mur des souhaits : tu apparais devant Shuro Chi. Ne lance pas le combat.
+video MxNet-nvcjA
+
+## affrontement | Shuro Chi, la Corrompue | Shuro Chi, the Corrupted
+but Vider sa vie en six morceaux, deux par étage, avant la fin de son chant.
+role Cristaux : trois joueurs brisent le bouclier.
+role Plaques du puzzle : quatre joueurs, numérotés de 1 à 4.
+role Essence : deux joueurs se relaient pour ramasser ce que lâche le Capitaine (Eye of Riven).
+- Toute l'escouade se place devant la porte pour l'ouvrir. Un chant d'environ quatre minutes démarre : s'il se termine, tout le monde meurt.
+- Tue tous les ennemis. Trois cristaux apparaissent alors sur trois plaques autour d'elle.
+- Trois joueurs prennent un cristal et tirent en même temps sur le joueur à leur droite. Le triangle brise le bouclier.
+- Videz un morceau de sa barre de vie. Recommencez une deuxième fois au même étage.
+- Dans la salle aux neuf plaques, un dessin sur le mur a quatre morceaux manquants. Quatre joueurs montent en même temps sur les quatre plaques qui correspondent aux trous.
+- Faites-le pour les trois cercles, de gauche à droite. Des plateformes descendent : montez à l'étage et recommencez deux fois.
+dps Si vous manquez de temps, le porteur de l'Essence lance son super collé à Shuro Chi : ça coupe son attaque et relance le compte à rebours.
+mort Les cristaux et les plaques te blessent : ne monte qu'au dernier moment, tous ensemble.
+mort Personne ne peut remonter deux fois sur la même plaque. Tuez d'abord les Phalanges, elles vous poussent hors de la plaque.
+astuce Un joueur ne peut pas porter l'Essence deux fois de suite.
+defi Quelle Sorcière | Personne ne doit se faire toucher par le tir à distance de Shuro Chi.
+
+## chemin | L'arbre géant et le plan ascendant | De Shuro Chi à Morgeth
+but Grimper à l'arbre, passer le portail et traverser les plateformes tournantes.
+- La grande porte s'ouvre : avance jusqu'à l'arbre géant.
+- Grimpe dans l'arbre jusqu'à l'ouverture placée juste au-dessus de ton point d'entrée.
+- Serre à droite, sans prendre l'escalier, et saute de rocher en rocher jusqu'à un portail corrompu.
+- De l'autre côté, on voit mal et plusieurs plateformes tournent. Prends ton temps et ignore les autres portails jusqu'à la grande plateforme d'en face.
+- Tu ressors devant l'arène de Morgeth.
+
+## coffre | Au-dessus de la grotte | Avant Morgeth
+ou Entre Shuro Chi et Morgeth, après l'arbre géant, sur un haut rebord à côté d'un arbre.
+- Grimpe à l'arbre géant et continue jusqu'à la grotte suivante.
+- Prends la sortie la plus proche, à gauche, au lieu de continuer vers Morgeth.
+- Monte d'arbre en corniche contre la falaise de gauche, puis reviens au-dessus de l'entrée de la grotte.
+- Continue à monter : le coffre est tout en haut, à côté d'un arbre.
+solo Possible avec le vœu 5, mais difficile : il faut faire demi-tour et franchir un très grand vide derrière l'arène de Morgeth (épée à longue charge et super de déplacement).
+
+## affrontement | Morgeth, le Garde-flèche | Morgeth, the Spirekeeper
+but Ramasser toutes les Forces corrompues sans jamais en porter trois, puis tuer l'Ogre avant qu'il n'atteigne 100 %.
+role Un joueur prend la première et la dernière orbe de Force (Taken Strength).
+role Deux joueurs à gauche, deux joueurs à droite pour les vagues de quatre.
+role Un joueur libre, sans Force sur lui, chasse le Capitaine pour récupérer l'Essence.
+- Le premier joueur ramasse l'orbe devant Morgeth : le combat commence.
+- Quatre orbes apparaissent, deux de chaque côté. Ramassez-les sans dépasser deux par joueur.
+- Morgeth paralyse un porteur : il lui reste 20 secondes à vivre. Le joueur qui a l'Essence s'approche et appuie sur la touche grenade pour le libérer. Il récupère les Forces du joueur libéré.
+- Deuxième vague identique : quatre orbes, une paralysie, une libération par un autre joueur.
+- Tuez les ennemis à barre orange. La dernière orbe apparaît devant Morgeth : le premier joueur la prend et les dégâts commencent.
+dps Placez-vous sur les marches derrière lui et visez les pustules lumineuses de son dos. À l'approche de 100 %, un super lancé avec l'Essence remet sa jauge à zéro.
+mort Trois Forces sur le même joueur : mort immédiate.
+mort Morgeth charge sans arrêt : à 100 %, toute l'escouade meurt.
+defi Combat éternel | Ne tue aucun des quatre Ogres corrompus placés devant Morgeth.
+video pLN8qvrejS8
+
+## chemin | Le tunnel et l'ascenseur | De Morgeth au Caveau
+but Rejoindre la salle ronde du Caveau.
+- La porte s'ouvre derrière Morgeth : passe-la, tourne tout de suite à droite, puis à gauche dans l'escalier.
+- Traverse jusqu'à l'autre bout, puis prends l'ouverture sur la droite.
+- Continue jusqu'à l'ascenseur, qui te porte dans la salle du Caveau.
+
+## coffre | Le coffre à la clé scintillante | Glittering Key chest
+ou Entre Morgeth et le Caveau, dehors, en haut des grands piliers rocheux.
+- Il te faut une clé scintillante : elle tombe rarement dans les coffres de fin du raid.
+- Avant Kalli, compose le vœu 2 au Mur des souhaits. Sans lui, le coffre n'apparaît pas.
+- Après Morgeth, avance jusqu'à sortir à l'air libre, tourne à droite et vise les grands piliers de roche : le coffre est au sommet.
+note Ce coffre est à part : il donne un vaisseau, pas de l'équipement du raid.
+
+## effigie | Au pied du grand escalier | Raider's Effigy
+ou Après Morgeth, avant le Caveau : au pied du plus grand escalier, devant l'autel envahi de plantes et sa fontaine.
+video OsF0y7Ao9DA | en
+
+## affrontement | Le Caveau | The Vault
+but Trouver quelle essence va sur quelle plaque, et nettoyer les trois plaques, trois fois de suite.
+role Trois duos : Escalier (l'entrée), Arbre (la forêt) et Rochers.
+role Dans chaque duo : un lecteur qui porte l'essence, un joueur qui nettoie.
+- Trois joueurs montent sur les plaques pour lancer l'épreuve. Chacun voit trois symboles : un au centre, un à gauche, un à droite.
+- Le lecteur Escalier annonce son symbole du centre. Celui qui voit ce symbole dit de quel côté il l'a.
+- À gauche, sa plaque demande Penumbra. À droite, elle demande Antumbra. Ce joueur annonce ensuite son propre symbole du centre, et ainsi de suite.
+- Écrivez le résultat dans le chat : il n'y a jamais trois fois la même essence.
+- Une seule salle reste ouverte. Le duo y tue le Capitaine et le lecteur ramasse l'essence. Les portes tournent : guidez-le vers la salle ouverte.
+- Le porteur regarde le nom de son essence, va sur une plaque qui la demande et appuie sur la touche grenade.
+- Trois plaques nettoyées : un nouveau tirage commence. Il y a trois tirages, trois minutes chacun.
+mort Déposer la mauvaise essence tue le porteur.
+mort Des Chevaliers (Might of Riven) marchent vers les plaques. S'ils en frappent une, tout le monde meurt : un joueur surveille chaque salle.
+astuce Un canon tracteur pousse le Capitaine vers la salle centrale : le porteur n'a plus besoin des tunnels.
+defi Restez dehors | Les Chevaliers ne doivent jamais sortir de leur salle.
+schema dv-caveau
+
+## chemin | Le couloir de Riven | Du Caveau à Riven
+but Rejoindre l'arène du boss.
+- La porte du fond s'ouvre. Suis le chemin jusqu'à une pièce à deux portes.
+- Attends : c'est celle de gauche qui s'ouvre.
+
+## affrontement | Riven des Mille voix | Riven of a Thousand Voices
+but Retenir les yeux de Riven, tirer dessus au bon moment, puis lui vider sa vie pendant la chute.
+role Deux équipes de trois, une par salle (Cristal et Arbre). Dans chacune : un lecteur, un porteur d'essence, un tireur.
+role Numérotez les yeux avant de commencer : G1 à G5 à gauche, D1 à D5 à droite, de haut en bas.
+- Salle avec Riven : elle crache du feu (tirez dans sa bouche quand elle brille) ou étend ses tentacules (un joueur l'attire, saute quand elle frappe, puis tirez sur le tentacule). Étourdie, elle montre deux yeux lumineux : annoncez-les à l'autre salle.
+- Salle sans Riven : tuez le Capitaine et ramassez l'essence. Le porteur voit un symbole au milieu de la pièce. Le lecteur, monté derrière la vitre du fond, le guide jusqu'à ce symbole : le porteur y dépose l'essence. L'ascenseur apparaît.
+- Riven passe dans la deuxième salle : tirez dans sa bouche, puis dans les deux yeux annoncés par l'autre équipe.
+- Prenez l'ascenseur quand les deux salles ont fini. À l'étage, les rôles s'inversent.
+- Troisième étage, tout le monde ensemble : étourdissez-la trois fois et retenez six yeux. À sa quatrième apparition, faites des dégâts puis tirez sur les six yeux.
+- Courez sur les plaques de départ : le sol s'ouvre et vous tombez le long de Riven.
+dps Pendant la chute, tire sur les pustules noires et sur les traqueurs qu'elles lâchent. À la fin, vous êtes envoyés dans le plan ascendant : montez jusqu'à l'orbe tout en haut sans vous arrêter, votre vie ne se régénère pas.
+mort Un mauvais œil touché tue toute l'escouade. Pas d'arme explosive sur les yeux.
+astuce Beaucoup d'escouades évitent tout cela : six joueurs dans la même salle, une Source de radiance et des épées ou des lance-roquettes sur sa patte dès qu'elle arrive.
+defi Force de la mémoire | Un joueur ne doit pas tirer deux fois sur le même œil.
+
+## affrontement | La Promenade de la Reine | Queenswalk
+but Rapporter le cœur de Riven jusqu'au bas de l'ascenseur du Caveau.
+role Un joueur désigné porte le cœur. Il ne peut ni tirer, ni lancer de grenade.
+- Riven morte, tire dans sa bouche, saute à l'intérieur et détruis la masse corrompue. Votre vie baisse sans arrêt : faites vite.
+- Le joueur désigné ramasse le cœur et tout le monde sort. Restez dans sa bulle : dehors, dix charges de Ténèbres rampantes tuent.
+- Au dernier moment du compte à rebours, éloignez-vous : le porteur est aspiré dans le cœur, avec ceux qui sont trop près. Un nouveau porteur est désigné.
+- Dans le cœur, ramasse les orbes de Force (deux au plus). Laisse la dernière jusqu'à 2 ou 3 secondes de la fin : elle relance le compte à rebours. Chaque porteur ne peut le faire qu'une fois.
+- Chemin : au fond de l'arène, porte de gauche, puis porte de droite. Traverse la salle au sol corrompu par les plateformes de gauche. Porte de droite, puis à gauche, et te voilà au Caveau.
+- Au Caveau, prends la salle ouverte et les tunnels jusqu'à l'Escalier. Saute dans le puits de l'ascenseur, remonte les marches et pose le cœur au centre de la petite pièce.
+mort Dans les tunnels, les Phalanges vous écrasent contre les murs.
+astuce Le premier joueur aspiré est toujours celui qui prend la dernière orbe.

@@ -7,23 +7,35 @@ import { ArmorBuild } from '../components/ArmorBuild';
 import { WeaponBuild } from '../components/WeaponBuild';
 import { GuardianPicker } from '../components/GuardianPicker';
 import { useGuardian } from '../hooks/useStore';
-import { PageHeader } from '../components/Layout';
+import { BackLink, PageHeader } from '../components/PageHeader';
 import { ArmorImage } from '../components/ArmorImage';
 import { FamilyBadge, FavoriteButton, MetaBadge } from '../components/Badges';
 import { Icon } from '../components/Icon';
 
-const EXAMPLES = ['Infection parfaite', 'Gjallarhorn', 'survie épée', 'DPS boss', 'grenades Solaire', 'orbes équipe', 'mêlée cryo-électrique'];
+const EXAMPLES = ['survie épée', 'DPS boss', 'grenades Solaire', 'orbes équipe', 'mêlée cryo-électrique'];
 
+/** « /envie » : fiche d'un exotique (?arme= ou ?armure=), ou recherche d'un set selon ce qu'on veut jouer. */
 export function IntentPage() {
+  const [params] = useSearchParams();
+  const armor = ARMOR_BY_SLUG.get(params.get('armure') ?? '');
+  const weapon = WEAPON_BY_SLUG.get(params.get('arme') ?? '');
+  if (!armor && !weapon) return <Envie />;
+  return (
+    <div className="mx-auto max-w-[1100px] px-4 py-6 sm:px-6 sm:py-8">
+      <BackLink to={armor ? '/exotiques?vue=armures' : '/exotiques'} className="mb-4">{armor ? 'Toutes les armures exotiques' : 'Toutes les armes exotiques'}</BackLink>
+      {armor ? <ArmorBuild key={armor.slug} armor={armor} /> : <WeaponBuild key={weapon!.slug} weapon={weapon!} />}
+    </div>
+  );
+}
+
+function Envie() {
   const [params, setParams] = useSearchParams();
   const q = params.get('q') ?? '';
   const [text, setText] = useState(q);
-  useEffect(() => setText(q || (params.get('arme') ? WEAPON_BY_SLUG.get(params.get('arme')!)?.nom ?? '' : params.get('armure') ? ARMOR_BY_SLUG.get(params.get('armure')!)?.nom ?? '' : '')), [q, params]);
-  const armor = params.get('armure') ? ARMOR_BY_SLUG.get(params.get('armure')!) : undefined;
-  // Une arme exotique citée dans l'envie (ou ?arme=slug) bascule en mode « build autour de l'arme ».
-  const armeParam = params.get('arme');
-  const weapon = useMemo(() => (armeParam ? WEAPON_BY_SLUG.get(armeParam) : armor ? undefined : findWeapon(q)), [armeParam, q, armor]);
-  const results = useMemo(() => (weapon || armor ? [] : searchByIntent(q)), [q, weapon, armor]);
+  useEffect(() => setText(q), [q]);
+  // Une arme exotique citée dans l'envie : on montre son build plutôt qu'une liste de sets.
+  const weapon = useMemo(() => findWeapon(q), [q]);
+  const results = useMemo(() => (weapon ? [] : searchByIntent(q)), [q, weapon]);
   const top = results[0]?.score ?? 1;
   const { defaultClass } = useGuardian();
 
@@ -31,15 +43,16 @@ export function IntentPage() {
 
   return (
     <div className="mx-auto max-w-[1100px] px-4 py-8 sm:px-6 sm:py-10">
-      <PageHeader eyebrow="Trouve ton set" title="Quelle est ton envie ?">
-        Décris ce que tu veux jouer, ou tape le nom d'une arme exotique (« Infection parfaite ») pour obtenir l'armure exotique, les sets et la sous-classe qui vont avec. Pour partir d'une armure exotique, choisis-la dans la page Exotiques, onglet Armures.
+      <BackLink to="/sets" className="mb-3">Tous les sets d'armure</BackLink>
+      <PageHeader title="Décris ton envie">
+        En quelques mots, comment veux-tu jouer ? Tu obtiens les sets d'armure qui vont avec, et pourquoi.
       </PageHeader>
 
       <form role="search" onSubmit={(e) => { e.preventDefault(); submit(text); }} className="flex flex-col gap-2 sm:flex-row">
         <label htmlFor="envie" className="sr-only">Ton envie</label>
         <div className="relative flex-1">
           <Icon name="search" className="absolute top-1/2 left-3 -translate-y-1/2 text-ink-3" />
-          <input id="envie" value={text} onChange={(e) => setText(e.target.value)} placeholder="ex. Infection parfaite, survie épée, DPS boss" className="input h-12 pl-10 text-base" autoFocus />
+          <input id="envie" value={text} onChange={(e) => setText(e.target.value)} placeholder="ex. survie épée, DPS boss, grenades solaires" className="input h-12 pl-10 text-base" autoFocus />
         </div>
         <button type="submit" className="btn btn-primary h-12 px-6">Chercher</button>
       </form>
@@ -51,9 +64,7 @@ export function IntentPage() {
       </div>
 
       <div className="mt-10" aria-live="polite">
-        {armor ? (
-          <ArmorBuild key={armor.slug} armor={armor} />
-        ) : weapon ? (
+        {weapon ? (
           <WeaponBuild key={weapon.slug} weapon={weapon} />
         ) : !q ? null : results.length === 0 ? (
           <div className="panel px-6 py-12 text-center">

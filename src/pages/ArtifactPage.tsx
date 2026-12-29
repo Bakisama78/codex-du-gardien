@@ -1,7 +1,7 @@
 import { useSearchParams } from 'react-router';
 import { ARTIFACTS, ARTIFACTS_SOURCE, ARTIFACTS_VERIFIED } from '../lib/artifact';
 import { ELEMENT_COLORS, ELEMENTS } from '../lib/exotics';
-import { PageHeader } from '../components/Layout';
+import { PageHeader } from '../components/PageHeader';
 import { ArtifactGrid } from '../components/ArtifactGrid';
 
 const color = (e: string) => ELEMENT_COLORS[e] ?? '#C9B8FF';
@@ -19,19 +19,19 @@ export function ArtifactPage() {
 
   return (
     <div className="mx-auto max-w-[1400px] px-4 py-8 sm:px-6 sm:py-10">
-      <PageHeader eyebrow="Artefact" title="Les 7 artefacts">
-        Depuis la mise à jour « Monument des Triomphes » (9 juin 2026), 7 artefacts sont disponibles en même temps. Chacun a 3 paliers de 7 attributs et 7 emplacements : les 2 premiers acceptent les attributs ★, les 3 suivants ★ ou ★★, les 2 derniers tous les paliers. Choisis un artefact, puis un élément pour faire ressortir les attributs qui vont avec.
+      <PageHeader title="Artefact">
+        Choisis un des 7 artefacts, puis un élément pour faire ressortir les attributs qui vont avec. Tu peux en activer 7 : les 2 premiers emplacements prennent un attribut ★, les 3 suivants ★ ou ★★, les 2 derniers n'importe lequel.
       </PageHeader>
 
       <ul className="mb-6 grid gap-2 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-7" aria-label="Artefacts">
         {ARTIFACTS.map((a) => (
           <li key={a.slug}>
-            <button type="button" aria-pressed={a.slug === current.slug} onClick={() => set({ a: a.slug })}
+            <button type="button" aria-pressed={a.slug === current.slug} onClick={() => set({ a: a.slug, attribut: null })}
               className={`flex h-full w-full items-center gap-2 rounded-lg border p-2 text-left transition-colors ${a.slug === current.slug ? 'border-gold bg-surface-2' : 'border-line bg-surface hover:border-ink-3/40'}`}>
               {a.icon && <img src={a.icon} alt="" className="h-10 w-10 shrink-0 rounded" />}
               <span className="min-w-0">
                 <span className="block text-sm leading-tight font-semibold">{a.nom}</span>
-                <span className="block text-[11px] text-ink-3">{a.origine}{a.actif ? ' · actif' : ''}</span>
+                <span className="block text-[11px] text-ink-3">{a.origine}</span>
               </span>
             </button>
           </li>
@@ -43,7 +43,7 @@ export function ArtifactPage() {
           {current.icon && <img src={current.icon} alt="" className="h-16 w-16 rounded border border-line" />}
           <div>
             <h2 id="artefact-titre" className="text-3xl font-bold">{current.nom}</h2>
-            <p className="text-sm text-ink-3">{current.origine}{current.actif ? ' · actif sur ton compte' : ''}</p>
+            <p className="text-sm text-ink-3">{current.origine}</p>
           </div>
         </div>
         {current.description && <p className="text-sm text-ink-2 italic">{current.description}</p>}
@@ -63,12 +63,11 @@ export function ArtifactPage() {
         ))}
       </div>
 
-      <ArtifactGrid key={current.slug} artifact={current} element={element} />
+      <ArtifactGrid key={`${current.slug}|${params.get('attribut') ?? ''}`} artifact={current} element={element} montrer={params.get('attribut')} />
 
       <p className="mt-8 text-xs text-ink-3">
         Composition des artefacts : <a href={ARTIFACTS_SOURCE} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-gold">GameRant (19 juin 2026)</a>.
         Noms, effets et icônes : données du jeu en français au {ARTIFACTS_VERIFIED}. Les éléments et types d'armes de chaque attribut sont déduits de son texte.
-        Données régénérables avec <code>npm run artefact</code>.
       </p>
     </div>
   );

@@ -1,0 +1,97 @@
+// Doctrine Prismatique. Les aspects, mêlées, grenades et Supers empruntés aux autres doctrines sont décrits dans leurs fichiers.
+
+# mot:Transcendence | Transcendance
+arme:libre | Dégâts d'arme | +5 % | 20 s ; se cumule avec tout
+rd | Résistance aux dégâts | 20 % |
+eall | Charges de grenade et de mêlée rendues au départ | 2 et 2 | grenade prismatique propre à la classe
+emel | Énergie de mêlée après un dégât de grenade | 35 % par seconde | 2 s ; et inversement pour la grenade
+duree | Durée gagnée par frag | +5 / 10 / 15 % | selon le rang, de moins en moins à chaque frag
+
+# Facet of Awakening
+effet | Ramassable élémentaire de l'élément du frag | 3 frags élémentaires rapides | ou 1 frag au Super ; toutes les 5 s
+stat | Santé | +10 |
+
+# Facet of Balance
+emel | Énergie de mêlée, 3 frags rapides de Lumière | +10 % |
+egre | Énergie de grenade, 3 frags rapides de Ténèbres | +10 % |
+
+# Facet of Blessing
+soin | Un frag de mêlée lance la régénération | oui | et celle des alliés à moins de 12 m en Transcendance
+
+# Facet of Bravery
+effet | Munitions volatiles sur frag à la grenade | 11,25 s | munitions effilochantes sur frag de mêlée chargée
+
+# Facet of Command
+effet | Geler ou supprimer recharge l'arme en main | toutes les 4 s | stabilité +20 pendant 11 s
+effet | Éclat de stase ou Brèche abyssale sur frag de cette cible | oui |
+
+# Facet of Courage
+melee | Mêlées chargées de Lumière contre une cible sous Stase ou Filobscur | +50 % |
+capa | Autres compétences de Lumière contre cette cible | +10 % |
+stat | Grenade | +10 |
+
+# Facet of Dawn
+arme:emp | Radiance sur coup de mêlée chargée | +20 % de dégâts d'arme | 5 s ; un frag la donne aussi aux alliés à moins de 8 m
+stat | Mêlée | −10 |
+
+# Facet of Defiance
+dgt | Explosion sur un coup de grâce | 135 | de l'élément du Super : Secousse, 40 Blessures solaires, Volatile, Ralentissement ou Sectionnement
+stat | Classe | +10 |
+
+# Facet of Devotion
+effet | Transcendance (Lumière) par frag sur cible sous Stase ou Filobscur | +1 / 3 / 5 % | selon le rang
+stat | Mêlée | +10 |
+
+# Facet of Dominance
+deb | Grenades abyssales : Affaiblissement | +15 % de dégâts subis | 6 s
+effet | Grenades cryo-électriques : Secousse | oui |
+stat | Grenade | −10 |
+
+# Facet of Generosity
+effet | Orbes de puissance pour les alliés en Transcendance | 7,15 % de Super | 4 orbes au plus
+
+# Facet of Grace
+effet | Transcendance par frag à l'arme cinétique ou au Super | +2 % | pour les alliés à moins de 15 m aussi avec le Super
+stat | Santé | −10 |
+
+# Facet of Honor
+effet | Transcendance par ramassable élémentaire | +5 à 10 % | Lumière 7,5 %, éclat de stase 5 %, Enchevêtrement 10 %
+stat | Mêlée | +10 |
+
+# Facet of Hope
+ecla | Régénération de classe avec des bonus élémentaires actifs | +40 / 60 % | 1 ou 2 bonus
+
+# Facet of Justice
+dgt | Explosion sur frag de compétence en Transcendance | 130 | sur 5 m
+stat | Super | +10 |
+
+# Facet of Mending
+soin | Soin ×1 sur frag à la grenade | 60 PV | Soin ×2 avec la grenade prismatique
+
+# Facet of Protection
+rd | Résistance avec 3 ennemis à moins de 15 m | 15 % | 25 % en Transcendance ; réduite par tes autres résistances
+stat | Mêlée | +10 |
+
+# Facet of Purpose
+effet | Bonus élémentaire en ramassant un orbe, selon le Super | 5 s | Charge éclair, Restauration, surbouclier 22,5 PV, 2 Armures de givre ou Maille tissée
+stat | Classe | −10 |
+
+# Facet of Ruin
+effet | Rayon des embrasements | +25 % | et 25 dégâts de plus par brisure
+stat | Armes | +10 |
+
+# Facet of Sacrifice
+effet | Transcendance (Ténèbres) par frag de compétence avec un bonus de Lumière | +1 % |
+stat | Grenade | +10 |
+
+# Facet of Solitude
+effet | Décharge de Sectionnement | 3 m, 6 m en Transcendance | après une série de tirs de précision (20 % du chargeur) ; toutes les 4 s
+
+# Hailfire Spike
+dgt | Dégâts | 78, puis 15,6 et 39 toutes les 0,25 s | ralentit puis inflige Blessures solaires
+
+# Electrified Snare
+dgt | Dégâts | 105 | suspend et inflige Secousse
+
+# Freezing Singularity
+dgt | Dégâts | 70 puis 570 | attire, ralentit, puis supprime

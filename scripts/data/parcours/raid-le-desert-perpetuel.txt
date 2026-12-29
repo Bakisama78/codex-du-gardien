@@ -1,0 +1,124 @@
+# Guide du raid Le Désert perpétuel (version standard).
+intro Un désert vex hors du temps. Trois boss à battre dans l'ordre que vous voulez, puis Koregos au centre. Beaucoup de choses à se dire à la voix : prévoyez un micro pour tous.
+prep Donnez un numéro de 1 à 6 à chaque joueur et gardez-le tout le raid.
+prep Le mot du raid, c'est « chronon » : une boule de couleur à ramasser et à faire passer dans un anneau.
+prep Trois points de vue reviennent souvent : Constant, Absolu (Absolute) et Cyclique (Cyclical). Chacun voit des choses que les autres ne voient pas.
+prep Ordre conseillé pour apprendre : Epoptes, puis Iatros, puis Agraios.
+source Vaexil, version standard, vérifié en août 2026 | https://vaexil.tv/destiny2/guides/raids/desert-perpetual/normal
+source Vaexil, version épique | https://vaexil.tv/destiny2/guides/raids/desert-perpetual/epic
+source Total Apex, guide de Koregos | https://totalapexentertainment.com/destiny-2-desert-perpetual-koregos-worldline/
+source Destinypedia | https://www.destinypedia.com/The_Desert_Perpetual
+video kbsgPxFIMf0
+video waOWU6a5fxk
+video 2LvotE_OjfI | en
+
+## chemin | Prédestination, la salle centrale | Predestination
+but Choisir le boss suivant.
+- Quatre socles : à gauche Epoptes, à droite Iatros, derrière Agraios, devant Koregos.
+- Active le socle et prends la route qui s'ouvre. Chaque boss ramène ensuite ici.
+- Koregos ne s'ouvre qu'une fois les trois autres vaincus.
+schema desert-centre
+
+## effigie | Devant la sphère violette | Raider's Effigy
+ou Dans la salle centrale, sur la plateforme ronde du haut, juste devant la grande sphère violette.
+video OsF0y7Ao9DA | en
+
+## affrontement | Epoptes | Epoptes, Lord of Quanta
+but Détruire les yeux de deux boucliers en lisant la réponse dans la salle de l'autre équipe.
+role Gauche : un lecteur, un joueur contre les ennemis. Droite : pareil. Milieu : deux lecteurs.
+- Tuez les deux Minotaures : les plaques ouvrent les deux salles de côté.
+- Dans chaque salle, une Hydre et un bouclier rond avec six yeux. Numérotez-les comme une horloge : 1 en haut, 4 en bas.
+- Le lecteur se met dans la lumière et voit la place d'un œil. Ce n'est pas pour lui : il l'annonce, et c'est l'autre salle qui détruit cet œil chez elle.
+- Après trois yeux, attendez que le milieu soit prêt. Le quatrième lance l'effondrement (Function Collapse).
+- Au milieu, les deux lecteurs montent sur les plaques. Chacun annonce la seule lumière éteinte de son côté : haut, gauche ou droite. Le joueur de la salle détruit cette sphère au-dessus de l'Hydre.
+- En même temps, chacun détruit au milieu les deux yeux que l'autre n'a pas annoncés.
+- Reprenez : cinquième œil, sixième œil, puis tout de suite l'œil du centre.
+dps Cassez les deux yeux du boss au milieu. Pendant les dégâts, deux noms s'affichent : le premier va dans la lumière la plus proche, le second dans la plus lointaine. Ils cassent les yeux qui apparaissent, et vous gagnez dix secondes.
+schema desert-epoptes
+
+## coffre | Sur le retour d'Epoptes | Premier coffre
+ou Sur le chemin du retour entre Epoptes et la salle centrale. Quatre symboles à toucher, sans tirer dessus.
+- Un bon symbole reste allumé quand tu t'éloignes, un faux s'éteint.
+- Symbole 1 : mur bas à gauche. Accroupis-toi près des cercles du mur, tourné vers Epoptes.
+- Symbole 2 : petite salle rectangulaire, sur la gauche.
+- Symbole 3 : en haut à droite, au plafond, dans la structure. Regarde vers l'endroit d'où tu viens.
+- Symbole 4 : mur de droite, près de la grande sphère verte.
+- Un message s'affiche : entre dans la sphère qui bouge et ouvre le coffre.
+
+## affrontement | Iatros | Iatros, Curatrix of the Aion
+but Construire un escalier en trois étages, avec trois tirs dans le même temps.
+role Trois tireurs, un par colonne : au fond, à droite, à l'entrée.
+role Un grimpeur, deux joueurs avec des chronons de réserve.
+- Tuez les six Minotaures du milieu : chacun prend un chronon et le fait passer dans l'anneau au-dessus du sablier.
+- Tirez sur le losange blanc sous le sablier. Une plaque s'allume : Entrée, Centre ou Fond. Le grimpeur y va.
+- Un compteur monte de un à quatre, une fois par seconde. Au quatrième, il repousse tous ceux qui touchent le sol.
+- Comptez ensemble « un, deux, trois, feu » : à quatre, les trois tireurs détruisent la boîte du bas de leur colonne.
+- Un étage apparaît : le grimpeur monte, active l'hologramme et dit « étage un ».
+- Même chose avec les boîtes du milieu, puis celles du haut.
+dps Iatros apparaît sur la plaque qui s'était allumée. Soyez-y avant le troisième hologramme et restez hors de portée de son piétinement.
+mort Le sablier se vide : si une alerte (Neomutation) s'affiche, un joueur de réserve dépose un chronon tout de suite.
+schema desert-iatros
+video yaIPC94pC_c
+
+## coffre | Sur le retour d'Iatros | Deuxième coffre
+ou Sur le chemin du retour entre Iatros et la salle centrale. Quatre symboles à toucher, sans tirer dessus.
+- Symbole 1 : en sortant, longe le bord gauche avant la partie qui bouge.
+- Symbole 2 : en bas à gauche, une demi-sphère qui porte une sphère plus petite.
+- Symbole 3 : monte autour de la grande sphère bleue et regarde les colonnes.
+- Symbole 4 : en haut à droite, une petite sphère dans une demi-coque dorée.
+- Au message, entre dans la sphère qui bouge.
+
+## affrontement | Agraios | Agraios, Inherent
+but Trouver l'anneau rouge, stabiliser les quatre autres, puis courir à travers les cinq.
+role Trois joueurs de plaque (Constant, Absolu, Cyclique) et trois porteurs de chronons.
+- Les cinq anneaux font le tour de la salle. Depuis l'entrée : 1 devant à gauche, 2 à gauche, 3 au fond à gauche, 4 au fond à droite, 5 devant à droite.
+- Tuez l'Hydre, puis les Minotaures : un chronon bleu dans chaque anneau.
+- Les trois joueurs de plaque prennent chacun un point de vue.
+- Une copie du boss attaque : lisez son nom. Le joueur qui a ce point de vue voit l'anneau rouge et l'annonce. Il active ensuite le pylône sous la copie : c'est lui qui courra.
+- Les deux autres voient chacun deux anneaux sûrs. Les porteurs mettent un chronon dans ces quatre anneaux, jamais dans le rouge.
+- Le coureur traverse les cinq anneaux : sa grenade devient une bulle de protection. Rassemblez-vous vers les anneaux 4 et 5.
+- Chacun regarde son compte à rebours. Celui qui a le plus petit l'annonce : à deux ou trois secondes, le coureur lance la bulle sur tout le monde.
+dps Tirez, puis le coureur refait les cinq anneaux et relance la bulle. Trois bulles en tout par tour de dégâts.
+mort Bulle lancée trop tôt, elle ne sert à rien. Contre le rayon d'une copie, cache-toi.
+schema desert-agraios
+video MKNPj3fnMVI
+
+## coffre | Sur le retour d'Agraios | Troisième coffre
+ou Sur le chemin du retour entre Agraios et la salle centrale. Quatre symboles à toucher, sans tirer dessus.
+- Symbole 1 : reviens vers l'entrée et cherche en bas du mur extérieur, à gauche.
+- Symbole 2 : en haut à gauche, au fond de la petite salle.
+- Symbole 3 : grande ouverture en haut du mur de droite. Suis le couloir jusqu'au bout.
+- Symbole 4 : redescends au milieu du mur de droite et regarde dans le petit trou au-dessus de toi.
+- Au message, entre dans la sphère qui bouge.
+
+## affrontement | Koregos | Koregos, the Worldline
+but Trouver les vraies mines à trois, déposer six chronons, puis résoudre quatre totems.
+role Trois Constants à gauche, un Absolu au centre, deux Cycliques à droite.
+- Tuez les Hydres et montez tous ensemble sur les trois plaques.
+- Deux Constants détruisent les quatre canons du boss dès qu'il charge : quatre piliers protecteurs apparaissent.
+- Le troisième Constant, l'Absolu et les deux Cycliques traversent ensemble la lumière du même pilier. Ils ont vingt secondes.
+- L'Absolu lit la couleur du sablier : bleu, rouge ou blanc.
+- Le Constant montre les mines de cette couleur, une par une. Les Cycliques disent « oui » si elle a un halo blanc, « non » sinon.
+- L'Absolu détruit les deux bonnes. Chacune laisse un chronon : les deux Cycliques les prennent et les déposent en même temps.
+- Refaites-le à deux autres piliers : six chronons. Puis tirez sur le losange blanc sous le sablier et montez.
+- En haut, quatre totems avec trois cubes chacun. Le Constant en voit deux, le Cyclique deux aussi : l'Absolu active celui qu'ils voient tous les deux.
+dps Visez les ouvertures rouges couchées. Trois portails de couleur s'ouvrent : un joueur dépose à chaque fois un chronon de la même couleur pour gagner du temps.
+dps À la fin, visez au contraire les ouvertures rouges debout.
+mort Dès qu'il meurt, saute en bas : la plateforme du haut te tue pendant son animation de mort.
+schema desert-koregos
+video VBM-uo_9GDM
+
+## bonus | Carte et territoire | Map and Territory
+but Poser douze balises (Envoy's Tog Anchors). La quête ouvre aussi la version épique.
+- Trois dans la salle centrale : creux de la dune de gauche, crête blanche de droite, pilier penché près du drapeau de Koregos.
+- Trois sur la route de chaque boss : deux avant sa porte, une après sa mort.
+- Attention, les deux premières disparaissent dès que quelqu'un ouvre la porte du boss. Attendez que tout le monde ait posé les siennes.
+- Après Epoptes : sous le toit en toile. Après Iatros : à côté du coffre. Après Agraios : près du bord de la falaise.
+
+## bonus | Ce que change la version épique | Epic Raid
+but Savoir à quoi s'attendre avant de tenter la version la plus dure.
+- Chaque boss vaincu donne une de ses attaques au suivant : l'ordre choisi compte.
+- Epoptes laisse des chercheurs qui t'enferment, Iatros ses pulsations toutes les quatre secondes, Agraios un rayon dont il faut se cacher.
+- Epoptes montre deux yeux à la fois au lieu d'un, et envoie des duos dans les salles pendant les dégâts.
+- Iatros donne un point de vue à chaque tireur, avec un code de couleurs pour la hauteur des boîtes.
+- Agraios demande une couleur précise pour chaque anneau.

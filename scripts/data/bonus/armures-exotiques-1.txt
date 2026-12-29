@@ -1,0 +1,306 @@
+// Format : « # nom anglais » puis une ligne par effet : type | effet | valeur | condition, cumuls, durée.
+// Types : tout arme melee grenade super capa rd soin emel egre ecla esup eall deb aff dgt stat mun man champ effet duree
+// Suffixe de type : :emp (bonus renforçant, ne se cumule pas avec Radiance et compagnie) :surge (surcharge d'arme) :libre (se cumule avec tout)
+// Valeurs JcE (contre les combattants).
+
+# Assassin's Cowl
+effet | Invisibilité après un frag de mêlée chargée ou un coup de grâce | 7 / 10 / 13 s | ennemi mineur / majeur / mini-boss et plus ; un coup de grâce compte pour le rang au-dessus
+soin | Santé rendue | 67 PV | à chaque déclenchement
+
+# Abeyant Leap
+duree | Suspension du Fouet de Drengr | +3 s | +2 s sur les mini-boss
+effet | Fouets en plus avec une Barricade | +2 | ils pistent mieux et vont 16,7 % plus loin
+effet | Maille tissée quand tu suspends une cible | 10 s |
+
+# Apotheosis Veil
+soin | Santé rendue au lancement du Super | 600 PV | toi et tes alliés à moins de 15 m
+eall | Énergie de grenade, mêlée et classe au lancement du Super | 100 % | toi et tes alliés à moins de 15 m
+egre | Énergie de grenade et de mêlée à la fin du Super | +66 % par seconde | pendant 8 s
+
+# Athrys's Embrace
+melee | Dégâts du Couteau de lancer lesté renforcé | +300 % | après 3 tirs de précision en 2,5 s ; 10 s, +5 s par tir de précision (max 30 s) ; consommé à l'impact
+stat | Mêlée | +50 | tant que le bonus est actif
+champ | Étourdit les Champions implacables | oui | avec le couteau renforcé
+
+# ACD/0 Feedback Fence
+effet | Charge d'armure | +1 | à chaque coup de mêlée
+rd | Résistance aux dégâts de mêlée | 23,3 / 46,7 / 70 / 73,3 / 76,7 / 80 % | de 1 à 6 charges d'armure
+dgt | Explosion cryo-électrique quand on te frappe | 90 / 130 / 170 / 200 / 225 / 245 | selon les charges d'armure, toutes consommées ; inflige Secousse sur 8 m
+
+# Astrocyte Verse
+effet | Transfert ténébreux gratuit | toutes les 6 s | libère 4 traqueurs et rend volatils les ennemis à moins de 10 m
+effet | Munitions volatiles après un transfert | 9 s |
+man | Maniement après un transfert | +100 | 2 s
+duree | Recharge du transfert | −20 % | distance +25 %
+
+# Balance of Power
+rd | Résistance de ton Esprit entrelacé | 50 % | il dure 67 % plus longtemps et porte 2 Brindilles
+ecla | Recharge de la compétence de classe | ×0,5 | pendant 19 s après utilisation (contrepartie)
+
+# Actium War Rig
+arme | Dégâts de fusil automatique et de mitrailleuse | +1,5 % par cumul, +15 % max | 10 cumuls ; ils tombent un par un
+mun | Génération de munitions | +5 par cumul, +50 max |
+man | Stabilité | +5 par cumul, +50 max |
+mun | Chargeur rempli automatiquement | 10 % toutes les 1,3 s | arme en main
+
+# Ballidorse Wrathweavers
+super | Dégâts de brisure sur les cibles gelées par le Courroux de l'hiver | +150 % |
+arme:surge | Surcharge d'arme stasique pour tes alliés | +25 % (×4) | 15 s, à moins de 15 m, après l'attaque de brisure du Super
+arme:surge | Surcharge d'arme stasique en posant une faille | +17 % (×2) | 11 s, toi et tes alliés à moins de 8,5 m, avec l'aspect Pulsation de givre
+effet | Armure de givre au maximum | oui | aux alliés touchés, et à toi à la fin du Super
+esup | Super rendu par allié renforcé | 0,75 à 1,25 % |
+
+# Blight Ranger
+super | Dégâts des projectiles renvoyés par la Lance cryo-électrique | +400 % |
+dgt | Explosion à la fin du Super | 675 à 2 700 | selon les projectiles renvoyés ; aveugle à moins de 10 m
+arme:surge | Surcharge d'arme cryo-électrique à la fin du Super | +25 % (×4) | 21 s
+esup | Super récupéré en l'arrêtant tôt | 50 à 75 % du reste |
+
+# An Insurmountable Skullfort
+emel | Énergie de mêlée sur frag de mêlée cryo-électrique chargée | +100 % | lance aussi la régénération de santé
+emel | Énergie de mêlée sur coup chargé | +50 % | 15 % sur un coup normal avec Knockout, sinon 5 %
+
+# Boots of the Assembler
+arme:emp | Dégâts donnés par les Traqueurs nobles (Faille renforçante) | +35 % | 5 s par allié touché
+soin | Soin donné par les Traqueurs nobles (Faille curative) | 70 PV + 60 de bouclier |
+ecla | Énergie de classe par allié touché | 40 % − 4 % par allié |
+
+# The Bombardiers
+dgt | Bombe laissée en esquivant | 440 | sur 7 m, explose après 1,5 s
+effet | Effet ajouté selon ton Super | Cécité 10 s ; 40 Blessures solaires ; Suppression 10 s ; Ralentissement 40 ; Sectionnement | cryo-électrique ; solaire ; abyssal ; stase ; filobscur
+
+# Antaeus Wards
+dgt | Dégâts des projectiles renvoyés | +50 % | bouclier de 0,6 s pendant une glissade, compétence de classe pleine
+
+# Briarbinds
+grenade | Dégâts des Âmes abyssales | +25 / 50 / 75 / 100 % | par frag de l'Âme ; se garde en la redéployant
+rd | Résistance de l'Âme abyssale | 12,5 / 25 / 37,5 / 50 % |
+duree | Durée des Âmes abyssales | +55 % |
+
+# Caliban's Hand
+effet | Blessures solaires du Couteau explosif de proximité | 60 | un frag déclenche un embrasement
+emel | Régénération de mêlée tant que le couteau n'a pas explosé | +625 % | jusqu'à 14 s
+emel | Énergie de mêlée par dégât de Blessures solaires | +7 % |
+emel | Charge de mêlée sur frag par embrasement | +1 |
+
+# Arbor Warden
+ecla | Recharge de la Barricade | ×1,45 | Barricade imposante 70 s au lieu de 101 s ; de ralliement 38 s au lieu de 55 s
+effet | Barri-nade | remplace la grenade | la Barricade apparaît où elle tombe ; triple après 3 orbes de puissance
+
+# Cenotaph Mask
+mun | Chargeur du fusil à rayon | +4 % toutes les 0,7 s | même rangé
+mun | Munitions lourdes pour les alliés, spéciales pour toi | 10 % des réserves | quand un allié achève la cible marquée par 5 tirs (10 s)
+
+# Celestial Nighthawk
+super | Dégâts du Pistolet d'or en un seul tir | 12 984 (×2 en précision) | environ +85 % par rapport à 3 tirs de précision normaux
+esup | Super rendu sur frag | 33 % |
+esup | Super gagné sur frag de précision à l'arme | 1,5 / 3 / 4,5 % | mineur / majeur / mini-boss et plus
+
+# Armamentarium
+egre | Charge de grenade | +1 |
+egre | Énergie de grenade par frag à l'arme | +10 % |
+mun | Lancer une grenade recharge l'arme en main | 100 % |
+
+# Chromatic Fire
+dgt | Explosion élémentaire sur frag à l'arme cinétique | 252 | 4, 6 ou 8 m selon les cumuls (2 max, 11 s)
+effet | Affliction selon ton Super | Cécité ; 15 Blessures solaires ; Affaiblissement 4 s ; Ralentissement 30 ; Sectionnement 6 s | cryo-électrique ; solaire ; abyssal ; stase ; filobscur
+
+# Cyrtarachne's Facade
+effet | Maille tissée en utilisant le grappin | 10 s |
+soin | Santé par frag sous Maille tissée | 17 PV |
+man | Résistance au sursaut sous Maille tissée | 30 % |
+
+# Ashen Wake
+egre | Énergie de grenade sur frag à la Grenade à fusion | 25 / 50 / 100 % | mineur / majeur / mini-boss et boss
+champ | Étourdit les Champions implacables | oui | la grenade explose à l'impact
+
+# Claws of Ahamkara
+emel | Charge de mêlée | +1 |
+effet | Orbe de puissance sur frag de mêlée chargée | oui | équivaut au mod Main lourde
+
+# The Dragon's Shadow
+man | Maniement | +25, puis +35 après l'esquive | 15 s ; stabilité +10, puis +25
+stat | Super | +50 | 15 s après l'esquive
+mun | L'esquive recharge l'arme et ramasse les munitions | 15 m |
+
+# Blastwave Striders
+dgt | 8 éclats traqueurs | 623 chacun | à 100 % de charge (10 % par frag mineur, 25 % par majeur et plus)
+effet | Onde qui gèle les ennemis | 15 m | donne aussi 5 cumuls d'Armure de givre
+rd | Résistance à tes propres explosions | 75 % |
+
+# Contraverse Hold
+deb | Affaiblissement des grenades surchargées | +15 % de dégâts subis par la cible | 6 s
+rd | Résistance pendant la charge | 20 % |
+egre | Régénération de grenade après un impact | +2 600 à 5 000 % | pendant 1,75 s ; 5 000 % Décharge d'axions, 3 700 % dispersion, 3 400 % vortex, 2 600 % magnétique
+
+# Foetracer
+arme:surge | Surcharge d'arme de l'élément de la compétence | +25 % (×4) | 16 s après un dégât de compétence sur un ennemi majeur ou plus fort
+effet | Objet élémentaire laissé par la cible marquée | oui |
+
+# Cadmus Ridge Lancecap
+dgt | Dégâts de la Pointe de diamant | +145 / 255 / 336 / 392 / 432 / 459 / 480 % | de 1 à 7 cumuls d'Armure de givre
+effet | Pointe de diamant offerte | 7 s de délai | 2 frags stasiques, ou 3 tirs de précision derrière une Barricade de ralliement
+
+# Crown of Tempests
+eall | Régénération de grenade, mêlée et Super | +167 / 334 / 501 % | 1 à 3 cumuls, 10 s ; frag de compétence cryo-électrique ou de Secousse
+super | Consommation de la Transe de l'orage | −21,7 / 43,3 / 65 % | selon les cumuls
+
+# Fortune's Favor
+arme:libre | Dégâts d'arme tant qu'un surbouclier est actif | +15 % | +20 % pour les armes à chaleur ; se cumule avec tout
+effet | Surbouclier abyssal qui se recharge | 6,6 PV par seconde | à pleine santé, après un frag ou 4,5 s sans dégâts
+man | Stabilité et maniement sous surbouclier | +25 | +30 pour les armes à chaleur
+
+# Citan's Ramparts
+effet | Tu tires à travers ta Barricade imposante | oui |
+
+# Dawn Chorus
+dgt | Dégâts des embrasements | +100 % |
+emel | Énergie de mêlée par ennemi touché par un embrasement | +40 % |
+emel | Énergie de mêlée par dégât de Blessures solaires | +5 % |
+effet | Les projectiles du Point du jour provoquent un embrasement | oui |
+
+# Fr0st-EE5
+egre | Régénération de grenade et de mêlée en sprintant | ×2 |
+ecla | Régénération de classe en sprintant | +100 % |
+arme:surge | Surcharge d'arme stasique sous Armure de givre | +22 % (×3) |
+effet | Armure de givre en sprintant | +1 cumul toutes les 3 s |
+
+# Crest of Alpha Lupi
+soin | Soin en posant une Barricade | 160 PV + 110 de bouclier | alliés à moins de 12 m ; Propulseur : 60 PV
+ecla | Énergie de classe par allié soigné | +3 % | 9 % par impulsion de soin
+esup | Orbe de puissance en plus sur ton Super | 7,1 % de Super | 14,3 % au total avec la Rempart d'aurore
+
+# Deimosuffusion
+effet | La faille suspend les ennemis | 6,5 m |
+dgt | Dégâts sur une cible suspendue | environ 380 au total | environ 550 avec Fil de continuité ; +112,5 % si la faille l'a suspendue
+soin | Santé par dégât infligé à une cible suspendue | 5 PV | 15 PV si elle meurt
+
+# Gemini Jester
+effet | L'esquive désoriente les ennemis | 5 s | à moins de 23 m
+
+# Cuirass of the Falling Star
+super | Dégâts du Coup de tonnerre | +55 % |
+rd | Résistance aux dégâts après le Coup de tonnerre | 50 % | 5 s
+esup | Super par frag de mêlée sous Amplificateur | +2 % |
+
+# Eunoia
+grenade | Dégâts des projectiles de Trublion lancés de loin | +20 % | au-delà de 17 m
+dgt | 4 éclats par projectile | 18 + 5 Blessures solaires chacun | après 1 s de vol
+
+# Graviton Forfeit
+egre | Régénération de grenade et de mêlée | +167 / 333 / 500 % | 1 à 3 cumuls, 7 s ; chaque invisibilité abyssale en donne un
+ecla | Régénération de classe | +67 / 134 / 200 % | selon les cumuls
+duree | Durée de l'invisibilité abyssale | +2 s |
+effet | Surbouclier abyssal à 3 cumuls | 15 PV |
+
+# Doom Fang Pauldron
+arme:surge | Surcharge d'arme abyssale | jusqu'à +25 % (×4) | 11 s ; se charge avec les frags abyssaux, directement ×4 sur frag de mêlée abyssale chargée
+esup | Super sur frag de mêlée abyssale chargée | +15 % | toutes les 3 s
+esup | Super par lancer du Bouclier de Sentinelle | +10 % |
+
+# Eye of Another World
+eall | Régénération de grenade, mêlée et classe | +50 % | en permanence
+
+# Gifted Conviction
+rd | Résistance aux dégâts | 25 / 40 / 50 % | 1 / 2 / 3 Secousses infligées à moins de 18 m ; 10 s
+dgt | 3 projectiles cryo-électriques | 200 chacun | avec Ascension ou Attaque de la tempête ; infligent Secousse
+
+# Dunemarchers
+dgt | Décharge en chaîne sur coup de mêlée après un sprint | 220 | 12 m, se propage jusqu'à 6 fois
+effet | Charge éclair par cible touchée | +2 |
+
+# Fallen Sunstar
+eall | Énergie par Piste ionique | 25 % grenade et mêlée, 30 % classe |
+eall | Énergie donnée aux alliés à moins de 20 m | 10 % |
+
+# Gwisin Vest
+esup | Super rendu par retour à l'invisibilité (Lames spectrales) | 5 à 28 % | selon les coups et frags réussis (12 max)
+effet | Bombe collante à la fin de l'invisibilité | toutes les 5 s | près d'un ennemi (15 m)
+
+# Eternal Warrior
+arme:surge | Surcharge d'arme cryo-électrique | jusqu'à +25 % (×4) | 11 s avec des frags cryo-électriques ; 30 s après l'Onde dévastatrice
+soin | Surbouclier au lancement de l'Onde dévastatrice | 75 PV | se régénère
+esup | Super par frag de l'Onde dévastatrice | 13 % puis dégressif |
+
+# Felwinter's Helm
+deb | Dégâts subis par les ennemis | +30 % | 10 / 15 / 20 s selon le rang, sur 15 à 25 m ; après un frag de mêlée chargée ou un coup de grâce
+deb | Affaiblissement par la mêlée chargée | +15 % | 6 s
+
+# Gyrfalcon's Hauberk
+arme:emp | Dégâts après un coup de grâce en étant invisible | +35 % | 6 s ; ne se cumule pas avec Radiance et compagnie
+effet | Munitions volatiles à la fin de l'invisibilité | 9 s |
+effet | Surbouclier de réserve pour toi et tes alliés | 40 PV | libéré par la compétence de classe
+ecla | Régénération de classe tant que la réserve est pleine | +500 % |
+
+# Hallowfire Heart
+egre | Régénération de grenade et de classe, Super chargé | +250 % | jusqu'à +250 % de plus avec les cumuls
+super | Dégâts du Super | +6,5 à 150 % | 1 à 10 cumuls (20 s) ; chaque frag de compétence en donne 1, 2 sur un majeur
+esup | Super rendu à la fin | 10 % par cumul, 50 % max |
+soin | Soin ×2 par frag de compétence | oui |
+
+# Geomag Stabilizers
+super | Dégâts totaux de l'Extension du chaos | jusqu'à +120 % | le Super se prolonge : +7 % d'énergie par impact
+esup | Super par Piste ionique | +4 % | avec l'Extension du chaos
+effet | Charge éclair en sprintant | +1 toutes les 0,33 s | à partir de 5 cumuls
+
+# Khepri's Sting
+emel | Énergie de mêlée abyssale par frag sur cible affaiblie | +30 % |
+effet | Nuage affaiblissant sur la cible éliminée | oui |
+
+# Hazardous Propulsion
+arme | Dégâts de lance-roquettes et de micro-missiles | +10 / 17 / 24 / 30 / 33 / 35 % | 1 à 6 roquettes qui touchent ; 10 s
+dgt | Micro-missiles lancés avec la compétence de classe | 540 chacun | jusqu'à 6 ; un frag de précision ou 4 frags en chargent un
+
+# Getaway Artist
+egre | Énergie de grenade par rafale de l'Âme cryo-électrique | +5 % | sauf sous Dévoration
+effet | Âme cryo-électrique en consommant la grenade | 20 s | donne aussi Amplificateur
+
+# Knucklehead Radar
+tout | Dégâts contre un ennemi marqué sous 30 % de santé | jusqu'à +30 % | +1 % par % de santé manquant sous 30 %
+
+# Heart of Inmost Light
+egre | Régénération de grenade et de mêlée | +400 / 800 % | 1 ou 2 cumuls, 5 s ; chaque compétence utilisée renforce les deux autres
+ecla | Régénération de classe | +25 / 50 % | selon les cumuls
+grenade | Dégâts de grenade | +20 / 35 % | selon les cumuls
+melee | Dégâts de mêlée | +25 / 50 % | selon les cumuls
+
+# Karnstein Armlets
+soin | Soin ×3 et Restauration ×1 sur frag de mêlée | 8 s | Restauration ×2 sur un coup de grâce
+
+# Liar's Handshake
+melee | Dégâts du coup suivant | +400 % | dans les 3 s après avoir reçu un coup ou touché avec une mêlée cryo-électrique chargée
+soin | Santé rendue par ce coup | 80 PV | Clarity mesure 40 PV
+
+# Helm of Saint-14
+duree | Durée de la Rempart d'aurore | jusqu'à +20 s | en ramassant son cœur, 14 cumuls de dégâts ou de frags
+effet | Armes de Lumière hors de la bulle | 15 s | tes tirs cinétiques et abyssaux suppriment les ennemis
+
+# Lunafaction Boots
+man | Vitesse de rechargement dans tes failles et ta Source de radiance | +100 | toi et tes alliés
+arme | Portée efficace dans une Faille renforçante ou une Source de radiance | +100 % |
+
+# Lucky Pants
+arme | Dégâts de revolver par tir réussi | +45 % par cumul, +450 % max | 10 cumuls, 6 s après avoir dégainé ; un tiers de moins contre les boss
+man | Vitesse pour dégainer | ×5 |
+
+# Hoarfrost-Z
+effet | La Barricade devient un mur de cristaux de stase | 5 cristaux | Propulseur : 2 cristaux
+
+# Mataiodoxía
+champ | Les Aiguilles arcaniques percent les boucliers | oui | étourdit les Champions bloqueurs
+emel | Énergie de mêlée par frag | 15 / 22 / 33 / 100 % | selon la taille de l'ennemi ; frag à l'Aiguille ou sur cible suspendue
+dgt | Explosion qui suspend | 269 ou 538 | 538 après 2 Aiguilles sur la même cible ; 5 040 après 5 impacts de la Tempête d'aiguilles
+
+# Lucky Raspberry
+egre | Énergie de Grenade à répercussions | +20 % par Secousse, +10 % par éclair en chaîne |
+effet | La Grenade à répercussions inflige Secousse | 5 cibles max |
+
+# Icefall Mantle
+effet | Armure de givre au maximum avec la compétence de classe | oui | ralentit fortement à moins de 8 m
+soin | Santé par cumul d'Armure de givre gagné | 10 PV |
+rd | Résistance pendant l'animation | 80 % |
+
+# Mantle of Battle Harmony
+arme:surge | Surcharge d'arme de l'élément du Super, Super chargé | +25 % (×4) | 11 s, puis 10 s après la fin du Super
+esup | Super par frag avec l'élément du Super | environ 2,25 % | environ 4,5 % sur un majeur et plus
+dgt | Explosion à l'impact après le Super | 180 | pendant 15 s, une par seconde

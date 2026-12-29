@@ -1,0 +1,199 @@
+// Attributs d'origine des armes (liés à leur provenance), valeurs de base. « # nom anglais ».
+
+# Accelerated Assault
+arme | Dégâts de l'arme après 3 touches rapides | +5 % | 4 s ; recharge 10 % du chargeur
+
+# Advanced Reflexes
+arme | Dégâts de l'arme en visant juste après avoir été touché | +5 % | 7,5 s ; maniement +40
+
+# Air-Cooled Core
+man | Maniement à froid ou chargeur plein | jusqu'à +20 |
+
+# Alacrity
+man | Rechargement, stabilité et portée, seul ou dernier debout | +50 / +20 / +15 | la moitié avec un allié mort
+
+# Ambush
+arme | Dégâts de l'arme en ouvrant le combat | +9 à 11 % | 2 s, après 5 s de calme ; portée et maniement +20
+
+# Bitterspite
+man | Rechargement selon les dégâts subis | jusqu'à +50 | 100 dégâts subis
+
+# Bray Inheritance
+eall | Énergie de grenade, mêlée et classe par touche | +0,3 à 1,8 % | selon la taille du chargeur
+
+# Bray Legacy
+eall | Énergie de la compétence la plus chargée par touche | +0,2 à 5 % | selon la taille du chargeur
+
+# Carrion Munitions
+dgt | Drone explosif sur frag d'une cible majeure et plus | 627 à 940 | selon l'arme
+
+# Cast No Shadows
+effet | Un coup de mêlée recharge l'arme | 20 % | maniement +40
+
+# Classy Contender
+ecla | Énergie de classe par frag | +4 % |
+
+# Collective Purpose
+man | Portée et maniement par allié proche | jusqu'à +15 et +25 | 6 alliés
+
+# Contending Cascade
+dgt | Explosion sur un frag après 12 frags rapides | 102 à 258 | maniement et rechargement jusqu'à +50
+
+# Crossing Over
+arme | Dégâts sous la moitié du chargeur | +1,5 à 3 % | portée et maniement au-dessus
+
+# Cursed Thrall
+dgt | Explosion par frag après un frag de mêlée | 123,5 | 7,5 s, sur 6 m
+
+# Dark Ether Reaper
+dgt | Charge d'éther à faire exploser | 386 | tous les 4 frags mineurs ou 1 majeur
+
+# Dawning Surprise
+eall | Cadeau : énergie de grenade, mêlée et classe | +9 % | tous les 6 frags mineurs ou 2 majeurs ; rend 22 PV
+
+# Dealer's Choice
+esup | Super par frag | +0,3 / 1,65 / 3 % | avec 1, 2 ou 3 armes de ce type
+
+# Disaster Plan
+man | Portée en tirant après une brique | +15 | 1,5 s
+
+# Dragon's Vengeance
+effet | Recharge l'arme en santé critique ou à la mort d'un allié | 100 % | maniement +15
+
+# Dream Work
+effet | Recharge l'arme en aidant un allié | 60 % | une fois par rechargement
+
+# Elliptical Orbit
+man | Stabilité et rechargement | +20 | en sprintant : production de munitions +40
+
+# Exhaustive Research
+dgt | Micromissile en visant | 435 / 710 / 651 | principale, spéciale, lourde ; toutes les 5,5 s
+
+# Explosive Pact
+man | Stabilité et rechargement par grenade | jusqu'à +20 et +28 | 5 cumuls, 7,5 s
+
+# Extrovert
+soin | Santé rendue par frag près de 3 ennemis | 60 PV | toutes les 3 s
+
+# Eyes Up
+arme | Dégâts de l'arme par frags en combat | +1,3 à 5 % | 15 cumuls ; rechargement +8 par cumul
+
+# Fail-Deadly
+mun | Chargeur en plus par touche, jusqu'au prochain frag | jusqu'à +100 % |
+
+# Featherweight
+man | Vitesse de déplacement par frag | 10 cumuls | 10 s
+
+# Field-Tested
+man | Statistiques de l'arme à force de l'utiliser | jusqu'à +50 | 5 paliers, perdus à la mort
+
+# Fleet Footed
+man | Mobilité en touchant, puis sur un frag | +15 puis +30 | 5 s
+
+# Forge's Kin
+arme | Dégâts de l'arme avec 2 ou 3 armes de l'Armurerie noire | +5 / 10 % | 7 à 9 s
+
+# Frame of Reference
+arme | Dégâts de l'arme par frag | +1,4 % par cumul, +7 % max | 5 cumuls, 8 s ; portée jusqu'à +25
+
+# Gravity Well
+effet | Recharger ramasse les briques proches | 12,7 m |
+
+# Gun and Run
+effet | Recharge l'arme en sprintant après un frag | 15 % toutes les 0,85 s | 3 cumuls
+
+# Hakke Breach Armaments
+arme | Dégâts contre véhicules et structures | +15 / 30 % |
+
+# Harmonic Resonance
+arme | Dégâts contre Lumineux et Effroi avec 2 ou 3 armes du raid | +3,3 / 10 % |
+
+# Head Rush
+arme | Dégâts contre la Ruche après une glissade | +15 % | 5 s ; maniement +30
+
+# Heretical Behavior
+arme | Dégâts de l'arme après 4 touches | +10 % | 7,5 s ; maniement +50, rechargement +30 ; Clarity mesure +8 %
+
+# Hot Swap
+man | Maniement en sortant l'arme après avoir été touché | +100 | 4 s
+
+# Ignoble Deeds
+man | Maniement et rechargement en infligeant un effet élémentaire | +30 |
+
+# Imperial Allegiance
+arme | Dégâts au-dessus de 50 % de chaleur, par allié proche | +3,5 % par cumul, +10,5 % max | 3 alliés
+
+# Indomitability
+eall | Énergie de grenade (Super de Lumière) ou de mêlée (Ténèbres) par frag | +5 % |
+
+# Land Tank
+rd | Résistance par frag | +5 % par cumul, 15 % max | 3 cumuls, 5 s ; Santé +10 par cumul
+
+# Loss
+man | Maniement et aide à la visée en santé critique ou à la mort d'un allié | jusqu'à +40 | 10 cumuls
+
+# Nadir Focus
+man | Portée en tirant | jusqu'à +10 | épée : allonge doublée
+
+# Nail, Meet Hammer
+arme | Dégâts contre les boucliers | +10 % | les briser fait progresser les munitions de 6 %
+
+# Nano-Munitions
+effet | Recharge automatique près d'un allié | 25 % | une charge toutes les 3 s, 7 max
+
+# Nanotech Tracer Missiles
+dgt | Missile traceur par touches répétées | 46 | jusqu'à +150 % selon le type d'arme
+
+# Noble Deeds
+man | Maniement et rechargement après avoir aidé un allié | +30 |
+
+# Omolon Fluid Dynamics
+man | Stabilité et rechargement, moitié haute du chargeur | jusqu'à +20 et +30 |
+
+# One Quiet Moment
+man | Rechargement hors combat | +20 puis +40 | après 1 s puis 2 s
+
+# Paracausal Fluid
+man | Mobilité en touchant | +50 | 3 s
+
+# Photoinhibition
+arme | Dégâts contre les boucliers | +35 % | les briser désoriente 4 s
+
+# Problem Solver
+rd | Dégâts infligés par les Champions, mini-boss et boss touchés | −25 % | Épuisement 5 s ; maniement +50, rechargement +30
+
+# Psychohack
+rd | Dégâts infligés par la cible après des touches répétées | −25 % | Épuisement 5 s
+
+# Radiolaria Transposer
+dgt | Explosion et flaque par frags | 67,5 + 3 × 15 | tous les 3 frags mineurs ou 1 majeur
+
+# Rasputin's Arsenal
+effet | Briser un bouclier recharge l'arme | 50 % |
+
+# Restoration Ritual
+effet | Un coup de grâce ou une réanimation recharge l'arme | 100 % | puis encore une fois à sec
+
+# Right Hook
+man | Portée et aide à la visée après un coup de mêlée | +15 | 10 s
+
+# Roar of Battle
+man | Stabilité et maniement en combat | +20 | 6 s
+
+# Runneth Over
+mun | Chargeur en plus par allié proche en rechargeant | +10 % |
+
+# Search Party
+man | Visée sans allié proche | −12,5 % de temps |
+
+# Skulking Wolf
+effet | Radar amélioré et hors du radar ennemi sur un frag, blessé | 10 s |
+
+# Souldrinker
+soin | Santé rendue en rechargeant, selon les touches | 50 PV pour un chargeur | 75 PV max
+
+# Splicer Surge
+man | Maniement et rechargement par rechargement | jusqu'à +50 et +30 | 3 cumuls
+
+# Stunning Recovery
+soin | Étourdir un Champion soigne et recharge l'arme | 60 PV | Classe +40 pendant 3 s

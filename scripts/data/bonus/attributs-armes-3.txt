@@ -1,0 +1,247 @@
+// Attributs d'armes légendaires, fin (R à Z), et mods d'arme.
+
+# Reverberation
+man | Rayon d'explosion sur un frag | +30 % | 5,5 s
+
+# Reversal of Fortune
+mun | Munition rendue après 2 tirs ratés | +1 |
+
+# Rewind Rounds
+mun | Recharge le chargeur vidé selon les touches | 60 % des touches |
+
+# Rimestealer
+effet | Armure de givre en brisant un cristal ou sur frag d'une cible gelée | +1 |
+
+# Rolling Storm
+effet | Charge éclair par frag | +1 | +2 sous Amplificateur
+
+# Sharp Harvest
+mun | Munitions spéciales par 3 coups d'épée chargés | 5 % de la réserve |
+
+# Shattering Blade
+arme | Dégâts du coup lourd qui vide l'épée | +65 % |
+
+# Shield Disorient
+effet | Désoriente en brisant un bouclier du même élément | 5 s | sur 7 m
+
+# Shoot to Loot
+effet | Tirer sur une brique la ramasse et recharge tes armes | oui |
+
+# Shot Swap
+man | Changement d'arme après un frag | −30 % de temps |
+
+# Sleight of Hand
+man | Stabilité, maniement et rechargement après des frags avec d'autres armes | +15 / 24 / 30 | 8,5 s
+
+# Slice
+effet | Sectionnement après la compétence de classe | 5 touches | 8 s
+
+# Slickdraw
+man | Maniement | +100 | aide à la visée réduite
+
+# Slideshot
+man | Portée et stabilité en glissant | +20 et +30 | recharge 15 % du chargeur
+
+# Slideways
+man | Stabilité et maniement en glissant | +20 | recharge 15 % du chargeur
+
+# Smoothbore
+man | Portée | +15 | dispersion +7,5 %
+
+# Snapshot Sights
+man | Temps de visée | −50 % (principale), −25 % (spéciale, lourde) |
+
+# Sneak Bow
+man | Stabilité et rechargement accroupi | +20 | reste hors radar
+
+# Spike Grenades
+arme | Dégâts d'impact des grenades | +12,5 % |
+
+# Stats for All
+man | Portée, stabilité, maniement, rechargement après avoir touché 3 ennemis | +15 à 35 | 10 s
+
+# Steady Hands
+man | Maniement de toutes les armes sur un frag | +100 | 8,5 s
+
+# Sticky Grenades
+arme | Dégâts d'explosion | +30 % | dégâts d'impact −85 %
+
+# Stopping Power
+arme | Dégâts sur les cibles blessées | +7 / 10 / 15 % | sous 30, 23 et 18 % de santé
+
+# Strategist
+ecla | Énergie de classe par frag | +10 % | 20 % pour fusil à fusion, à pompe, sniper et glaive
+
+# Subsistence
+mun | Chargeur rendu par frag | 10 % | 17,5 % pour un pistolet-mitrailleur
+
+# Successful Warm-Up
+man | Temps de charge ou de tension sur un frag | −35 % | 6 s, 20 s max
+
+# Supercharged Magazine
+effet | Recharge l'arme sous Amplificateur | 5 % toutes les 1,5 s | toutes les 0,25 s en Boost de vitesse
+
+# Surplus
+man | Maniement et rechargement par compétence chargée | +9 / 25 / 60 | 1, 2 ou 3 compétences
+
+# Surrounded
+arme | Dégâts de l'arme près de 3 ennemis | +40 % | +35 % pour une épée ; à moins de 15 m
+
+# Swashbuckler
+arme | Dégâts de l'arme par frag à l'arme ou à la mêlée | +6,7 à 33,3 % | 5 cumuls, 4,5 s ; un frag de mêlée donne tout
+
+# Sword Logic
+arme | Dégâts de l'arme selon le rang de l'ennemi éliminé | +15 / 25 / 35 / 50 % | 5,5 à 15,5 s
+
+# Sympathetic Arsenal
+effet | Recharger après un frag recharge aussi les armes rangées | oui | rechargement +20
+
+# Tap the Trigger
+man | Stabilité au début du tir | +40 | 0,6 s
+
+# Target Lock
+arme | Dégâts de l'arme en touchant sans arrêt | de +16,7 à 40 % | 25 % en moyenne sur un chargeur
+
+# Tear
+effet | Sectionnement sur frag de précision | 10 s | sur 7 m
+
+# Thermal Atomization
+arme | Dégâts de l'arme selon la chaleur | +8 à 15 % | au-dessus de 50 % de chaleur ; un frag explose
+
+# Threat Detector
+man | Stabilité et maniement près des ennemis | +15 et +29, puis +50 et +100 | 1 puis 2 ennemis à 15 m
+
+# Threat Remover
+man | Maniement après un tir complet | +100 | 7 s ; stabilité +50
+
+# Thresh
+esup | Super par frag | +1 % | 1,5 % pour fusil à fusion, à pompe, sniper et glaive
+
+# Tilting at Windmills
+effet | Vitesse en bloquant au glaive | +2 m/s | 4 s
+
+# Timed Payload
+arme | Dégâts au corps | +16,5 % | la moitié du tir explose après 0,6 s
+
+# Tireless Blade
+mun | Munition d'épée par 2 frags chargés | +1 |
+
+# To the Pain
+man | Maniement et aide à la visée selon les dégâts subis | jusqu'à +40 et +20 |
+
+# Tracking Module
+effet | Les roquettes suivent la cible visée | oui |
+
+# Transcendent Moment
+man | Stabilité et maniement, ou portée et aide à la visée, sur un frag | +15 | Lumière ou Ténèbres, 7 s
+
+# Trench Barrel
+arme | Dégâts des 3 tirs suivant un coup de mêlée | +50 % | 5 s
+
+# Trickle Charge
+effet | La Charge éclair recharge l'arme | 5 % par cumul |
+
+# Triple Tap
+mun | Munition rendue par 3 tirs de précision rapides | +1 |
+
+# Tunnel Vision
+man | Visée en rechargeant après un frag | −17 % de temps de visée | 5 s
+
+# Turnabout
+soin | Surbouclier en brisant un bouclier | 50 PV | 10,5 s
+
+# Under Pressure
+man | Stabilité quand le chargeur se vide | +10 à 20 |
+
+# Under-Over
+arme | Dégâts contre les boucliers | +50 % | +125 % contre les surboucliers
+
+# Unrelenting
+soin | Santé rendue par frags rapides | 65 PV | 3 frags mineurs ou 1 majeur
+
+# Unstoppable Force
+arme | Dégâts des projectiles de glaive en bloquant | +20 % | 4 s
+
+# Valiant Charge
+effet | Allonge à l'épée après une parade | +80 % | 1 s
+
+# Voltshot
+effet | Secousse sur la touche suivant un rechargement après un frag | 7 s |
+
+# Vorpal Weapon
+arme | Dégâts contre Champions, mini-boss et boss | +20 % (principale), +15 % (spéciale), +10 % (lourde) | permanent
+
+# Well-Rounded
+man | Portée, stabilité et maniement après une grenade ou une mêlée | +10 / +15 / +25 par cumul | 2 cumuls, 15 s
+
+# Wellspring
+eall | Énergie répartie entre les compétences par frag | +8 % |
+
+# Whirlwind Blade
+arme | Dégâts d'épée par coup chargé | +3 % par cumul, +30 % max | 10 cumuls, 3,5 s
+
+# Withering Gaze
+deb | Affaiblissement après 1,5 s de visée | +15 % de dégâts subis | le tir suivant
+
+# Zen Moment
+man | Résistance au sursaut en touchant | jusqu'à 15 % | 5 cumuls
+
+# Armor-Piercing Rounds
+arme | Dégâts contre les boucliers élémentaires et les Bloqueurs | +5 % | portée +5
+
+# High-Caliber Rounds
+man | Portée | +5 | déstabilise davantage
+
+# Ricochet Rounds
+man | Stabilité et portée | +10 et +5 |
+
+# Seraph Rounds
+man | Stabilité et portée | +7 et +3 |
+
+# Abundant Ammo
+mun | Production de munitions | +10 |
+
+# Bandolier
+mun | Production de munitions et chargeur | +5 et +15 |
+
+# Backup Mag
+mun | Taille du chargeur | +30 |
+
+# Stunloader
+effet | Étourdir un Champion recharge l'arme | 50 % |
+
+# Synergy
+effet | Ramassable de l'élément de l'arme par frags | 12 frags mineurs, 6 majeurs ou 3 mini-boss | orbe (7,15 % de Super) pour une arme cinétique
+
+# Targeting Adjuster
+man | Aide à la visée | +5 |
+
+# Freehand Grip
+man | Précision à la hanche | dispersion −30 % |
+
+# Icarus Grip
+man | Efficacité aérienne | +15 |
+
+# Anti-Flinch
+man | Résistance au sursaut | 15 % |
+
+# Tactical
+man | Maniement et rechargement | +6 |
+
+# Ballistics
+man | Portée et stabilité | +6 |
+
+# Aerodynamics
+man | Rayon d'explosion et vitesse | +6 |
+
+# Quick Access Sling
+man | Changement d'arme | −10 % de temps |
+
+# Sprint Grip
+man | Maniement en sprintant | −30 % de temps |
+
+# Counterbalance Stock
+man | Direction du recul | +15 |
+
+# Enhanced Impact
+arme | Impact | +5 |

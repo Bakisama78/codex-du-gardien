@@ -21,13 +21,20 @@
   --ease-out-soft: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
+/* Hauteur de la barre d'onglets du bas (téléphone et tablette) : les barres fixes se posent dessus. */
+:root { --barre-onglets: calc(3.75rem + env(safe-area-inset-bottom)); }
+@media (width >= 64rem) { :root { --barre-onglets: 0px; } }
+
 @layer base {
   html {
     background: var(--color-bg);
     color: var(--color-ink);
     color-scheme: dark;
+    scrollbar-color: #3b4557 transparent;
     -webkit-font-smoothing: antialiased;
   }
+  * { scrollbar-width: thin; }
+  html { scrollbar-width: auto; }
   body {
     font-family: var(--font-sans);
     min-height: 100dvh;
@@ -68,13 +75,20 @@
   .input {
     @apply w-full rounded-md border border-line bg-bg px-3 py-2 text-sm text-ink placeholder:text-ink-3 focus:border-ink-3 focus:outline-none;
   }
+  /* Nom d'une petite rubrique dans une fiche. */
   .label {
-    @apply text-[11px] font-semibold tracking-[0.14em] text-ink-3 uppercase;
+    @apply text-[13px] leading-snug font-semibold text-ink-3;
   }
 }
 
 .skeleton {
   background: linear-gradient(100deg, #151a23 30%, #1d2430 50%, #151a23 70%);
+  background-size: 300% 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+/* Filet doré en haut de l'écran pendant qu'une page se charge. */
+.chargement {
+  background: linear-gradient(100deg, transparent 30%, var(--color-gold) 50%, transparent 70%);
   background-size: 300% 100%;
   animation: shimmer 1.4s linear infinite;
 }
@@ -88,9 +102,116 @@
 }
 .animate-fade-up { animation: fade-up 220ms var(--ease-out-soft) both; }
 
+/* Accueil : le « Directeur » du jeu. Cinq destinations posées sur une même orbite. */
+@property --arc { syntax: '<percentage>'; inherits: false; initial-value: 0%; }
+.directeur > ul { position: relative; }
+/* Téléphone : l'orbite descend le long de la liste. */
+.directeur > ul::before {
+  content: '';
+  position: absolute;
+  top: 2rem;
+  bottom: 5rem;
+  left: 2.75rem;
+  width: 1px;
+  background: #38445a;
+}
+.destination {
+  --astre: 5.5rem;
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--astre) minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  column-gap: 1.15rem;
+}
+.astre {
+  position: relative;
+  grid-row: 1 / span 2;
+  width: var(--astre);
+  height: var(--astre);
+  border-radius: 50%;
+  /* Un vide, puis un anneau : la ligne d'orbite s'arrête au bord de l'astre. */
+  box-shadow: 0 0 0 6px var(--color-bg), 0 0 0 7px #46536b;
+}
+.astre img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+/* Ombre du côté opposé à la lumière : l'image plate devient une sphère. */
+.astre::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  box-shadow: inset -0.6em -0.9em 2.2em rgb(5 8 13 / 0.75), inset 0 0 0 1px rgb(255 255 255 / 0.07);
+}
+/* L'anneau se remplit quand on vise une destination, comme dans le jeu. */
+.astre::after {
+  content: '';
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+  background: conic-gradient(var(--color-gold) var(--arc), transparent 0);
+  mask: radial-gradient(farthest-side, transparent calc(100% - 2.5px), #000 calc(100% - 2px));
+  transition: --arc 420ms var(--ease-out-soft);
+}
+.destination:has(.entree:hover) .astre::after,
+.destination:has(.entree:focus-visible) .astre::after { --arc: 100%; }
+/* Le lien du titre couvre aussi l'image. */
+.entree::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--astre);
+  height: var(--astre);
+  border-radius: 50%;
+}
+@media (width >= 40rem) {
+  .destination { --astre: 7rem; column-gap: 1.5rem; }
+  .directeur > ul::before { left: 3.5rem; }
+}
+@media (width >= 64rem) {
+  .directeur { overflow-x: clip; }
+  .directeur > ul::before {
+    top: calc(var(--rayon) + 7px);
+    bottom: auto;
+    left: -12%;
+    width: 124%;
+    height: 34rem;
+    background: none;
+    border: 1px solid #55637d;
+    border-radius: 50%;
+    mask-image: linear-gradient(#000 5.5rem, transparent 7rem);
+    animation: orbite 800ms var(--ease-out-soft) both;
+  }
+  .directeur { --rayon: 5rem; padding-top: 7px; }
+  .destination { --astre: 10rem; display: flex; flex-direction: column; align-items: center; padding-top: var(--bas); text-align: center; }
+  .entree::before { top: var(--bas); left: calc(50% - var(--astre) / 2); }
+}
+@media (width >= 80rem) {
+  .directeur { --rayon: 6rem; }
+  .destination { --astre: 12rem; }
+}
+@keyframes orbite { from { clip-path: inset(0 50%); } to { clip-path: inset(0); } }
+
+/* Longues fiches : le titre d'une partie s'arrête sous le sommaire, qui reste en haut. */
+.partie { scroll-margin-top: 4.25rem; }
+@media (width >= 64rem) { .partie { scroll-margin-top: 7.75rem; } }
+/* Listes qui défilent sur le côté : pas de barre de défilement sous les mots. */
+.defile { scrollbar-width: none; }
+
+/* Pages en travaux : un coffre dont les objets arrivent un à un, encore dans l'ombre. */
+.coffre {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.6rem;
+  mask-image: linear-gradient(to bottom, #000 45%, transparent);
+}
+.coffre span { aspect-ratio: 1; border: 1px solid #38445a; background: var(--color-surface); }
+.coffre img { display: block; width: 100%; height: 100%; filter: brightness(0.62) saturate(0.85); animation: rangement 360ms calc(120ms + var(--i) * 34ms) var(--ease-out-soft) both; }
+@keyframes rangement { from { opacity: 0; transform: scale(1.12); } }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;

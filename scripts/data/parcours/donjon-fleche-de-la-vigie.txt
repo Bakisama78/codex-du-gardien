@@ -1,0 +1,103 @@
+# Guide du donjon Flèche de la Vigie.
+intro Une tour envahie par les Vex, dans un désert façon western. Le donjon le plus simple à comprendre : on suit des câbles et on tire sur des boîtiers.
+prep Tue le Minotaure conducteur, puis marche dans la flaque Cryo-électrique qu'il laisse : tu reçois le bonus Arctrician pendant 30 secondes. Sans lui, tirer sur un boîtier ne fait rien.
+prep Câble jaune : pars du boîtier avec une flèche et suis le câble, boîtier après boîtier. Ce qui est allumé reste allumé, tu peux t'arrêter et reprendre.
+prep Boîtiers rouges : il y en a cinq dans la salle. Tire sur les cinq très vite, dans n'importe quel ordre. Trop lent, tout s'éteint.
+prep Prends une arme précise qui tire au coup par coup. Une arme explosive touche le mauvais boîtier.
+source Vaexil, guide vérifié en août 2026 | https://vaexil.tv/destiny2/guides/dungeons/spire-of-the-watcher
+source Destinypedia | https://www.destinypedia.com/Spire_of_the_Watcher
+source Total Apex, guide 2026 | https://totalapexentertainment.com/destiny-2-sotw-guide/
+video M8gR8SjaSnA
+video SK-NAN5YZKU | en
+
+## chemin | Rétablir le courant | Reestablish Power
+but Allumer quatre câbles pour ouvrir la trappe du centre.
+- Tue d'abord les Cyclopes, puis un Minotaure conducteur.
+- Départ 1 : bâtiment de droite le plus proche de l'entrée, sous le trou du plancher.
+- Départ 2 : derrière l'autre bâtiment de droite, sur le mur extérieur.
+- Départ 3 : de l'autre côté, au bout du tunnel, près du gros générateur.
+- Départ 4 : dans la petite pièce sur le toit du dernier bâtiment.
+- Chaque câble va jusqu'à la trappe. Quand il est bleu, il est fini.
+astuce Deux câbles se croisent ? Place-toi au-dessus du tien et suis-le des yeux, sans regarder les autres boîtiers.
+schema fleche-cable
+
+## chemin | Le pare-feu du réacteur | Reactor Firewall
+but Traverser le grand vide aux passerelles suspendues.
+- Descends par la trappe, puis monte au-dessus du palier et entre dans le conduit éclairé en jaune.
+- Dans le couloir aux lumières rouges et blanches, ignore la première ouverture et saute dans la deuxième, la rouge.
+- Traverse par les plateformes suspendues. Tue les tireurs avant chaque long saut.
+- Prends l'ascenseur gravitationnel. En haut, passe par la cage d'ascenseur cassée, puis sors par la grande fenêtre.
+
+## coffre | Derrière les piliers | Premier coffre
+ou Dans la salle aux passerelles suspendues.
+- Avance jusqu'à la deuxième grande passerelle : elle semble s'arrêter contre un pilier.
+- Saute autour du pilier par la gauche : il y a un petit rebord.
+- De ce rebord, contourne le pilier suivant jusqu'à la corniche du coffre.
+video _oqNZ9yx3vQ
+
+## affrontement | L'ascension de la Flèche | Ascend the Spire
+but Allumer deux câbles par étage, sur trois étages.
+role Un joueur prend le câble qui part à gauche, un autre celui qui part à droite, le troisième tue les Minotaures.
+- Étage 1 : les deux départs sont côte à côte, les câbles font le tour chacun de leur côté.
+- Étage 2 : les départs sont dans un couloir électrifié. Attends la décharge, entre, tire, ressors.
+- Étage 3 : les départs sont à l'opposé l'un de l'autre et les câbles se croisent.
+- Deux câbles bleus et l'ascenseur monte à l'étage suivant.
+mort Ne laisse personne à terre à l'étage du dessous : relevez-le avant de monter.
+
+## chemin | La salle de contrôle | Control room
+but Rejoindre Akelous.
+- L'ascenseur arrive dans une pièce carrée. Active la commande pour ouvrir les fenêtres.
+- Grimpe par les passerelles du plafond, puis dehors jusqu'au sommet.
+
+## effigie | Sous la bannière | Raider's Effigy
+ou Dans l'arène d'Akelous : à droite de la bannière de ralliement, un étage plus bas.
+video xVffqKD12cY
+
+## affrontement | Akelous, Courant de la sirène | Akelous, the Siren's Current
+but Allumer quatre barres, crever douze yeux, puis tirer au cœur de la Harpie géante.
+role Chaque joueur prend une ou deux plateformes. Un numéro est écrit sur chacune.
+- Détruis le Minotaure accroché à Akelous pour lancer.
+- Depuis le centre, suis un câble par plateforme jusqu'à la barre, tout au bout. Des boîtiers se cachent sous la plateforme.
+- Avant la quatrième barre, nettoyez les Harpies, rechargez, et regroupez-vous sur cette plateforme : c'est là qu'Akelous arrive.
+dps Tirez vite sur les douze yeux : le cœur s'ouvre. Reculez avec Akelous vers le centre en continuant à tirer.
+mort À la fin, une explosion vous repousse. Restez au milieu de la plateforme ou derrière un abri, sinon c'est le vide.
+schema fleche-akelous
+video bU7RHbLpJA8
+
+## chemin | La descente vers le réacteur | Descend
+but Ouvrir trois salles avec les boîtiers rouges.
+- Première salle : depuis le bas, au centre, tu vois les cinq boîtiers. Repère-les avant de prendre le bonus.
+- Puits aux ventilateurs : pose-toi sur chaque plateforme, au-dessus des pales. Ne te laisse pas tomber d'un coup.
+- Deuxième salle : tout se voit depuis la passerelle de l'entrée.
+- Troisième salle, en losange : quatre boîtiers autour, le cinquième au centre, derrière des grilles électriques. Entre entre deux décharges.
+- Prends la nouvelle ouverture, dans un coin, pour rejoindre Persys.
+
+## coffre | Sous l'escalier | Deuxième coffre
+ou Dans la salle en losange, juste avant de descendre vers Persys.
+- Fais le tour de la salle et regarde sous les quatre escaliers : il y a une grille d'aération.
+- Casse celle de l'escalier le plus proche de ton arrivée et rampe jusqu'en bas.
+astuce Les quatre grilles se ressemblent. Une seule continue.
+
+## affrontement | Persys, Ruine primordiale | Persys, Primordial Ruin
+but Enfermer Persys dans la salle du réacteur pour griller son bouclier.
+role Deux joueurs sur les câbles jaunes, un pour attirer Persys et tirer sur les boîtiers rouges.
+- Tuez les deux Hydres, puis un Minotaure conducteur.
+- Cinq boîtiers rouges : un sur chaque pilier, côté intérieur, et un au-dessus de la grande porte. Tirez vite sur les cinq, la porte s'ouvre.
+- Deux câbles jaunes s'allument au dos des piliers. Suivez-les jusque dans la salle du réacteur.
+- Gardez le tout dernier boîtier jaune. Attirez Persys dans la salle du réacteur, puis allumez-le.
+- Sortez tous. Tirez encore sur les cinq boîtiers rouges : la porte se referme sur Persys.
+dps La purge détruit son bouclier et la porte se rouvre. Placez-vous au milieu de la première salle, loin de la porte, et visez le cœur.
+mort Un joueur resté dans la salle du réacteur meurt avec la purge. Comptez-vous avant de fermer.
+solo Aucun compte à rebours ici. Fais un câble en entier, puis le second sauf son dernier boîtier, et seulement après occupe-toi de Persys.
+schema fleche-persys
+video H0aYHbhbfjc
+
+## bonus | Les six enregistrements | Devilish Recordings
+but Six écrans bleus à activer. Avec les autres triomphes, ils augmentent tes chances d'avoir l'arc exotique, Hiérarchie des besoins.
+- 1 : au bas de la glissade du début, à droite, en hauteur.
+- 2 : salle aux passerelles, sous la toute première.
+- 3 : même salle, sur la longue plateforme entre les gros piliers, à gauche.
+- 4 : face à l'ascenseur gravitationnel, saute sur les plateformes de gauche, tout au bout.
+- 5 : devant la grande fenêtre avant l'ascension, à droite.
+- 6 : salle de contrôle avant Akelous, au fond, près de la fenêtre.
+astuce Le catalyseur de l'arc s'obtient en battant Persys en Maîtrise, si tu as déjà l'arc.

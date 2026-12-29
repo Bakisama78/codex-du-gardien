@@ -1,0 +1,333 @@
+// Suite de armures-exotiques-1.txt (même format).
+
+# Mask of Bakris
+arme:libre | Dégâts d'arme cryo-électrique et stasique | +10 / 21 / 33 % | 1 à 3 cumuls, 11 s ; un cumul par esquive ; se cumule avec les autres bonus
+arme:libre | Dégâts d'arme contre une cible ralentie ou gelée | +10 % |
+ecla | Énergie de classe par frag à l'arme | +60 % | tant que le bonus est actif
+effet | L'esquive devient un déplacement rapide | 12 m | invisible et invulnérable pendant le trajet
+
+# Khepri's Horn
+ecla | Énergie de classe par frag solaire | +15 % |
+dgt | 3 vagues solaires en posant une Barricade | 480 chacune | jusqu'à 18,5 m ; 60 Blessures solaires (90 avec Tison de cendres) et une Tache solaire sous la cible
+
+# Necrotic Grip
+dgt | Corruption infligée par la mêlée | 1 366 au total | sur 10 s ; se propage à 7 m quand la cible meurt
+man | Efficacité aérienne des Armes du malheur | +30 |
+
+# Mask of Fealty
+emel | Énergie de mêlée par impact ou rebond de Lame cinglante | +7,5 % |
+effet | Cristaux de stase créés par la Lame cinglante | 1er et 3e rebonds |
+effet | Lames libérées en brisant un cristal avec la Lame cinglante | 3 |
+
+# Lion Rampant
+duree | Durée du saut | 4 s | au lieu de 2,6 / 2,2 / 1 s selon le saut
+man | Efficacité aérienne | +50 | tir au jugé possible en l'air
+arme | Portée efficace des armes principales au jugé | +20 % | stabilité +30, aide à la visée +10
+
+# Nezarec's Sin
+egre | Régénération de grenade et de mêlée | +300 % | 2,5 s par frag abyssal, 20 s max
+ecla | Régénération de classe et de Super | +200 % | même durée
+effet | Le Siphon spirituel supprime les cibles | 10 s |
+
+# Mechaneer's Tricksleeves
+arme | Dégâts de pistolet | +100 % | en santé critique, puis 5 s ; +3 s par frag au pistolet
+man | Maniement et rechargement des pistolets | +100 | efficacité aérienne +50
+
+# Loreley Splendor Helm
+effet | Tache solaire sous tes pieds | oui | en santé critique avec la compétence de classe prête, ou en posant une Barricade ; donne Soleil invaincu même sans l'aspect
+
+# Nothing Manacles
+egre | Charge de Grenade à dispersion | +1 |
+effet | Sous-munitions en plus sur un frag | +3 | elles pistent beaucoup mieux
+
+# Moirai
+dgt | Explosion filobscure si tu rates le retour de la Pointe entrelacée | 727 | sur 9 m, sans perte avec la distance
+emel | Énergie de mêlée en rattrapant la Pointe entrelacée | +25 % | si elle n'a pas touché d'Enchevêtrement
+
+# Mask of the Quiet One
+eall | Énergie de grenade, mêlée et classe quand on te blesse | +5 % | toutes les 0,5 s
+effet | Dévoration | 5 s | après 3 frags rapides, ou 1 frag en santé critique, avec un Super abyssal
+
+# Ophidian Aspect
+man | Maniement et rechargement de toutes les armes | +35 |
+man | Efficacité aérienne | +10 |
+
+# Mothkeeper's Wraps
+effet | Cages de mites à la place de la grenade | 2 | se chargent avec 6 points de frag (1 mineur, 2 majeur, 3 mini-boss)
+dgt | Mite cryo-électrique | 473 | aveugle à moins de 4 m
+soin | Surbouclier donné à un allié par une mite abyssale | 22,5 PV |
+
+# Melas Panoplia
+effet | Rappel du Lancer de marteau | 12 s | après un Feu follet ou 3 frags solaires rapides ; +3 s par rappel parfait
+dgt | Explosion d'un rappel parfait | 290 | sur 5 m
+emel | Énergie de mêlée à l'activation | +11,7 % par seconde | pendant 8 s
+
+# Osmiomancy Gloves
+egre | Charge de Grenade coup de froid | +1 |
+egre | Énergie de grenade par cible touchée | 10 / 22 / 34 / 50 % | mineur / majeur / mini-boss / boss
+effet | Portée et vitesse de la Grenade coup de froid | +17,5 % |
+
+# Oathkeeper
+arme | Dégâts des arcs à munitions principales, corde tendue | jusqu'à +200 % | après 2 s de maintien ; le bonus disparaît après 4 s
+man | Tir parfait maintenu | sans limite | temps de tension +10, efficacité aérienne +40
+
+# Mk. 44 Stand Asides
+effet | Charge éclair avec Charge inflexible active | +1 toutes les 1,6 s |
+effet | Boost de vitesse pour les alliés dans ton sillage | oui |
+
+# Phoenix Protocol
+esup | Super par frag dans ta Source de radiance | +10 %, puis dégressif | 50 % max, atteint en 9 frags
+
+# Omnioculus
+rd | Résistance aux dégâts en étant invisible | 50 % | aussi pour les alliés que tu rends invisibles
+emel | Charge de Piège explosif | +1 |
+emel | Énergie de mêlée par allié rendu invisible | +60 % | 30 % avec À l'affût
+
+# No Backup Plans
+arme | Dégâts de fusil à pompe | +35 % | sous Amplificateur, Restauration, surbouclier abyssal, Armure de givre ou Maille tissée
+melee | Dégâts de mêlée | +30 % | même condition ; vaut aussi pour les coups légers des Supers de mêlée
+duree | Prolongation du bonus défensif par frag au fusil à pompe ou en mêlée | +5 s | +3 s pour Restauration
+
+# Promethium Spur
+ecla | Énergie de classe par frag à l'arme | 18 / 26 / 40 / 60 / 80 / 100 % | selon le rang de l'ennemi, avec un Super solaire
+effet | Radiance sur un frag dans une Faille curative | 6,5 s | toi et tes alliés à moins de 15 m
+
+# Ophidia Spathe
+emel | Charge de mêlée solaire | +1 |
+melee | Dégâts du couteau de lancer | +67 / 133 / 200 % | 5 s par frag au couteau ; Clarity mesure +30 / 60 / 200 %
+
+# One-Eyed Mask
+soin | Santé rendue en éliminant la cible marquée | 50 PV |
+soin | Surbouclier | 95 PV | 6 s ; délai de 8 s avant la marque suivante
+
+# Rain of Fire
+effet | Radiance sur frag au fusil à fusion | 7,5 s | normal ou linéaire
+mun | Bond d'Icare ou Marchetoile recharge toutes tes armes | 100 % |
+man | Efficacité aérienne des fusils à fusion | +30 |
+
+# Orpheus Rig
+eall | Énergie de grenade, mêlée et classe par ennemi attaché | +10 % | avec Traquenard
+esup | Super rendu par le Tir de l'ombre - Traquenard | jusqu'à 50 % | 8 ennemis attachés
+effet | Troisième salve avec le Carquois de Moebius | +3 flèches | le Super dure 4 s de plus
+
+# The Path of Burning Steps
+arme | Dégâts d'arme solaire | +6 / 9,2 / 12,4 % | 1 à 3 cumuls de Flammes vives
+dgt | Dégâts des embrasements | +15 / 20 / 24,9 % | 1 à 3 cumuls de Flammes vives
+effet | Durée de Gel, Suspension et Ralentissement subis | ÷2 | s'en libérer inflige 105 dégâts à 9 m
+
+# Rime-Coat Raiment
+effet | Portée de l'Observateur lugubre | 50 m | 4 cristaux de stase autour, qui reviennent après 15 s
+dgt | Projectiles de glace dans la tempête | 50 chacun | un par seconde, 5 max ; ils ralentissent de 50
+
+# Raiden Flux
+super | Dégâts de la Lance cryo-électrique | +27 / 61 / 105 % | 1 à 3 cumuls, 5 s ; la paume monte à +174 %
+super | Consommation de la Lance cryo-électrique | −20 / 40 / 60 % | selon les cumuls
+effet | Les coups de la Lance infligent Secousse | oui |
+
+# Peacekeepers
+arme | Dégâts de pistolet-mitrailleur | +5 % par balle, +100 % max | 20 cumuls, 1 s ; un tiers de moins contre les boss
+man | Maniement des pistolets-mitrailleurs | +50 | rechargés tout seuls quand ils sont rangés
+
+# Sanguine Alchemy
+arme:surge | Surcharge d'arme de l'élément du Super, dans une faille | +25 % (×4) | aussi dans une Source de radiance
+tout | Dégâts contre la cible marquée | +10 % | 5 s après l'avoir touchée
+duree | Faille mise en pause par tes frags | 5 s | +3 s par frag, 15 s max
+
+# Raiju's Harness
+dgt | Foudre au lancement de la Formation orageuse | 650 | inflige Secousse ; donne Amplificateur aux alliés
+esup | Super rendu par les frags du lancement | jusqu'à 50 % | 8,3 % mineur, 16,7 % majeur, 33,3 % mini-boss et plus
+esup | Super par frag sur une cible affectée par un effet cryo-électrique | 1 / 2,5 / 4 % | mineur / majeur / mini-boss et plus
+
+# Peregrine Greaves
+melee | Dégâts de la charge d'épaule en l'air | +250 % | Charge sismique, Frappe de marteau, Coup de bouclier
+melee | Contre Champions, Tourmenteurs et mini-boss | +550 % | rend aussi 100 % d'énergie de mêlée
+
+# Secant Filaments
+effet | Dévoration dans ta Faille renforçante | 11 s | avec un Super abyssal
+ecla | Énergie de classe par frag sous Dévoration | +10 % |
+
+# Radiant Dance Machines
+ecla | Énergie de classe par frag à l'arme principale | 34 / 100 % | mineur / majeur et plus
+ecla | Charges d'esquive en réserve | +2 max |
+arme | Portée efficace des armes principales au jugé | +20 % | stabilité +30, aide à la visée +10
+
+# Phoenix Cradle
+duree | Durée de Soleil invaincu | 10 s | au lieu de 5 s ; tes Taches solaires le donnent aussi aux alliés
+effet | Tache solaire sous tes pieds | tous les 4 points | chaque bonus solaire donné à un allié a 75 % de chance de donner 1 point
+
+# Skull of Dire Ahamkara
+rd | Résistance pendant la Bombe nova | 99,5 à 75 % |
+dgt | Lance offerte après la Bombe nova | 2 269 (2 950 contre un boss) | 5 s pour la lancer ; environ 14 500 au total sur un boss
+esup | Super rendu par les frags de la Bombe nova | jusqu'à 50 % | 7,5 % mineur, 10 % majeur, 5 % boss
+esup | Super par frag à l'arme sous Dévoration | 1,6 / 3 / 4,5 % | mineur / majeur / mini-boss et plus
+
+# Renewal Grasps
+rd | Dégâts infligés par les ennemis dans la Grenade à champ crépusculaire | −50 % |
+effet | Armure de givre dans le champ | +1 toutes les 0,5 s | toi et tes alliés
+effet | Rayon du champ | +25 % | +75 % avec Une touche hivernale
+
+# Point-Contact Cannon Brace
+dgt | Éclairs autour de la cible du Coup foudroyant | 181 | à moins de 15 m, infligent Secousse ; jusqu'à 1 080 chargé à fond et Amplifié
+dgt | Coup foudroyant chargé à fond, total | 2 365 | 3 085 sous Amplificateur
+emel | Énergie de mêlée rendue par les frags | jusqu'à 50 % |
+
+# Speaker's Sight
+soin | Tourelle réparatrice : Soin ×1 et Restauration ×1 | 4 s | toutes les 3 s, à moins de 30 m ; elle dure 9 s
+esup | Orbe de puissance sur un allié soigné | 2,5 % de Super | toutes les 10 s
+
+# Sealed Ahamkara Grasps
+arme:emp | Dégâts d'arme | +35 % | 7 s après un frag de mêlée chargée ou un coup de grâce ; ne se cumule pas avec Radiance et compagnie
+man | Maniement | +100 | efficacité aérienne +50 ; l'arme rangée est rechargée
+
+# Praxic Vestment
+dgt | Coup de genou en vol | 1 509 | aveugle ; profite des bonus de mêlée
+stat | Mêlée après un coup de genou | +40 | 7 s
+deb | Dégâts infligés par les ennemis touchés au décollage | −25 % | Épuisement, à moins de 6 m
+effet | Carburant | +20 % par frag à l'arme, +50 % par frag de mêlée cryo-électrique | 3,5 % par seconde au repos
+
+# Starfire Protocol
+egre | Charge de Grenade à fusion | +1 |
+egre | Énergie de grenade par tir réussi | +5 % | sous Radiance, dans une Faille renforçante ou une Source de radiance
+egre | Énergie de grenade par frag à l'arme | +16,5 % | même condition
+ecla | Énergie de classe sur frag à la Grenade à fusion | +100 % |
+
+# Shards of Galanor
+super | Dégâts d'impact et d'explosion du Déluge de lames | +25 % | environ +140 % au total sur un boss avec les explosions en plus
+dgt | Explosions tous les 5 couteaux plantés | 5 852 puis 6 437 | 3 804 puis 4 184 contre un boss ; sur 10 m
+esup | Super rendu par le Déluge de lames | jusqu'à 50 % | à partir de 9 couteaux qui touchent directement
+esup | Super par frag de mêlée solaire | +5 % | toutes les 3 s
+
+# Precious Scars
+soin | Restauration ×1 sur frag avec l'élément du Super | 3 s | toi et tes alliés à moins de 15 m, toutes les 4 s
+soin | Surbouclier après une réanimation | 100 PV | 10 s, sur 15 m
+
+# The Stag
+ecla | Énergie de classe en santé critique | +50 % |
+rd | Résistance des alliés dans tes failles | 25 % |
+soin | Faille curative à ta mort | 15 s |
+
+# Shinobu's Vow
+egre | Charge de Grenade à ricochets | +1 |
+egre | Énergie de grenade par Charge éclair gagnée | +5 % |
+egre | Énergie de grenade à 10 Charges éclair | +35 % | rend aussi 80 PV à moins de 20 m ; Clarity estime 40 %
+
+# Pyrogale Gauntlets
+super | Dégâts de la Masse enflammée en un seul coup | +650 % |
+effet | Cyclones de flammes | 7,5 s | 3 vagues ; la Consécration en crée un aussi
+
+# Stormdancer's Brace
+super | Dégâts de la Transe de l'orage | jusqu'à +200 % | 30 cumuls ; +32,6 % à 10, +90,6 % à 20
+esup | Super rendu par les frags | jusqu'à 30 % | 5 frags
+effet | Charge éclair sous Amplificateur | +1 toutes les 0,6 s | en touchant avec une compétence cryo-électrique
+
+# The Sixth Coyote
+ecla | Charge d'esquive | +1 |
+effet | Mod Faucheur offert | oui | ton prochain frag à l'arme crée un orbe de puissance
+
+# Second Chance
+emel | Charge de Lancer de bouclier | +1 |
+deb | Affaiblissement par le Lancer de bouclier | +15 % | 10 s
+champ | Le Lancer de bouclier perce les boucliers | oui | étourdit les Champions bloqueurs et rend une charge
+emel | Énergie de mêlée par Brèche abyssale ramassée | +12,5 % | Clarity estime 20 %
+
+# Sunbracers
+egre | Régénération de la Grenade solaire | grenades quasi illimitées | 4 s, après un frag de mêlée chargée (à lancer dans les 5 s)
+duree | Durée des Grenades solaires | +2 s |
+
+# Speedloader Slacks
+man | Vitesse de rechargement | +35 / 40 / 46 / 52 / 60 | 1 à 5 esquives, 15 s ; toi et tes alliés à moins de 15 m
+man | Maniement | +15 / 18 / 21 / 24 / 30 | selon les cumuls
+ecla | Énergie de classe par série de tirs réussis | +20 % | environ 14 balles de pistolet-mitrailleur, 6 de revolver, 3 de fusil à pompe
+
+# Severance Enclosure
+dgt | Explosion cinétique | 439 / 598 / 717 | 13 / 16,7 / 20 m selon le rang ; frag de mêlée chargée ou coup de grâce
+dgt | Explosions en chaîne | 242 | sur 8 m
+
+# Swarmers
+effet | Brindilles par Enchevêtrement détruit | +2 | tes Brindilles infligent aussi Effilochage
+
+# Star-Eater Scales
+super | Dégâts du Super | +18,2 / 36,4 / 54,6 / 59,7 / 64,8 / 70 % | 1 à 6 orbes de puissance ramassés Super chargé ; 14 s
+soin | Santé et surbouclier à 6 cumuls | 200 PV + 100 de surbouclier | 16 s
+esup | Super en plus par orbe de puissance | +2 % | 0,5 % avec As de la gâchette (3 tirs)
+
+# Stronghold
+rd | Résistance en bloquant à l'épée | 50 % | garde illimitée
+soin | Restauration ×2 en frappant après avoir bloqué | 4 à 16 s | selon les coups bloqués
+
+# Transversive Steps
+mun | Sprinter recharge l'arme en main | 100 % | après 1,5 s
+effet | Vitesse de sprint | 8,5 m/s | au lieu de 8 ; glissade 8,5 m au lieu de 6,5
+
+# St0mp-EE5
+rd | Résistance aux dégâts en l'air | 30 % |
+effet | Distance de glissade | 8,5 m | au lieu de 6,5 ; sauts bien plus hauts
+
+# Synthoceps
+melee | Dégâts de mêlée | +165 % | avec 3 ennemis à moins de 15 m ; dure encore 5 s ensuite
+super | Dégâts du Super | +50 % | même condition
+man | Maniement et rechargement | +35 | même condition
+
+# Verity's Brow
+grenade | Dégâts de grenade | +40 / 55 / 70 / 85 / 100 % | 1 à 5 cumuls ; frags avec une arme du même élément que la grenade
+melee | Dégâts du Grappin en mêlée | +34 / 68 / 102 / 136 / 170 % | selon les cumuls
+egre | Énergie de grenade | +0,5 à 2,5 % par seconde | selon les cumuls
+egre | Régénération de grenade des alliés en lançant la vôtre | ×10 | 10 s, à moins de 20 m
+
+# Triton Vice
+melee | Dégâts de mêlée au glaive | +200 % | avec 3 ennemis à moins de 15 m ; dure encore 6 s
+man | Rechargement du glaive | +50 | même condition
+dgt | Explosion sur frag au projectile de glaive | 350 | sur 4 m environ
+mun | Munition ajoutée par frag de mêlée au glaive | +1 | jusqu'au double du chargeur
+
+# Ursa Furiosa
+esup | Super rendu par les dégâts bloqués | jusqu'à 50 % |
+egre | Énergie de grenade rendue par Indestructible | 15 à 50 % |
+effet | Vitesse de déplacement en garde | +15 % |
+
+# Vesper of Radius
+dgt | Onde de choc de la faille | 360 | toutes les 5 s, sur 7,5 m ; les frags explosent pour 180
+ecla | Régénération de classe | +250 / 666 / 1 085 / 1 500 % | 3 / 4 / 5 / 6 ennemis à moins de 15 m
+effet | Les ondes aveuglent | oui | avec un Super cryo-électrique
+
+# Wormhusk Crown
+soin | Soin ×2 en esquivant | oui | Soin ×3 au 1er cumul, puis Restauration ×1 pendant 3 s et 5 s
+capa | Dégâts des compétences solaires et du Super | +15 % | 10 s, après 3 frags solaires rapides
+
+# Wishful Ignorance
+emel | Charge de Lame frénétique | +1 |
+melee | Dégâts de Lame frénétique et Tempête de fléchettes | +24 / 60 / 120 % | 1 à 3 cumuls, 2,4 s
+emel | Énergie de mêlée par pulsation de Bannière de guerre | +5 % par allié | à moins de 10 m, toi compris
+
+# Wings of Sacred Dawn
+rd | Résistance en visant en l'air | 15 % | jusqu'à 10 s, +2 s par tir réussi ; Super solaire équipé
+soin | Restauration ×1 par frag à l'arme solaire | 3 s | recharge aussi les armes rangées
+man | Efficacité aérienne | +50 |
+
+# Young Ahamkara's Spine
+egre | Énergie de Grenade laser par compétence qui touche | +30 % | aussi avec les Blessures solaires ; 10 % par tir d'As du tir
+grenade | Dégâts d'explosion de la Grenade laser | +14 % | portée 14 m, dure 30 s, ne te blesse plus
+
+# Wormgod Caress
+melee | Dégâts de mêlée | +80 / 160 / 240 / 320 / 400 % | 1 à 5 cumuls ; frag de mêlée, de glaive au corps à corps ou coup de grâce
+arme:emp | Dégâts d'arme | +0 / 20 / 25 / 30 / 35 % | selon les cumuls ; ne se cumule pas avec Radiance et compagnie
+duree | Durée des cumuls | 9,5 / 10 / 4 / 4 / 3 s | un seul cumul se perd à la fois ; chaque frag relance le délai
+
+# Winter's Guile
+melee | Dégâts de mêlée | +67,3 à 300 % | 1 à 10 cumuls, 4,75 s : 67 / 122 / 167 / 201 / 227 / 246 / 260 / 270 / 280 / 300 %
+melee | Dégâts de mêlée à 10 cumuls, au coup suivant | +400 % | 10 s, mêlée presque illimitée
+emel | Charge de mêlée à 10 cumuls | +1 |
+
+# Sect of Force
+deb | Dégâts subis par la cible marquée | +20 % | 30 s, pour toute l'équipe, se cumule avec tout ; 4 tirs de précision ou Champion étourdi
+man | Rechargement et maniement | +30 | 10 s après 4 tirs de précision
+
+# Sect of Insight
+mun | Munitions spéciales pour les alliés | 60 % d'une brique | coup de grâce sur un majeur, à moins de 30 m
+mun | Munitions lourdes pour les alliés | 60 % d'une brique | coup de grâce sur un mini-boss, un Champion ou un boss
+esup | Orbe de puissance après 2 frags de précision rapides | 3,75 % de Super |
+
+# Sect of Vigor
+rd | Résistance à la mort ou à la réanimation d'un allié | 40 % | 15 s ou 10 s
+ecla | Énergie de classe | +25 % à la mort d'un allié, +100 % à sa réanimation |
+rd | Résistance des alliés en santé critique | 25 % | à moins de 10 m

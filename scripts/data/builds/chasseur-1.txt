@@ -1,0 +1,341 @@
+// Fiches des builds Chasseur (1/2) : Abyssal, Cryo-électrique, Filobscur, Prismatique (début).
+// Format : voir scripts/builds-data.mjs. Textes écrits pour ce site à partir des équipements publiés par les créateurs.
+
+# 377 | L'arc à anneaux derrière un surbouclier
+act: grand-maitre nuit-noire quotidien
+niv: avance grand-maitre
+p: Nuit noire Grand-maître (Crash de l'Exode), 50 points de puissance sous l'activité
+foc: arme
+st: Armes 200 (chaque flèche et chacun de ses traqueurs profitent du bonus de dégâts) ; Grenade 100 (la {Vortex Grenade} sert à affaiblir : elle doit revenir vite) ; Classe 70 (l'esquive rend invisible et recharge l'arc)
+> Les flèches de {Hierarchy of Needs} traversent un anneau et libèrent des projectiles traqueurs. {Fortune's Favor} entretient un surbouclier qui augmente tous les dégâts d'arme.
+- Enchaîne trois tirs de précision, puis tire au jugé, corde tendue, pour poser l'anneau.
+- Lance la {Vortex Grenade} sur le groupe : avec {~Undermining}, elle affaiblit tout ce qu'elle touche. Tire à travers l'anneau.
+- Un frag à pleine santé relance le surbouclier. En danger, esquive pour disparaître ({Vanishing Step}).
+- Garde {Shadowshot: Moebius Quiver} pour les Champions et les boss : les ennemis attachés subissent plus de dégâts.
+! L'arc demande de la distance. En salle fermée, passe à {Festival Flight} et garde l'esquive prête.
+= arme: {Fortune's Favor} 15 ; {~Undermining} 15 ; @
+
+# 350 | Le rayon abyssal qui ne redescend jamais
+act: nuit-noire grand-maitre quotidien
+niv: normal grand-maitre
+p: Présenté par l'auteur comme son meilleur build Abyssal toutes activités
+foc: arme
+st: Armes 200 (dégâts du rayon et briques de munitions spéciales plus généreuses) ; Classe 100 (l'esquive rend invisible et ramasse les orbes à distance) ; Grenade 70 (affaiblissement et Dévoration)
+> Chaque orbe de puissance bloque {Wavesplitter} à son niveau de puissance maximal. Tout le build sert donc à fabriquer des orbes.
+- Affaiblis un groupe avec la {Vortex Grenade}, puis balaie-le au rayon : {2p:Nezarec's Nightmare} crée des orbes sur les ennemis affectés.
+- Ramasse un orbe : rayon au maximum, Dévoration ({~Starvation}) et progression vers une brique ({2p:Crystocrene}).
+- Reste à pleine santé pour garder le surbouclier de {Fortune's Favor}.
+- {Phantom Surge} achève ce qui reste et rend de l'énergie de mêlée sur une cible déjà affectée.
+! Sans orbe, le rayon change sans cesse de niveau. Garde toujours un orbe au sol pour le mini-boss.
+= arme: {Wavesplitter} 68,7 ; {Fortune's Favor} 15 ; {~Undermining} 15 ; @
+
+# 348 | Le sniper fantôme, sans une égratignure
+act: grand-maitre solo nuit-noire
+niv: maitrise grand-maitre
+p: Nuit noire Grand-maître terminée en solo, sans subir de dégâts
+foc: arme
+st: Mêlée 150 (le {Snare Bomb} est ta seconde source d'invisibilité) ; Classe 125 (l'esquive est la première) ; Grenade 100 (la grenade affaiblit de loin)
+> {Graviton Forfeit} accélère tes compétences à chaque invisibilité, et chaque invisibilité prépare un tir de {New Land Beyond}.
+- Rends-toi invisible avec l'esquive ({Vanishing Step}), place-toi, puis tire : l'arme gagne en puissance à chaque tir de précision et garde ses cumuls jusqu'à ta mort.
+- Alterne esquive, {Snare Bomb} et {Trapper's Ambush} pour ne jamais rester visible longtemps.
+- La {Vortex Grenade} affaiblit et rend de l'énergie de mêlée ({~Provision}).
+- {Shadowshot: Deadfall} attache les groupes trop proches et regroupe les dégâts sur eux.
+! Mourir remet les cumuls du sniper à zéro. Mieux vaut fuir en étant invisible que tenter un dernier tir.
+= arme: {New Land Beyond} 70 ; {~Undermining} 15
+
+# 58 | Le revolver qui rend fou, la mêlée qui tue
+act: grand-maitre nuit-noire quotidien
+niv: avance grand-maitre
+p: Montré par l'auteur en contenu difficile, jusqu'au Grand-maître
+foc: melee
+st: Mêlée 200 ({Phantom Surge} porte l'essentiel des dégâts) ; Armes 125 (cadence et dégâts de {Turncoat}) ; Classe 100 (l'esquive près d'un ennemi rend la mêlée)
+> {Turncoat} affaiblit, {Phantom Surge} achève. {Khepri's Sting} rend l'énergie de mêlée sur chaque frag d'une cible affaiblie : la boucle ne s'arrête plus.
+- Charge {Turncoat} avec des tirs de précision, puis vide-la en Puissance déchaînée : munitions illimitées et cibles affaiblies.
+- Un frag sur une cible touchée par un effet abyssal te rend invisible ({Stylish Executioner}) et multiplie ton prochain coup de mêlée.
+- Frappe avec {Phantom Surge} pendant l'invisibilité, sur la cible la plus solide.
+- Esquive au contact pour retrouver la mêlée, puis recommence.
+! Tu finis au corps à corps. En Grand-maître, n'attaque que depuis l'invisibilité et jamais un ennemi isolé du groupe.
+= melee: {Phantom Surge} 100 "sur une cible déjà touchée par un effet abyssal" ; {Stylish Executioner} 300 ; {~Undermining} 15 ; @
+
+# 502 | Lignée enterrée, Dévoration permanente
+act: grand-maitre nuit-noire
+niv: expert grand-maitre
+p: Nuit noire Grand-maître (Geôlier du néant), 50 points sous l'activité
+foc: arme
+st: Armes 200 (dégâts et briques de munitions spéciales) ; Mêlée 100 ({Gambler's Dodge} rend une mêlée complète à 100) ; Classe 100 (esquive, invisibilité et bonus de {Speedloader Slacks})
+> {Buried Bloodline} te soigne à chaque trait et donne Dévoration en quelques frags. Son catalyseur affaiblit la cible tant que Dévoration est active.
+- Tue quatre ennemis mineurs ou un majeur pour lancer Dévoration ; un orbe la relance ({~Starvation}).
+- Esquive souvent : {Speedloader Slacks} accélère le rechargement et {Vanishing Step} te cache.
+- Les cibles affaiblies laissent des orbes ({~Harvest}), donc des munitions ({2p:Crystocrene}) et encore Dévoration.
+- Un coup de grâce te rend invisible ({~Obscurity}) et crée une brique spéciale ({mod:Special Finisher}).
+! Tout repose sur les munitions spéciales : économise-les sur les mineurs, que {A Good Shout} ou {Festival Flight} règlent très bien.
+= arme: {Buried Bloodline} 15 ; @
+
+# 460 | Souffle du Léviathan contre la Lame-Lumière
+act: conquetes grand-maitre
+niv: maitrise ultime
+p: Conquête Ultime La Lame-Lumière
+foc: arme
+st: Armes 200 (la flèche lourde doit tuer en un minimum de tirs, et les briques lourdes rendent plus) ; Mêlée 100 (mêlée complète à chaque esquive) ; Grenade 70 (affaiblir avant de tirer)
+> Un arc lourd qui repousse et rend Volatile, tiré depuis l'invisibilité. {4p:Atheon's Memory} fournit les orbes, les mods de munitions le reste.
+- Affaiblis la cible avec la {Vortex Grenade} ({~Undermining}).
+- Tire une flèche chargée de {Leviathan's Breath}, puis disparais avec {Trapper's Ambush}.
+- {Bug-Out Bag} nettoie les mineurs et garde {Speedloader Slacks} actif.
+- {Shadowshot: Moebius Quiver} attache le Champion ou le boss : tire tes flèches lourdes à ce moment-là.
+! Peu de soins hors Dévoration. En Ultime, joue depuis un couvert et ne sors que pour une flèche.
+= arme: {Shadowshot: Moebius Quiver} 30 ; @
+
+# 343 | Une seule Lance pour tout le donjon
+act: donjon solo boss
+niv: normal maitrise
+p: Fosse de l'hérésie terminée en solo sans mourir, avec un seul équipement
+foc: super
+st: Super 200 (dégâts de la Lance et énergie reçue à chaque frag) ; Armes 100 (rechargement et munitions lourdes) ; Classe 70 (l'esquive lance {Lethal Current})
+> {Raiden Flux} double les dégâts de la Lance cryo-électrique à trois cumuls et réduit sa consommation. {Tractor Cannon} affaiblit le boss juste avant.
+- En salle, nettoie avec {Horror's Least} et {Mint Retrograde} ; {Ascension} donne Amplificateur et inflige Secousse.
+- Frappe à la mêlée après une esquive ({Lethal Current}) pour électriser le groupe.
+- Boss : un tir de {Tractor Cannon}, puis lance la {Arc Staff} et frappe sans t'arrêter pour monter les cumuls.
+- Ramasse les orbes et les Pistes ioniques : ils préparent la phase suivante.
+! Les cumuls de {Raiden Flux} durent cinq secondes : si le boss devient intouchable, garde ton Super pour la phase suivante.
+= super: {Raiden Flux} 105 ; {Tractor Cannon} 30 ; @
+
+# 378 | La tourelle solaire et ses ricochets
+act: grand-maitre nuit-noire
+niv: avance grand-maitre
+p: Nuit noire Grand-maître montrée en vidéo
+foc: arme
+st: Armes 200 (la tourelle tire avec tes bonus d'arme et consomme des munitions lourdes) ; Classe 100 ({Flow State} et l'esquive accélèrent tout) ; Super 100 ({Gathering Storm} revient plus souvent)
+> {Finality's Auger} tire toute seule pendant que tu lances la {Skip Grenade} : {Shinobu's Vow} en donne une de plus et les recharge avec les Charges éclair.
+- Pose la tourelle, puis marque la cible principale : la tourelle marquée frappe beaucoup plus souvent.
+- Lance tes grenades à ricochets sur les petits groupes, crée des orbes ({mod:Firepower}).
+- {Disorienting Blow} aveugle tout le monde autour de toi : c'est ta porte de sortie, et ton contre aux Champions implacables.
+- Reste en mouvement sous Amplificateur : l'esquive revient plus vite et te protège un court instant.
+! La tourelle ne te suit pas. Ne la pose que là où tu resteras vingt secondes.
+= arme: @
+
+# 36 | Ricochets électriques sans fin
+act: grand-maitre nuit-noire quotidien
+niv: normal grand-maitre
+p: Nuit noire Grand-maître, 50 points sous l'activité
+foc: grenade
+st: Grenade 200 (dégâts des ricochets et énergie rendue par chaque Charge éclair) ; Super 100 ({Gathering Storm} prend le relais sur les gros) ; Classe 100 (esquive et mêlée)
+> Avec {~Shock}, chaque {Skip Grenade} inflige Secousse. Les frags donnent des Pistes ioniques ({4p:Luminopotent}), les Pistes des Charges éclair, et {Shinobu's Vow} les change en grenades.
+- Ouvre avec deux grenades sur le groupe : Secousse se propage.
+- Ramasse les Pistes ioniques sous Amplificateur ; à dix Charges éclair, une grande partie de la grenade revient et tu es soigné.
+- {Tempest Strike} en glissade nettoie le couloir et te protège juste après.
+- Place une salve complète de {arme:Bastion} avant un coup de mêlée sur une cible solide.
+! Il faut des ennemis en nombre. Seul face à un boss, compte sur {Gathering Storm} et {arme:Bastion}.
+= grenade: @
+
+# 54 | Le bouclier vivant et ses pièges
+act: grand-maitre nuit-noire boss
+niv: avance grand-maitre
+p: Présenté par l'auteur pour le contenu difficile
+foc: arme
+st: Armes 200 (dégâts d'{Anarchy} sur la durée et munitions lourdes) ; Grenade 100 ({~Shock} : chaque grenade inflige Secousse et nourrit {Gifted Conviction}) ; Classe 100 (mêlée et survie)
+> Pose tes pièges et continue à te battre : {Anarchy} fait les dégâts, {Gifted Conviction} te fait encaisser la moitié des coups.
+- Inflige Secousse à trois ennemis proches ({Pulse Grenade}, {Tempest Strike}) : ta résistance monte au maximum.
+- Relie quatre à six pièges d'{Anarchy} autour du boss, puis change d'arme.
+- Enchaîne {Combination Blow} et l'esquive sur les petits ennemis : chaque frag de mêlée te soigne.
+- Les ennemis sous Secousse laissent des Pistes ioniques ({4p:Luminopotent}).
+! La résistance tombe en dix secondes sans nouvelle Secousse. Garde toujours une source en réserve.
+= arme: @
+
+# 52 | Première ligne au glaive
+act: nuit-noire quotidien donjon
+niv: normal maitrise
+p: Présenté par l'auteur comme un build de première ligne
+foc: melee
+st: Mêlée 200 (chaque coup de glaive en profite) ; Classe 100 (l'esquive recharge l'arme et prépare {Lethal Current}) ; Armes 70 (munitions spéciales pour le glaive)
+> {Triton Vice} triple les dégâts de mêlée au glaive dès que trois ennemis t'entourent. {4p:Swordmaster} te protège après chaque blocage.
+- Bloque un court instant avec {Edge of Concurrence}, puis frappe : tu réduis de moitié les dégâts reçus pendant trois secondes.
+- Les ennemis que tu frappes infligent moins de dégâts ({2p:Swordmaster}).
+- Esquive, puis frappe : {Lethal Current} électrise tout le groupe.
+- {Combination Blow} rend l'esquive et te soigne sur un frag de mêlée.
+! Il faut rester au milieu de trois ennemis. Recule dès que ta garde est vide.
+= melee: {Triton Vice} 200 ; @
+
+# 435 | L'armée de Brindilles et d'Enchevêtrements
+act: grand-maitre nuit-noire quotidien
+niv: normal grand-maitre
+p: Nuit noire Grand-maître montrée en vidéo
+foc: arme
+st: Armes 200 (la mitrailleuse filobscure et ses munitions) ; Mêlée 100 (la {Threaded Spike} revient complète avec l'esquive) ; Classe 100 (leurre et esquive)
+> {Moirai} récompense les deux issues de la {Threaded Spike} : rattrapée, elle rend de l'énergie ; ratée, elle explose. Les Enchevêtrements font le reste.
+- Sectionne un groupe avec la {Threaded Spike} ; un frag laisse un Enchevêtrement.
+- Détruis-le : {Whirling Maelstrom} en fait une toupie qui poursuit les ennemis.
+- Ou lance-le sur une cible solide : {4p:Yearning Echo} multiplie les dégâts de son explosion.
+- {Service of Luzaku} soigne tes alliés au jugé et sème des nids de Brindilles, renforcées par {~Evolution}.
+! La force des Enchevêtrements dépend de {4p:Yearning Echo}, actif à partir de cinq ramassables : ne te lance pas sans l'avoir monté.
+= Explosion d'un Enchevêtrement: {4p:Yearning Echo} 350
+
+# 448 | Toupies, mites et suspension
+act: grand-maitre nuit-noire solo
+niv: expert grand-maitre
+p: Nuit noire Grand-maître, 50 points sous l'activité
+foc: arme
+st: Armes 200 ({Ex Diris} fait les dégâts et ses mites aveuglent) ; Classe 100 ({Ensnaring Slam} consomme l'esquive) ; Mêlée 70 (orbes et énergie)
+> Deux sources de mites aveuglantes, {Ex Diris} et {Mothkeeper's Wraps}, et une suspension à chaque plongeon : les ennemis ne tirent presque plus.
+- Plonge avec {Ensnaring Slam} : tout le groupe est suspendu et tu gagnes Maille tissée.
+- Tue les cibles suspendues : orbe ({~Wisdom}), énergie de classe ({~Mind}), puis nouvelle suspension.
+- Tire {Ex Diris} sur les gros : chaque frag, ou deux impacts, libère une mite qui aveugle.
+- Relâche tes cages de mites quand un Champion implacable charge.
+! {Mothkeeper's Wraps} remplace la grenade : ton {Grapple} devient une paire de cages de mites.
+= arme: @
+
+# 48 | « Je ne peux plus continuer comme ça… »
+act: nuit-noire grand-maitre quotidien
+niv: avance grand-maitre
+p: Vidéo d'Aztecross, démonstration en contenu difficile
+foc: arme
+st: Armes 200 (dégâts et munitions d'{Ex Diris}) ; Classe 100 (suspendre à chaque esquive) ; Mêlée 70 (orbes et énergie)
+> La version d'Aztecross du duo de mites : {Ex Diris} et {Mothkeeper's Wraps} aveuglent en continu, et {4p:Yearning Echo} change les Enchevêtrements en bombes.
+- Lance tes cages dans le groupe le plus dangereux : les mites aveuglent et ouvrent le passage.
+- Achève les cibles affectées à {Ex Diris} pour libérer d'autres mites.
+- Ramasse tout ce qui tombe pour monter les cumuls de {2p:Yearning Echo}, puis lance les Enchevêtrements sur les cibles solides.
+- {Refurbished A499} sert contre les Champions bloqueurs.
+! L'auteur ne publie pas de lien d'équipement. La doctrine affichée reprend celle d'un autre build du même duo d'exotiques, par AcePlays : à ajuster d'après la vidéo.
+= Explosion d'un Enchevêtrement: {4p:Yearning Echo} 350
+
+# 470 | Suspendre, brûler, recommencer
+act: grand-maitre nuit-noire quotidien
+niv: normal grand-maitre
+p: Nuit noire Grand-maître montrée en vidéo
+foc: arme
+st: Armes 200 (le laser de {Devil's Ruin} et ses dégâts en série) ; Mêlée 100 (la {Threaded Spike} revient avec l'esquive) ; Classe 100 ({Ensnaring Slam} et {Speedloader Slacks} en dépendent)
+> {Devil's Ruin} déclenche un embrasement quand elle tue une cible suspendue. {Ensnaring Slam} suspend tout le groupe : chaque salle devient une chaîne d'explosions.
+- Plonge au milieu du groupe avec {Ensnaring Slam} : suspension et Maille tissée.
+- Balaie les cibles suspendues au laser : chaque frag embrase ses voisins.
+- Les frags laissent des orbes ({~Wisdom}) et des Enchevêtrements, que {Whirling Maelstrom} change en toupies.
+- L'esquive recharge plus vite toutes tes armes grâce à {Speedloader Slacks}.
+! Le laser demande une charge : prépare-le avant de plonger.
+= arme: @
+
+# 409 | Le festin d'Enchevêtrements contre les boss
+act: boss raid donjon
+niv: normal maitrise
+p: Démonstration de dégâts sur un boss
+foc: super
+st: Super 200 ({Silkstrike} et les Super gagnés par orbe) ; Armes 125 ({Truth} et ses munitions) ; Classe 70 ({Threaded Specter} et l'esquive)
+> Deux multiplicateurs énormes dans le même build : {Star-Eater Scales} pour la {Silkstrike}, {4p:Yearning Echo} pour les Enchevêtrements.
+- Avant le boss, monte au moins cinq cumuls de {2p:Yearning Echo} et garde ton Super chargé.
+- Ramasse jusqu'à six orbes, Super chargé : le bonus des {Star-Eater Scales} dure quatorze secondes.
+- Lance les Enchevêtrements disponibles, vide {Truth}, puis finis à la {Silkstrike}.
+- Sous Maille tissée, un frag à l'arme crée un Enchevêtrement de plus ({~Transmutation}).
+! {4p:Yearning Echo} se vide d'un coup si ta santé devient critique. Reste à distance avant la phase de dégâts.
+= super: {Star-Eater Scales} 70 ; @
+= Explosion d'un Enchevêtrement: {4p:Yearning Echo} 350
+
+# 371 | Un tir, un Champion
+act: conquetes boss grand-maitre
+niv: maitrise ultime
+p: Conquête Ultime La Lame-Lumière : boss et Champions éliminés en un tir
+foc: arme
+st: Armes 200 ({Still Hunt} et {Hezen Vengeance}) ; Super 125 (le Pistolet d'or revient plus vite) ; Mêlée 100 (le {Snare Bomb} donne Radiance)
+> {Still Hunt} contient son propre Pistolet d'or, et {Celestial Nighthawk} change chaque Pistolet d'or en un seul tir colossal.
+- Charge {Still Hunt} avec des tirs de précision et des orbes.
+- Touche la cible avec le {Snare Bomb} pour obtenir Radiance ({~Dawn}).
+- Tire le Pistolet d'or de l'arme, vise la tête, puis lance {Golden Gun: Marksman} : avec {Celestial Nighthawk}, un frag rend une partie du Super.
+- Termine avec {Hezen Vengeance} si la cible tient encore.
+! Un tir manqué coûte tout. Suspends ou aveugle la cible avant de viser.
+= arme[Hezen Vengeance]: {~Dawn} 20 ; @
+= super: @
+
+# 87 | Deux boss, une seule phase chacun
+act: donjon solo boss
+niv: normal maitrise
+p: Flèche de la vigie terminée en solo sans mourir, les deux boss en une phase
+foc: arme
+st: Armes 200 ({Truth} et les munitions lourdes) ; Super 125 ({Shadowshot: Deadfall} ouvre chaque phase) ; Classe 70 (esquive et leurre)
+> {Shadowshot: Deadfall} augmente les dégâts subis par le boss, {Fortune's Favor} augmente les vôtres, et {Truth} se recharge toute seule après trois roquettes.
+- Garde tes munitions lourdes pour les boss : {Mint Retrograde} et {Compact Defender} suffisent pour les salles.
+- Attache le boss avec {Shadowshot: Deadfall}, puis touche-le à la mêlée pour Radiance ({~Dawn}).
+- Tire trois roquettes : la suivante est rendue et la cadence s'envole.
+- La Transcendance ajoute encore des dégâts et de la résistance pour finir la phase.
+! {Fortune's Favor} demande un surbouclier actif : ne sors pas du couvert juste avant de tirer.
+= arme: {Fortune's Favor} 15 ; {Shadowshot: Deadfall} 35 ; {~Dawn} 20 ; {Transcendence} 5 ; @
+
+# 364 | Une épée solaire presque inépuisable
+act: grand-maitre nuit-noire
+niv: expert grand-maitre
+p: Nuit noire Grand-maître, 50 points sous l'activité
+foc: arme
+st: Armes 200 (dégâts et munitions de {Wolfsbane}) ; Grenade 100 ({~Courage} et le {Grapple} pour entrer au contact) ; Mêlée 100 ({Snare Bomb} : affaiblir et disparaître)
+> {Wolfsbane} te protège à chaque série de coups et rend des munitions quand elle ramasse assez de nanites. {Fortune's Favor} ajoute un surbouclier et des dégâts.
+- Frappe deux à quatre coups légers : la résistance monte, les nanites tombent.
+- Ramasse les nanites : à vingt et une, l'épée passe en surcadence et rend quatorze munitions.
+- Affaiblis les Champions au {Snare Bomb}, puis finis avec l'attaque lourde.
+- Le leurre de {Threaded Specter} attire les tirs pendant que tu frappes.
+! Une épée ne touche pas les ennemis en hauteur : garde {Compact Defender} pour les snipers.
+= arme: {Wolfsbane} 25 ; {Fortune's Favor} 15 ; @
+
+# 380 | La Lame-Lumière au pistolet principal
+act: conquetes grand-maitre solo
+niv: maitrise ultime
+p: Conquête Ultime La Lame-Lumière, avec une arme à munitions principales
+foc: arme
+st: Armes 200 ({Final Warning} fait presque tout) ; Grenade 100 (la {Duskfield Grenade} ralentit et stoppe les Champions surchargés) ; Super 100 (le Pistolet d'or pour les Lumières)
+> {Final Warning} double ses dégâts de précision sur une cible marquée. {Gifted Conviction} et {Winter's Shroud} te gardent en vie pendant que tu vises.
+- Marque la cible, puis vise la tête : c'est là que le bonus est maximal.
+- Une rafale chargée inflige Effilochage au groupe.
+- Esquive pour ralentir les ennemis proches et gagner une forte résistance pendant quelques secondes ({Winter's Shroud}).
+- {Golden Gun: Marksman} élimine les Lumières de la Ruche ; achève vite leur Spectre.
+! Le bonus demande de viser. Au jugé, les balles pistent mais frappent beaucoup moins fort.
+= arme: {Final Warning} 100 ; {~Dawn} 20 ; @
+
+# 346 | Dix balles pour un boss
+act: conquetes boss grand-maitre
+niv: maitrise ultime
+p: Conquête Ultime La Lame-Lumière : Champions éliminés d'un coup
+foc: arme
+st: Armes 200 (multiplié par {Lucky Pants}) ; Super 125 (le Pistolet d'or) ; Grenade 70 (ralentir avant de tirer)
+> {Lucky Pants} augmente les dégâts de revolver à chaque tir réussi juste après avoir dégainé. {Eriana's Vow} perce les boucliers et frappe encore plus fort les Champions bloqueurs.
+- Touche la cible au {Snare Bomb} pour obtenir Radiance ({~Dawn}).
+- Monte les cumuls avec {Unloved}, puis passe à {Eriana's Vow} : ils restent tant que tu gardes un revolver en main.
+- Chaque tir réussi frappe plus fort que le précédent. Le catalyseur recharge {Eriana's Vow} une fois l'arme rangée.
+- {Hezen Vengeance} termine les cibles les plus solides.
+! Le bonus dure six secondes après avoir dégainé, et sortir une autre arme qu'un revolver l'annule. Attends que la cible soit immobile.
+= arme: {Lucky Pants} 450 ; {Eriana's Vow} 32,5 ; {~Dawn} 20 ; @
+
+# 496 | L'hiver sans fin
+act: grand-maitre nuit-noire solo
+niv: expert grand-maitre
+p: Nuit noire Grand-maître (Le Trafiquant d'armes), 50 points sous l'activité
+foc: arme
+st: Armes 200 ({Ager's Scepter} et ses munitions) ; Classe 100 (chaque esquive ajoute un cumul de {Mask of Bakris}) ; Mêlée 100 ({Withering Blade} : ralentir et geler)
+> Chaque frag d'{Ager's Scepter} gèle les voisins. {Mask of Bakris} augmente les dégâts stasiques à chaque esquive et rend l'esquive à chaque frag.
+- Gèle un groupe avec {Withering Blade}, puis balaie-le au rayon : chaque frag propage le gel.
+- Esquive trois fois pour monter le bonus : le déplacement est rapide et te rend intouchable pendant le trajet.
+- Super chargé, passe {Ager's Scepter} en mode alternatif (catalyseur) pour les Champions et les mini-boss.
+- {Winter's Shroud} ralentit tout ce qui t'approche.
+! Le mode alternatif consomme ton Super et s'arrête si tu ranges l'arme : ne le lance que sur une cible qui en vaut la peine.
+= arme: {Ager's Scepter} 80 ; {Mask of Bakris} 33 ; {Mask of Bakris} 10 ; {~Dawn} 20 ; @
+
+# 446 | Pièges et lames de glace
+act: conquetes grand-maitre
+niv: maitrise ultime
+p: Conquête Ultime Opération : Bouclier de Séraphin
+foc: arme
+st: Armes 200 ({Anarchy} et ses munitions lourdes) ; Grenade 100 ({Grapple} pour se replacer) ; Super 100 (le Pistolet d'or contre les mini-boss)
+> {Mask of Fealty} fait naître des cristaux à chaque rebond de {Withering Blade}. Tu gèles la salle, puis {Anarchy} la nettoie toute seule.
+- Lance {Withering Blade} dans le groupe : ralentissement, gel et cristaux. Les cristaux brisés libèrent d'autres lames.
+- {Winter's Shroud} te donne une forte résistance après chaque esquive.
+- Relie les pièges d'{Anarchy} sur la cible solide, puis reste à couvert.
+- Touche à la mêlée pour Radiance ({~Dawn}) juste avant de poser les pièges.
+! {Anarchy} vide vite les munitions lourdes : ne vise que les Champions, mini-boss et boss.
+= arme: {~Dawn} 20 ; @
+
+# 304 | Lame praxique en Conquête Ultime
+act: conquetes solo grand-maitre
+niv: maitrise ultime
+p: Conquête Ultime Opération : Bouclier de Séraphin, en solo
+foc: arme
+st: Classe 150 (invisibilité, orbes et Super par {mod:Dynamo}) ; Armes 150 (dégâts de l'épée) ; Super 100 ({Shadowshot: Deadfall} pour chaque cible majeure)
+> La {Praxic Blade} pare les coups et frappe fort sans munitions lourdes. L'invisibilité de {Stylish Executioner} te sort de chaque mauvais pas.
+- Affaiblis au {Snare Bomb}, tue une cible affectée : tu disparais.
+- Frappe en trois coups, puis l'enchaînement final ; bloque dès que l'on te vise.
+- Lance la lame pour toucher à distance, et garde {Refurbished A499} pour les Champions bloqueurs.
+- {Shadowshot: Deadfall} attache le groupe et augmente fortement les dégâts qu'il subit.
+! Le mod {mod:Balanced Tuning} répartit les points : pas de stat à 200 ici, le build mise sur la survie.
+esp: conseil {Spirit of the Assassin} + {Spirit of the Wormhusk} (invisibilité sur frag de mêlée chargée et soin à chaque esquive)
+= arme: {Shadowshot: Deadfall} 35 ; {Praxic Blade} 15 ; @

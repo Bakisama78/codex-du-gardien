@@ -1,6 +1,6 @@
 import raw from '../data/butin.json';
 import monde from '../data/monde.json';
-import { asset } from './data';
+import { asset } from './base';
 
 /** Données générées par `npm run butin` (scripts/loot-data.mjs) depuis le manifest Bungie. */
 export type LootCategory = 'raid' | 'donjon' | 'conquete' | 'monde' | 'vendeur';
@@ -61,7 +61,9 @@ export const LOOT_WEAPONS: Record<string, LootWeapon> = Object.fromEntries([
 ]);
 /** Lien vers l'onglet de la page Butin qui montre cette source. */
 export const lootHref = (a: LootActivity) =>
-  `/butin${a.categorie === 'donjon' ? '?vue=donjons' : a.categorie === 'conquete' ? '?vue=conquetes' : a.categorie === 'monde' || a.categorie === 'vendeur' ? '?vue=monde' : ''}`;
+  `/butin${a.categorie === 'donjon' ? '?vue=donjons' : a.categorie === 'conquete' ? '?vue=conquetes' : a.categorie === 'monde' || a.categorie === 'vendeur' ? '?vue=monde' : ''}#${a.slug}`;
+/** Armes d'une activité : les exotiques d'abord, puis par nom. */
+export const sortWeapons = (armes: string[]) => [...armes].sort((x, y) => Number(!!LOOT_WEAPONS[y]?.exotique) - Number(!!LOOT_WEAPONS[x]?.exotique) || x.localeCompare(y, 'fr'));
 /** Récompense de fin commune à toutes les Conquêtes. */
 export const CONQUEST_COMMON = data.communConquetes;
 export const LEVELS = ['Expert', 'Maîtrise', 'Grand-maître', 'Ultime'] as const;

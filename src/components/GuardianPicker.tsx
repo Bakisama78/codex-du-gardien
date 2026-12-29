@@ -1,5 +1,5 @@
 import { useRef } from 'react';
-import { CLASSES, type ClassKey } from '../lib/data';
+import { CLASSES, type ClassKey } from '../lib/base';
 import { useGuardian } from '../hooks/useStore';
 
 const OPTIONS: { key: ClassKey | null; label: string }[] = [{ key: null, label: 'Toutes' }, ...CLASSES];
@@ -14,14 +14,14 @@ export function GuardianPicker({ variant = 'chips', className = '' }: { variant?
 
   if (variant === 'select') {
     return (
-      <label className={`flex items-center gap-2 text-sm ${className}`}>
-        <span className="font-display font-semibold tracking-wide text-ink-3">Mon gardien</span>
+      <label className={`flex items-center gap-2 ${className}`}>
+        <span className="sr-only xl:not-sr-only xl:text-sm xl:text-ink-3">Ma classe</span>
         <select
           value={guardian ?? ''}
           onChange={(e) => setGuardian((e.target.value || null) as ClassKey | null)}
-          className="rounded-md border border-line bg-surface px-2 py-1.5 font-display font-semibold text-ink focus-visible:outline-2 focus-visible:outline-gold"
+          className="h-10 rounded-md border border-line bg-surface px-2 font-display text-[15px] font-semibold text-ink"
         >
-          {OPTIONS.map((o) => <option key={o.label} value={o.key ?? ''}>{o.key ? o.label : 'Toutes les classes'}</option>)}
+          {OPTIONS.map((o) => <option key={o.label} value={o.key ?? ''}>{o.label}</option>)}
         </select>
       </label>
     );
@@ -38,7 +38,7 @@ export function GuardianPicker({ variant = 'chips', className = '' }: { variant?
   };
   return (
     <div className={`flex flex-wrap items-center gap-2 ${className}`}>
-      <span id="gardien-label" className="label">Je joue</span>
+      <span id="gardien-label" className="label">Ma classe</span>
       <div role="radiogroup" aria-labelledby="gardien-label" className="flex flex-wrap gap-2">
         {OPTIONS.map((o, i) => (
           <button

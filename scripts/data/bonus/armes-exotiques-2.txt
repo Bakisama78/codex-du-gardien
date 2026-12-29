@@ -1,0 +1,115 @@
+// Suite de armes-exotiques-1.txt.
+
+# MIDA Multi-Tool
+arme | Dégâts de l'arme | +5 / 10 / 15 % | 1er, 2e et 3e paliers de mise à jour (frags avec les armes MIDA)
+dgt | Balles explosives au 4e palier | 22 par balle | sur 3 m
+effet | Vitesse de déplacement arme en main | +11 % |
+man:cata | Rechargement avec un ennemi à moins de 15 m | +20 | radar amélioré
+
+# Monte Carlo
+arme | Dégâts de l'arme | +13 / 26 / 39 / 52 / 65 % | 1 à 5 frags, 4,5 s ; un frag de mêlée donne 5 cumuls d'un coup
+emel | Énergie de mêlée par tir réussi | +2 % |
+emel | Mêlée entièrement rechargée sur un frag | 25 % de chance |
+dgt:cata | Coup de baïonnette à 5 cumuls | 2 495 | rend 50 % d'énergie de mêlée, portée 7 m
+
+# Necrochasm
+dgt | Explosion d'Esclave maudit sur frag de précision | 630 | sur 8 m ; applique aussi la corruption
+arme | Cadence de tir | ×1,25 | 7 s, en rechargeant après un frag de précision ou sur un frag de l'explosion
+man | Rechargement | +70 | 5 s
+arme:cata | Dégâts de l'arme | +35 % | 10 s, en touchant 3 ennemis en 3 s
+
+# New Land Beyond
+arme | Dégâts de précision | +15,7 à 70 % | 1 à 20 tirs de précision : 35 % à 5, 49,5 % à 10, 70 % à 20 ; cumuls gardés jusqu'à la mort
+man | Rechargement | +40 | maniement +30, 3,5 s après un tir de précision
+dgt | Dégâts par balle | 970 (×2,75 en précision) |
+mun:cata | Plus besoin de recharger | au-delà de 20 cumuls |
+
+# New Malpais
+dgt | Impact par projectile | 271 | rafale de 3
+dgt | Explosion par projectile | 321 | sur 5 m ; à déclencher en maintenant le rechargement, sinon après 6 s
+effet | Suspension | 6 projectiles sur la même cible |
+effet:cata | Effilochage par les explosions | oui |
+
+# No Time to Explain
+dgt | Portail temporel | 3 balles de 49 toutes les 1,25 s | 9 s après 10 tirs de précision (ou tirs sur cible ralentie ou gelée) ; +0,5 s par tir, 15 s max
+arme:cata | Délai entre les rafales du portail | 0,85 s | au lieu de 1,25 s
+champ | Balles qui percent les boucliers | oui | le portail aussi
+
+# Osteo Striga
+dgt | Corruption puissante | 1 366 au total | sur 10 s ; 7 m autour de la cible, après 14 tirs réussis, 7 tirs de précision ou un frag
+arme | Dégâts de base par rapport aux autres pistolets-mitrailleurs | +10 % | portée +20 %
+mun:cata | Chargeur rempli par la corruption | 100 % | jusqu'à +300 % de capacité
+
+# Outbreak Perfected
+arme | Dégâts contre une cible couverte de nanites | +30 / 60 / 90 / 120 / 150 % | 1 à 5 nanites ; jusqu'à +300 % à 100 nanites
+effet | Nanites créées | 2 à 3 | 9 tirs réussis rapides ; 9 sur un frag de précision
+dgt | Dégâts par nanite | 77 |
+dgt:cata | Dégâts des nanites | +25 % | 4 nanites en plus à la mort de la cible
+
+# Praxic Blade
+dgt | Enchaînement final | 1 940 | après 3 coups ; coup normal 479, lame lancée 945
+rd | Résistance au contact | 20 % | 100 % en parant
+arme | Dégâts contre les boucliers | +50 % | +200 % contre un bouclier de Champion bloqueur
+arme | Dégâts selon la forme | équilibrée +10 %, offensive +15 % | mineurs et majeurs ; boss et véhicules. Défensive : +20 % pendant 2 s après une parade parfaite
+effet | Effet de l'élément du Super | 1 Charge éclair ; Blessures solaires ; Affaiblissement 6 s ; Ralentissement ; Sectionnement | cryo-électrique ; solaire ; abyssal ; stase ; filobscur
+
+# Quicksilver Storm
+dgt | Micro-missile | 155 | environ tous les 13 tirs réussis, 10 en précision
+dgt | Grenade du second mode | 1 278 | sur 5 m ; 3 en réserve, une par missile qui touche
+effet:cata | L'arme devient filobscure | oui | un frag à la grenade crée un Enchevêtrement
+
+# Rat King
+effet | Invisibilité | 6 s | en rechargeant dans les 3 s après un frag
+arme | Cadence de tir par allié équipé de l'Empereur des rats | délai −10 % par cumul | 5 cumuls max ; portée +14 et maniement +12 chacun
+soin:cata | Régénération de santé | oui | en rechargeant après un frag
+
+# Revision Zero
+dgt | Tir de sniper (Trace du chasseur) | 564 (×3,25 en précision) + 322 | 1 tir par série de 12 tirs de précision, 4 max
+deb | Épuisement : dégâts infligés par les ennemis | −25 % | 5 s, à moins de 6 m du tir de sniper
+champ | Balles qui percent les boucliers | oui | les deux modes
+
+# Sturm
+arme | Dégâts des balles surchargées | +300 % | +280 % sur mini-boss et Champion, +260 % sur boss ; chargées avec les frags de Drang (25 max)
+mun | Frag à Sturm : recharge l'arme énergétique | 100 % | +1 munition au-delà du chargeur
+man:cata | Vitesse de changement d'arme | ×2 | après un frag à la balle surchargée ; portée +20, maniement +40
+
+# SUROS Regime
+arme | Dégâts dans la seconde moitié du chargeur | +5 à 10 % |
+arme | Cadence en maintenant la détente (Mise en route) | ×1,2 puis ×1,5 | après 12 puis 24 balles
+soin | Chance de lancer la régénération sur un frag | 33 % | 50 % avec le catalyseur
+
+# Sweet Business
+arme | Cadence de tir, canon lancé | ×2,5 | après 1,4 s ; portée +30, stabilité +20
+dgt | Balle explosive | 56 | toutes les 18 balles, toutes les 8 une fois lancé
+mun | Ramasser des munitions remplit le chargeur | 100 % |
+
+# The Navigator
+effet | Maille tissée | 10 s | pour toi et l'allié soigné, après 8 tirs réussis sur lui
+soin | Santé rendue à l'allié | 60 PV |
+arme | Dégâts de l'arme sous Maille tissée | +25 % | génération de munitions +40
+effet | Sectionnement | 20 tirs réussis | te donne aussi Maille tissée
+
+# Thorn
+dgt | Poison par tir réussi | 120 | sur 2 s, se cumule
+arme | Dégâts du poison après avoir ramassé un vestige | +200 % | 7 s, 11 s max
+mun | Munitions par vestige | +4 |
+man:cata | Portée et maniement après un frag | +10 et +15 | 7 s ; portée +15 en permanence
+
+# Touch of Malice
+arme | Dégâts de la dernière balle | +132 % | elle se régénère mais coûte 7 PV par tir
+arme | Dégâts des Armes du malheur contre la cible du projectile de Fléau | +50 % | 5 s
+dgt | Projectile de Fléau | 220 | après 10 tirs de précision ; aveugle et corrompt
+soin | Santé rendue | 100 PV | 2 frags mineurs ou 1 majeur
+
+# Traveler's Chosen
+eall | Énergie de grenade, mêlée et classe par cumul | +10 %, +100 % max | 10 frags, puis maintenir le rechargement
+man | Rechargement et maniement | +53 et +27 à 3 cumuls | presque au maximum dès 3 frags
+
+# Verglas Curve
+effet | Flèche de grêle : grand cristal de stase | 1 par frag, 5 max | 100 de ralentissement ; toutes tirées d'un coup au jugé
+arme | Dégâts contre une cible gelée et les cristaux | +50 % |
+arme:cata | Temps de tension de l'arc | −35 % | 5,5 s après avoir gelé ou ralenti
+
+# Vigilance Wing
+stat | Santé, seul ou dernier survivant | +100 | maniement +100, rechargement +50, portée +30
+soin | Régénération de santé à la mort d'un allié | oui | à moins de 24 m

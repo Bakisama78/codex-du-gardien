@@ -1,0 +1,119 @@
+// Suite de armes-exotiques-5.txt.
+
+# Grand Overture
+dgt | Salve de missiles | 250 + 888 par missile | 20 missiles max, un chargé par obus qui touche
+dgt | Obus | 1 243 |
+effet:cata | Les missiles aveuglent | oui | maniement et stabilité +20
+
+# Heartshadow
+arme | Dégâts de l'arme après invisibilité | +25 % | pendant l'invisibilité et 2,5 s après ; chaque frag relance l'invisibilité (6,3 s)
+deb | Affaiblissement | +15 % de dégâts subis | 6 s, même condition
+dgt | Attaque lourde : 4 orbes traqueurs | 507 chacun | 3 munitions ; rend invisible 6,5 s, +30 % contre les ennemis mineurs
+
+# Heir Apparent
+rd | Résistance aux dégâts cinétiques sous le bouclier | 50 % | 15 % contre les autres éléments sauf cryo-électrique
+soin | Bouclier cryo-électrique | 80 PV | canon lancé et pleine santé ; revient 2 s après le dernier coup reçu
+rd:cata | Résistance du bouclier | 75 % | remplit aussi la moitié du chargeur en se brisant
+
+# Legend of Acrius
+dgt | Dégâts supplémentaires par plomb sur une cible au sol | 135 | 15 plombs, traversent les ennemis, jusqu'à 18 m
+mun:cata | Chargeur | 6 au lieu de 4 | rechargement +40, génération de munitions +50
+
+# Leviathan's Breath
+dgt | Flèche chargée | 800 (×1,6 en précision) + 701 | l'explosion rend Volatile et repousse
+arme:cata | Temps de tension de l'arc | ×0,56 | après un tir réussi ; réserve 14 au lieu de 9
+
+# Microcosm
+arme | Dégâts de l'arme à la fin du Super | +20 % | 20 s ; survit au changement d'arme
+esup | Super par frag | +1 % et plus | selon le rang de l'ennemi
+mun | Lancer le Super recharge l'arme | 100 % |
+
+# One Thousand Voices
+dgt | Explosions le long du rayon | 9 × 281 | 10 Blessures solaires chacune
+dgt:cata | Traqueurs des Corrompus | 84 + 22 fois 13 | un par explosion, 5 max par cible
+
+# Salvation's Grip
+arme | Dégâts contre une cible gelée | +25 % | se cumule avec les autres bonus contre les cibles gelées
+dgt | Cristal de stase brisé | 183 | 6 cristaux par tir chargé, sur 8 m
+
+# Service of Luzaku
+soin | Balle de soin au jugé | 30 PV | coûte 2 % de charge ; chaque tir réussi en rend 10 %
+effet | Nid : une Brindille | toutes les 5 s | un nid par frag, 17,5 s
+
+# Sleeper Simulant
+dgt | Rayon | 1 802 (×1,38 en précision) | traverse les ennemis
+dgt | Rayons ricochés | 5 × 369 | 18 contre un boss
+arme:cata | Temps de charge | 774 ms au lieu de 1 024 | réserve 16 au lieu de 14
+
+# Parasite
+arme | Dégâts de l'arme | +10 % par cumul, +200 % max | 20 cumuls ; 1 par frag, 4 sur un ennemi solide, 5 sur un mini-boss
+arme | Dégâts de tes autres armes après t'être blessé | +15 % | 10 s
+
+# The Colony
+effet | Araignées en plus par frag | 2 / 3 / 6 | mineur / majeur / mini-boss et plus
+mun | Rechargée toute seule une fois rangée | 3,5 s |
+
+# The Lament
+arme | Dégâts de l'attaque lourde, lame en marche | +54 % puis +109 % | 4 à 6 cumuls, puis 7 à 9 ; un cumul par coup
+soin | Santé rendue par coup | 7 PV | aussi par dégât de Blessures solaires avec le catalyseur
+champ | Perce les boucliers, lame en marche | oui |
+
+# The Prospector
+dgt | 3 bombes par grenade | 158 chacune | sur 4 m environ
+man:cata | Rechargement | +50 | rayon d'explosion +40
+
+# The Queenbreaker
+dgt | Viseur de précision : un tir qui rebondit | 439 (×3,44 en précision) + 347 | jusqu'à 5 cibles, aveugle
+dgt | Viseur de combat : rafale | 3 × 191 (×3,44 en précision) |
+arme | Temps de charge, viseur de combat | −40 % | 5,5 s, après 6 tirs réussis
+
+# The Wardcliff Coil
+dgt | Salve | 8 × (107 + 1 500) | peu précise
+effet | Charge éclair | +1 toutes les 2 roquettes | aussi pour les alliés
+mun | Ramasser des munitions lourdes remplit le chargeur | 100 % |
+
+# Thunderlord
+dgt | Éclair | 232 | tous les 10 tirs réussis et sur chaque frag ; sur 5 m
+effet | Charge éclair | +1 par éclair |
+arme | Cadence de tir | délai −25 % puis −40 % | après 13 puis 26 balles
+mun:cata | Munitions rendues par éclair | 5 |
+
+# Tractor Cannon
+deb | Affaiblissement de la cible | +30 % de dégâts subis | 10 s, pour toute l'équipe
+effet | Suppression | oui | repousse aussi les ennemis
+effet | Vitesse de déplacement après avoir touché | +50 % | 6 s, même arme rangée
+
+# Truth
+mun | Munition rendue après 3 roquettes qui touchent | +1 | sans recharger
+arme | Cadence de tir après ce rechargement | ×5 | 3 roquettes, chacune avec 8 petites bombes de 177
+dgt | Dégâts par roquette | 1 821 | sur 11 m
+
+# Two-Tailed Fox
+dgt | Deux roquettes par munition | 405 + 1 419 chacune | abyssale puis solaire
+effet | Suppression, puis 60 Blessures solaires | oui |
+effet:cata | Troisième roquette qui inflige Secousse | 102 + 355 |
+
+# Whirling Ovation
+dgt | Tir chargé à 100 % | 3 360 + 3 368 | sur 10 m ; 6 728 au total
+dgt | Tir sans charge | 1 076 |
+arme | Temps de charge selon l'Anticipation | de 4,85 à 2 s | se remplit avec les dégâts et frags de tes autres armes
+
+# Whisper of the Worm
+mun | Chargeur rempli en 3 tirs de précision | 100 % | dont 1 balle créée
+arme:cata | Dégâts de précision | +35 % | après 1,2 s de visée sans tirer ; +10,8 % en plus contre les combattants
+
+# Winterbite
+melee | Dégâts de mêlée, chargeur non vide | +50 % | +20 % contre les boss ; ralentit de 40
+dgt | Orbe | 1 282 | sur 10 m ; gèle les ennemis proches toutes les 0,5 s
+
+# Wolfsbane
+arme | Dégâts en surcadence | +25 % | 12 s, à 21 nanites ramassées ; rend 14 munitions
+rd | Résistance après des coups légers | 15 / 20 / 30 % | 5 s, après 2, 3 ou 4 coups selon la poignée
+arme | Dégâts contre une cible couverte de nanites de Perfection | jusqu'à +25 % |
+dgt | Vague solaire | 675 | attaque lourde, sur 10 m
+
+# Worldline Zero
+dgt | Attaque téléportée | 7 × 530 | après 1,2 s de sprint (0,5 s avec le catalyseur) ; 3 munitions, 10 m
+
+# Xenophage
+dgt | Balle explosive | 262 + 898 | sur 4,5 m

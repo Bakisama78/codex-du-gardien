@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router';
 import { altText, coverPiece, DESTINATIONS, FAMILY_COLORS, type ArmorSet, type ClassKey, type DestinationGroup } from '../lib/data';
-import { PageHeader } from '../components/Layout';
+import { PageHeader } from '../components/PageHeader';
 import { ClassToggle } from '../components/ClassToggle';
 import { ArmorImage } from '../components/ArmorImage';
 import { AvailabilityBadge, FamilyBadge, MetaBadge } from '../components/Badges';
@@ -20,8 +20,8 @@ export function DestinationsPage() {
   }, [hash]);
   return (
     <div className="mx-auto max-w-[1400px] px-4 py-8 sm:px-6 sm:py-10">
-      <PageHeader eyebrow="Destinations" title="Où récupérer chaque armure">
-        Les sets classés par planète, puis par activité. Planètes et noms d'activités viennent du manifest du jeu en français.
+      <PageHeader title="Où trouver les armures">
+        Choisis une planète : tu vois ses activités, et les sets d'armure que chacune donne.
       </PageHeader>
 
       <div className="mb-8 flex flex-col gap-4">
@@ -57,10 +57,9 @@ function DestinationSection({ dest, cls, offPlanet }: { dest: DestinationGroup; 
         )}
         <div className="absolute inset-0 bg-gradient-to-r from-bg via-bg/70 to-transparent" />
         <div className="absolute inset-y-0 left-0 flex flex-col justify-end p-4 sm:p-6">
-          <p className="label text-gold">{offPlanet ? 'Portail, PvP, événements' : dest.lieu ? dest.lieu : 'Planète'}</p>
           <h2 id={`${dest.slug}-titre`} className="text-3xl leading-none font-bold sm:text-5xl">{dest.name}</h2>
-          <p className="mt-1 text-sm text-ink-2">
-            {dest.activities.length} activité{dest.activities.length > 1 ? 's' : ''} · {dest.count} set{dest.count > 1 ? 's' : ''}
+          <p className="mt-1.5 text-ink-2">
+            {offPlanet && 'Portail, PvP et événements : '}{dest.count} set{dest.count > 1 ? 's' : ''} dans {dest.activities.length} activité{dest.activities.length > 1 ? 's' : ''}
           </p>
         </div>
       </header>

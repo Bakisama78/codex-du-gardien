@@ -1,0 +1,142 @@
+# Guide du raid L'Orée du salut.
+intro Le monolithe du Témoin, au bout de l'histoire Lumière et Ténèbres. C'est l'un des raids les plus exigeants : trois formes à reconnaître, des plaques à synchroniser et une énigme célèbre, Vérité.
+prep Trois résonances, trois formes : pyramide (triangle, vert), sphère (cercle, jaune), hexaèdre (carré, rouge). Annoncez toujours la forme, pas la couleur.
+prep Trois charges au plus par joueur : la quatrième te tue. La dernière ramassée change toutes les autres dans sa forme.
+prep Déposer ses charges à l'autel rajoute du temps. À zéro, tout le monde meurt.
+prep Ce n'est pas un bon premier raid. Commencez par Origine des cauchemars ou la Crypte de la pierre.
+source Vaexil, guide vérifié en août 2026 | https://vaexil.tv/destiny2/guides/raids/salvations-edge
+source Total Apex, guide 2026 | https://totalapexentertainment.com/destiny-2-se-part-1-guide/
+source Destinypedia | https://www.destinypedia.com/Salvation%27s_Edge
+video 7LU3VG0iZNs | en
+
+## chemin | L'entrée du monolithe | Loading in
+but Rejoindre la première salle.
+- Avance, monte sur la plateforme et laisse-toi tomber par la porte du milieu, la plus éloignée.
+- Longe la droite et passe par la petite ouverture au sol.
+- Suis les ennemis dans la grande salle, tue le Subjugueur, puis saute vers la plateforme de gauche.
+- La porte ne s'ouvre que si toute l'équipe est là.
+
+## bonus | Le code du coffre du Témoin | Deepsight chest
+but Fermer trois conducteurs avec la bonne forme pour gagner un coffre en plus à la fin.
+- Dans la première grande salle du monolithe, un mur porte huit colonnes de cinq symboles. Prends la troisième colonne en partant de la gauche.
+- Lis-la de bas en haut et garde le premier, le troisième et le cinquième symbole.
+- Premier symbole : avant Substratum, grande statue, escaliers à gauche, puis petite alcôve où il faut s'accroupir.
+- Troisième symbole : après Substratum, en haut des gros blocs verts, passe la grille sur la droite.
+- Cinquième symbole : après Dissipation, dans le couloir orange plein de racines, ouverture en haut du mur de gauche.
+- Une seule erreur annule le coffre pour toute la partie.
+video fWpyN1mWWVk
+
+## affrontement | Substratum | Substratum
+but Ouvrir un circuit de salles, puis fermer deux conducteurs. Trois fois.
+role Deux équipes de trois, une par sens de rotation autour du centre.
+role Dans chaque équipe : un joueur qui envoie, un qui reçoit, un qui protège.
+- Ramassez la résonance du centre et déposez-la à l'autel : le compte à rebours démarre à 4 min 15 s.
+- Chaque équipe part de son côté. Tuer les Minotaures fait venir une Hydre chez l'autre équipe ; tuer l'Hydre lui ouvre une porte.
+- La première équipe qui trouve un Minotaure surchargé le tue et retient le nom de la salle.
+- Tout le monde est rappelé au centre : tuez le Tourmenteur. La plaque de cette salle s'allume.
+- Même chose une deuxième fois, de l'autre côté. Deux plaques sont prêtes.
+- Sur chaque circuit : l'un monte sur la plaque, une impulsion part le long du câble. L'autre monte sur sa plaque juste quand elle arrive : de la résonance apparaît.
+- Assez de charges ? Celui qui reçoit tire sur le cœur du conducteur, puis attrape l'impulsion suivante. Le conducteur est fermé.
+- Déposez tout à l'autel après avoir tué le Subjugueur.
+mort Si l'impulsion est ratée, le circuit se bloque et un gros ennemi arrive.
+mort Fermer un conducteur sans la bonne forme tue toute l'escouade.
+defi Itinéraire pittoresque | À chaque tour des salles, ne tuez pas le premier Minotaure surchargé rencontré : passez, et tuez le deuxième.
+schema oree-circuit
+video 0sUhhWXDXjU
+
+## chemin | L'ascenseur rouge | Vers Dissipation
+but Monter au deuxième affrontement.
+- Un escalier descend : monte au coffre, puis de plateforme en plateforme jusqu'à l'ascenseur.
+- Grimpe les gros blocs verts et saute jusqu'à la grande arène.
+
+## effigie | Près de l'autel du fond | Raider's Effigy
+ou Arène de Dissipation : longe le bord gauche du grand carré central jusqu'à l'autel du fond. Elle est dans le coin juste à gauche, derrière des cristaux.
+video OsF0y7Ao9DA | en
+
+## affrontement | Dissipation | Herald of Finality
+but Lire puis fermer trois conducteurs, un par aile, pour rendre le Héraut vulnérable.
+role Trois duos : aile gauche, aile du milieu, aile droite.
+- Tirez sur la boule corrompue du centre pour commencer. Nettoyez votre aile et tuez son gros Corrompu.
+- Un joueur par aile reçoit un appel : il entre dans le champ du Héraut et tire sur son front.
+- De grosses boules corrompues apparaissent partout : détruisez-les toutes, puis finissez le front.
+- Ces trois joueurs voient maintenant la forme que demande chaque conducteur : « Gauche, cercle ».
+- Faites aller et venir l'impulsion comme dans Substratum. Ramasse la forme demandée en dernier.
+- Fermez les trois ailes, puis retrouvez-vous à l'autel du centre.
+dps Déposez vos charges pour gagner du temps et tirez sur le Héraut jusqu'à ce qu'il soit immunisé.
+mort Ne passez pas le dernier palier avec seulement quelques secondes : rien ne remet le temps à la fin.
+defi Pleine capacité | Celui qui dépose à l'autel doit avoir exactement trois charges. Choisissez un seul déposeur par aile.
+video pQx9wcDt9RQ
+
+## chemin | Le couloir orange | Vers Dépôt
+but Monter l'étage suivant.
+- Des plateformes apparaissent autour de l'arène : prends l'ascenseur, puis tue le Tourmenteur pour ouvrir la suite.
+- Évite les piliers qui bougent. Au centre, longe la droite, saute sur les plateformes de l'extérieur, puis monte l'escalier.
+- Tue le Subjugueur, saute à gauche et suis les plateformes sur les branches jusqu'à l'ascenseur. Il faut être six devant la porte.
+
+## coffre | La niche tout à droite | Premier coffre
+ou Au bout du long couloir orange, entre Dissipation et Dépôt.
+- Arrête-toi devant la rangée de portes orange et prends celle qui est tout à droite.
+- Au fond de la niche, une petite ouverture se cache sur le côté droit.
+- Accroupis-toi pour passer : le coffre est derrière.
+video fWpyN1mWWVk
+
+## affrontement | Dépôt | Repository
+but Fermer trois conducteurs dans trois salles, avec un câblage qui change à chaque fois.
+role Trois duos : gauche, milieu, droite. Dans chacun, un joueur envoie, l'autre reçoit.
+- Déposez la résonance de l'entrée pour lancer.
+- Tuez les trois Tourmenteurs. Celui qui en achève un peut lire la forme demandée : ce doit être le joueur qui reçoit.
+- Détruisez les tourelles en hauteur avant de toucher aux plaques.
+- La plaque de départ décide de la forme : gauche donne des triangles, milieu des cercles, droite des carrés.
+- Le câble décide de l'arrivée. Salle 1 : tout droit. Salle 2 : gauche et milieu sont croisés. Salle 3 : gauche va au milieu, milieu à droite, droite à gauche.
+- Chaque receveur finit par la forme demandée, tire sur le cœur du conducteur et attrape l'impulsion.
+- Déposez, tuez l'Incendiaire implacable, et passez à la salle suivante.
+defi Régime équilibré | Personne ne ramasse deux fois de suite la même forme, même après un dépôt ou un changement de salle. Retiens la dernière que tu as prise.
+schema oree-cables
+video 0qMkvJXKBiE
+
+## affrontement | Vérité | Verity
+but Rendre à chacun les deux formes qu'il n'a pas, dedans et dehors en même temps. Trois tours.
+role Trois joueurs tirés au sort sont enfermés, chacun dans sa salle.
+role Dehors, un joueur s'occupe des statues, deux tiennent les ennemis.
+- Dedans : trouve la statue qui te ressemble. Elle tient ta forme. Annonce ta place et ta forme : « Gauche, cercle ».
+- Ton mur montre deux formes. Tu veux finir avec les deux formes que ta statue n'a PAS.
+- Étape 1 : les Chevaliers laissent ces formes. Si l'une n'est pas la tienne, donne-la à la statue qui tient cette forme. Attendez-vous : chacun doit avoir sa propre forme en double.
+- Étape 2 : donne une copie à la statue de droite (celui de droite donne à gauche). Attendez-vous.
+- Étape 3 : donne la deuxième copie à l'autre statue. Tu as maintenant les deux formes des autres.
+- Prends-les toutes les deux : tu tiens un objet en volume. Attends le feu vert de l'extérieur, puis traverse le mur de verre.
+- Dehors : trois statues tiennent un objet en volume. Chaque objet est fait de deux formes. Chacune doit finir avec les deux formes que le joueur du même côté n'a pas.
+- Dehors, trois Chevaliers laissent toujours la même forme : gauche cercle, milieu triangle, droite carré. Deux Ogres implacables les font revenir.
+- Pour échanger : dépose sur une statue la forme à lui enlever, puis sur une autre la forme à lui enlever. Les deux s'échangent.
+- Le Témoin pétrifie des joueurs : arrêtez tout. Un joueur ramasse un Spectre et dit à qui il est. Les pétrifiés répondent avec la place de ce joueur, de 1 à 6. Déposez-le là.
+mort Un Spectre posé à la mauvaise place tue celui qui le porte.
+defi Géométrie variée | Aucun objet de sortie ne revient deux tours de suite. Tour 1 : cône, cylindre, prisme. Tour 2 : sphère, cube, pyramide. Tour 3 : comme le premier.
+schema oree-verite
+video zM2zPrdEwy8
+
+## chemin | La montée des racines | Vers le Témoin
+but Grimper jusqu'au sommet du monolithe.
+- Prends l'ascenseur, puis suis les racines qui montent en spirale.
+- En haut, rassemblez-vous près de la porte et montez sur la plateforme : elle vous emmène au Témoin.
+
+## coffre | Sous l'arène du Témoin | Deuxième coffre
+ou En haut de la spirale de racines, juste avant l'arène finale.
+- Arrête-toi avant la dernière montée et tourne-toi vers le centre, pas vers le ciel.
+- De petites corniches flottantes partent vers l'intérieur, sous l'arène. Suis-les.
+- Elles mènent à une ouverture dans la structure : entre dans la pièce en forme de cube.
+astuce Tout se ressemble ici. Le premier qui trouve les corniches y reste pour montrer le départ aux autres.
+video fWpyN1mWWVk
+
+## affrontement | Zénith : le Témoin | The Witness
+but Casser les mains du Témoin pour briser les six glyphes de sa poitrine.
+role Trois joueurs sur les mains, trois contre les ennemis.
+- Chaque main attaque avec une forme. Reste dans la zone et tu gagnes cette forme.
+- Main au sol, doigts en l'air : cercle. Main suspendue : triangle. Main couchée qui sort du mur : carré.
+- Entre dans la zone d'une main et tire sur son poignet : une forme apparaît. C'est celle qu'il te faut, et jamais celle de cette main.
+- Va la chercher dans la zone d'une autre main, reviens et tire encore sur le poignet. La main se brise.
+- Va dans la flaque de lumière du centre et casse un des six glyphes de sa poitrine. La flaque efface aussi les charges ramassées par erreur.
+- Le Témoin peut vous mettre à l'épreuve : quatorze points apparaissent. Laissez la forme de la dernière main brisée et tirez sur les six points en trop. Puis sautez quand ses yeux brillent.
+dps Le sixième glyphe lève la plateforme : tirez dans sa poitrine. Il balaie une moitié, puis l'autre, puis tout le sol : change de côté, change encore, saute.
+dps Après trois séries, il frappe la plateforme : partez avant. La fin est très courte, gardez vos supers.
+defi Efforts combinés | Les six glyphes doivent être cassés en moins de cinq secondes. Chacun garde son bonus, se place dans la flaque, et vous tirez au même signal.
+schema oree-temoin
+video Nyo-ySDLO1I

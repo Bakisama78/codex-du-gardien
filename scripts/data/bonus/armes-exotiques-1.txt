@@ -1,0 +1,131 @@
+// Même format que armures-exotiques-1.txt. Suffixe :cata = effet donné par le catalyseur.
+
+# Ace of Spades
+arme | Dégâts des balles Memento Mori | +68 % | 6 balles en rechargeant dans les 3,5 s après un frag ; perdu si tu ranges l'arme
+dgt | Explosion sur frag de précision (Luciole) | 436 | sur 7,5 m
+dgt:cata | Explosion pendant Memento Mori | +50 % |
+man | Rechargement après un frag de précision | +70 | 5 s
+
+# Ager's Scepter
+arme:cata | Dégâts du mode alternatif, Super chargé | +80 % | coûte 20 % de Super puis 4 % par seconde ; perdu si tu ranges l'arme
+effet | Rafale de stase sur frag | 100 de ralentissement | gèle presque tout à moins de 10 m
+arme | Dégâts de base par rapport aux autres fusils à rayon | ×1,3 | contre les combattants
+mun | Munitions rendues par frag stasique | +10 |
+
+# Alethonym
+dgt | Explosion de la pointe | 697 | sur 5 m ; plus 43 à l'impact
+dgt | Pointe plantée (mini-boss, Champion, boss) | 79 toutes les 0,8 s | 6 fois, puis elle explose
+mun | Brique de munitions spéciales pour toute l'équipe | à 50 % d'énergie | 7 vestiges ramassés ; 10 % des réserves
+mun | Brique de munitions lourdes pour toute l'équipe | à 100 % d'énergie | 17 vestiges ramassés ; 10 % des réserves
+
+# Arbalest
+champ | Balle qui perce les boucliers | oui | brise d'un coup les boucliers des Champions bloqueurs et les boucliers élémentaires
+dgt | Dégâts par tir | 582 (×3,44 en précision) | munitions spéciales
+deb | Fragilité cinétique après un bouclier brisé (Disruption) | +50 % de dégâts cinétiques | l'arme en profite aussi
+mun:cata | Chargeur rempli en brisant un bouclier | 100 % | maniement +20, chargeur 6 au lieu de 5
+
+# Bad Juju
+arme | Dégâts de l'arme | +20 / 40 / 60 / 80 / 100 % | 1 à 5 frags ; 5,5 s (7,5 s avec le catalyseur) ; survit au changement d'arme
+esup | Super par frag | +0,8 / 1,1 / 1,4 / 1,7 / 2 % | selon les cumuls
+dgt | Explosion tous les 3 frags sans recharger | 300 | sur 7,5 m
+mun | Chargeur rempli à chaque frag | 100 % |
+
+# Barrow-Dyad
+dgt | Traqueurs de Fléau (Résolution des Corrompus) | 173 chacun | 6 max ; touchent jusqu'à 3 ennemis
+dgt | Traqueurs de Fléau (Ambition des Corrompus) | 45 + 542 chacun | 6 max ; pour une cible seule
+effet | Fléau par tir réussi | +2 % | 100 % en 50 tirs ; recharger le transforme en traqueurs pendant 7 s
+mun | Chargeur qui se remplit seul sans tirer | jusqu'à 34 balles | en 4,85 s
+
+# Bastion
+dgt | Dégâts par rafale complète | 2 856 | 3 salves de 952
+melee | Dégâts du coup de mêlée suivant | +300 % | 14 plombs dans une salve ; à placer dans les 3 s
+arme | Dégâts de l'arme après un coup de mêlée | +35 % | 8,5 s ; rechargement +60, charge plus rapide de 15 %
+
+# Cerberus+1
+arme:cata | Dégâts en tir concentré | +50 % | 7,5 s, dans les 7,5 s après un frag ; chaque frag relance la durée
+dgt | Dégâts par plomb | 44 (×1,77 en précision) | 4 plombs ; plus efficace à partir de 14 m (22 m en visant)
+
+# The Chaperone
+arme | Dégâts de précision | +22 % | 10 s, après un frag de précision ou 2 tirs de précision
+man | Rechargement | +60 | stabilité +20, portée +10 %, cadence plus rapide
+dgt | Dégâts par balle | 737 (×1,76 en précision) |
+
+# Conditional Finality
+effet | Premier tir : gel | 10 plombs sur 12 | dégâts stasiques
+effet | Second tir : embrasement | 10 plombs sur 12 | dégâts solaires
+
+# Crimson
+soin | Santé rendue par frag | 32 PV | lance aussi la régénération
+mun | Chargeur rempli sur frag de précision | 100 % |
+dgt | Dégâts par balle | 67 (×1,85 en précision) | rafale de 3
+
+# Cryosthesia 77K
+effet | Tir chargé qui gèle | 6 m | après un frag, en rechargeant avec le bouton maintenu
+mun:cata | Chargeur rempli en tuant un ennemi gelé | 100 % |
+
+# Cull's Shadow
+melee | Dégâts des lames contre un ennemi corrompu | +50 % | profitent de la stat Mêlée et des bonus de mêlée
+dgt | Corruption puissante | 2 985 au total | 20 dégâts répétés sur 10 s
+dgt | Cristal de Feu de l'âme | 1 065 | sur 8 m ; apparaît quand un ennemi corrompu meurt
+soin | Santé par charge gagnée | 35 PV | 2 coups de lame ou un frag ; 6 charges max
+dgt | Dégâts par projectile | 143 | 3 salves de 4
+
+# Dead Man's Tale
+arme | Dégâts de l'arme | +3,4 / 6,8 / 10,2 / 13,6 / 17 % | 1 à 5 tirs de précision, 4,5 s
+arme:cata | Dégâts au jugé, à 5 cumuls | +24 % | +45 % au total avec les cumuls
+man | Portée | +8 à 40 | stabilité +2 à 10, rechargement plus rapide
+
+# Euphony
+arme | Dégâts de l'arme | +2 % par cumul, +50 % max | 25 cumuls, 10 s ; un par impact de Brindille ; reste actif arme rangée
+effet | Brindilles créées | 3 | tous les 6 tirs réussis ; 1 par frag de précision
+man | Maniement et rechargement | +2 par cumul, +50 max |
+
+# Final Warning
+arme | Dégâts de précision sur une cible marquée, en visant | +100 % |
+arme | Dégâts au corps sur une cible marquée, au jugé | +20 % | les balles pistent
+effet | Effilochage avec la rafale chargée | 10 balles | 0,9 s de charge
+arme:cata | Dégâts contre une cible marquée | +10 % | 90 % de chance de récupérer la balle
+
+# Forerunner
+dgt:cata | Grenade à fragmentation | 1 863 | sur 9 m ; dans les 4 s après un frag, à la place de la grenade
+dgt | Dégâts par balle | 118 (×5,2 en précision) | munitions spéciales
+
+# Hawkmoon
+arme | Dégâts de l'arme | +21 / 36,5 / 47,5 / 55,1 / 60,1 / 63,6 / 66,6 % | 1 à 7 tirs de précision ou frags
+arme | Dernière balle du chargeur | +30,2 / 33,2 / 46,2 / 81,2 / 155 / 289 / 510 % | consomme les cumuls ; à 7 cumuls c'est la plus forte
+man:cata | Portée, maniement et rechargement | jusqu'à +30 / +40 / +50 | selon les cumuls
+
+# The Huckleberry
+arme | Dégâts de l'arme | +22 / 44 / 66 % | 1 à 3 frags, 3,5 s
+arme | Cadence de tir en maintenant la détente | ×1,095 puis ×1,19 | après 0,8 s et 1,7 s
+mun | Chargeur rempli à chaque frag | 100 % |
+dgt:cata | Onde cinétique tous les 14 tirs réussis | 215 | 3 ondes
+
+# Izanagi's Burden
+arme | Dégâts du tir unique à 4 balles | +291 % au total | +79 % à 2 balles, +131 % à 3 balles
+arme:cata | Dégâts du tir unique à 4 balles | +370 % au total | 7 739 en précision
+
+# The Jade Rabbit
+mun | Chargeur rempli | 100 % | 3 tirs de précision ou un frag de précision
+arme | Un tir au corps vaut un tir de précision | 1 cumul par tir | 15 cumuls max
+dgt:cata | Micro-missile à 15 cumuls | 281 + 1 023 | 122 + 171 avec un seul cumul
+
+# Khvostov 7G-0X
+arme | Dégâts d'une balle sur 7 | +252,5 % | elle ricoche vers l'ennemi le plus proche
+dgt | Ricochet | 108 | jusqu'à 7 rebonds après un orbe de puissance (7 cumuls)
+
+# The Last Word
+arme | Dégâts de précision au jugé | +88 % |
+man | Rechargement au jugé | +5 à 20 | 4 tirs ; précision améliorée d'autant
+dgt | Dégâts par balle | 175 (×1,79 en précision) |
+
+# Lumina
+arme:emp | Dégâts d'arme pour toi et l'allié touché par une Balle noble | +35 % | 11 s ; ne se cumule pas avec Radiance et compagnie
+stat | Classe pour toi et l'allié touché | +100 | 11 s
+soin | Santé rendue à l'allié | 90 PV |
+mun:cata | Vestiges par frag | 2 | au lieu de 1 ; chacun rend 4 balles et une Balle noble (6 max)
+
+# Malfeasance
+dgt | Explosion de 5 balles plantées | 216 par balle | dans les 6 s ; aussi à la mort de la cible
+arme | Dégâts contre les Corrompus et les envahisseurs de Gambit | +25 % |
+arme | Dégâts contre une cible touchée par Trésor asséché | +25 % |

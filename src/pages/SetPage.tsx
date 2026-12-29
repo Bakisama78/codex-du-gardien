@@ -1,13 +1,13 @@
 import { availabilityOf, extraSourcesOf, VERIFIED_ON } from '../lib/availability';
-import { useState } from 'react';
-import { Link, useNavigate, useParams, useSearchParams } from 'react-router';
-import { FAMILY_COLORS, isClassKey, PIECES, SET_BY_SLUG, similarSets, slugify, type ClassKey } from '../lib/data';
-import { useDraft, useGuardian, EMPTY_SLOTS } from '../hooks/useStore';
+import { Link, useParams, useSearchParams } from 'react-router';
+import { FAMILY_COLORS, isClassKey, SET_BY_SLUG, similarSets, slugify, type ClassKey } from '../lib/data';
+import { useGuardian } from '../hooks/useStore';
 import { Gallery } from '../components/Gallery';
 import { BonusBlock } from '../components/BonusBlock';
 import { FamilyBadge, FavoriteButton, MetaBadge, TagChip, AvailabilityBadge } from '../components/Badges';
 import { SetCard } from '../components/SetCard';
-import { Icon } from '../components/Icon';
+import { BackLink } from '../components/PageHeader';
+import { usePageTitle } from '../hooks/usePageTitle';
 import { NotFoundPage } from './NotFoundPage';
 
 export function SetPage() {
@@ -18,35 +18,16 @@ export function SetPage() {
   const { defaultClass } = useGuardian();
   const cls: ClassKey = isClassKey(c) ? c : defaultClass;
   const setCls = (k: ClassKey) => setParams(k === defaultClass ? {} : { classe: k }, { replace: true });
-  const [draft, setDraft] = useDraft();
-  const [added, setAdded] = useState<string | null>(null);
-  const navigate = useNavigate();
+  usePageTitle(set?.nom ?? 'Page introuvable');
 
   if (!set) return <NotFoundPage />;
   const similar = similarSets(set);
   const availability = availabilityOf(set);
   const extras = extraSourcesOf(set.slug);
 
-  /** Remplit les emplacements libres du brouillon avec ce set (jusqu'à 4 pièces pour activer les deux bonus). */
-  const addToBuilder = () => {
-    const sameClass = draft.classe === cls;
-    const slots = { ...(sameClass ? draft.slots : EMPTY_SLOTS) };
-    let placed = Object.values(slots).filter((s) => s === set.slug).length;
-    for (const p of PIECES) {
-      if (placed >= 4) break;
-      if (!slots[p.key]) { slots[p.key] = set.slug; placed++; }
-    }
-    setDraft({ ...draft, classe: cls, slots });
-    setAdded(placed > 0 ? `${placed} pièce${placed > 1 ? 's' : ''} ${set.nom} dans le constructeur.` : 'Constructeur déjà complet.');
-  };
-
   return (
     <div className="mx-auto max-w-[1400px] px-4 py-6 sm:px-6 sm:py-10">
-      <nav aria-label="Fil d'Ariane" className="mb-5 text-sm text-ink-3">
-        <button type="button" onClick={() => navigate(-1)} className="inline-flex items-center gap-1 hover:text-ink"><Icon name="chevronLeft" size={16} /> Retour</button>
-        <span className="mx-2" aria-hidden="true">/</span>
-        <Link to="/sets" className="hover:text-ink">Catalogue</Link>
-      </nav>
+      <BackLink to="/sets" className="mb-4">Tous les sets d'armure</BackLink>
 
       <div className="grid gap-8 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] lg:gap-10">
         <Gallery set={set} cls={cls} onClassChange={setCls} />
@@ -105,15 +86,7 @@ export function SetPage() {
           <BonusBlock set={set} pieces={2} />
           <BonusBlock set={set} pieces={4} />
 
-          <div className="flex flex-wrap gap-2">
-            <button type="button" className="btn btn-primary" onClick={addToBuilder}><Icon name="plus" size={16} /> Ajouter au constructeur</button>
-            <FavoriteButton slug={set.slug} name={set.nom} withLabel />
-          </div>
-          {added && (
-            <p role="status" className="animate-fade-up flex flex-wrap items-center gap-2 text-sm text-ink-2">
-              {added} <Link to="/builder" className="font-semibold text-gold underline-offset-4 hover:underline">Ouvrir le constructeur</Link>
-            </p>
-          )}
+          <FavoriteButton slug={set.slug} name={set.nom} withLabel />
         </div>
       </div>
 

@@ -1,0 +1,169 @@
+// Doctrine Filobscur.
+
+# mot:Tangle | Enchevêtrement
+dgt | Explosion | 346 | sur 8 m, en tirant dessus ou en le lançant ; un tous les 12 s
+egre | Grenade rendue en s'y accrochant au grappin | +100 % |
+
+# mot:Threadling | Brindille
+dgt | Dégâts | 366 | poursuit les ennemis ; l'Arcaniste peut en porter 5
+
+# mot:Woven Mail | Maille tissée
+rd | Résistance aux dégâts | 45 % | 10 s ; s'arrête au lancement d'un Super
+
+# mot:Sever | Sectionnement
+rd | Dégâts infligés par l'ennemi | −40 % | 10 s
+
+# mot:Suspend | Suspension
+effet | L'ennemi ne peut plus rien faire | 6 s | 3 s sur un mini-boss, 1 s et 300 dégâts sur un boss
+champ | Étourdit les Champions implacables | oui |
+
+# mot:Unravel | Effilochage
+dgt | 3 fils traqueurs | 26 chacun | tous les 40 dégâts infligés à la cible, toutes les 1,2 s ; propagent l'Effilochage
+
+# mot:Unraveling Rounds | Munitions effilochantes
+effet | Tes armes filobscures infligent Effilochage | oui |
+
+# Thread of Ascent
+man | Maniement et rechargement après une grenade | +40 | 15 s ; recharge aussi l'arme en main, toutes les 4 s
+stat | Armes | +10 |
+
+# Thread of Binding
+effet | Explosion de Suspension sur frag au Super | 6 m | 108 dégâts
+stat | Santé | +10 |
+
+# Thread of Continuity
+duree | Sectionnement, Suspension et Effilochage | +50 % |
+
+# Thread of Evolution
+dgt | Dégâts des Brindilles | +33 % | et 30 % plus rapides
+stat | Super | +10 |
+
+# Thread of Finality
+effet | Brindilles sur un coup de grâce | 1 / 2 / 3 | mineur, majeur, mini-boss
+stat | Classe | +10 |
+
+# Thread of Fury
+emel | Énergie de mêlée par ennemi touché par un Enchevêtrement | 10 / 18 / 20 / 30 % | selon le rang, toutes les secondes
+stat | Mêlée | −10 |
+
+# Thread of Generation
+egre | Énergie de grenade en infligeant des dégâts | variable | plus le coup est fort, plus il en rend, jusqu'à 200 dégâts par coup
+stat | Grenade | −10 |
+
+# Thread of Isolation
+effet | Décharge de Sectionnement | 3 m | après 2 à 10 tirs de précision rapides selon l'arme, toutes les 4 s
+
+# Thread of Mind
+ecla | Énergie de classe par frag sur cible suspendue | 10 / 12 / 15 / 30 % | selon le rang
+
+# Thread of Propagation
+effet | Munitions effilochantes sur frag de mêlée chargée | 8 s |
+stat | Mêlée | +10 |
+
+# Thread of Rebirth
+effet | Brindilles par frags à l'arme filobscure | 1 / 2 / 3 | 3 frags mineurs, 2 majeurs ou 1 mini-boss
+
+# Thread of Transmutation
+effet | Un frag à l'arme sous Maille tissée crée un Enchevêtrement | oui |
+stat | Mêlée | +10 |
+
+# Thread of Warding
+rd | Maille tissée en ramassant un orbe | 45 % | 5 s
+stat | Santé | −10 |
+
+# Thread of Wisdom
+effet | Orbe de puissance sur frag d'une cible suspendue | 2,5 % de Super | toutes les 10 s
+
+# Ensnaring Slam
+effet | Suspension autour de l'impact | 8 m | 61 dégâts ; consomme la compétence de classe
+rd | Maille tissée par ennemi suspendu | 4 s | 20 s max
+
+# Threaded Specter
+capa | Explosion du leurre | 600 | 12 s ; crée 2 Brindilles si un ennemi s'approche
+ecla | Régénération de classe | −40 % | tant que l'aspect est équipé
+
+# Whirling Maelstrom
+dgt | Enchevêtrement tournoyant | 29 toutes les 0,1 s | 12 s ; poursuit les ennemis, traits effilochants sur un frag
+
+# Widow's Silk
+egre | Charge de grenade | +1 |
+effet | Le grappin crée un point d'accroche réutilisable | 20 s |
+
+# Banner of War
+melee | Dégâts de mêlée | +100 % | toi et tes alliés à moins de 10 m ; 15 s, prolongées par les frags
+arme | Dégâts d'épée | +20 % |
+super | Dégâts de Fureur affûtée | +40 % |
+soin | Santé rendue par battement | 20 PV | toutes les 2,5 s, toutes les secondes à 4 cumuls (7 frags par cumul)
+
+# Drengr's Lash
+effet | La compétence de classe suspend les ennemis devant toi | 30 m | 61 dégâts
+ecla | Énergie de classe par frag sur cible affectée par un élément | +10 % |
+
+# Flechette Storm
+dgt | Dégâts | 135 puis 4 × 171 | coûte la moitié de la mêlée ; les traits effilochent
+rd | Résistance pendant l'attaque | 25 % |
+
+# Into the Fray
+rd | Maille tissée en détruisant un Enchevêtrement | 45 % | toi et tes alliés à moins de 10 m ; 15 PV par battement ; aussi au Super
+emel | Régénération de mêlée sous Maille tissée | +300 % |
+
+# Mindspun Invocation
+effet | Grenade enlaçante consommée : les frags suspendent | 25 s | 108 dégâts à moins de 6 m
+effet | Grenade brindille : nid | 17,5 s | 3 Brindilles puis 1 toutes les 5 s
+effet | Grappin : Brindilles par coup de mêlée | 3 |
+
+# The Wanderer
+dgt | Seconde explosion de l'Enchevêtrement | 324 | suspend à moins de 6 m
+effet | Un frag de Brindille crée un Enchevêtrement | −1 s de délai |
+
+# Weaver's Call
+effet | Brindilles avec la compétence de classe | 3 | libère aussi celles que tu portes
+ecla | Énergie de classe par coup de Brindille | +10 % |
+effet | Brindille portée | tous les 700 dégâts | ou 3 frags ; toutes les 2 s
+
+# Weavewalk
+rd | Résistance aux dégâts | 90 % | consomme 25 % de mêlée par seconde, sans pouvoir attaquer
+effet | Brindille portée | toutes les 0,5 s |
+
+# Threaded Spike
+dgt | Dégâts | 427 | jusqu'à 9 cibles, −18 % au premier rebond puis −42,5 % ; sectionne
+emel | Énergie de mêlée en le rattrapant | de 20 à 100 % | 100 % avec 5 touches ou plus
+rech | Recharge de base | 145,2 s |
+
+# Frenzied Blade
+dgt | Dégâts | 569 | 3 charges ; sectionne
+rech | Recharge de base | 159,6 s |
+
+# Arcane Needle
+dgt | Dégâts | 505 | 3 charges ; effiloche
+rech | Recharge de base | 146 s |
+
+# Grapple
+dgt | Coup de mêlée au grappin | 432 + 432 | compte comme grenade et comme mêlée ; effiloche
+rech | Recharge de base | 107,9 s |
+
+# Shackle Grenade
+dgt | Dégâts | 190 puis 81 | suspend
+rech | Recharge de base | 219,5 s |
+
+# Threadling Grenade
+dgt | Dégâts | 3 × 366 | 3 Brindilles
+rech | Recharge de base | 175,6 s |
+
+# Slicewire Grenade
+dgt | Dégâts | 178, 178, 222 puis 267 | +307 au premier coup ; sectionne
+rech | Recharge de base | 219,5 s |
+
+# Silkstrike
+dgt | Coup léger | 1 638 | un frag explose pour 1 293 ; 24,5 s
+rd | Résistance aux dégâts | 90 % |
+rech | Recharge de base | 556 s |
+
+# Bladefury
+dgt | Coup léger | 851 | 3 par seconde, +100 % de vitesse après 3 coups ; +25 % sur cible suspendue
+dgt | Coup lourd | 2 × 143 + 2 × 608 | suspend ; toutes les 3 s
+rech | Recharge de base | 556 s |
+
+# Needlestorm
+dgt | Dégâts | 9 × 783 | puis des Brindilles de 368
+rech | Recharge de base | 500 s |

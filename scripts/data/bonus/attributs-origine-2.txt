@@ -1,0 +1,49 @@
+// Attributs d'origine des armes, fin.
+
+# Subjugation
+rd | Dégâts infligés par les Champions, mini-boss et boss touchés | −25 % | Épuisement 5 s ; les tirs explosent sur les autres ennemis
+
+# Sundering
+man | Rechargement en détruisant véhicule, structure ou bouclier | +40 | 7 s
+
+# SUROS Synergy
+man | Maniement après un rechargement | +30 | 6 s ; visée 10 % plus rapide
+
+# Tenacity
+arme | Dégâts de l'arme par frag près d'un ennemi | +0,5 % par cumul, +10 % max | 20 cumuls, perdus à la mort ; maniement et rechargement jusqu'à +50
+
+# Tex Balanced Stock
+man | Maniement, portée et rechargement après 4 tirs à la hanche | +30 / +20 / +20 | 4 s
+
+# Timelost Magazine
+esup | Super par frag | +0,5 % | après le Super : chargeur doublé pendant 20 s
+
+# To Excess
+stat | Grenade et Mêlée par frag, Super chargé | +20 | 12 s
+
+# Unburied Treasure
+man | Portée en sortant l'arme | jusqu'à +10 | 3 s ; épée : allonge +180 %
+
+# Unsated Hunger
+man | Maniement et rechargement sans aucune compétence chargée | +60 | stabilité +20
+
+# Vanguard Determination
+rd | Résistance par frag après la compétence de classe | 5 / 10 / 15 % | 3 cumuls, 10 s
+
+# Vanguard's Vindication
+soin | Santé rendue par frag | 10 PV |
+
+# Veist Stinger
+effet | Recharge l'arme par surprise en touchant | 25 % | 2 à 10 % de chance par touche, 7 s
+
+# Veteran's Wisdom
+rd | Onde cinétique sur frag de précision ou 3 frags : dégâts infligés par les ennemis | −25 % | Épuisement 5 s, sur 7 m
+
+# Wild Card
+dgt | Traits explosifs par frag | 39,5 chacun | 1 à 7 selon le rang ; toutes les 6 s
+
+# Willing Vessel
+man | Statistiques de l'arme en combat | 5 paliers | baissent avec le temps
+
+# Winterized Gear
+man | Maniement et rechargement en entrant en combat | +45, puis +30, puis +15 | 5 s chacun

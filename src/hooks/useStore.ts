@@ -1,35 +1,11 @@
 import { useCallback } from 'react';
 import { useLocalStorage } from './useLocalStorage';
-import type { ClassKey, PieceKey } from '../lib/data';
+import type { ClassKey } from '../lib/base';
 
-export type Slots = Record<PieceKey, string | null>;
+/* Les builds composés dans l'ancien constructeur restent sur l'appareil (`d2a:builds`, `d2a:brouillon`) :
+ * rien ne les efface, ils pourront être repris quand la connexion au compte Bungie sera prête. */
 
-export interface Build {
-  id: string;
-  name: string;
-  classe: ClassKey;
-  slots: Slots;
-  createdAt: string;
-  exotique?: string | null;
-  arme?: string | null;
-}
-
-export const EMPTY_SLOTS: Slots = { casque: null, gants: null, torse: null, jambes: null, 'objet-de-classe': null };
 const NO_FAVS: string[] = [];
-const NO_BUILDS: Build[] = [];
-export interface Draft {
-  classe: ClassKey;
-  slots: Slots;
-  /** Armure exotique choisie (slug), qui occupe son emplacement. */
-  exotique?: string | null;
-  /** Arme exotique autour de laquelle le build a été proposé (slug). */
-  arme?: string | null;
-}
-const DRAFTS: Record<ClassKey, Draft> = {
-  titan: { classe: 'titan', slots: EMPTY_SLOTS },
-  chasseur: { classe: 'chasseur', slots: EMPTY_SLOTS },
-  arcaniste: { classe: 'arcaniste', slots: EMPTY_SLOTS },
-};
 
 /** Classe que joue l'utilisateur (null = toutes). Sert de classe par défaut sur toutes les pages. */
 export function useGuardian() {
@@ -44,23 +20,6 @@ export function useFavorites() {
     [setFavs],
   );
   return { favs, isFav: (slug: string) => favs.includes(slug), toggle, setFavs };
-}
-
-export function useBuilds() {
-  const [builds, setBuilds] = useLocalStorage<Build[]>('d2a:builds', NO_BUILDS);
-  return {
-    builds,
-    setBuilds,
-    add: (b: Omit<Build, 'id' | 'createdAt'>) =>
-      setBuilds((all) => [{ ...b, id: crypto.randomUUID(), createdAt: new Date().toISOString() }, ...all]),
-    rename: (id: string, name: string) => setBuilds((all) => all.map((b) => (b.id === id ? { ...b, name } : b))),
-    remove: (id: string) => setBuilds((all) => all.filter((b) => b.id !== id)),
-  };
-}
-
-export function useDraft() {
-  const { defaultClass } = useGuardian();
-  return useLocalStorage<Draft>('d2a:brouillon', DRAFTS[defaultClass]);
 }
 
 const NO_EXOS: string[] = [];

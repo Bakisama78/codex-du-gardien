@@ -1,13 +1,14 @@
 import { useSearchParams } from 'react-router';
-import { fold, isClassKey, type ClassKey } from '../lib/data';
+import { fold, isClassKey, type ClassKey } from '../lib/base';
 import { DOCTRINE_COLORS, DOCTRINE_ELEMENTS, doctrineOf, KIND_LABELS, type DoctrineItem } from '../lib/doctrines';
 import { useGuardian } from '../hooks/useStore';
-import { PageHeader } from '../components/Layout';
+import { PageHeader } from '../components/PageHeader';
 import { ClassToggle } from '../components/ClassToggle';
 import { Icon } from '../components/Icon';
 import { ArtifactPicks } from '../components/ArtifactPicks';
 import { artifactAdviceFor } from '../lib/artifact';
 import { wordsIn } from '../lib/doctrines';
+import { PowerBuffs } from '../components/BuffList';
 
 /** Onglet « Doctrine » : chaque sous-classe de chaque classe, avec sa Super, ses capacités, aspects et fragments. */
 export function DoctrinesPage() {
@@ -30,12 +31,13 @@ export function DoctrinesPage() {
     element: element === 'Prismatique' ? null : element, type: '', doctrine: element,
     words: [...new Set(wordsIn([...doctrine.aspects, ...doctrine.fragments].map((i) => i.description).join(' ')).map((w) => w.label))],
   }) : [];
+  const artefact = !q && advice[0]?.score > 0;
   const match = (i: DoctrineItem) => !q || fold(`${i.nom} ${i.nomEn} ${i.description}`).includes(fold(q));
 
   return (
     <div className="mx-auto max-w-[1400px] px-4 py-8 sm:px-6 sm:py-10">
-      <PageHeader eyebrow="Doctrine" title="Les doctrines et leurs pouvoirs">
-        Toutes les doctrines de chaque classe, Prismatique comprise : Super, grenades, corps à corps, capacité de classe, sauts, aspects et fragments, avec les textes du jeu.
+      <PageHeader title="Doctrines">
+        Choisis ta classe et une doctrine, Prismatique comprise : tu vois ses Supers, ses aspects, ses fragments et ses autres pouvoirs, avec les textes du jeu.
       </PageHeader>
 
       <div className="mb-6 flex flex-col gap-3">
@@ -69,24 +71,32 @@ export function DoctrinesPage() {
 
       {doctrine && (
         <div className="flex flex-col gap-8">
-          <div className="panel flex items-center gap-4 p-5" style={{ borderColor: `${color}66` }}>
-            {doctrine.icon && <img src={doctrine.icon} alt="" className="h-16 w-16" />}
-            <div>
-              <p className="label" style={{ color }}>{element}</p>
-              <h2 className="text-3xl leading-none font-bold">{doctrine.nom}</h2>
-              {doctrine.nomEn !== doctrine.nom && <p className="text-sm text-ink-3" lang="en">{doctrine.nomEn}</p>}
+          <div className="panel flex flex-wrap items-center gap-x-8 gap-y-4 p-5" style={{ borderColor: `${color}66` }}>
+            <div className="flex items-center gap-4">
+              {doctrine.icon && <img src={doctrine.icon} alt="" className="h-16 w-16" />}
+              <div>
+                <h2 className="text-3xl leading-none font-bold" style={{ color }}>{doctrine.nom}</h2>
+                {doctrine.nomEn !== doctrine.nom && <p className="mt-1 text-sm text-ink-3" lang="en">{doctrine.nomEn}</p>}
+              </div>
             </div>
+            <nav aria-label={`Pouvoirs de la doctrine ${doctrine.nom}`} className="min-w-0">
+              <ul className="flex flex-wrap gap-2">
+                {KIND_LABELS.map(({ key, label }) => {
+                  const n = doctrine[key].filter(match).length;
+                  return n > 0 && <li key={key}><a href={`#doc-${key}`} className="chip">{label}<span className="text-ink-3">{n}</span></a></li>;
+                })}
+                {artefact && <li><a href="#doc-artefact" className="chip">Artefact conseillé</a></li>}
+              </ul>
+            </nav>
           </div>
-
-          {!q && advice[0]?.score > 0 && <ArtifactPicks weapon={{ element, type: '' }} advice={advice} doctrineName={doctrine.nom} />}
 
           {KIND_LABELS.map(({ key, label, hint }) => {
             const items = doctrine[key].filter(match);
             if (!items.length) return null;
             return (
-              <section key={key} aria-labelledby={`doc-${key}`}>
+              <section key={key} id={`doc-${key}`} aria-labelledby={`doc-${key}-titre`} className="scroll-mt-20">
                 <div className="mb-3 flex flex-wrap items-baseline gap-x-3">
-                  <h3 id={`doc-${key}`} className="text-2xl font-bold">{label} <span className="text-base font-normal text-ink-3">{items.length}</span></h3>
+                  <h3 id={`doc-${key}-titre`} className="text-2xl font-bold">{label} <span className="text-base font-normal text-ink-3">{items.length}</span></h3>
                   {hint && <p className="text-sm text-ink-3">{hint}</p>}
                 </div>
                 <ul className={`grid gap-3 ${key === 'fragments' ? 'sm:grid-cols-2 xl:grid-cols-3' : 'md:grid-cols-2'}`}>
@@ -95,6 +105,7 @@ export function DoctrinesPage() {
               </section>
             );
           })}
+          {artefact && <div id="doc-artefact" className="scroll-mt-20"><ArtifactPicks weapon={{ element, type: '' }} advice={advice} doctrineName={doctrine.nom} /></div>}
           {q && KIND_LABELS.every(({ key }) => !doctrine[key].some(match)) && <p className="text-ink-3">Rien ne correspond à « {q} » dans cette doctrine.</p>}
         </div>
       )}
@@ -110,8 +121,9 @@ export function PowerCard({ item, color, note }: { item: DoctrineItem; color: st
         <p className="font-display text-lg leading-tight font-bold">{item.nom}</p>
         {item.nomEn !== item.nom && <p className="text-xs text-ink-3" lang="en">{item.nomEn}</p>}
         {item.fragments !== undefined && <p className="mt-0.5 text-xs font-semibold" style={{ color }}>{item.fragments} emplacement{item.fragments > 1 ? 's' : ''} de fragment</p>}
-        <p className="mt-1 text-sm text-ink-2">{item.description}</p>
+        <p className="mt-1 text-sm text-ink-2 first-letter:uppercase">{item.description}</p>
         {note && <p className="mt-1 text-xs text-[#5FD3A6]">{note}</p>}
+        <PowerBuffs nomEn={item.nomEn} />
       </div>
     </div>
   );

@@ -1,0 +1,230 @@
+// Doctrine Abyssale.
+
+# mot:Devour | Dévoration
+soin | Santé rendue à chaque frag | 70 PV | 10 s, relancée de 5 s à chaque frag
+egre | Énergie de grenade par frag | 7,5 / 11,6 / 13,75 / 20 % | selon le rang de l'ennemi
+
+# mot:Invisibility | Invisibilité
+effet | Les ennemis ne te visent plus | 5 s | s'arrête dès que tu attaques
+
+# mot:Void Overshield | Surbouclier abyssal
+soin | Points de vie en plus | 45 PV | 10 s
+rd | Résistance de ce surbouclier | 70 % | soit 150 PV réels contre les combattants
+
+# mot:Void Breach | Brèche abyssale
+ecla | Énergie de classe | +12,5 % |
+
+# mot:Suppress | Suppression
+effet | L'ennemi ne tire plus et perd ses pouvoirs | 10 s |
+champ | Étourdit les Champions surchargés | oui |
+
+# mot:Volatile | Volatile
+dgt | Explosion | 145 | sur 5 m, après 190 dégâts ou à la mort de la cible ; dure 10 s
+
+# mot:Volatile Rounds | Munitions volatiles
+effet | Tes armes abyssales infligent Volatile | oui |
+arme | Dégâts d'arme contre les Champions | +10 % |
+
+# mot:Weaken | Affaiblissement
+deb | Dégâts subis par la cible | +15 % | 6 s ; pour toute l'équipe ; seul l'affaiblissement le plus fort compte
+deb | Sources fortes : Canon tracteur, Fafnir, Heaume de Felwinter, Carquois de Moebius | +30 % | Traquenard : +35 %
+
+# Echo of Cessation
+effet | Un coup de grâce rend Volatiles les ennemis proches | oui | tuer une cible Volatile crée une Brèche abyssale
+
+# Echo of Dilation
+effet | Vitesse accroupi | +100 % | radar amélioré
+stat | Armes et Super | +10 |
+
+# Echo of Domineering
+stat | Armes après une Suppression | +30 | 10 s, toutes les 4 s ; recharge l'arme en main
+stat | Grenade | +10 |
+
+# Echo of Exchange
+egre | Énergie de grenade par frag de mêlée | 7,5 / 11 / 16,25 / 25 % | selon le rang
+stat | Mêlée | +10 |
+
+# Echo of Expulsion
+dgt | Explosion sur frag de compétence abyssale | 160 | sur 7 m
+stat | Super | +10 |
+
+# Echo of Harvest
+effet | Orbe de puissance sur frag d'une cible affaiblie | 2,5 % de Super | et une Brèche abyssale ; toutes les 10 s
+
+# Echo of Instability
+effet | Munitions volatiles sur frag à la grenade | 11,25 s |
+stat | Mêlée | +10 |
+
+# Echo of Leeching
+soin | Un frag de mêlée lance la régénération | oui | toi et tes alliés à moins de 12 m
+stat | Santé | +10 |
+
+# Echo of Obscurity
+effet | Invisibilité sur un coup de grâce | 5 s |
+stat | Classe | +10 |
+
+# Echo of Persistence
+duree | Dévoration et surbouclier abyssal | +50 % | invisibilité : +40 %
+stat | Armes, Santé ou Classe | −10 | Chasseur, Titan, Arcaniste
+
+# Echo of Provision
+emel | Énergie de mêlée par dégât de grenade | +3 ou 8 % | 3 % vortex, dispersion, Mur et Pic abyssaux ; 8 % axions, magnétique, incapacitante, supernova
+stat | Grenade | +10 |
+
+# Echo of Remnants
+duree | Pic et Mur abyssaux | +50 % | Grenade à vortex : +25 %, +55 % surchargée
+
+# Echo of Reprisal
+esup | Super par frag, entouré | 0,3 / 0,65 / 1 / 1,6 / 2,3 % | 3 à 7 ennemis à moins de 8 m
+
+# Echo of Starvation
+effet | Dévoration en ramassant un orbe ou une Brèche abyssale | 5 s |
+stat | Classe | −10 |
+
+# Echo of Undermining
+deb | Affaiblissement par tes grenades abyssales | +15 % de dégâts subis | 6 s
+stat | Grenade | −10 |
+
+# Echo of Vigilance
+soin | Surbouclier abyssal sur un frag en santé critique | 5 s | toutes les 10 s
+
+# On the Prowl
+effet | Fumée affaiblissante sur frag d'une cible prioritaire | 5 m | rend invisible 5 s, toi et tes alliés
+man | Maniement par cible prioritaire éliminée | +15 / 30 / 45 | stabilité et rechargement +10 / 20 / 30
+
+# Stylish Executioner
+effet | Invisibilité sur frag d'une cible affectée par un effet abyssal | 8 s | toutes les 2 s
+melee | Dégâts de mêlée pendant cette invisibilité | +300 % | affaiblit 5 s
+
+# Trapper's Ambush
+capa | Dégâts de la chute | 630 | +50 % avec un bonus abyssal actif ; +65 % à 200 en Classe
+effet | Dévoration sur un frag | 10 s | avec Esquive furtive : invisibilité et affaiblissement à moins de 10 m
+
+# Vanishing Step
+effet | Invisibilité en esquivant | 5 s |
+
+# Bastion
+soin | Surbouclier abyssal en posant une Barricade ou au Super | 45 PV | toi et tes alliés à moins de 15 m ; +11 PV par seconde derrière la Barricade
+
+# Controlled Demolition
+effet | Tes dégâts abyssaux de compétence infligent Volatile | oui |
+soin | Santé rendue par explosion Volatile | 90 PV | toi et tes alliés à moins de 40 m
+
+# Offensive Bulwark
+melee | Dégâts de mêlée sous surbouclier abyssal | +160 % | aussi dans un Rempart d'aurore ; portée 5,5 m
+eall | Énergie de grenade et de mêlée par frag sous surbouclier | +9 % |
+soin | Surbouclier abyssal par frag de mêlée | 10 PV |
+
+# Unbreakable
+grenade | Dégâts de la décharge | de 430 à 1 584 | selon les dégâts bloqués
+soin | Surbouclier abyssal en tenant le bouclier | 10 PV par seconde | coûte 7,5 % de grenade par seconde
+effet | Dévoration sur un frag avec la décharge | 10 s |
+rech | Recharge de base de la grenade | 152 s |
+
+# Chaos Accelerant
+egre | Charge de grenade | +1 |
+grenade | Dégâts des grenades surchargées à axions et à dispersion | +25 % | vortex : rayon +70 %, durée +7,5 %
+grenade | Supernova (magnétique, Pic, Mur, incapacitante) | 3 525 | 9 traits de 375 et l'onde de choc ; rend Volatile
+
+# Child of the Old Gods
+deb | Affaiblissement et Suppression par l'Âme abyssale | +15 % de dégâts subis | 9 s, sur 10 m ; 41 dégâts toutes les 0,7 s
+ecla | Énergie de classe par ennemi tué dans son champ | 10 / 15 / 20 / 50 % | selon le rang
+egre | Énergie de grenade et de mêlée (Faille curative) | +4 % toutes les 1,4 s | Faille renforçante : 25 PV toutes les 1,4 s
+
+# Phantom Surge
+dgt | Dégâts | 595 | +100 % sur une cible affectée par un effet abyssal ; portée 12 m
+emel | Énergie de mêlée sur un frag de cette cible | +60 % | et 45 PV de surbouclier
+rech | Recharge de base | 130,7 s |
+
+# Snare Bomb
+dgt | Dégâts | 33 + 120 | affaiblit 8 s ; rend les alliés invisibles à moins de 6 m
+rech | Recharge de base | 130,7 s |
+
+# Shield Bash
+dgt | Dégâts | 1 073 + 391 | supprime autour de la cible ; un frag donne 45 PV de surbouclier
+rech | Recharge de base | 131,7 s |
+
+# Shield Throw
+dgt | Dégâts | 400 par rebond | 4 rebonds ; 15 PV de surbouclier par coup
+rech | Recharge de base | 131,7 s |
+
+# Pocket Singularity
+dgt | Dégâts | 527 | rend Volatile ; 2 charges
+rech | Recharge de base | 131,7 s |
+
+# Axion Bolt
+dgt | Dégâts | 575 par trait | 2 cibles, 4 surchargée
+rech | Recharge de base | 219,5 s |
+
+# Magnetic Grenade
+dgt | Dégâts | 2 × 472 | sur 5 m
+rech | Recharge de base | 151,5 s |
+
+# Scatter Grenade
+dgt | Dégâts | 1 480 | avec les 8 projectiles
+rech | Recharge de base | 151,5 s |
+
+# Suppressor Grenade
+dgt | Dégâts | 863 | supprime 10 s, sur 9 m
+rech | Recharge de base | 175,6 s |
+
+# Void Spike
+dgt | Dégâts | 1 280 | 16 battements de 80
+rech | Recharge de base | 175,6 s |
+
+# Void Wall
+dgt | Dégâts | 173 puis 2 160 | 18 battements de 120
+rech | Recharge de base | 175,6 s |
+
+# Vortex Grenade
+dgt | Dégâts | 195 puis 990 | 1 380 surchargée
+rech | Recharge de base | 219,5 s |
+
+# Spectral Blades
+dgt | Coup léger / lourd | 1 107 / 1 620 | 23,5 s ; le coup lourd affaiblit et rend invisible
+rech | Recharge de base | 556 s |
+
+# Shadowshot: Deadfall
+dgt | Dégâts | 2 583 | attache les ennemis à moins de 12,5 m
+deb | Dégâts subis par les ennemis attachés | +35 % | 30 s ; la moitié des dégâts se partage entre eux
+rech | Recharge de base | 455 s |
+
+# Shadowshot: Moebius Quiver
+dgt | Dégâts par flèche | 1 076 | 2 × 3 flèches ; jusqu'à +127 % selon les dégâts infligés
+deb | Dégâts subis par les ennemis attachés | +30 % | plus Suppression et Volatile
+rech | Recharge de base | 500 s |
+
+# Sentinel Shield
+dgt | Coups | 797 à 1 516 | lancer : 723 ; 17 s
+arme:emp | Dégâts des alliés derrière le bouclier | +25 % | à moins de 5 m ; surbouclier de 45 PV et armes rechargées
+rech | Recharge de base | 556 s |
+
+# Twilight Arsenal
+dgt | Dégâts par hache | 1 250 + 1 750 | 3 haches, affaiblissent ; à ramasser ensuite (581 par coup)
+rech | Recharge de base | 500 s |
+
+# Ward of Dawn
+arme:emp | Dégâts d'arme dans la bulle | +25 % | 30 s, 40 s à 200 en Super
+melee | Tes dégâts de mêlée dans la bulle | +50 % |
+rd | Résistance aux dégâts dans la bulle | 40 % | et 15 PV de surbouclier par seconde
+rech | Recharge de base | 455 s |
+
+# Nova Bomb: Cataclysm
+dgt | Dégâts | 3 241 + 6 × 649 | sur 12 m
+rech | Recharge de base | 500 s |
+
+# Nova Bomb: Vortex
+dgt | Dégâts | 3 021, puis 52 toutes les 0,13 s | 10 s
+rech | Recharge de base | 500 s |
+
+# Nova Warp
+dgt | Dégâts | 964 | jusqu'à +120 % en chargeant ; rend Volatile, 24,5 s
+rech | Recharge de base | 556 s |
+
+# Feed the Void
+soin | Santé rendue par frag sous Dévoration améliorée | 140 PV | 10 s ; tout frag de compétence abyssale la déclenche
+egre | Énergie de grenade par frag | 15 / 23,2 / 27,5 / 40 % | le double de Dévoration normale
+
+# Soul Siphon
+melee | Dégâts par ennemi | environ 1 320 | 4 ennemis à moins de 20 m, 3,2 s ; après une mêlée chargée réussie
+soin | Surbouclier abyssal par ennemi | +15 PV | 15 s

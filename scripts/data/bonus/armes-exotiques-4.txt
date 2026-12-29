@@ -1,0 +1,112 @@
+// Suite de armes-exotiques-3.txt.
+
+# Graviton Lance
+dgt | Explosion abyssale sur frag | 470 | sur 6 m ; plus 2 orbes traqueurs de 51
+arme | Dégâts de la 2e balle de chaque rafale | +35,3 % | sans perte avec la distance
+
+# Graviton Spike
+dgt | Surcharge cryo-électrique : éclair | 502 | par tir de précision ou frag
+dgt | Surcharge stasique : explosion | 126 | et 2 cristaux de stase
+effet | Surcharge du mode opposé | 3 | frags et tirs de précision cumulés en 7 s ; consommée d'un tiers par tir de précision
+arme:cata | Dégâts de l'arme (Alignement temporel) | +20 % | 15,5 s, en déclenchant les deux surcharges
+
+# Hard Light
+arme | Dégâts des balles qui ont ricoché | +100 % | 2 rebonds max
+arme | Dégâts de l'arme | +30 % | 11 s, en infligeant ou recevant un effet du même élément
+
+# Heirloom
+dgt | Carreau chargé au maximum | 1 216 + 1 032 | sur 9,5 m ; 1,8 s de charge
+dgt | Carreau sans charge | 406 + 539 | sur 4 m
+effet:cata | Blessures solaires par niveau de charge | 20 | 60 au maximum
+arme:cata | Dégâts contre une cible sous Blessures solaires | +10 % |
+
+# Hierarchy of Needs
+effet | Anneau de guidage | 20 s | 3 tirs de précision ou frags, puis tir au jugé corde tendue
+dgt | Projectiles traqueurs par flèche dans l'anneau | 3 × 193 | 15 Blessures solaires chacun ; les autres arcs principaux : 2 × 138
+man:cata | Temps de tension de l'arc | ÷2 | 5 s ; rechargement +70
+
+# Ice Breaker
+mun | Munitions générées par tes autres frags | +0,5 / 2 / 3 | mineur / majeur / mini-boss et plus
+dgt | Explosion solaire sur frag au corps | 453 | sur 7 m ; aussi en brisant un cristal de stase
+effet | Embrasement | oui | sur un frag de précision ou en brisant une cible gelée
+dgt | Dégâts par balle | 789 (×3,5 en précision) | munitions spéciales, sans réserve
+mun:cata | Munition gagnée sur une cible ralentie ou gelée | +1 | un tir sur deux
+
+# Jötunn
+dgt | Projectile traqueur | 1 184 + 269 | sur 7 m
+dgt | Sol brûlant | 46 toutes les 0,25 s | 7 fois
+
+# Le Monarque
+dgt | Poison | 420 | en 1,35 s ; à 5 m autour de la cible sur un tir de précision, corde tendue
+
+# Lodestar
+arme | Dégâts contre une cible affectée par un effet cryo-électrique, en visant | +30 % |
+dgt | Explosion aveuglante sur frag | 100 | sur 8 m, si la cible subissait un effet cryo-électrique
+effet | Alignement cryo-électrique : inflige Secousse au jugé | 7 s | 20 s en visant ; charge de 1 à 3 % par tir
+man:cata | Rechargement sous Amplificateur | +50 |
+
+# Lord of Wolves
+arme | Dégâts au jugé | 204 par balle | 147 en visant ; rafales de 5
+effet:cata | Blessures solaires au jugé | 10 | 30 à 8 m sur un frag en visant
+man:cata | Rechargement | +60 | stabilité +20
+
+# Lorentz Driver
+arme | Dégâts de l'arme | +50 % | 30 s, après 3 relevés de télémétrie ; rechargement +35, maniement +30
+mun | Munitions | +1 par relevé, +6 au troisième |
+dgt | Implosion sur frag de précision | 341 | sur 9,5 m
+
+# Merciless
+arme | Dégâts de l'arme | +50 % | 5 s, en rechargeant dans les 5 s après un frag
+arme | Temps de charge | jusqu'à ÷5 | 15 impacts (3 rafales) ; dégâts −11,9 % au maximum
+man:cata | Portée et stabilité | +40 |
+
+# Polaris Lance
+dgt | Balle explosive tous les 4 tirs de précision | 215 | sur 4 m ; 40 Blessures solaires
+mun | Balle rendue par tir de précision | 1 |
+
+# Prometheus Lens
+dgt | Champ brûlant | 19 toutes les 0,1 s | s'étend jusqu'à 1 m en 4 s
+effet | Blessures solaires | 20 | tous les 20 impacts
+mun | Munitions rendues par frag | 75 |
+
+# Red Death Reformed
+soin | Soin ×2 sur frag | oui | Soin ×1 aux alliés en rechargeant dans les 3,5 s
+arme | Dégâts quand ton bouclier est entamé | +10 / 20 / 40 % | sous 99 %, sous 50 %, à zéro
+man | Rechargement après un frag | +100 | 5 s
+soin:cata | Restauration ×2 tous les 3 frags | 4 s | Soin ×2 aux alliés
+
+# Riskrunner
+rd | Résistance aux dégâts cryo-électriques | 50 % | 6 s après en avoir subi ; +3 s par frag
+arme | Dégâts de l'arme | +10 % | même durée ; maniement +100
+dgt | Éclairs en chaîne | 21 puis 28 | jusqu'à 4 ennemis à moins de 8 m
+mun | Chance de remplir le chargeur en tirant | 33 % |
+
+# Ruinous Effigy
+dgt | Sphère, attaque lourde | 1 350 | supprime à moins de 5 m
+dgt | Sphère, attaque légère | 270 | consomme 1 munition sur 30
+rd | Résistance en bloquant avec la sphère | 80 % | absorbe 28 dégâts et rend 5 PV par ennemi toutes les 0,3 s
+arme:cata | Dégâts de l'arme | +30 % | 7 s après un frag à la sphère
+
+# Skyburner's Oath
+effet | Blessures solaires par balle au jugé | 5 | sur 3,5 m
+arme | Dégâts contre les Cabals | +11 % | traverse les boucliers des Phalanges
+
+# Slayer's Fang
+arme | Dégâts de précision | +15 % | 7 s après un frag ou une Brèche abyssale ; rechargement +50
+deb | Affaiblissement par les sous-munitions | +15 % de dégâts subis | même durée
+dgt | Dégâts par tir | 638 (×1,75 en précision) + 7 × 99 | les sous-munitions rebondissent 3 fois
+arme | Dégâts contre les Déchus et les Infâmes | +10 % |
+
+# Still Hunt
+super | Pistolet d'or intégré, 3 tirs de précision sur un boss | 5 820 | +45 % au 2e tir, +90 % au 3e ; ne compte pas comme un Super
+effet | Charge du Pistolet d'or | 16,7 % par tir de précision | 8,34 % par orbe de puissance
+effet | Avec le Rôdeur nocturne | 1 seul tir, bien plus puissant |
+
+# Sunshot
+dgt | Explosion sur chaque frag | 432 | sur 5 m ; 10 Blessures solaires
+dgt | Dégâts par balle | 71 (×2,68 en précision) + 83 | balles explosives
+man:cata | Portée et stabilité | +30 et +20 |
+
+# Symmetry
+arme | Dégâts du mode traqueur | +30 % par cumul, +450 % à 15 | un cumul par tir de précision ou frag ; 20 cumuls avec le catalyseur
+effet | Charge éclair par traqueur qui touche | +2 | +3 à partir de 10 cumuls

@@ -1,0 +1,244 @@
+// Attributs d'armes légendaires, valeurs de la version de base (la version améliorée fait un peu mieux). « # nom anglais ».
+
+# Accelerated Heatsink
+man | Efficacité de refroidissement | +25 | dégâts −2 %
+
+# Adagio
+arme | Dégâts de l'arme sur un frag | +30 % | 7 s ; cadence plus lente, portée +10
+
+# Adaptive Munitions
+arme | Dégâts contre les boucliers d'un autre élément et les Bloqueurs | jusqu'à +50 % | 2 à 5 touches selon l'arme
+
+# Adhesive Ordnance
+dgt | Bombe collante après avoir ramassé une brique | 766 à 1 044 | selon l'arme ; épuise à 6 m
+
+# Adrenaline Junkie
+arme | Dégâts de l'arme par frag à l'arme ou à la grenade | +6,7 à 33,3 % | 5 cumuls, 4,5 s ; un frag à la grenade donne tout
+
+# Aggregate Charge
+arme | Dégâts de l'arme selon le nombre d'effets sur la cible | +10 / 20 / 30 % | 3 effets différents
+
+# Air Assault
+man | Efficacité aérienne par frag | +30 | 2 cumuls, 5 s
+
+# Air Trigger
+man | Rechargement en l'air | +50 | production de munitions +20
+
+# All-Star
+arme | Dégâts de l'arme en ramassant une brique | +35 % | 6 s, 8 s pour une brique lourde ; recharge le chargeur
+
+# Alloy Magazine
+man | Rechargement quand le chargeur est bas | jusqu'à 20 % plus rapide |
+
+# Ambitious Assassin
+mun | Chargeur en plus par frag avant de recharger | +20 % (principale), +10 % (spéciale, lourde) | 150 % max
+
+# Ancillary Ordinance
+dgt | Micromissile sur un frag | 383 (principale), 435 (fusil à pompe) | 1 charge par frag d'une cible affectée, 4 max
+
+# Archer's Gambit
+man | Tension de l'arc après un tir de précision à la hanche | −60 % | 4 s
+
+# Archer's Tempo
+man | Tension de l'arc après un tir de précision | −25 % | 3 s
+
+# Assassin's Blade
+arme | Dégâts d'épée sur un frag | +15 % | 5 s ; vitesse de déplacement +50 %
+
+# Attrition Orbs
+effet | Orbe de puissance en touchant | 0,88 % de Super | après 55 % du chargeur
+
+# Auto-Loading Holster
+effet | Recharge l'arme rangée | 3,5 s |
+
+# Backup Plan
+man | Temps de charge en sortant l'arme | −30 % | 2 s ; dégâts −20 %, maniement +100
+
+# Bait and Switch
+arme | Dégâts de l'arme après avoir touché avec tes 3 armes | +30 % | 10 s
+
+# Barrel Constrictor
+man | Dispersion sur un frag | −20 % | 7,5 s
+
+# Beacon Rounds
+man | Projectiles plus traqueurs par frag | 4 cumuls | 6 s ; rechargement +15
+
+# Bewildering Burst
+effet | Le tir suivant désoriente | 3,5 s | sur 9 m, après un frag et un rechargement
+
+# Binary Orbit
+arme | Dégâts de l'arme après un frag de l'alignement opposé | +25 % | 8,5 s ; Lumière contre cinétique et Ténèbres
+
+# Bipod
+mun | Chargeur et réserve de roquettes | +1 et +5 | dégâts −25 %
+
+# Blast Distributor
+stat | Grenade par dégât explosif | +10 par cumul, +50 max | 5 s
+
+# Blunt Execution Rounds
+arme | Dégâts de la rafale suivant un coup de mêlée | +500 % | dans les 10 s
+
+# Bolt Scavenger
+man | Maniement et rechargement en ramassant un carreau | +30 | 4 s
+
+# Bottomless Grief
+effet | Recharge le chargeur par frag, dernier Gardien debout | oui |
+
+# Box Breathing
+arme | Dégâts sur le point faible après 1,5 s de visée | +40 % | +30 % pour les snipers lourds et glaives
+
+# Built To Blast
+man | Stabilité sous Armure de givre, surbouclier ou Maille tissée | +30 |
+
+# Burning Ambition
+effet | Blessures solaires par touches rapides | 10, 20 pour une arme spéciale ou lourde | après 55 % du chargeur
+
+# Butterfly
+dgt | Explosion sur un frag après 1,5 s de visée | 453 à 836 | selon l'arme, sur 6,5 m
+
+# Cascade Point
+man | Cadence après des tirs de précision ou un frag avec une autre arme | +40 % | 2,5 s
+
+# Celerity
+man | Maniement et rechargement | +20 | +100 quand tu es le dernier Gardien debout
+
+# Chain Reaction
+dgt | Explosion sur un frag | de 158 à 543 | selon l'arme
+
+# Chaos Reshaped
+arme | Dégâts de l'arme en combat continu | +20 puis 35 % | après 12 s puis 24 s ; soigne au 2e palier
+
+# Chill Clip
+effet | Ralentissement par tir, chargeur au moins à moitié plein | 60 | sur 6 m ; 2 tirs gèlent
+
+# Circle of Life
+arme | Dégâts de l'arme de soutien après avoir soigné | +25 % | 10 s
+
+# Close to Melee
+melee | Dégâts de mêlée au glaive après un frag au projectile | +60 % | 10 s
+
+# Closing Time
+man | Portée et maniement quand le chargeur se vide | jusqu'à +20 et +50 |
+
+# Clown Cartridge
+mun | Chargeur en plus à chaque rechargement | +10 à 50 % | au hasard, 30 % en moyenne
+
+# Cluster Bomb
+dgt | Bombes à l'impact | 8 × 150 |
+
+# Cold Steel
+effet | Ralentissement par coup d'épée chargé | 40, lourd 60 |
+
+# Collective Action
+arme | Dégâts de l'arme en ramassant un élément | +30 % | 4 à 8 s, 16 s max
+
+# Collective Demolition
+egre | Énergie de grenade en blessant après avoir ramassé un élément | environ 10 % par seconde | 4 à 8 s, 16 s max
+
+# Collective Pugilism
+emel | Énergie de mêlée en blessant après avoir ramassé un élément | environ 10 % par seconde | 4 à 8 s, 16 s max
+
+# Compulsive Reloader
+man | Rechargement au-dessus de la moitié du chargeur | +50 |
+
+# Controlled Burst
+arme | Dégâts de l'arme quand toute la rafale touche | +20 % | 2 s ; charge 10 % plus rapide
+
+# Cooling Baubles
+man | Chaleur dissipée par ramassable ou orbe | environ −33 % |
+
+# Cornered
+man | Temps de charge ou de tension près de 2 ennemis | −15 % |
+
+# Counterattack
+arme | Dégâts d'épée après une parade | +50 % | 2 s
+
+# Crystalline Corpsebloom
+effet | Cristal de stase par frags rapides | oui | dans les 4 s
+
+# Danger Zone
+effet | Rayon d'explosion près de 3 ennemis | +30 % |
+
+# Deconstruct
+arme | Dégâts contre structures et véhicules | +40 % | 5 s ; rend 10 % du chargeur en touchant
+
+# Delicate Tuning
+man | Portée et maniement à froid | +20 et +50 | rien au-dessus de 50 % de chaleur
+
+# Demolitionist
+egre | Énergie de grenade par frag | +9 % | 18 % pour fusil à fusion, à pompe, sniper et glaive ; la grenade recharge l'arme
+
+# Demoralize
+deb | Affaiblissement sur frag de précision | +15 % de dégâts subis | sur 7 m
+
+# Desperado
+man | Cadence en rechargeant après un frag de précision | +43 % | 6 s
+
+# Desperate Measures
+arme | Dégâts de l'arme par frag à l'arme, puis à la grenade ou à la mêlée | +10 / 20 / 30 % | 7 s
+
+# Destabilizing Rounds
+effet | Volatile autour de la cible éliminée | 7 m | puis munitions volatiles 3 s
+
+# Detonator Beam
+dgt | Explosion après 25 touches | 250 | sur 8 m
+
+# Dimensional Shift
+soin | Surbouclier abyssal par frag après une Brèche abyssale | 23 PV | 5 s
+
+# Discord
+man | Visée et précision en changeant d'arme après un frag | −25 % de temps de visée | 7 s ; un frag rend des munitions
+
+# Disorienting Grenades
+effet | Désoriente | 4,5 s | sur 6 m ; dégâts −25 %
+
+# Disruption Break
+deb | Dégâts cinétiques sur une cible dont tu brises le bouclier | +50 % | 5 s ; se cumule avec tout
+
+# Dragonfly
+dgt | Explosion sur frag de précision | 332 / 433 / 397 | principale, spéciale, lourde ; sur 8 m
+
+# Drop Mag
+man | Rechargement | +30 | taille du chargeur −20
+
+# Dual Loader
+man | Cartouches par geste de rechargement | +1 |
+
+# Duelist's Trance
+man | Vitesse de charge et garde sur un frag à l'épée | +60 |
+
+# Dynamic Sway Reduction
+man | Précision en tir continu | jusqu'à +100 % | après 10 tirs ; stabilité +10
+
+# Eager Edge
+effet | Allonge du premier coup d'épée | +80 % | dans les 3 s
+
+# Eddy Current
+man | Maniement et rechargement en sprintant | +20 | +60 sous Amplificateur
+
+# Elemental Capacitor
+man | Bonus selon l'élément du Super | +20 à 50 | Solaire : rechargement ; Cryo-électrique : maniement ; Abyssal : stabilité
+
+# Elemental Honing
+arme | Dégâts de l'arme par élément différent utilisé | jusqu'à +35 %, arme cinétique +40 % | 5 éléments ; 20 à 30 % avec 3
+
+# En Garde
+arme | Dégâts d'épée en la sortant | +30 % | 1 s
+
+# Encore
+man | Portée et stabilité par frag | +5 et +8 par cumul | 4 cumuls, 7 s
+
+# Energy Transfer
+ecla | Énergie de classe par dégât bloqué | +1 % |
+
+# Enlightened Action
+man | Maniement et rechargement en touchant | jusqu'à +50 | 12 cumuls, 2 s
+
+# Ensemble
+man | Maniement et rechargement près d'un allié | +50 |
+
+# Envious Arsenal
+effet | Recharge l'arme après avoir blessé avec les deux autres | 100 % |
+
+# Envious Assassin
+mun | Chargeur en plus par frag avec une autre arme | +10 % (principale), +20 % (spéciale, lourde) | 200 % max

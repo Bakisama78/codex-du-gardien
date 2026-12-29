@@ -1,0 +1,500 @@
+// Fiches des builds Arcaniste : Abyssal, Cryo-électrique, Filobscur, Prismatique, Solaire, Stase.
+// Format : voir scripts/builds-data.mjs.
+
+# 46 | Wave Spitta Go Boom
+act: nuit-noire grand-maitre quotidien raid
+niv: normal grand-maitre
+p: Build Battle d'Aztecross ; l'auteur prévient que les dégâts de boss ne sont pas son point fort
+foc: arme
+st: Armes 200 (objectif de l'auteur) ; Super 100 (objectif de l'auteur) ; Grenade 100 ({Vortex Grenade} et Dévoration)
+> {Wavesplitter} alimenté par des orbes, {Mantle of Battle Harmony} qui remplit le Super avec les armes abyssales, {4p:Eutechnology} qui fait tout exploser.
+- Affaiblis : la {Healing Rift} appelle une âme abyssale ({Child of the Old Gods}) qui affaiblit et supprime.
+- Tue au rayon : orbes ({~Harvest}), Brèches abyssales ({2p:Eutechnology}) et explosions ({4p:Eutechnology}).
+- Super chargé, {Mantle of Battle Harmony} donne la surcharge d'arme maximale : garde-le chargé pour nettoyer.
+- Lance {Nova Bomb: Vortex} seulement sur une cible qui le mérite, tu gagnes alors dix secondes de surcharge en plus.
+! Le catalyseur de {Wavesplitter} est nécessaire, d'après l'auteur. Pour les boss, prends une arme cinétique ou lourde faite pour ça.
+= arme: {Wavesplitter} 68,7 ; {Mantle of Battle Harmony} 25 ; {Child of the Old Gods} 15 ; @
+
+# 256 | Grenades surchargées, recharge éclair
+act: grand-maitre solo nuit-noire
+niv: maitrise grand-maitre
+p: Nuit noire Grand-maître en solo, 50 points sous l'activité
+foc: grenade
+st: Grenade 200 (dégâts, et énergie rendue plus forte) ; Super 100 ({Nova Bomb: Cataclysm}) ; Classe 70 (faille et orbes)
+> {Contraverse Hold} rend une énorme partie de la grenade quand une grenade surchargée touche. {Chaos Accelerant} en donne deux et les renforce.
+- Tiens le bouton de grenade pour surcharger la {Scatter Grenade} : tu es protégé pendant la charge.
+- Touche le plus d'ennemis possible : la régénération s'emballe pendant près de deux secondes.
+- Chaque frag lance Dévoration ({Feed the Void}) : santé et énergie de grenade.
+- {Anarchy} occupe les Champions pendant que tu recharges.
+! Une grenade qui ne touche rien casse la boucle : vise court plutôt que loin.
+= grenade: {Chaos Accelerant} 25 ; {Contraverse Hold} 15 ; @
+
+# 78 | Une nuée de sous-munitions
+act: conquetes solo grand-maitre
+niv: maitrise grand-maitre
+p: Conquête Grand-maître ZME indocile, en solo
+foc: grenade
+st: Grenade 200 (dégâts et recharge) ; Classe 70 (la faille rend de la grenade) ; Santé 50 (Dévoration fait le reste)
+> {Nothing Manacles} donne une charge de plus et des sous-munitions qui poursuivent leurs cibles. Avec {Chaos Accelerant}, la salle se vide en deux lancers.
+- Lance une {Scatter Grenade} surchargée sur le groupe : elle affaiblit ({~Undermining}) et tue.
+- Chaque frag relance Dévoration et rend de la grenade.
+- Un frag à la grenade donne des munitions volatiles ({~Instability}) : finis au {High Tyrant}.
+- {Truth} pour les Champions affaiblis.
+! Peu de contrôle : en cas de Champion surchargé, prévois une arme adaptée.
+= grenade: {Chaos Accelerant} 25 ; {~Undermining} 15 ; @
+
+# 459 | Le rayon qui nourrit l'équipe
+act: raid grand-maitre nuit-noire
+niv: normal grand-maitre
+p: Présenté par l'auteur comme son meilleur build Abyssal d'Arcaniste
+foc: arme
+st: Grenade 150 (Dévoration, affaiblissement et orbes) ; Armes 125 ({Wavesplitter}) ; Classe 100 (âme abyssale à chaque faille)
+> {Cenotaph Mask} remplit tout seul ton {Wavesplitter} et marque les cibles solides : quand un allié achève la cible, il gagne des munitions lourdes et toi des spéciales.
+- Touche la cible solide de cinq tirs de rayon : elle est marquée.
+- Affaiblis-la avec la faille ({Child of the Old Gods}) ou la grenade ({~Undermining}).
+- Laisse un allié porter le coup final : munitions pour tout le monde.
+- Les orbes gardent le rayon au maximum et remplissent tes grenades ({mod:Innervation}, {mod:Absolution}).
+! Presque sans intérêt en solo : la marque demande un allié pour finir la cible.
+= arme: {Wavesplitter} 68,7 ; {Child of the Old Gods} 15 ; @
+
+# 224 | Le péché de Nezarec
+act: grand-maitre nuit-noire quotidien
+niv: normal grand-maitre
+p: Présenté par l'auteur en contenu difficile
+foc: melee
+st: Mêlée 200 ({Pocket Singularity} et {Soul Siphon}) ; Super 100 ({Nova Bomb: Cataclysm}) ; Classe 100 (âme abyssale)
+> Chaque frag abyssal accélère toutes tes compétences avec {Nezarec's Sin}. {Turncoat} tue vite, {Soul Siphon} prend le relais au contact.
+- Charge {Turncoat} en précision, libère-la sur le groupe : la régénération s'emballe.
+- Touche avec {Pocket Singularity} : {Soul Siphon} frappe quatre ennemis, donne un surbouclier et supprime.
+- Les cibles affaiblies laissent orbes et Brèches ({~Harvest}, {~Starvation}) : Dévoration permanente.
+- Pose la faille pour envoyer l'âme abyssale sur le Champion.
+! {Soul Siphon} demande d'être à moins de vingt mètres et de rester en place : place-toi d'abord.
+= melee: {~Undermining} 15 ; @
+
+# 142 | Le guerrier d'hiver et ses lames
+act: nuit-noire quotidien grand-maitre
+niv: normal maitrise
+p: Présenté par l'auteur en contenu courant et difficile
+foc: melee
+st: Mêlée 200 (les lames de {Cull's Shadow} en profitent) ; Super 70 ({Nova Bomb: Cataclysm}) ; Grenade 70 (affaiblissement)
+> {Winter's Guile} monte jusqu'à quadrupler tes dégâts de mêlée, et les lames de {Cull's Shadow} comptent comme de la mêlée. Dix frags, et plus rien ne tient debout.
+- Commence par les mineurs : chaque frag de mêlée ajoute un cumul, un coup de grâce en ajoute trois.
+- À dix cumuls, la mêlée revient tout de suite et le coup suivant est encore plus fort.
+- Corromps un ennemi avec les lames : elles frappent plus fort et le cristal qui reste explose.
+- Dévoration te garde en vie ({Feed the Void}, {4p:Nezarec's Nightmare}).
+! Chaque cumul dure moins de cinq secondes. Prévois ton chemin d'un ennemi à l'autre.
+= melee: {Winter's Guile} 300 ; {Cull's Shadow} 50 ; {~Undermining} 15 ; @
+
+# 246 | Rayon après rayon, par Aztecross
+act: quotidien nuit-noire raid
+niv: normal maitrise
+p: Vidéo d'Aztecross : « le build le plus amusant pour enchaîner les Super »
+foc: super
+st: Super 200 (dégâts et énergie reçue à chaque frag) ; Grenade 100 ({Pulse Grenade} inflige Secousse) ; Armes 70 ({Anarchy})
+> {Geomag Stabilizers} prolonge l'{Chaos Reach} tant que tu touches, et chaque Piste ionique rend du Super. Les frags créent les Pistes, les Pistes recréent le Super.
+- Lance la {Pulse Grenade} : Secousse sur tout le groupe ({~Shock}), donc des Pistes ({4p:Luminopotent}).
+- Ramasse les Pistes : elles viennent aussi d'{Electrostatic Mind}.
+- Sprinte avec cinq Charges éclair : elles montent toutes seules jusqu'à dix.
+- Super au milieu d'une ligne d'ennemis, coupe-le tôt si tout est mort : une partie est rendue.
+! Tu es immobile pendant le rayon. En Grand-maître, tire depuis un couvert.
+= super: {Geomag Stabilizers} 120 ; @
+
+# 366 | La Transe qui s'emballe
+act: grand-maitre nuit-noire
+niv: expert grand-maitre
+p: Nuit noire Grand-maître (Le Trafiquant d'armes), 50 points sous l'activité
+foc: super
+st: Grenade 200 (impulsions et Pistes ioniques) ; Super 125 ({Stormtrance}) ; Classe 100 (faille, {Arc Soul} et orbes)
+> {Stormdancer's Brace} triple les dégâts de la {Stormtrance} à trente cumuls et rend une partie du Super. {Microcosm} profite ensuite du Super lancé.
+- Pose la faille : {Arc Soul} te suit et tire toute seule.
+- Grenade sur le groupe, puis {Ionic Sentry} : aveuglement et Charges éclair.
+- Lance la {Stormtrance} au milieu d'une vague dense : chaque frag augmente la suite.
+- À la sortie, {Microcosm} est rechargé et frappe plus fort pendant vingt secondes.
+! Les cumuls demandent des petits ennemis : ne lance pas ce Super sur un boss seul.
+= super: {Stormdancer's Brace} 200 ; @
+
+# 80 | Foudre en Ultime, sans allié
+act: conquetes solo grand-maitre
+niv: maitrise ultime
+p: Contenu Ultime terminé en solo
+foc: grenade
+st: Grenade 200 (impulsions, Pistes et orbes) ; Super 100 ({Stormtrance}) ; Mêlée 70 ({Chain Lightning})
+> {Riskrunner} divise par deux les dégâts cryo-électriques reçus : face à une menace électrique, c'est la meilleure arme du jeu. {Stormdancer's Brace} fait le reste.
+- Encaisse un tir électrique : {Riskrunner} s'active et enchaîne ses éclairs.
+- {Pulse Grenade} : Secousse, Pistes ioniques, énergie rendue aux grenades par les frags.
+- {Ionic Sentry} aveugle la zone et stoppe les Champions implacables.
+- Garde {Stormtrance} pour les vagues les plus denses.
+! Sans menace cryo-électrique, {Riskrunner} perd presque tout son intérêt : change d'arme.
+= grenade: @
+
+# 419 | Ruine de la Guerrière, un seul équipement
+act: donjon solo boss
+niv: normal maitrise
+p: Ruine de la Guerrière terminée en solo sans mourir, avec un seul équipement
+foc: super
+st: Super 200 (dégâts de l'{Chaos Reach}) ; Classe 125 (soins à chaque faille) ; Grenade 70 ({Flashbang Grenade} : tout le groupe est aveuglé)
+> {Fafnir} affaiblit fortement la cible pendant quelques secondes. {Geomag Stabilizers} prolonge l'{Chaos Reach} pour en profiter jusqu'au bout.
+- En salle, ouvre avec {Flashbang Grenade} et {Ionic Sentry} : plus personne ne tire.
+- Sur le boss, active la Nova quantique de {Fafnir} et touche.
+- Lance l'{Chaos Reach} aussitôt : l'affaiblissement vaut aussi pour lui.
+- Ramasse les Pistes ioniques pour préparer la phase suivante.
+! L'affaiblissement dure cinq secondes par tir : relance-le juste avant ton Super.
+= super: {Geomag Stabilizers} 120 ; {Fafnir} 30 ; @
+
+# 434 | Un tir, une explosion
+act: nuit-noire quotidien
+niv: avance expert
+p: Contenu à 30 points sous l'activité, d'après l'auteur
+foc: arme
+st: Armes 200 ({New Land Beyond} et ses munitions spéciales) ; Classe 100 ({Arc Soul}) ; Grenade 70 (aveugler)
+> {Chromatic Fire} fait exploser chaque ennemi tué à l'arme cinétique, et l'explosion aveugle avec un Super cryo-électrique. {New Land Beyond} tue en un tir.
+- Vise la tête : l'arme gagne en puissance à chaque précision et garde ses cumuls.
+- Chaque frag explose et aveugle les voisins : les suivants sont immobiles.
+- {Flashbang Grenade} et {Ionic Sentry} couvrent les angles.
+- Les briques spéciales arrivent plus vite avec la stat Armes au-dessus de 100.
+! L'explosion part de la cible tuée : vise toujours l'ennemi au centre du groupe.
+= arme: {New Land Beyond} 70 ; @
+
+# 203 | Toutes les Brindilles sur le boss
+act: boss raid donjon
+niv: normal maitrise
+p: Démonstration de dégâts sur un boss
+foc: super
+st: Grenade 200 (Brindilles et énergie) ; Super 125 ({Needlestorm}) ; Armes 70 ({Euphony})
+> Chaque Brindille qui touche augmente les dégâts d'{Euphony}. {Apotheosis Veil} rend toutes les compétences au lancement du Super : les Brindilles repartent aussitôt.
+- Accroche cinq Brindilles avec {Weavewalk} ou {Weaver's Call}.
+- Lance-les sur le boss avec la faille, puis tire {Euphony} : elle monte à vingt-cinq cumuls.
+- {Needlestorm} : dégâts, Brindilles et compétences entièrement rendues.
+- Recommence : grenade, mêlée, faille, puis {Euphony}.
+! {Weavewalk} consomme la mêlée et empêche d'attaquer : sers-toi-en pour charger, pas pour fuir.
+= arme: {Euphony} 50 ; @
+= Brindilles: {~Evolution} 33
+
+# 15 | Le grand spectacle des Brindilles
+act: grand-maitre nuit-noire quotidien
+niv: normal grand-maitre
+p: Présenté par l'auteur en contenu difficile
+foc: grenade
+st: Armes 200 ({Dragon's Breath}) ; Grenade 125 ({Threadling Grenade}) ; Classe 100 (trois Brindilles à chaque faille)
+> {Swarmers} fait effilocher toutes tes Brindilles et en ajoute à chaque Enchevêtrement détruit. Le terrain se couvre de petites bombes.
+- Consomme la {Threadling Grenade} ({Mindspun Invocation}) pour poser des nids.
+- Pose la faille : trois Brindilles de plus, et celles que tu portes partent.
+- Les frags sur cibles effilochées rendent de la grenade ({4p:Thunderhead}).
+- {Dragon's Breath} pour tout ce qui résiste.
+! Les Brindilles cherchent la cible la plus proche, pas la plus dangereuse. Garde une arme pour les snipers.
+= arme: {Dragon's Breath} 28,6 ; @
+= Brindilles: {~Evolution} 33
+
+# 45 | Crystal Claymores
+act: nuit-noire grand-maitre quotidien
+niv: normal grand-maitre
+p: Build Battle d'Aztecross
+foc: melee
+st: Mêlée 200 (les lames de {Cull's Shadow} profitent de la stat) ; Grenade 125 ({Storm Grenade} et orbes) ; Classe 70 (Brindilles à chaque faille)
+> Des cristaux comme des mines : chaque ennemi corrompu par {Cull's Shadow} laisse un cristal de Feu de l'âme qui explose. {Feed the Void} et {Weaver's Call} remplissent le reste.
+- Frappe en deux coups avec les lames : corruption, santé rendue et charges pour le tir.
+- Laisse mourir les ennemis corrompus au milieu du groupe : le cristal explose et recommence.
+- Grenade et mêlée créent des orbes ({mod:Firepower}, {mod:Hands-On}) qui rendent toutes les compétences ({mod:Absolution}).
+- La Transcendance arrive vite : {~Grace} la nourrit avec chaque frag cinétique.
+! Un build de mêlée sur une classe fragile : Dévoration doit être active avant d'entrer.
+esp: conseil {Spirit of the Necrotic} + {Spirit of the Claw} (la mêlée corrompt aussi, avec une charge de plus)
+= melee: {Cull's Shadow} 50 ; @
+
+# 391 | Presque tous les bonus du jeu
+act: grand-maitre nuit-noire solo
+niv: expert grand-maitre
+p: Nuit noire Grand-maître, 50 points sous l'activité
+foc: arme
+st: Armes 200 ({Slayer's Fang}) ; Grenade 100 ({Vortex Grenade} qui affaiblit) ; Classe 70 ({Phoenix Dive} soigne)
+> {Astrocyte Verse} fait de chaque transfert ténébreux une bombe : traqueurs, ennemis volatils, munitions volatiles. {Slayer's Fang} suit à bout portant.
+- Transfère-toi dans le groupe : gratuit toutes les six secondes.
+- Tire aussitôt : l'arme se manie presque instantanément après un transfert.
+- {Lightning Surge} en glissade : foudre, Secousse, et Radiance ({~Dawn}).
+- {Song of Flame} pour toi et l'équipe dans les moments durs : compétences rendues et dégâts réduits.
+! Le transfert te place au contact : garde {Phoenix Dive} pour te soigner juste après.
+= arme: {Slayer's Fang} 15 ; {Slayer's Fang} 15 ; {~Dawn} 20 ; @
+
+# 23 | Bastion et Claquement de doigts
+act: grand-maitre nuit-noire
+niv: expert grand-maitre
+p: Nuit noire Grand-maître, 50 points sous l'activité
+foc: melee
+st: Mêlée 150 ({Incinerator Snap}) ; Classe 150 ({Hellion} à chaque compétence de classe) ; Grenade 70 ({Coldsnap Grenade})
+> {arme:Bastion} multiplie le coup de mêlée suivant : le {Incinerator Snap} devient un lance-flammes qui embrase. {Dawn Chorus} double les embrasements.
+- Rafale complète de {arme:Bastion}, puis claquement de doigts dans les trois secondes.
+- Gèle d'abord avec {Coldsnap Grenade} : {~Courage} augmente encore le coup.
+- {Hellion} tire tout seul et brûle pendant vingt secondes.
+- Les embrasements rendent de la mêlée : la boucle recommence.
+! Le claquement porte court. Sans gel ni aveuglement, un Champion te répondra.
+= melee: {arme:Bastion} 300 ; {~Courage} 50 ; @
+
+# 485 | Profondeurs à l'épée
+act: donjon solo boss
+niv: normal maitrise
+p: Fantômes des Profondeurs terminé en solo sans mourir, avec un seul équipement
+foc: arme
+st: Armes 200 ({Ergo Sum} et ses munitions spéciales) ; Super 100 ({Needlestorm}) ; Grenade 70 (affaiblir)
+> {Ergo Sum} frappe fort sans munitions lourdes et gagne des dégâts pendant la Transcendance. {Dawn Chorus} transforme les embrasements en vraies explosions.
+- En salle : Dévoration avec un frag de compétence, puis épée.
+- Chaque frag à l'épée remplit la Transcendance ; garde-la pour le boss.
+- Boss : grenade qui affaiblit ({~Dominance}), Transcendance, épée, puis {Needlestorm}.
+- La faille te soigne entre deux phases.
+! Contre un boss volant, prévois une arme lourde à distance à la place de {Dragoncult Sickle}.
+= arme: {Ergo Sum} 35 ; {~Dominance} 15 ; @
+
+# 200 | L'âme et le Chœur en Ultime
+act: conquetes grand-maitre
+niv: maitrise ultime
+p: Conquête Ultime La Lame-Lumière
+foc: arme
+st: Grenade 200 (l'âme de {Getaway Artist} dépend de la grenade) ; Armes 125 ({Choir of One}) ; Santé 50 (Dévoration fait le reste)
+> {Getaway Artist} transforme la {Storm Grenade} en {Arc Soul} : elle tire toute seule, te donne Amplificateur et rend de la grenade.
+- Consomme la grenade avant chaque salle : vingt secondes d'âme cryo-électrique.
+- Tire {Choir of One} en visant sur les cibles isolées, au jugé sur les groupes.
+- {Phoenix Dive} et {Hellion} : soin et feu d'un seul geste.
+- Trois mods {mod:Firepower} : chaque frag à la grenade crée un orbe.
+! Sous Dévoration, l'âme ne rend plus d'énergie de grenade : alterne, ne cumule pas.
+= arme: @
+
+# 495 | Avertissement final au corps à corps
+act: conquetes solo grand-maitre
+niv: maitrise ultime
+p: Conquête à 50 points sous l'activité, en solo
+foc: arme
+st: Grenade 150 (l'âme de {Getaway Artist}) ; Armes 125 ({Final Warning}) ; Mêlée 70 (Radiance)
+> {Final Warning} double ses dégâts de précision sur une cible marquée, pendant que l'{Arc Soul} de {Getaway Artist} tire à côté de toi.
+- Consomme la {Storm Grenade} : âme active et Amplificateur.
+- {Arcane Needle} sur la cible : Effilochage et Radiance ({~Dawn}).
+- Marque, vise la tête : c'est là que {Final Warning} donne tout.
+- {A Good Shout} pour les cibles lointaines, {Precipial} contre un Champion trop proche.
+! Tu es tout près des ennemis : {Song of Flame} doit rester prêt comme assurance.
+= arme: {Final Warning} 100 ; {~Dawn} 20 ; @
+
+# 327 | Khvostov, version Arcaniste
+act: grand-maitre nuit-noire quotidien
+niv: normal grand-maitre
+p: Nuit noire Grand-maître (Crash de l'Exode), 50 points sous l'activité
+foc: arme
+st: Armes 200 (dégâts et rechargement) ; Grenade 125 (affaiblissement et énergie de classe) ; Classe 70 ({Hellion})
+> {Karnstein Armlets} soigne longtemps après un frag de mêlée, {Lightning Surge} le fournit, {Khvostov 7G-0X} nettoie en ricochant.
+- Glisse dans un petit groupe avec {Lightning Surge} : Soin, puis Restauration pendant huit secondes.
+- Tire : une balle sur sept ricoche, les orbes ajoutent des rebonds.
+- Utilise {Phoenix Dive} : {Hellion} brûle les cibles solides pendant que tu tires.
+- {Vortex Grenade} affaiblit et ferme un passage ({~Dominance}).
+! Un coup de grâce prolonge et renforce la Restauration : garde-en un pour les moments difficiles.
+= arme: {~Dominance} 15 ; @
+
+# 140 | Phase de dégâts, version Arcaniste
+act: boss raid donjon
+niv: normal maitrise
+p: Présenté par l'auteur comme la référence de dégâts pour l'Arcaniste
+foc: super
+st: Super 150 ({Needlestorm}) ; Armes 150 ({Conspiracy Honed} et {Tractor Cannon}) ; Classe 70 (Brindilles)
+> {Mataiodoxía} charge la cible d'aiguilles qui explosent, surtout pendant la {Needlestorm}. {Tractor Cannon} affaiblit pour toute l'équipe.
+- Un tir de {Tractor Cannon} : trente pour cent de dégâts en plus pour tout le monde pendant dix secondes.
+- {Needlestorm} : cinq impacts sur la cible déclenchent une énorme explosion.
+- Enchaîne {Conspiracy Honed}, un sniper très régulier.
+- Les Aiguilles arcaniques percent les boucliers des Champions bloqueurs.
+! {Tractor Cannon} se tire de près : approche, tire, puis recule pour la suite.
+= super: {Tractor Cannon} 30 ; @
+= arme[Conspiracy Honed]: {Tractor Cannon} 30 ; @
+
+# 243 | La Fosse et la Bombe nova
+act: donjon solo boss
+niv: normal maitrise
+p: Fosse de l'hérésie terminée en solo sans mourir, avec un seul équipement
+foc: super
+st: Armes 200 ({Perfect Paradox} et {Graviton Lance}) ; Super 125 ({Nova Bomb: Cataclysm}) ; Classe 70 (soins)
+> {Skull of Dire Ahamkara} offre une seconde frappe après chaque {Nova Bomb: Cataclysm} et rend une bonne part du Super si elle tue.
+- {Graviton Lance} fait exploser les groupes : parfaite pour les salles de la Fosse.
+- Sous Dévoration, chaque frag à l'arme rend du Super.
+- Boss : Radiance ({~Dawn}), {Nova Bomb: Cataclysm}, puis la lance offerte dans les cinq secondes.
+- Finis au fusil à pompe {Perfect Paradox}, avec la surcharge cinétique.
+! La lance offerte doit être lancée vite : reste face à la cible après la bombe.
+= super: @
+= arme[Perfect Paradox]: {~Dawn} 20 ; @
+
+# 479 | Le plus fort des Prismatiques
+act: conquetes grand-maitre solo
+niv: maitrise ultime
+p: Conquête Ultime Opération : Bouclier de Séraphin
+foc: melee
+st: Armes 200 (objectif de l'auteur) ; Mêlée 200 (objectif de l'auteur) ; Classe 100 (objectif de l'auteur : presque 100 avec les mods {mod:Class Font})
+> Une seule glissade, tous les bonus : {arme:Bastion} multiplie la mêlée suivante, {Spirit of the Synthoceps} la renforce au milieu de trois ennemis, {Lightning Surge} l'exécute.
+- Pose la {Empowering Rift} : {Spirit of the Filaments} donne Dévoration, donc de l'énergie de classe.
+- Gèle avec {Coldsnap Grenade}, tire une rafale complète de {arme:Bastion}.
+- Glisse avec {Lightning Surge} dans les trois secondes : la foudre frappe tout le groupe.
+- Les Brindilles de {Weaver's Call} remplissent la Transcendance entre deux glissades.
+! Deux stats à 200 demandent une armure parfaite. Vise d'abord Mêlée, puis Armes.
+esp: auteur {Spirit of the Filaments} + {Spirit of the Synthoceps}
+= melee: {arme:Bastion} 300 ; {Spirit of the Synthoceps} 165 ; {~Courage} 50 ; @
+
+# 308 | Tout revient, tout le temps
+act: conquetes solo grand-maitre
+niv: maitrise grand-maitre
+p: Conquête Grand-maître Bastion écarlate, en solo ; guide de l'auteur
+foc: super
+st: Mêlée 150 ({Lightning Surge}) ; Super 125 ({Stormtrance}) ; Classe 70 (faille)
+> {Stormdancer's Brace} rend du Super sur les frags, {4p:Iron Battalion Set} en rend encore : la {Stormtrance} revient sans cesse.
+- Glisse avec {Lightning Surge} : Radiance ({~Dawn}), Charges éclair, orbes.
+- {The Huckleberry} se recharge à chaque frag et profite de {2p:Iron Battalion Set}.
+- Lance la {Stormtrance} sur une vague dense : deux sources rendent du Super en même temps.
+- Dévoration te soigne entre deux glissades ({Feed the Void}).
+! Sans petits ennemis, le Super ne se rembourse pas : garde-le pour les vagues, pas pour les Champions.
+= super: {Stormdancer's Brace} 200 ; @
+
+# 28 | L'allumette et le Point du jour
+act: grand-maitre nuit-noire quotidien
+niv: normal grand-maitre
+p: Nuit noire Grand-maître, 50 points sous l'activité
+foc: arme
+st: Armes 125 ({Tommy's Matchbook}) ; Classe 125 ({Hellion} à chaque {Phoenix Dive}) ; Mêlée 100 ({Celestial Fire})
+> {Dawn Chorus} double les dégâts des embrasements, et tout ici en déclenche : l'arme en surchauffe, {Hellion}, la mêlée.
+- Tire vingt balles d'affilée : {Tommy's Matchbook} double presque ses dégâts, au prix d'un peu de santé.
+- {Phoenix Dive} te soigne et lance {Hellion} : la santé perdue revient aussitôt.
+- Les Blessures solaires finissent en embrasement, plus large avec {~Eruption}.
+- {Song of Flame} en équipe : compétences rendues pour toi, dégâts réduits pour les alliés.
+! La surchauffe te blesse : relâche la détente dès que tu n'as plus de soin.
+= arme: {Tommy's Matchbook} 99 ; {Radiant} 20 ; @
+= Embrasement: {Dawn Chorus} 100
+
+# 79 | Embrasements chez le Trafiquant d'armes
+act: conquetes solo grand-maitre
+niv: maitrise grand-maitre
+p: Conquête Grand-maître Trafiquant d'armes, en solo
+foc: grenade
+st: Grenade 150 ({Healing Grenade} et orbes) ; Super 125 ({Daybreak}) ; Classe 70 (faille et {Hellion})
+> {Skyburner's Oath} applique des Blessures solaires à chaque balle au jugé et perce les boucliers des Phalanges. Contre des Cabals, c'est l'arme idéale.
+- Tire au jugé : les Blessures solaires montent jusqu'à l'embrasement, doublé par {Dawn Chorus}.
+- Les frags explosent une seconde fois ({4p:Seventh Seraph}) et rendent un peu de santé à tous.
+- La faille lance {Hellion} : le feu continue pendant que tu t'abrites.
+- {Daybreak} : avec {Dawn Chorus}, chaque projectile embrase.
+! Pensé contre les Cabals. Contre une autre faction, {Skyburner's Oath} perd une partie de son intérêt.
+= Embrasement: {Dawn Chorus} 100
+= super: @
+
+# 463 | Munitions lourdes sans fin
+act: grand-maitre solo nuit-noire
+niv: maitrise grand-maitre
+p: Nuit noire Grand-maître en solo, présentée comme facile par l'auteur
+foc: arme
+st: Armes 200 ({One Thousand Voices} et ses munitions lourdes) ; Grenade 100 ({Healing Grenade}) ; Super 100 ({Song of Flame})
+> {One Thousand Voices} traverse toute la salle, brûle et fait exploser. Avec trois mods de surcharge solaire et assez de briques, elle suffit à tout.
+- Nettoie avec {Yeartide Apex} ; {mod:Heavy Ammo Finder} fait venir les briques lourdes.
+- Charge le rayon à couvert, balaie la ligne d'ennemis, recharge.
+- {Hellion} et {Dawn Chorus} : tout ce qui brûle finit par exploser.
+- {Healing Grenade} améliorée : Soin et Restauration renforcée pendant quatre secondes.
+! Le rayon met du temps à charger : ne l'utilise jamais à découvert.
+= arme: {Radiant} 20 ; @
+
+# 425 | Les donjons en solitaire
+act: donjon solo
+niv: normal maitrise
+p: Présenté par l'auteur pour les donjons en solo
+foc: arme
+st: Armes 200 ({Dead Messenger} et munitions) ; Super 125 ({Song of Flame}) ; Santé 50 (les soins viennent du build)
+> Tu restes en l'air, soigné en permanence. {Heat Rises} rend de la mêlée sur chaque frag aérien, {Karnstein Armlets} te soigne à chaque frag de mêlée.
+- Consomme la {Healing Grenade} : Soin et montée de chaleur.
+- Bond après bond ({Icarus Dash}), tire {Dead Messenger} vers le sol : ses vagues touchent tout.
+- {Celestial Fire} : Radiance ({~Torches}) et frag de mêlée pour lancer Restauration.
+- Les cibles solides font avancer les munitions ({2p:Oryx's Memory}), les orbes aussi ({2p:Crystocrene}).
+! En l'air, tu es visible de partout : bouge toujours, ne plane jamais.
+= arme: {Dead Messenger} 30 ; {Radiant} 20 ; @
+
+# 432 | L'usine à Sources de radiance
+act: raid grand-maitre nuit-noire
+niv: normal ultime
+p: Présenté par l'auteur : la Source revient presque aussitôt
+foc: super
+st: Armes 200 ({Hierarchy of Needs} profite de la Source) ; Super 125 (durée et retour de la Source) ; Mêlée 70 ({Incinerator Snap})
+> {Phoenix Protocol} rend du Super sur chaque frag dans ta {Well of Radiance}. Avec assez d'ennemis, la suivante est prête à la fin de la première.
+- Pose la Source au centre de la zone à tenir, pas derrière elle.
+- Tue depuis l'intérieur : neuf frags rendent la moitié du Super.
+- L'anneau de {Hierarchy of Needs} et la Source : tous tes tirs sont renforcés et pistent.
+- La faille et la {Healing Grenade} couvrent les trous entre deux Sources.
+! Contre un boss sans renforts, la Source ne se rembourse pas. Garde alors un build de dégâts.
+= arme: {Well of Radiance} 25 ; @
+
+# 501 | Le guerrier d'hiver contre les boss
+act: boss raid donjon
+niv: normal maitrise
+p: Démonstration de dégâts sur un boss
+foc: melee
+st: Super 200 ({Song of Flame} rend la mêlée sans arrêt) ; Mêlée 125 ({Celestial Fire}) ; Armes 100 ({Tractor Cannon})
+> {Song of Flame} donne une mêlée presque continue, {Winter's Guile} la multiplie, {Tractor Cannon} affaiblit la cible. Le boss prend une pluie de feu.
+- Monte dix cumuls de {Winter's Guile} sur les renforts, juste avant le boss.
+- Un tir de {Tractor Cannon}, puis {Song of Flame}.
+- Enchaîne {Celestial Fire} : chaque coup profite de tous les bonus.
+- Un coup de grâce relance d'un seul coup trois cumuls.
+! Les cumuls tombent en moins de cinq secondes : s'il n'y a pas de renforts près du boss, ce build ne marche pas.
+= melee: {Winter's Guile} 300 ; {Tractor Cannon} 30 ; @
+
+# 490 | L'Exégèse du Vex, vue du ciel
+act: grand-maitre solo raid
+niv: maitrise grand-maitre
+p: Nuit noire Grand-maître en solo
+foc: arme
+st: Armes 200 ({Vex Mythoclast}, arme à munitions principales) ; Mêlée 100 (Radiance) ; Super 100 ({Song of Flame})
+> {Rain of Fire} recharge toutes tes armes à chaque {Icarus Dash} et donne Radiance sur un frag au fusil à fusion : {Vex Mythoclast} en est un, à munitions principales.
+- Tue, passe en mode linéaire : trois tirs puissants, et un frag de précision embrase.
+- Un bond recharge tout : tire, bondis, tire.
+- {Healing Grenade} consommée avec {Heat Rises} : Soin et montée de chaleur.
+- Chaque frag solaire prolonge Radiance et Restauration ({~Empyrean}).
+! En Grand-maître, ne bondis que d'un couvert à un autre. Trois secondes en l'air suffisent pour mourir.
+= arme: {Vex Mythoclast} 20 ; {Radiant} 20 ; @
+
+# 84 | Tourelle de glace contre le Bouclier de Séraphin
+act: conquetes solo grand-maitre
+niv: maitrise ultime
+p: Conquête Ultime Opération : Bouclier de Séraphin, en solo
+foc: grenade
+st: Super 200 ({Winter's Wrath} et ses ondes de choc) ; Armes 100 ({Praxic Blade}) ; Grenade 100 (une tourelle toujours prête)
+> {Rime-Coat Raiment} transforme la tourelle de {Bleak Watcher} en tempête de glace : portée immense, cristaux autour et projectiles qui ralentissent.
+- Pose la tourelle à l'entrée de la salle : elle ralentit, puis gèle tout.
+- Brise la glace à la {Praxic Blade} ou au fusil : la grenade revient plus vite ({~Shards}).
+- Ramasse les éclats pour l'Armure de givre ({Glacial Harvest}, {~Rime}).
+- Les Champions ralentis ou gelés sont étourdis : Surchargés et Implacables sont couverts.
+! La tourelle peut être détruite : place-la derrière un angle, pas au milieu.
+= super: @
+
+# 385 | La tourelle parfaite, d'après AcePlays
+act: conquetes grand-maitre
+niv: maitrise ultime
+p: Conquête Ultime La Lame-Lumière
+foc: grenade
+st: Armes 200 ({Revision Zero} et ses tirs de précision) ; Super 125 (l'auteur vise 200 avec les mods {mod:Super Font}, pour renforcer la tourelle) ; Classe 70 (faille)
+> Le contrôle total : la tourelle gèle, {Revision Zero} perce les boucliers et brise la glace, {4p:CODA} recharge tes compétences à chaque frag.
+- Tourelle d'abord, toujours. Repose-la avant qu'elle ne disparaisse.
+- {Revision Zero} contre les Champions bloqueurs : ses balles percent les boucliers.
+- Tes armes principales frappent bien plus fort les cibles gelées ({~Rending}).
+- Chaque frag cinétique rend de l'énergie de mêlée ({4p:CODA}) et augmente la stat Mêlée ({2p:CODA}).
+! Contre un boss qui ne gèle pas, le build se limite à l'arme : garde {VS Velocity Baton}.
+= arme: {~Rending} 50 ; @
+
+# 313 | Le roi du givre
+act: conquetes solo
+niv: avance grand-maitre
+p: Conquêtes terminées en solo ; guide de l'auteur
+foc: classe
+st: Super 125 ({Winter's Wrath}) ; Classe 125 (chaque faille gèle) ; Grenade 125 ({Shatter Grenade})
+> {Vesper of Radius} accélère la faille quand des ennemis t'entourent. Avec {Frostpulse}, chaque faille gèle tout autour et donne une Armure de givre complète.
+- Attends que trois ennemis soient proches, puis pose la faille : tout gèle.
+- L'onde de choc brise les cibles gelées ; {Iceflare Bolts} gèle les suivantes.
+- La faille revient déjà : jusqu'à six ennemis proches l'accélèrent énormément.
+- {Praxic Blade} pour parer et finir les cibles solides.
+! Il faut des ennemis autour de toi : laisse-les venir, ne les élimine pas de loin.
+= arme: {Praxic Blade} 15
+
+# 178 | Armure de givre pour toute l'équipe
+act: raid grand-maitre nuit-noire
+niv: normal grand-maitre
+p: Présenté par l'auteur en contenu difficile
+foc: super
+st: Grenade 150 ({Shatter Grenade} et cristaux) ; Super 100 ({Winter's Wrath}) ; Classe 100 (faille et surcharge d'arme)
+> {Ballidorse Wrathweavers} fait de toi un soutien offensif : surcharge d'arme stasique et Armure de givre pour les alliés, et des dégâts de brisure énormes en Super.
+- Pose la faille : elle gèle ({Frostpulse}) et donne une surcharge d'arme stasique à l'équipe.
+- Lance {Winter's Wrath}, gèle le groupe, puis brise : les dégâts sont bien plus élevés.
+- Tes alliés gagnent la surcharge maximale pendant quinze secondes : préviens-les.
+- Les Champions gelés puis brisés sont étourdis (Implacables).
+! La surcharge ne sert qu'aux armes stasiques : dis à ton équipe d'en équiper une.
+= super: {Ballidorse Wrathweavers} 150 ; @

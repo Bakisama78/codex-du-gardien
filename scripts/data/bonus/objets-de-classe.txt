@@ -1,0 +1,119 @@
+// Effets des objets de classe exotiques (Relativisme, Stoïcisme, Solipsisme). Deux effets tirés au sort par exemplaire.
+
+# Spirit of the Assassin
+effet | Invisibilité | 7 s | frag de mêlée chargée ; 10 s sur un coup de grâce
+
+# Spirit of the Star-Eater
+super | Dégâts du Super | +18,2 / 36,4 / 54,6 / 59,7 / 64,8 / 70 % | 1 à 6 orbes ramassés Super chargé ; 50 % max pour Bombe nova, Coup de tonnerre et Arsenal du crépuscule, 35 % pour Tempête d'aiguilles
+
+# Spirit of Inmost Light
+egre | Régénération de grenade et de mêlée | +400 / 800 % | 1 ou 2 cumuls, 5 s ; chaque compétence utilisée renforce les deux autres
+ecla | Régénération de classe | +25 / 50 % | selon les cumuls
+
+# Spirit of Synthoceps
+melee | Dégâts de mêlée | +165 % | avec 3 ennemis à moins de 15 m ; 5 s
+
+# Spirit of the Ophidian
+man | Maniement | +35 |
+
+# Spirit of Verity
+grenade | Dégâts de grenade | +40 / 55 / 70 / 85 / 100 % | 1 à 5 frags avec une arme de l'élément de la grenade
+egre | Énergie de grenade | +0,5 à 2,5 % par seconde | selon les cumuls
+
+# Spirit of Caliban
+effet | Embrasement sur frag de mêlée chargée | oui | ne profite pas des bonus de mêlée
+
+# Spirit of the Coyote
+ecla | Charge d'esquive | +1 |
+
+# Spirit of Galanor
+esup | Super rendu par les coups et frags du Super | jusqu'à 50 % | 30 % pour la Frappe soyeuse et le Pistolet d'or
+
+# Spirit of the Cyrtarachne
+effet | Maille tissée en lançant une grenade | 10 s |
+
+# Spirit of Renewal
+rd | Dégâts infligés par les ennemis dans la Grenade à champ crépusculaire | −50 % |
+effet | Armure de givre dans le champ | +1 toutes les 0,5 s |
+
+# Spirit of the Gyrfalcon
+effet | Munitions volatiles à la fin de l'invisibilité abyssale | 9 s |
+
+# Spirit of the Dragon
+man | Maniement | +25, puis +35 après l'esquive | 15 s ; stabilité +10, puis +25
+mun | L'esquive recharge l'arme et ramasse les munitions | 15 m |
+
+# Spirit of the Liar
+melee | Dégâts du coup suivant | +400 % | dans les 3 s après une mêlée chargée réussie ou un coup reçu
+
+# Spirit of the Foetracer
+arme:surge | Surcharge d'arme de l'élément de la compétence | +25 % (×4) | 16 s après un dégât de compétence sur un majeur ou plus fort
+
+# Spirit of the Wormhusk
+soin | Soin ×2 en esquivant | oui | Soin ×3 puis Restauration ×1 (3 s, 5 s) avec des frags rapides
+
+# Spirit of Hoarfrost
+effet | La Barricade devient un mur de cristaux de stase | 5 cristaux | Propulseur : 2 cristaux
+
+# Spirit of Alpha Lupi
+soin | Soin en posant une Barricade | 160 PV + 110 de bouclier | alliés à moins de 12 m ; Propulseur : 30 PV
+ecla | Énergie de classe par allié soigné | +3 % | 9 % par impulsion de soin
+
+# Spirit of Severance
+dgt | Explosion cinétique | 400 | frag de mêlée chargée ou coup de grâce ; 268 en chaîne
+
+# Spirit of Contact
+dgt | Éclairs sur coup de mêlée chargée | 181 | ennemis à moins de 15 m ; infligent Secousse
+
+# Spirit of the Abeyant
+effet | Fouets de Drengr en plus avec une Barricade | +2 | ils pistent mieux
+
+# Spirit of Scars
+soin | Restauration ×1 sur frag avec l'élément du Super | 3 s | toi et tes alliés, toutes les 3 s
+
+# Spirit of the Bear
+egre | Énergie de grenade rendue par Indestructible | 15 à 50 % |
+effet | Vitesse de déplacement en garde | +15 % |
+
+# Spirit of the Armamentarium
+egre | Charge de grenade | +1 |
+
+# Spirit of the Eternal Warrior
+arme:surge | Surcharge d'arme de l'élément du Super à la fin du Super | +25 % (×4) | 30 s
+
+# Spirit of the Horn
+dgt | 3 vagues solaires en posant une Barricade | 480 chacune | 60 Blessures solaires et une Tache solaire sous la cible
+
+# Spirit of Apotheosis
+eall | Énergie de grenade, mêlée et classe au lancement du Super | 100 % | santé rendue aussi
+egre | Énergie de grenade et de mêlée à la fin du Super | +66 % par seconde | pendant 8 s
+
+# Spirit of Harmony
+esup | Super par frag avec l'élément du Super | 1,5 / 2 / 2,5 % | mineur / majeur / boss
+
+# Spirit of Osmiomancy
+egre | Énergie de Grenade coup de froid par cible touchée | 10 / 22 / 34 / 50 % | mineur / majeur / mini-boss / boss
+egre | Énergie de grenade de l'orage, de soin, brindille ou à vortex | 3 / 5,7 / 8,4 / 12 % | selon le rang ; 12 % par soin
+
+# Spirit of Starfire
+egre | Énergie de grenade par tir réussi | +5 % | sous Radiance, dans une Faille renforçante ou une Source de radiance
+egre | Énergie de grenade par frag à l'arme | +15 % | même condition
+
+# Spirit of the Stag
+rd | Résistance des alliés dans tes failles | 25 % |
+
+# Spirit of the Claw
+emel | Charge de mêlée | +1 |
+
+# Spirit of the Filaments
+effet | Dévoration dans ta Faille renforçante | 11 s |
+ecla | Énergie de classe par frag sous Dévoration | +10 % |
+
+# Spirit of the Swarm
+effet | Brindilles par Enchevêtrement détruit | +2 |
+
+# Spirit of the Necrotic
+dgt | Corruption infligée par la mêlée | 640 au total | sur 10 s ; se propage à 5 m quand la cible meurt
+
+# Spirit of Vesper
+dgt | Onde de choc de la faille | 360 | toutes les 5 s, sur 7,5 m ; aveugle avec un Super cryo-électrique

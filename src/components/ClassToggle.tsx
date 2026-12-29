@@ -1,5 +1,5 @@
 import { useRef } from 'react';
-import { CLASSES, type ClassKey } from '../lib/data';
+import { CLASSES, type ClassKey } from '../lib/base';
 
 interface Props {
   value: ClassKey;

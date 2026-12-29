@@ -101,12 +101,12 @@ const THEMES: Theme[] = [
 
 /** Mots qui désignent un élément (sous-classe) dans un texte. */
 const ELEMENT_WORDS: Record<string, RegExp> = {
-  Solaire: /solaire|brul|radiance|restauration|\bcure\b|incandesc/,
+  Solaire: /solaire|brul|radiance|restauration|\bcure\b|incandesc|embras|feux? follet/,
   // « Arc » (ancien nom) avec majuscule est testé à part sur le texte d'origine (voir hasElement).
-  'Cryo-électrique': /cryo|electr|aveugl|amplifi|ionique|foudr/,
-  Abyssal: /abyss|neant|volatil|devor|affaibl|invisib|surbouclier/,
-  Stase: /stase|gel|ralent|cristal|eclat de stase/,
-  Filobscur: /filobscur|filament|effiloch|suspen|filin|tiss/,
+  'Cryo-électrique': /cryo|electr|aveugl|cecite|amplifi|ionique|foudr|secousse|charges? eclair/,
+  Abyssal: /abyss|neant|volatil|devor|affaibl|invisib|surbouclier|suppression/,
+  Stase: /stas(e|ique)|\bgel(e|er|ent|ez|es|ee|ees)?\b|ralent|cristal|armure de givre/,
+  Filobscur: /filobscur|filament|effiloch|suspen|filin|tiss|enchevetr|brindille|sectionn/,
   Cinétique: /cinetique/,
 };
 
@@ -210,15 +210,11 @@ export function recommendFor(w: ExoticWeapon) {
 }
 
 /** Combinaison proposée : exotique + 4 pièces d'un set, ou 2 + 2 si deux sets se valent. */
-export function suggestCombo(sets: ScoredSet[], exotic: ScoredArmor | undefined) {
+export function suggestCombo(sets: ScoredSet[]) {
   const [a, b] = sets;
   if (!a) return null;
-  const free = (['casque', 'gants', 'torse', 'jambes', 'objet-de-classe'] as PieceKey[]).filter((p) => p !== exotic?.armor.piece);
   const mix = b && b.score >= a.score * 0.75;
-  const slots: Partial<Record<PieceKey, string>> = {};
-  free.forEach((p, i) => { slots[p] = mix ? (i < 2 ? a.set.slug : b.set.slug) : a.set.slug; });
-  // Sans exotique, la 5e pièce reprend le set principal.
-  return { mix: !!mix, main: a, second: mix ? b : undefined, slots, exoticPiece: exotic?.armor.piece ?? null };
+  return { mix: !!mix, main: a, second: mix ? b : undefined };
 }
 
 /** Trouve une arme exotique citée dans une envie (« l'infection parfaite », « gjallarhorn »…). */

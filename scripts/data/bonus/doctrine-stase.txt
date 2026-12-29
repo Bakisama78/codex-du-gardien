@@ -1,0 +1,170 @@
+// Doctrine Stase.
+
+# mot:Frost Armor | Armure de givre
+rd | Résistance aux dégâts | 7,14 % par cumul, 35,7 % max | 5 cumuls, 5 s ; 50 % à 7 cumuls avec Murmure du givre
+
+# mot:Slow | Ralentissement
+effet | Gel à 100 cumuls | oui | ennemis ralentis de 50 %, moins précis
+champ | Étourdit les Champions surchargés | oui |
+
+# mot:Freeze | Gel
+deb | Dégâts subis des armes spéciales et lourdes | +10 % | 6 s, 3 s sur un boss ; −5 % des armes principales
+deb | Dégâts subis des compétences solaires, abyssales et cryo-électriques | +5 % |
+melee | Dégâts de mêlée simple et de glaive | +120 % | ennemis mineurs et majeurs
+
+# mot:Shatter | Brisure
+dgt | Explosion en brisant une cible gelée | 361 | sur 7 m
+champ | Étourdit les Champions implacables | oui |
+
+# mot:Stasis Crystal | Cristal de stase
+dgt | Explosion en le brisant | 158 | sur 8 m ; gèle en apparaissant à moins de 2,6 m
+
+# mot:Stasis Shard | Éclat de stase
+emel | Énergie de mêlée | +10 %, grand éclat +50 % | grand éclat : ennemi majeur et plus
+effet | Armure de givre avec un aspect « récolte » | +1, grand éclat +3 | rend aussi 10 ou 30 PV
+
+# Whisper of Bonds
+effet | Orbe de puissance sur frag d'une cible gelée | 2,5 % de Super | toutes les 10 s
+stat | Super | −10 |
+
+# Whisper of Chains
+effet | Petit éclat de stase sous Armure de givre | 3 frags mineurs, 2 majeurs ou 1 mini-boss |
+stat | Classe | +10 |
+
+# Whisper of Chill
+effet | Petit éclat de stase avec une arme stasique | 3 frags mineurs, 2 majeurs ou 1 mini-boss | toutes les 5 s
+
+# Whisper of Conduction
+effet | Les éclats de stase viennent à toi | 15 m |
+stat | Santé et Super | +10 |
+
+# Whisper of Durance
+duree | Ralentissement et compétences stasiques plus longs | oui | Observateur lugubre : +5 s
+stat | Mêlée | +10 |
+
+# Whisper of Fissures
+dgt | Explosion en plus par brisure | 25 | sur 10 m
+
+# Whisper of Fractures
+effet | Armure de givre en brisant un ennemi à la mêlée | +1 |
+
+# Whisper of Hedrons
+stat | Santé après avoir gelé un ennemi | +30 | 11 s ; stabilité +20
+
+# Whisper of Hunger
+emel | Énergie de mêlée des éclats de stase | petit +50 %, grand +100 % |
+stat | Mêlée | −20 |
+
+# Whisper of Impetus
+man | Maniement après une mêlée chargée réussie | +100 | 6 s ; recharge aussi toutes les armes
+stat | Santé | +10 |
+
+# Whisper of Refraction
+ecla | Énergie de classe par frag sur cible ralentie ou gelée | 9 / 13 / 20 / 30 / 40 / 50 % | selon le rang, du mineur au boss
+
+# Whisper of Rending
+arme | Dégâts des armes principales contre les cibles gelées et les cristaux | +50 % |
+
+# Whisper of Reversal
+effet | Ralentissement par coup de mêlée donné ou reçu | 10 | sous Armure de givre
+
+# Whisper of Rime
+rd | Résistance maximale de l'Armure de givre | 50 % | 7 cumuls au lieu de 5, 6 s au lieu de 5
+
+# Whisper of Shards
+egre | Régénération de grenade après avoir brisé un cristal | +500 % | 6 s, 11 s max
+
+# Whisper of Torment
+egre | Énergie de grenade quand on te blesse | +7 % | 12 % sous Armure de givre ; toutes les secondes
+stat | Grenade | −10 |
+
+# Grim Harvest
+effet | Éclats : Armure de givre | +1 ou +3 | rendent aussi 10 ou 30 PV
+effet | Chance de brisure sur frag à l'arme cinétique ou stasique | jusqu'à 100 % | selon l'Armure de givre (7 cumuls)
+ecla | Énergie de classe par dégât subi | +0,35 % |
+
+# Tectonic Harvest
+effet | Éclats : Armure de givre | +1 ou +3 | rendent aussi 10 ou 30 PV
+effet | Chance de brisure sur frag à l'arme cinétique ou stasique | jusqu'à 100 % | selon l'Armure de givre (7 cumuls)
+emel | Énergie de mêlée par dégât subi | +0,25 % |
+
+# Glacial Harvest
+effet | Éclats : Armure de givre | +1 ou +3 | rendent aussi 10 ou 30 PV
+effet | Chance de brisure sur frag à l'arme cinétique ou stasique | jusqu'à 100 % | selon l'Armure de givre (7 cumuls)
+egre | Énergie de grenade par dégât subi | +0,25 % |
+
+# Shatterdive
+dgt | Dégâts sur une cible gelée | 180 + 250 | brise tout à moins de 8,5 m ; toutes les 4 s
+effet | Armure de givre au maximum en brisant | oui |
+
+# Touch of Winter
+effet | Grenades stasiques améliorées | plus de cristaux | glaciaire : +2 cristaux ; champ crépusculaire : rayon +50 % ; à éclats : +9 éclats
+egre | Énergie rendue par la Grenade à éclats sur une cible gelée | environ 30 % |
+
+# Winter's Shroud
+ecla | Régénération de classe après un ralentissement | +300 % | 3 s
+rd | Résistance après la compétence de classe | 50 % | 4 s
+effet | Ralentissement autour de toi | 60 | à moins de 9 m, avec la compétence de classe
+
+# Cryoclasm
+effet | Glisser brise cristaux et cibles gelées | 11 m | toutes les 2 s
+
+# Diamond Lance
+dgt | Dégâts | 136 lancée, 180 au sol | gèle à 5 ou 8 m ; une lance par frag stasique, toutes les 7 s
+effet | Armure de givre au sol | +2 | toi et tes alliés
+
+# Howl of the Storm
+melee | Dégâts de l'attaque en glissant | 146 | gèle et crée 8 cristaux de 158 ; profite des bonus de mêlée
+melee | Dégâts contre une cible gelée | +50 % | sauf boss ; sans cumul avec la Caresse du ver divin
+emel | Charge de mêlée | +1 |
+
+# Bleak Watcher
+effet | Tourelle de stase | 25 s | 5 projectiles toutes les 2 s, 20 de ralentissement chacun, à moins de 35 m
+
+# Frostpulse
+ecla | Énergie de classe par ennemi gelé | +11 % |
+effet | La compétence de classe gèle | 8,5 m | et donne 5 cumuls d'Armure de givre
+
+# Iceflare Bolts
+effet | Traqueur qui gèle en brisant une cible | 12 m | 8 s de délai après 7 traqueurs
+
+# Withering Blade
+dgt | Dégâts | 296 | 60 de ralentissement, 3 rebonds ; 2 charges
+rech | Recharge de base | 145,2 s |
+
+# Shiver Strike
+dgt | Dégâts | 511 + 219 | 50 puis 100 de ralentissement ; profite des bonus de mêlée
+rech | Recharge de base | 146,3 s |
+
+# Penumbral Blast
+dgt | Dégâts | 240 | gèle à moins de 2,7 m
+rech | Recharge de base | 146,3 s |
+
+# Coldsnap Grenade
+effet | Traqueurs qui gèlent | 3 cibles | 6 et des cristaux avec Une touche hivernale
+rech | Recharge de base | 175,6 s |
+
+# Duskfield Grenade
+effet | Champ ralentissant | 10 toutes les 0,35 s | 7 s, sur 4 m
+rech | Recharge de base | 131,7 s |
+
+# Glacier Grenade
+dgt | Cristaux | 5 × 158 | en les brisant ; 7 avec Une touche hivernale
+rech | Recharge de base | 175,6 s |
+
+# Shatter Grenade
+dgt | Dégâts | 325 + 9 × 216 | gèle sur impact direct
+rech | Recharge de base | 105 s |
+
+# Silence and Squall
+dgt | Dégâts | 2 × 338, puis 28 toutes les 0,1 s | la tempête dure 14 s ; +300 % contre une cible gelée hors boss
+rech | Recharge de base | 455 s |
+
+# Glacial Quake
+dgt | Coup léger | 1 838 + 897 | 25 s
+super | Dégâts stasiques contre les cibles gelées pendant le Super | +310 % |
+rech | Recharge de base | 556 s |
+
+# Winter's Wrath
+dgt | Onde de choc sur une cible gelée | 3 814 | à 30 m ; 24,5 s
+rech | Recharge de base | 556 s |

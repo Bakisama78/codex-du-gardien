@@ -1,9 +1,9 @@
 import { Link } from 'react-router';
-import type { ClassKey } from '../lib/data';
+import type { ClassKey } from '../lib/base';
 import { DOCTRINE_COLORS, DOCTRINES, planDoctrine, type DoctrinePlan as Plan } from '../lib/doctrines';
 import { PowerCard } from '../pages/DoctrinesPage';
 
-/** Doctrine conseillée pour un build : Super, capacités, deux aspects et fragments liés au perk de l'exotique. */
+/** Doctrine conseillée pour un build : Super, compétences, deux aspects et fragments liés au perk de l'exotique. */
 export function DoctrinePlan({ classe, element, text, why, id, source = "ce que dit l'exotique", plan: given, artifactName, recommended, chosen, onChoose }: { classe: ClassKey; element: string | null; text: string; why?: string; id: string; /** D'où viennent les mots du choix (« ce que dit l'exotique »…). */ source?: string; /** Plan déjà calculé avec l'artefact (buildSynergy). */ plan?: Plan | null; artifactName?: string; /** Doctrine conseillée, et choix d'une autre doctrine par le joueur. */ recommended?: string | null; chosen?: string | null; onChoose?: (element: string | null) => void }) {
   const plan = given !== undefined ? given : planDoctrine(classe, element, text, why);
   if (!plan) return null;
@@ -13,8 +13,8 @@ export function DoctrinePlan({ classe, element, text, why, id, source = "ce que 
   const abilities = [
     { label: 'Super', pick: plan.super },
     { label: 'Grenade', pick: plan.grenade },
-    { label: 'Corps à corps', pick: plan.melee },
-    { label: 'Capacité de classe', pick: plan.classe },
+    { label: 'Mêlée', pick: plan.melee },
+    { label: 'Compétence de classe', pick: plan.classe },
   ].filter((a) => a.pick);
   return (
     <section aria-labelledby={id} className="flex flex-col gap-4">

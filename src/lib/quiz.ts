@@ -5,6 +5,7 @@ import { legendaryWeapons, type Legendary } from './legendaries';
 import { artifactAdviceFor, type ArtifactAdvice } from './artifact';
 import type { LootCategory } from './loot';
 import { availabilityOf } from './availability';
+import type { Priority } from './stats';
 
 /* Questionnaire « Guide pour les nuls » : réponses -> build complet (exotiques, légendaires, sets, artefact). */
 
@@ -29,6 +30,24 @@ export const STYLES = [
   { key: 'equipe', label: "Aider l'équipe", hint: 'Orbes, bonus aux alliés', words: 'orbes équipe', re: /allie|equipe|orbe/ },
 ] as const;
 export type StyleKey = (typeof STYLES)[number]['key'];
+
+/** Stats que chaque style demande : la première porte le build, les suivantes se complètent selon la classe et la doctrine. */
+const STYLE_STATS: Record<StyleKey, Pick2> = {
+  // Survivre : la compétence de classe donne un surbouclier au-dessus de 100, et 100 en Santé rend 70 PV par orbe.
+  survie: { f: 'classe', s: ['classe', 'armes', 'sante'] },
+  boss: { f: 'arme', s: ['armes', 'super'] },
+  grenade: { f: 'grenade', s: ['grenade'] },
+  melee: { f: 'melee', s: ['melee'] },
+  super: { f: 'super', s: ['super'] },
+  armes: { f: 'arme', s: ['armes'] },
+  equipe: { f: 'classe', s: ['classe', 'armes', 'super'] },
+};
+type Pick2 = Omit<Priority, 'n'>;
+/** Le style choisi décide ; si l'armure exotique se joue déjà dans ce style, son ordre de stats passe devant. */
+export const quizPriority = (style: StyleKey, armor: Priority | null): Priority => {
+  const p = STYLE_STATS[style];
+  return armor && armor.f === p.f && style !== 'survie' && style !== 'equipe' ? armor : { ...p, n: 0 };
+};
 
 export interface QuizAnswers {
   classe: ClassKey;

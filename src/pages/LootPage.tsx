@@ -1,14 +1,14 @@
 import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
-import { altText, coverPiece, SET_BY_SLUG, type ClassKey } from '../lib/data';
-import { CONQUEST_COMMON, LEVELS, LOOT, LOOT_VERIFIED, LOOT_WEAPONS, WORLD_SOURCES, WORLD_WEAPONS, tierOf, type LootActivity, type LootCategory } from '../lib/loot';
+import { type ClassKey } from '../lib/base';
+import { guideHref } from '../lib/guideHref';
+import { CONQUEST_COMMON, LEVELS, LOOT, LOOT_VERIFIED, WORLD_SOURCES, sortWeapons, tierOf, type LootActivity, type LootCategory } from '../lib/loot';
 import { useGuardian } from '../hooks/useStore';
-import { PageHeader } from '../components/Layout';
+import { PageHeader } from '../components/PageHeader';
 import { ArmorImage } from '../components/ArmorImage';
 import { ClassToggle } from '../components/ClassToggle';
-import { AvailabilityBadge } from '../components/Badges';
-import { ElementBadge } from '../components/WeaponBuild';
-import { CHAMPIONS } from '../lib/champions';
+import { Icon } from '../components/Icon';
+import { SetList, WeaponGrid } from '../components/LootLists';
 
 const TABS: { key: LootCategory; label: string; param: string }[] = [
   { key: 'raid', label: 'Raids', param: 'raids' },
@@ -30,8 +30,8 @@ export function LootPage() {
 
   return (
     <div className="mx-auto max-w-[1400px] px-4 py-8 sm:px-6 sm:py-10">
-      <PageHeader eyebrow="Butin" title="Le butin de chaque activité">
-        Les sets d'armure et les armes propres à chaque raid, donjon et Conquête, puis les armes légendaires du monde et des vendeurs. Pour les activités, un objet que d'autres activités donnent aussi n'est pas affiché : il n'a rien d'exceptionnel. Données du jeu au {LOOT_VERIFIED}.
+      <PageHeader title="Où trouver armes et butin">
+        Ce que donne chaque raid, donjon et Conquête et qu'on ne trouve pas ailleurs, puis les armes légendaires du monde et des vendeurs.
       </PageHeader>
 
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
@@ -73,9 +73,8 @@ export function LootPage() {
         <ul className="grid gap-5 xl:grid-cols-2">{list.map((a) => <ActivityCard key={a.slug} a={a} cls={cls} />)}</ul>
       )}
 
-      <p className="mt-8 text-xs text-ink-3">
-        Sources : Collections (« Source : Raid… », « Source : Donjon… ») pour les raids et donjons ; récompenses de fin et tables de butin des missions pour les Conquêtes, dans le manifest Bungie en français.
-        Monde et vendeurs : aperçu de l'engramme légendaire actuel et stock des vendeurs actifs dans le manifest (Xûr change chaque semaine). Les taux de drop ne sont pas publiés. Données régénérables avec <code>npm run butin</code>.
+      <p className="mt-8 max-w-4xl text-sm text-ink-3">
+        D'après les données du jeu au {LOOT_VERIFIED}. Un objet donné par plusieurs activités n'est pas affiché. Raids et donjons : source indiquée dans les Collections du jeu. Conquêtes : récompenses de fin et butin de chaque mission. Monde et vendeurs : contenu de l'engramme légendaire actuel et stock des vendeurs (Xûr change chaque semaine). Bungie ne publie pas les chances d'obtenir chaque arme.
       </p>
     </div>
   );
@@ -84,10 +83,10 @@ export function LootPage() {
 function ActivityCard({ a, cls }: { a: LootActivity; cls: ClassKey }) {
   const tier = tierOf(a);
   const empty = !a.sets.length && !a.armes.length;
-  const weapons = [...a.armes].sort((x, y) => Number(!!LOOT_WEAPONS[y]?.exotique) - Number(!!LOOT_WEAPONS[x]?.exotique) || x.localeCompare(y, 'fr'));
+  const weapons = sortWeapons(a.armes);
   const color = a.niveau ? LEVEL_COLORS[a.niveau] : a.categorie === 'raid' ? '#E0B44C' : a.categorie === 'monde' ? '#5FD3A6' : a.categorie === 'vendeur' ? '#FF9B5E' : '#7FA8FF';
   return (
-    <li className="panel flex flex-col overflow-hidden">
+    <li id={a.slug} className="panel flex scroll-mt-24 flex-col overflow-hidden">
       {a.image === null && (a.categorie === 'monde' || a.categorie === 'vendeur') ? (
         <div className="border-b border-line p-4" style={{ borderTop: `3px solid ${color}` }}>
           <p className="label" style={{ color }}>{a.type}</p>
@@ -106,6 +105,9 @@ function ActivityCard({ a, cls }: { a: LootActivity; cls: ClassKey }) {
       )}
       <div className="flex flex-1 flex-col gap-4 p-4">
         {a.description && <p className="text-sm text-ink-2">{a.description}</p>}
+        {(a.categorie === 'raid' || a.categorie === 'donjon') && (
+          <Link to={guideHref(a.slug)} className="btn self-start"><Icon name="route" size={18} className="text-gold" /> Guide et coffres cachés</Link>
+        )}
         {empty ? (
           <p className="text-sm text-ink-3">
             Rien d'exclusif : {a.categorie === 'conquete' ? 'la récompense de fin commune et' : ''} des objets que d'autres activités donnent aussi.
@@ -133,54 +135,5 @@ function ActivityCard({ a, cls }: { a: LootActivity; cls: ClassKey }) {
         )}
       </div>
     </li>
-  );
-}
-
-function SetList({ slugs, cls }: { slugs: string[]; cls: ClassKey }) {
-  return (
-    <ul className="flex flex-col gap-2">
-      {slugs.map((slug) => {
-        const set = SET_BY_SLUG.get(slug);
-        if (!set) return null;
-        const { piece, img } = coverPiece(slug, cls);
-        return (
-          <li key={slug}>
-            <Link to={`/sets/${slug}?classe=${cls}`} className="group flex items-center gap-3 rounded-lg border border-line bg-bg/50 p-2 transition-colors duration-150 hover:border-ink-3/40">
-              <ArmorImage src={img?.screenshot} alt={altText(set.nom, piece, cls)} ratio="aspect-square" className="w-14 shrink-0 rounded-md" />
-              <div className="min-w-0">
-                <p className="font-display text-lg leading-tight font-bold group-hover:text-gold">{set.nom}</p>
-                <p className="truncate text-xs text-ink-3">{set.bonus2Fr} · {set.bonus4Fr}</p>
-                <AvailabilityBadge set={set} className="mt-1" />
-              </div>
-            </Link>
-          </li>
-        );
-      })}
-    </ul>
-  );
-}
-
-function ChampTag({ k }: { k: string }) {
-  const c = CHAMPIONS.find((x) => x.key === k);
-  if (!c) return null;
-  return <span className="inline-flex items-center gap-0.5 font-semibold" style={{ color: c.color }} title={`Étourdit les champions ${c.label}`}>{c.type.icon && <img src={c.type.icon} alt="" className="h-3.5 w-3.5" />}{c.label}</span>;
-}
-
-function WeaponGrid({ names }: { names: string[] }) {
-  return (
-    <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-      {names.map((n) => {
-        const w = LOOT_WEAPONS[n];
-        return (
-          <li key={n} className={`flex items-center gap-2.5 rounded-lg border bg-bg/50 p-1.5 ${w?.exotique ? 'border-gold/50' : 'border-line'}`}>
-            <ArmorImage src={w?.icon} alt="" ratio="aspect-square" className="w-10 shrink-0 rounded" />
-            <div className="min-w-0">
-              <p className={`truncate text-sm font-semibold ${w?.exotique ? 'text-gold' : 'text-ink'}`}>{n}{w?.exotique ? ' · exotique' : ''}</p>
-              <p className="flex flex-wrap items-center gap-1.5 text-xs text-ink-3">{w?.type}{w?.element && <ElementBadge element={w.element} />}{WORLD_WEAPONS[n]?.champions.map((k) => <ChampTag key={k} k={k} />)}</p>
-            </div>
-          </li>
-        );
-      })}
-    </ul>
   );
 }

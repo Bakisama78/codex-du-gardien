@@ -1,0 +1,121 @@
+// Suite de armes-exotiques-2.txt.
+
+# Wicked Implement
+effet | Ralentissement par tir de précision | 40 | après 4 tirs de précision, 4,5 s
+mun | Chargeur rempli en ramassant un éclat ou en brisant un cristal | 100 % |
+mun:cata | Munitions en plus par éclat | +5 | jusqu'au double du chargeur
+
+# Wish-Ender
+dgt | Dégâts par flèche | 1 164 | 276 à l'impact (×1,79 en précision) + 2 × 444
+arme | Dégâts contre une cible touchée par Trésor asséché | +25 % |
+arme | Dégâts contre les Corrompus | +10 % |
+effet | Voir les ennemis à travers les murs | 64 m | 3 s, corde tendue
+
+# Wish-Keeper
+effet | Piège qui suspend | 6 ennemis | 15 s ; une flèche spéciale toutes les 6 charges (tir de précision ou frag)
+arme | Dégâts contre une cible suspendue | +50 % | encore +50 % sur un tir au corps
+dgt | Dégâts du piège | 341 |
+man | Rechargement contre une cible suspendue | +100 | temps de tension −35 %, 5,5 s
+
+# Witherhoard
+dgt | Zone corrompue | 86 toutes les 0,3 s | 4,5 s, sur 4,5 m
+dgt | Cible touchée directement | 172 toutes les 0,6 s | 9,5 s ; se cumule avec la zone au sol
+dgt | Nouvel impact sur une cible déjà corrompue | 773 |
+mun:cata | Rechargée toute seule une fois rangée | 2 s | maniement +40
+
+# Borealis
+arme | Dégâts de l'arme | +30 % | 11 s, en infligeant ou recevant un effet du même élément
+arme | Dégâts après avoir brisé un bouclier du même élément | +15 % | 5 tirs ; +37 % au total en précision
+mun | Chargeur rempli en brisant un bouclier du même élément | 100 % |
+
+# Buried Bloodline
+soin | Santé rendue par trait qui touche | 11 PV | 2 traits par tir
+effet | Dévoration | 4 frags mineurs ou 1 majeur |
+dgt | Dégâts par trait | 249 | munitions spéciales
+deb:cata | Affaiblissement sous Dévoration | +15 % de dégâts subis | 5 s
+
+# Centrifuse
+dgt | Explosion qui aveugle, à pleine charge | 189 | sur 8 m, 10 s ; 95 à partir de 40 % de charge
+mun | Chargeur rempli en sprintant | 10 % toutes les 0,33 s |
+effet | Charge en sprintant ou en tirant | +20 % par seconde | glissade : +10 %
+effet:cata | Charge sous Amplificateur | +7 % par seconde | elle ne baisse plus
+
+# Choir of One
+dgt | Tir au jugé | 849 puis 5 × 170 | 5 munitions
+dgt | Tir en visant | 243 (×1,79 en précision) | 1 munition
+dgt | Explosion de la Lance fanatique | 239 | puis une flaque de 123 par seconde pendant 5 s
+
+# Cloudstrike
+dgt | Éclair après 3 tirs de précision | 973 | sur 8 m ; tout de suite sur un frag de précision
+dgt | Salve de foudre | 584 | juste après l'éclair
+effet | Charge éclair | +1 par série, +5 sur un frag de précision |
+
+# Coldheart
+arme | Dégâts de l'arme | jusqu'à +80 % | +48 % à 25 % d'énergie, +60,6 % à 50 %, +73,3 % à 75 % ; 2,5 s de tir continu
+man | Rechargement et stabilité | jusqu'à +70 et +30 | à pleine énergie
+effet | Piste ionique en touchant une cible | toutes les 2 s | à pleine énergie
+
+# Collective Obligation
+arme | Dégâts pendant l'Absorption abyssale | +20 % | 15 s
+effet | Rend Volatile, Affaiblissement et Suppression à la cible | 15 s | effets absorbés en 27 tirs, ou d'un coup sur une cible déjà affectée
+
+# Dead Messenger
+arme | Dégâts de l'arme | +30 % | 11 s, en infligeant ou recevant un effet du même élément
+dgt | 3 vagues élémentaires | 581 chacune | sur 12 m ; peuvent se superposer
+
+# Delicate Tomb
+arme | Dégâts de la rafale après une Piste ionique | +100 % | portée +100, stabilité +100, inflige Secousse
+arme | Dégâts au jugé | +20 % |
+effet | Piste ionique sur frag | 10 % mineur, 100 % majeur et plus |
+mun:cata | Munitions par Piste ionique | +4 |
+
+# Devil's Ruin
+dgt | Laser | 104 par impact | 16 impacts en 0,95 s ; 20 Blessures solaires chacun
+effet | Embrasement | oui | en tuant au laser, ou en tuant une cible suspendue
+
+# Divinity
+deb | Affaiblissement de la cible | +15 % de dégâts subis | pour toute l'équipe, tant que le rayon touche
+effet | Cage de précision | 1,5 s | tous les tirs dans la cage comptent en précision
+dgt | Pénitence | 1 735 | après 3,75 s dans la cage
+
+# Duality
+arme | Dégâts de précision de la balle, en visant | +15,6 / 39 / 54,7 % | 1 à 3 cumuls, 10,5 s ; frag ou 11 plombs au jugé
+man | Rechargement | +25 / 50 / 75 | selon les cumuls
+dgt | Dégâts | 12 plombs de 104, ou une balle de 1 081 | au jugé, ou en visant (×1,75 en précision)
+
+# Edge of Action
+effet | Bouclier à distance | 2 400 PV, 20 s | 6 coups ou tirs réussis ; un tir en compte 2
+soin | Surbouclier abyssal à l'intérieur | 45 PV par seconde | 10 s
+arme | Dégâts d'arme à l'intérieur | +5 % |
+
+# Edge of Concurrence
+dgt | Traqueur de foudre | 1 634 | jusqu'à 32 m ; inflige Secousse
+dgt | Éclair en chaîne | 65 | 4 ennemis
+
+# Edge of Intent
+soin | Tourelle : Soin ×1 et Restauration ×1 | 4 s | toutes les 3 s pendant 9 s, à moins de 30 m ; ×2 pour toi avec Empreinte du feu
+
+# Ergo Sum
+arme | Dégâts pendant la Transcendance | +35 % | +20 % pour les effets exotiques de la lame
+effet | Énergie de Transcendance par frag | +2,5 % de chaque |
+rd | Conducteur cryo : résistance aux dégâts cryo-électriques | 50 % | 6 s ; éclairs de 171
+mun:cata | Munitions par impact de grenade prismatique | +3 |
+
+# Eriana's Vow
+arme | Dégâts du premier tir en visant | +32,5 % | revient après 3 s sans tirer ; gardé en précision ou contre un bouclier
+arme | Dégâts contre les Champions bloqueurs | +67 % | briser leur bouclier déclenche un embrasement
+champ | Balle qui perce les boucliers | oui | 674 par tir (×1,6 en précision)
+mun:cata | Rechargée toute seule une fois rangée | 3,5 s | chargeur 9 au lieu de 6
+
+# Ex Diris
+dgt | Mite cryo-électrique | 596 | sur 7 m, aveugle ; un frag ou 2 impacts directs, toutes les 3 s
+dgt | Dégâts par tir | 422 + 355 |
+arme | Cadence de tir | délai −40 % | 4 tirs réussis, ou en santé critique
+effet:cata | Amplificateur sur frag | oui |
+
+# Fighting Lion
+dgt | Grenade | 142 + 559 | munitions principales
+effet | Volatile autour de la cible | 7,5 m | sur un impact direct
+man | Rechargement après avoir touché | +70 | 7 s
+arme | Dégâts d'impact contre les boucliers | +25 % |
+man:cata | Maniement des armes cinétiques et lourdes après un tir | +100 | 3 s

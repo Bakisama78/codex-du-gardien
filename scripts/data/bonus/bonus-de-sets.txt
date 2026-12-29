@@ -1,0 +1,350 @@
+// Bonus de 2 et 4 pièces des sets d'armure. « # nom anglais du bonus ».
+
+# Taken Barrier
+rd | Résistance aux dégâts sur frag à la grenade | 10 % | 7 s
+
+# Taken Armaments
+mun | Progression vers une brique lourde sur frag à la grenade | +10 % |
+
+# Network Admin
+man | Rechargement avec un allié à moins de 15 m | +40 | maniement +30
+stat | Santé, si cet allié porte aussi le set | +30 |
+
+# Network Upload
+emel | Énergie de mêlée par frag à l'arme | +10,2 % | toi et tes alliés à moins de 15 m
+
+# Augmented Servos
+effet | Onde désorientante sur frag de mêlée chargée | 2,5 s | sur 9 m
+
+# God-like Judgment
+dgt | Missiles au lancement du Super | 4 | 2 en santé critique ; 217 dégâts chacun, 680 pour le Titan
+
+# Radiolaria Breach
+dgt | Explosion en santé critique | 360 | sur 7 m ; après avoir ramassé un orbe
+stat | Santé en santé critique | +50 | 7,5 s, avec 50 de mobilité
+
+# Collective Power
+effet | Orbe de puissance avec un bonus élémentaire actif | 0,5 % de Super | après 5 touches, toutes les 5 s environ
+
+# Resonant Plating
+soin | Un coup de mêlée d'un mini-boss lance la régénération | oui |
+
+# Siphoning Touch
+soin | Santé rendue en rangeant l'arme | 30 / 60 / 90 / 105 / 120 PV | selon les cumuls (1 par 27 % du chargeur qui touche)
+
+# Iron Sharpens Iron
+mun | Progression par frag d'une cible majeure et plus | +12 % | spéciales ; lourdes : +7,5 %
+
+# Ascendant Escape
+effet | Invisibilité en santé critique | 5,5 s | après un frag d'une cible majeure et plus
+
+# Bad Dreams
+effet | Orbe de puissance tous les 3 frags de cibles affectées par un élément | 0,875 % de Super |
+
+# Dream-Devourer
+effet | Dévoration sur un coup de grâce | 6 s | cible majeure et plus
+rd | Résistance aux dégâts sous Dévoration | 20 % |
+
+# Cursed Fist
+effet | Un frag de mêlée fait exploser la cible | 6 m | glaive compris
+rd | Résistance contre les Esclaves maudits | 50 % |
+
+# Power of the Son
+rd | Résistance aux dégâts en combat continu | 15 % puis 25 % | après 12 s puis 24 s de combat
+
+# Stable Resonance
+arme | Dégâts d'arme après un frag d'une cible majeure et plus | +7 % | 12,5 s
+rd | Résistance aux dégâts | 25 % | 12,5 s
+
+# Resonance Redirection
+rd | Dégâts infligés par les ennemis épuisés | −25 % | 5 s, sur 8 m ; tous les 565 dégâts d'arme environ
+
+# Accretion
+man | Temps pour sortir ou ranger une arme | jusqu'à −25 % | 20 cumuls, gagnés avec les briques
+
+# Doppler Effect
+duree | Tes bonus solaires et tes effets filobscurs | +50 % | +70 % avec Tison de réconfort ou Fil de continuité
+
+# Special Relativity
+effet | Une brique recharge tes armes spéciales rangées | oui |
+
+# Superluminal Motion
+soin | Santé rendue après des dégâts de Super | environ 2 PV par seconde | 11 s, en mouvement
+
+# Well Prepared
+effet | Charge d'armure en ramassant une brique | +1 |
+stat | Santé par charge d'armure | +10 | +30 avec 3 charges, +60 avec 6
+
+# Down the Line
+arme | Dégâts d'arme contre les ennemis mineurs et majeurs | +15 % | un cumul par touche sur un mini-boss ou plus, 10 max, un consommé par frag
+
+# Untold Greed
+rd | Résistance aux dégâts | jusqu'à 15 % | 25 cumuls, gagnés avec briques, orbes et ramassables ; 6 % à 5 cumuls
+man | Rechargement | jusqu'à +50 |
+
+# Overflowing Coffers
+eall | Énergie en plus par ramassable élémentaire | +15 % | dès 5 cumuls ; Pistes ioniques : +2 % de Super
+dgt | Dégâts des Enchevêtrements | +350 % |
+effet | 4 orbes de puissance en santé critique | 3,15 % de Super chacun | consomme tous les cumuls
+
+# Built Bitter
+man | Rechargement selon les dégâts subis | jusqu'à +60 | à 500 dégâts subis
+
+# Bittersweet
+soin | Santé rendue en rangeant l'arme | 50 % des dégâts subis | 240 PV max ; 100 % sous Armure de givre ou Maille tissée
+
+# Old Martian Diplomacy
+soin | Santé rendue en rangeant l'arme | 40 PV | après un frag d'une cible majeure ; désoriente à 12 m
+
+# High Noon
+arme | Dégâts sur le point faible après avoir sorti une arme | +7 % | 4 s ; +15 % avec les armes Tex Mechanica
+
+# The Ceremony
+stat | Super | +30 | 30 s, après un coup de grâce ou une réanimation
+
+# Lucent Swarm
+dgt | Papillon cryo-électrique allié | 180 | aveugle 8 s ; un tous les 2 frags de compétence pendant la Cérémonie
+
+# Taking Initiative
+man | Rechargement et maniement | +6 par cumul, +30 max | 5 cumuls, 8 s ; dégâts de mêlée, de glaive ou d'épée
+
+# Healing Initiative
+soin | Drone de soin avec la compétence de classe | 10 PV par cumul toutes les 2 s | 5 battements, sur 7 m
+
+# Between Poles
+stat | Grenade ou Mêlée | +8 par cumul, +40 max | frags à l'arme de Lumière : Grenade ; cinétique ou Ténèbres : Mêlée ; 10 s
+
+# So Very Thin
+eall | Énergie de grenade (Lumière) ou de mêlée (cinétique, Ténèbres) par frag à l'arme | +20 % | 15 % en alternant
+rd | Résistance aux dégâts en alternant Lumière et Ténèbres | 40 % | 5 s
+
+# Queensfoil Rush
+soin | Surbouclier pendant un coup de grâce | 200 PV | 2 s ; ralentit les ennemis proches
+
+# Truth to Power
+rd | Résistance aux dégâts | jusqu'à 15 % | à 999 cumuls ; 7,5 % à 500
+eall | Régénération de grenade, mêlée et classe à 999 cumuls | +50 % |
+
+# Regenerative Threshold
+soin | La régénération démarre en santé critique | oui | une fois par coup de grâce
+
+# Melee Conduction
+stat | Santé sous Soin, Radiance ou Restauration | +30 |
+effet | Tes coups de mêlée infligent Blessures solaires | 20 | sur 6,5 m, toutes les secondes
+
+# Augmented Armaments
+arme | Dégâts des armes principales contre les cibles désorientées | +15 % | la Cécité ne compte pas
+
+# Augmented Explosives
+effet | Ta grenade désoriente | 2,7 s | sur 9 m
+
+# Sinew Stitching
+effet | Brindille en santé critique ou en subissant des dégâts | 20 % de chance | toutes les 5 s
+
+# Knit Together
+soin | Santé rendue par Brindille qui touche | environ 50 PV | 3 fois dans les 10 s après la santé critique
+
+# Combat Meditation
+eall | Énergie par coup d'épée | grenade +3 %, classe +7 % |
+
+# Blade Focus
+arme | Dégâts d'épée après avoir gardé 1,25 s | +10 % | 7 s ; énergie par coup : grenade 5 %, classe 10 %
+
+# Rasputin's Wrath
+stat | Grenade et Armes | +3 par charge, +30 max | 10 charges, 10 s ; frags explosifs, solaires, IKELOS ou Septième séraphin
+
+# Rasputin's Reprisal
+dgt | Explosion sur frag d'une cible majeure et plus | 405 | sur 10 m ; rend 50 PV à l'équipe
+
+# Watchtower
+rd | Résistance aux dégâts après un frag en visant | 25 % | tant que tu vises
+
+# Field Expertise
+arme | Dégâts d'arme hors boss par frags de précision | 3,5 / 7 / 8 / 9 / 10 % | 5 cumuls, 15 s ; rechargement +30
+
+# Emergency Electromagnet
+effet | Ramasse briques et orbes à 15 m en santé critique | oui |
+
+# Repurposed Charge
+rd | Résistance selon les charges d'armure gagnées ou consommées d'un coup | 13 à 35 % | 13,1 % avec 1 charge, 29,8 % avec 3 ; 30 s max
+
+# Nightmarish Power
+stat | Grenade et Mêlée après un frag d'une cible majeure et plus | +30 | 15 s
+
+# Nightmarish Resilience
+soin | Santé rendue après 8 touches à l'arme | 20 PV | et la régénération démarre
+
+# Resupply
+mun | Progression vers une brique, avec un orbe | +20 % | spéciales et lourdes, toutes les 12 s
+
+# From the Storm
+effet | Armure de givre hors combat | +1 toutes les 3 s | 5 max, après 9 s sans dégâts donnés ni reçus
+
+# A Wish for Protection
+man | Rechargement après 50 dégâts subis | +30 | 7 s ; les ennemis te visent moins bien
+
+# A Wish Fulfilled
+soin | Soin ×1 à la fin de cet effet | 60 PV | ou dès un frag
+
+# Lucent Transmutation
+effet | Ramassable de l'élément du Super | 2 frags de mêlée chargée ou 1 coup de grâce | doctrines de Lumière seulement
+
+# Lucent Tithes
+soin | Santé rendue sur un coup de grâce | 70 PV | et 3 papillons donnant 22,5 PV de surbouclier ; cible majeure et plus
+
+# License to Thrill
+rd | Résistance contre les ennemis à moins de 5 m | 11,3 à 30 % | 1 à 10 cumuls, 15 s ; un par grenade ou missile traceur
+
+# Lethal Weave
+egre | Énergie de grenade par frag d'une cible effilochée | +10 % | sinon +7 % vers une brique spéciale
+
+# Stack 'Em Up
+effet | Transcendance par frag d'un nouvel élément | 1,2 à 6 % | 18 % au total pour les 5 éléments
+
+# Burn 'Em Down
+egre | Énergie de grenade prismatique rendue | 6 % par cumul, 30 % max |
+
+# Force Converter
+effet | Boost de vitesse en sprintant après un frag au missile | oui | résistance 15 %
+
+# Reactive Booster
+effet | Boost de vitesse en santé critique, ralenti ou suspendu | oui | une fois par activation
+
+# Force Absorption
+rd | Résistance aux explosions après un frag au missile | 20 % | 60 % contre tes propres explosions ; 16 s
+
+# Reactive Shock
+effet | Onde désorientante quand on te frappe | 4 s | sur 7,2 m, une fois par activation
+
+# Reflex Action
+man | Temps pour sortir ou ranger l'arme | −40 % | 1,5 s ; armes à chaleur, pistolets-mitrailleurs, revolvers
+
+# Hotshot
+stat | Armes après un frag rapide | +30 | 10 s ; stabilité et rechargement +20
+
+# Opening Act
+man | Stabilité et rechargement après un frag à la grenade | +20 | 15,5 s
+
+# Room Clearing
+stat | Grenade et Armes après 3 frags rapides | +40 | 10 s ; armes à chaleur ou principales ; production de munitions +40
+
+# Photogalvanic
+man | Rechargement des armes solaires quand tu es soigné | +10 | 4 s ; maniement +15
+
+# Cauterize
+soin | Santé rendue par 3 frags solaires rapides | 30 PV |
+
+# Wrecker
+arme | Dégâts cinétiques contre les boucliers des combattants | +200 % | +15 % contre les structures
+
+# Concussive Rounds
+dgt | Explosion en brisant un bouclier ou sur frag d'une cible majeure | 162 | sur 9 m, désoriente 4 s
+
+# Ride Together, Die Together
+rd | Résistance aux dégâts en ramassant un orbe | 40 % | diminue vite, 3 s
+
+# Too Old for This
+soin | Santé rendue sur un coup de grâce | 30 PV | et +16 % vers une brique spéciale ; cible majeure et plus
+
+# Rapid Repair
+rd | Résistance aux dégâts quand le bouclier se régénère | 10 % | 7 s
+
+# Built from Scratch
+mun | Progression par frag quand la réserve est sous 20 % | +3 % | spéciales avec une arme principale ; lourdes +2 % avec une arme spéciale
+
+# Ionic Overclock
+man | Rechargement des fusils à fusion et armes à chaleur sous Amplificateur | 7 % plus rapide | maniement aussi
+
+# Shock and Clear
+effet | Piste ionique par frag d'une cible sous Secousse | oui | à moins de 30 m
+
+# Pleas Heard
+soin | Santé rendue en rechargeant après un frag | 2 PV par seconde | jusqu'à la prochaine action ; fusils automatiques, d'éclaireur et pistolets
+
+# Magnificent Duty
+man | Portée et stabilité en santé critique | +20 | rechargement +30, 11 s
+
+# Terminal Velocity
+man | Rechargement après un frag à l'arme principale | +20 | 6 s
+
+# Power Loader
+mun | Progression vers une brique spéciale par orbe | +6 % |
+
+# Scoot to Loot
+man | Maniement et rechargement en glissant | +25 | 10 s ; ramasse les briques à 12,7 m
+
+# Shoot to Scoot
+rd | Résistance aux dégâts en glissant | 50 % | glissade de 8,5 m
+
+# Fanfare
+man | Rechargement sous la moitié du chargeur | +15 | sauf chargeur vide
+
+# Suros Harmony
+man | Maniement après un rechargement | +30 | 6 s ; visée 10 % plus rapide
+
+# Iaido
+soin | Santé rendue par frag juste après avoir sorti ou rechargé l'arme | 40 PV | dans les 5 s, toutes les 3 s
+
+# Unfaltering Focus
+rd | Résistance après un frag à l'arc, au fusil à pompe ou à l'épée | 10 % | 7 s, 10 s max
+
+# Balestra
+rd | Dégâts infligés par les ennemis que tu frappes | −25 % | Épuisement 5 s ; épée, glaive ou mêlée
+
+# Stesso Tempo
+rd | Résistance après avoir bloqué avec une épée ou un glaive | 50 % | 3 s
+
+# Gift of the Ley Lines
+effet | Brèche abyssale tous les 3 frags abyssaux rapides | oui |
+
+# Techeun's Foresight
+dgt | Explosion sur le frag abyssal suivant une Brèche | 173 | sur 6 m, dans les 7 s ; 87 ensuite
+
+# Primary Chain
+man | Maniement des armes principales par frag | +15 par cumul, +45 max | portée +5 par cumul
+
+# Sublime Transit
+effet | Glissade plus longue | 8,5 m | mobilité +15
+
+# Vigilant Watch
+man | Stabilité et maniement selon les dégâts subis | jusqu'à +40 |
+soin | Santé rendue par frag à l'arme sans bouclier | 30 PV | toutes les 5 s
+
+# Iron Conviction
+rd | Résistance en santé critique | 15 % | 7 s, ennemis à moins de 10 m ; production de munitions +35
+
+# Primary Honing
+arme | Dégâts des armes principales hors boss | +3 % à 100 en Armes, +12 % à 200 | rechargement 10 % plus rapide
+
+# Supercyclical
+esup | Super rendu par frag au Super | +5,5 %, 33 % max |
+
+# Crook and Flail
+soin | Santé rendue par brique ramassée | 70 PV |
+
+# Gift of Sight
+effet | Radar amélioré après un frag à l'arme principale | 5 s |
+
+# Paroli
+man | Résistance au sursaut en glissant | 15 % | 1,5 s
+
+# Martingale
+man | Maniement après la mort ou la réanimation d'un allié | +15 | 10 s
+
+# Primary Survivor
+man | Maniement des armes principales, seul | +100 | rechargement +40, aide à la visée +80 ; avec des alliés, seulement après la mort de l'un d'eux
+
+# Primary Phantom
+effet | Hors du radar ennemi après un frag à l'arme principale | 7 s |
+
+# Adrenal Rush
+man | Maniement en sprintant | +40 | 5 s ; rechargement +30
+
+# Bountiful Munitions
+mun | Progression vers une brique spéciale par frag | +6 % | +16 % pour une cible majeure et plus
+
+# Revving Up
+soin | Régénération plus rapide en restant en mouvement | délai −35 % | 10 cumuls, 50 s de sprint
+
+# Dielectric Drift
+effet | Glisser sous Boost de vitesse inflige Secousse | 10 m |

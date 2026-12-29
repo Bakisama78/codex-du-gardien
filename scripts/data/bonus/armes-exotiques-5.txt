@@ -1,0 +1,126 @@
+// Suite de armes-exotiques-4.txt.
+
+# Tarrabah
+arme | Dégâts de l'arme en Bête vorace | +190 % au corps, +99 % en précision | 8 s, prolongées en touchant ; cadence plus rapide
+man | Maniement et rechargement | +100 | même durée
+effet | Charge de Bête vorace | 2 % par tir, 10 % par frag, 1 % par coup reçu | ranger l'arme en fait perdre la moitié
+rd | Résistance aux dégâts solaires | 50 % | même durée
+
+# Telesto
+dgt | Dégâts par trait | 236 | 7 traits par tir, explosent à 3 m d'un ennemi
+mun | Chargeur rempli | 100 % | 3 frags abyssaux rapides ; ceux de Telesto comptent double
+mun:cata | Chargeur | 7 au lieu de 4 | génération de munitions +40
+dgt:cata | Portail | 22 traits en 2,25 s | tous les 3 déclenchements ; délai de 14 s
+
+# Tessellation
+dgt | Tir explosif | 250 + 3 552 | coûte une charge de grenade ; sur 6 m, +19 % en Transcendance
+egre | Énergie de grenade par frag | +20 % |
+effet | Énergie de Transcendance par frag | +2,5 % de chaque |
+effet:cata | Affliction selon la grenade, à moins de 10 m | Cécité ; 70 Blessures solaires ; Affaiblissement 6 s ; Ralentissement 80 ; Sectionnement 5 s | cryo-électrique ; solaire ; abyssal ; stase ; filobscur
+
+# The Fourth Horseman
+arme | Dégâts des tirs enchaînés | +17,7 / 36,5 / 56,5 / 77,5 % | 2e au 5e tir ; dispersion doublée
+mun | Munitions rendues par frag | 1 / 5 | mineur / mini-boss et plus
+man:cata | Rechargement | +40 | chargeur 5 au lieu de 4
+
+# The Manticore
+arme | Dégâts de l'arme en vol stationnaire | +10 % toutes les 0,6 s, +100 % max | en touchant depuis les airs ; perdu en touchant le sol
+effet | Vol stationnaire | 3 s | +0,3 s par tir réussi, tant qu'il reste de la charge
+soin:cata | Surbouclier abyssal par frag en l'air | 15 PV | rend aussi 12 munitions
+
+# Third Iteration
+arme | Dégâts du tir concentré (détente relâchée 1 s) | +233 % | marque la cible 5 s pour toute l'équipe ; Clarity mesure +290 %
+arme | Dégâts contre une cible marquée | +95 % | +30 % pour le tir concentré
+effet | Invisibilité | 5 s | frag sur une cible marquée, ou frag de précision au tir concentré
+dgt:cata | Explosion qui affaiblit | 140 | sur 8 m, frag de précision au tir concentré
+
+# Ticuu's Divination
+dgt | Explosion de Flamme sacrée | 295 | sur 5,5 m ; doublée par un tir de précision, corde tendue
+effet | Flèches traqueuses au jugé | 3 | marquent 10 s
+arme:cata | Dégâts d'impact | +16 / 31 / 49 / 67,5 / 87 % | 1 à 5 explosions, 5,5 s
+
+# Tommy's Matchbook
+arme | Dégâts de l'arme en surchauffe | +99 % | après 20 balles d'affilée ; coûte 15 PV toutes les 0,4 s, moitié moins au jugé
+soin:cata | Soin ×1 par frag en surchauffe | oui |
+effet:cata | Blessures solaires en surchauffe | 15 | toutes les 5 balles
+
+# Trespasser
+arme | Dégâts de la prochaine rafale | +200 % | 6 balles, en rechargeant dans les 3,5 s après un frag ; se relance à chaque frag
+mun | Chargeur rempli par un frag de cette rafale | 100 % |
+
+# Trinity Ghoul
+dgt | Éclair en chaîne | 194 | à 8 m, après un frag de précision
+dgt | Dégâts par flèche | 122 (×1,25 en précision) | 3 flèches
+effet:cata | N'importe quel frag cryo-électrique charge l'éclair | oui | temps de tension 633 ms au lieu de 733
+
+# Turncoat
+effet | Puissance déchaînée | 13 s | munitions illimitées, cadence plus rapide, balles explosives ; environ 9 tirs de précision pour charger
+deb | Affaiblissement pendant la Puissance déchaînée | +15 % de dégâts subis | 6 s
+arme | Dégâts de lance-roquettes et micro-missiles pendant la Puissance déchaînée | +30 % |
+soin:cata | Surbouclier abyssal à la fin | jusqu'à 45 PV | 10 s
+
+# Wavesplitter
+arme | Dégâts au niveau moyen puis élevé | +32,2 puis 68,7 % | le niveau change tout seul en tirant
+effet | Batterie surchargée : toujours au niveau élevé | 10 s | par orbe de puissance, 20 s max ; remplit le chargeur
+effet | Suppression | 7 s | 12 tirs sur la même cible, batterie surchargée
+
+# Vex Mythoclast
+dgt | Tir linéaire | 461 (×3,2 en précision) | 3 tirs après 6 points de frag ; un frag de précision déclenche un embrasement
+arme:cata | Dégâts en mode automatique | +20 % | 5 s, après un frag ou 15 tirs réussis ; stabilité +30
+mun | Chargeur rendu selon les tirs réussis | 80 % | en le vidant
+
+# Vexcalibur
+soin | Surbouclier abyssal en bloquant | 14 PV par seconde | toi et tes alliés à moins de 15 m ; dure 8 s
+melee | Dégâts de mêlée au glaive sous surbouclier | +20 % |
+effet | Énergie de bouclier par trait qui touche | +8 % | 100 % sur un frag de mêlée au glaive
+arme | Dégâts des projectiles contre les Vex | +25 % |
+
+# Anarchy
+dgt | Pièges reliés | 435 toutes les 0,5 s | 10 s ; 6 pièges max, à moins de 15 m les uns des autres
+dgt | Piège seul | 218 toutes les 0,5 s | sur 4 m ; explose à la fin pour 223
+effet:cata | Inflige Secousse | au 4e dégât | 3e sous Amplificateur
+
+# Black Talon
+dgt | Projectile lourd | 1 386 | 3 munitions ; supprime sur 3 m
+dgt | Projectile sans énergie d'épée | 455 | 1 munition
+arme | Dégâts des projectiles contre les ennemis mineurs | +30 % |
+
+# D.A.R.C.I.
+arme | Dégâts sur une cible analysée | +18,35 % | +31,3 % en précision ; après 0,5 s de visée
+effet | Inflige Secousse sur une cible analysée | oui |
+arme:cata | Dégâts de précision, toi et les snipers alliés | +4 à 20 % | 1 à 5 cumuls, 10,5 s, à moins de 15 m
+
+# Deathbringer
+arme | Dégâts des orbes selon leur temps de chute | jusqu'à +182,5 % | au bout de 3 s ; 2 s avec le catalyseur
+dgt | Dégâts de départ par orbe | 211 | 7 orbes ; +63 % avec le catalyseur
+
+# Deterministic Chaos
+effet | Volatile | toutes les 4 balles | détente maintenue
+deb | Affaiblissement | +15 % de dégâts subis | toutes les 32 balles
+mun | Munitions rendues | 12 | en relâchant la détente après la 16e balle
+
+# Dragon's Breath
+arme | Dégâts d'explosion selon le carburant | +0 / 7,1 / 14,3 / 21,4 / 28,6 % | 1 à 5 carburants ; 1 toutes les 6 s, 2 par embrasement
+effet | Blessures solaires par flaque | 40 | 3 à 15 flaques selon le carburant ; la traînée en applique 50
+mun | Roquette rechargée | à 5 carburants |
+effet:cata | Carburant | 1 toutes les 3 s | les frags créent des Feux follets
+
+# Eyes of Tomorrow
+arme | Dégâts de la salve suivante | +50 % | après 4 frags en une salve ; rend aussi 1 munition
+dgt | Dégâts par roquette | 1 015 | 6 roquettes, réparties sur 6 cibles max
+
+# Fafnir
+deb | Affaiblissement pendant Nova quantique | +30 % de dégâts subis | 5 s par tir réussi ; pour toute l'équipe
+effet | Nova quantique | 4 à 20 s | 1 à 9 munitions de réserve
+dgt | Dégâts par tir de précision | 2 297 | 368 (×3,44) puis 3 × 344
+dgt | Onde de Nova quantique | 1 420 | sur 10 m
+
+# Finality's Auger
+dgt | Tourelle, cible marquée | 3 × 274 toutes les 1,65 s | 25 s ; coûte 3 munitions
+dgt | Tourelle, sans marque | 359 toutes les 2 s | jusqu'à 70 m
+
+# Gjallarhorn
+effet | Balles de la meute | 8 missiles | aussi pour les lance-roquettes légendaires des alliés à moins de 15 m, 15 s
+man | Maniement et rechargement près d'un allié | +50 |
+mun:cata | Chargeur | 2 au lieu de 1 |
+dgt:cata | Missile supplémentaire sur un frag de la meute | +126,5 % |

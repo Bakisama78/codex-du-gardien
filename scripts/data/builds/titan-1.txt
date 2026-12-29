@@ -1,0 +1,270 @@
+// Fiches des builds Titan (1/2) : Abyssal, Cryo-électrique, Filobscur.
+// Format : voir scripts/builds-data.mjs.
+
+# 240 | Messager mort depuis la bulle
+act: grand-maitre solo nuit-noire
+niv: maitrise grand-maitre
+p: Nuit noire Grand-maître en solo, 50 points sous l'activité
+foc: arme
+st: Armes 200 ({Dead Messenger} et ses munitions spéciales) ; Grenade 100 (deux grenades à vortex qui affaiblissent) ; Classe 70 (la {Rally Barricade} recharge et donne un surbouclier)
+> {Dead Messenger} lance trois vagues qui balaient la salle. {Armamentarium} donne deux grenades, et chaque lancer recharge l'arme en main.
+- Lance une {Vortex Grenade} : le groupe est affaibli ({~Undermining}) et {Dead Messenger} est rechargé d'un coup.
+- Tire : tes dégâts abyssaux de compétence rendent Volatile, chaque explosion te soigne ({Controlled Demolition}).
+- Pose la Barricade pour le surbouclier de {asp:Bastion}, puis tire par-dessus.
+- {Ward of Dawn} sert de refuge et de zone de tir : les dégâts d'arme y augmentent encore.
+! {Dead Messenger} n'a qu'un coup par chargeur : garde toujours une grenade pour recharger en urgence.
+= arme: {Dead Messenger} 30 ; {Ward of Dawn} 25 ; {~Undermining} 15 ; @
+
+# 465 | Vexcalibur seul face à la Lame-Lumière
+act: conquetes solo grand-maitre
+niv: maitrise ultime
+p: Conquête Ultime La Lame-Lumière, en solo
+foc: melee
+st: Mêlée 200 (dégâts du glaive et énergie de {Shield Bash}) ; Santé 100 (plus de santé par orbe et moins de sursaut en visant) ; Armes 70 (munitions spéciales du glaive)
+> Le glaive bloque, le surbouclier renforce, {Wormgod Caress} multiplie. Chaque frag de mêlée rend un peu de surbouclier : la boucle se nourrit seule.
+- Bloque avec {Vexcalibur} pour remplir ton surbouclier abyssal et celui de tes alliés.
+- Frappe sous surbouclier : {Offensive Bulwark} plus que double tes coups de mêlée.
+- Trois mods {mod:Heavy Handed} : chaque frag de {Shield Bash} crée un orbe, donc Dévoration ({~Starvation}).
+- {Shield Bash} supprime : c'est ton arrêt contre les Champions surchargés.
+! Les cumuls de {Wormgod Caress} durent très peu au maximum. Vise les petits ennemis pour les garder avant de frapper le gros.
+= melee: {Wormgod Caress} 400 ; {Offensive Bulwark} 160 ; {Vexcalibur} 20 ; {~Undermining} 15 ; @
+
+# 476 | La bulle et le rayon
+act: raid boss nuit-noire donjon
+niv: normal grand-maitre
+p: Présenté par l'auteur comme l'un des meilleurs builds du moment
+foc: arme
+st: Armes 200 (dégâts de {Wavesplitter} et briques spéciales) ; Super 125 (bulle plus fréquente et plus longue) ; Grenade 100 ({Unbreakable} vit sur l'énergie de grenade)
+> {Helm of Saint-14} prolonge le {Ward of Dawn} et garde les Armes de Lumière hors de la bulle. {Wavesplitter} profite d'un orbe après l'autre pour rester au maximum.
+- Pose la bulle, puis ramasse son cœur pour la prolonger.
+- Traverse-la, ressors et tire : le bonus de dégâts te suit pendant quinze secondes, et tes tirs abyssaux suppriment.
+- Tiens {Unbreakable} contre les gros tirs : bloquer rend de l'énergie de grenade.
+- Les cibles affaiblies laissent des orbes et des Brèches ({~Harvest}) : Dévoration et rayon au maximum.
+! Le créateur ne publie que deux armes. Prends en complément une arme cinétique contre les Champions qui manquent.
+= arme: {Wavesplitter} 68,7 ; {Ward of Dawn} 25 ; @
+
+# 473 | Acrius à bout portant
+act: boss raid donjon
+niv: normal maitrise
+p: Démonstration de dégâts sur un boss, avec méthode de farm en solo
+foc: arme
+st: Armes 200 (dégâts du fusil à pompe et munitions lourdes) ; Classe 100 (la {Rally Barricade} recharge l'arme) ; Super 100 (une bulle par phase)
+> {Legend of Acrius} traverse tout et frappe très fort à bout portant. {No Backup Plans} augmente les fusils à pompe dès que tu as un surbouclier.
+- Pose la bulle ou la Barricade au contact du boss : surbouclier garanti ({asp:Bastion}).
+- Affaiblis avec la {Scatter Grenade} ({~Undermining}).
+- Vide {Legend of Acrius}, recharge derrière la Barricade, recommence.
+- {Mercury-A} sert à créer des orbes avant la phase ({4p:Atheon's Memory}).
+! Tout se joue au contact : contre un boss qui repousse ou qui vole, choisis un autre build.
+= arme: {No Backup Plans} 35 ; {Ward of Dawn} 25 ; {~Undermining} 15 ; @
+
+# 416 | Équilibre en deux phases
+act: donjon solo boss
+niv: normal maitrise
+p: Donjon Équilibre, boss final en deux phases, en solo et sans mourir
+foc: melee
+st: Mêlée 200 (glaive et {Shield Throw}) ; Grenade 100 (affaiblissement régulier) ; Santé 70 (tenir au contact)
+> {Praxic Vestment} te fait traverser l'arène : le coup de genou aveugle, frappe fort et augmente ta stat Mêlée. {Vexcalibur} finit le travail.
+- Charge le carburant avec des frags, puis décolle : les ennemis proches sont Épuisés et te blessent moins.
+- Percute la cible en vol, puis enchaîne au glaive sous surbouclier.
+- Affaiblis le boss à la grenade ({~Undermining}) avant chaque série.
+- {Twilight Arsenal} : trois haches affaiblissantes, puis une au sol à ramasser.
+! Le vol t'expose. Atterris toujours derrière un pilier ou une Barricade.
+= melee: {Offensive Bulwark} 160 ; {Vexcalibur} 20 ; {~Undermining} 15 ; @
+
+# 316 | Boucliers perçants, deux fois
+act: nuit-noire grand-maitre quotidien
+niv: avance grand-maitre
+p: Présenté par l'auteur en contenu difficile
+foc: melee
+st: Mêlée 200 (dégâts et retour du {Shield Throw}) ; Grenade 100 ({Suppressor Grenade} contre les Surchargés) ; Classe 70 (surbouclier et orbes)
+> {Second Chance} donne deux lancers de bouclier qui percent les boucliers et affaiblissent. C'est l'un des rares builds qui contre deux types de Champions sans choisir ses armes.
+- Lance le bouclier sur un Champion bloqueur : son bouclier cède et une charge t'est rendue.
+- {Suppressor Grenade} : les Surchargés sont stoppés net.
+- Les Brèches abyssales de {2p:Eutechnology} rendent de la mêlée ; ramasse-les toutes.
+- {Collective Obligation} recopie tes affaiblissements sur les cibles suivantes.
+! Rien contre les Champions implacables : prévois une arme adaptée ou un allié.
+= melee: {Offensive Bulwark} 160 ; {Second Chance} 15 ; @
+
+# 472 | Chœur à rafales explosives
+act: grand-maitre nuit-noire raid
+niv: avance grand-maitre
+p: Nuit noire Grand-maître (Geôle ténébreuse), 50 points sous l'activité
+foc: arme
+st: Armes 200 ({Choir of One} et ses munitions spéciales) ; Classe 125 (surbouclier de la Barricade) ; Mêlée 70 (le {Shield Throw} rend Volatile)
+> {Choir of One} est un fusil automatique à munitions spéciales : {Actium War Rig} augmente ses dégâts, remplit son chargeur et accélère l'arrivée des munitions.
+- Tire au jugé sur les groupes et les gros, en visant sur les cibles isolées.
+- Affaiblis à la {Vortex Grenade} avant chaque longue rafale.
+- Tes compétences rendent Volatile ({Controlled Demolition}) : chaque explosion te soigne, toi et tes alliés.
+- Dix cumuls d'{Actium War Rig} se gardent en tirant sans pause.
+! Le tir au jugé coûte cinq munitions : réserve-le aux groupes et aux cibles solides.
+= arme: {Actium War Rig} 15 ; {~Undermining} 15 ; @
+
+# 451 | L'usine à orbes
+act: nuit-noire raid quotidien
+niv: normal maitrise
+p: Présenté par l'auteur en contenu courant et difficile
+foc: super
+st: Super 150 ({Sentinel Shield} et ses orbes pour l'équipe) ; Armes 150 ({Truth}) ; Mêlée 125 ({Doom Fang Pauldron} vit de frags de mêlée abyssale)
+> Chaque frag de {Shield Throw} rend du Super et charge tes armes abyssales. Pendant le Super, chaque frag nourrit toute l'équipe en orbes.
+- Lance le bouclier sur les mineurs : {Doom Fang Pauldron} donne la surcharge d'arme maximale d'un coup.
+- Profite des onze secondes suivantes pour tirer {Truth}.
+- {4p:Iron Battalion Set} rend une partie du Super sur chaque frag au Super.
+- {Unbreakable} devant l'équipe pendant les phases difficiles : bloquer rend de l'énergie.
+! Le Super sert à nettoyer et à soutenir. Pour un boss, garde {Truth} et la surcharge d'arme.
+= arme: {Doom Fang Pauldron} 25 ; @
+
+# 483 | Le Seigneur du tonnerre ne s'arrête plus
+act: grand-maitre solo nuit-noire
+niv: maitrise grand-maitre
+p: Nuit noire Grand-maître en solo (Crash de l'Exode), 50 points sous l'activité
+foc: arme
+st: Armes 200 (dégâts et briques lourdes, ton carburant) ; Classe 125 (la Barricade donne les Charges éclair) ; Santé 70 (tenir derrière la Barricade)
+> {Actium War Rig} remplit le chargeur de {Thunderlord} pendant que tu tires et accélère les munitions. Avec son catalyseur, chaque éclair en rend encore.
+- Pose la {Rally Barricade}, reste derrière, tire sans lâcher la détente.
+- {Storm's Keep} : tes balles déclenchent la Charge éclair, et {Thunderlord} en ajoute à chaque éclair.
+- Les frags électriques donnent des Pistes ioniques ({~Discharge}), donc du Super et de l'énergie.
+- {Thunderclap} élimine ce qui passe la Barricade ; {Horror's Least} s'occupe des cibles lointaines.
+! Sans Barricade, ce build perd la moitié de sa force. Avance de couvert en couvert.
+= arme: {Actium War Rig} 15 ; @
+
+# 302 | Dogme fragmenté, un poing à la fois
+act: donjon solo
+niv: normal maitrise
+p: Dogme fragmenté terminé en solo sans mourir ; guide de l'auteur
+foc: melee
+st: Mêlée 200 (dégâts de {Thunderclap} et recharge) ; Armes 100 ({arme:Bastion} et ses munitions) ; Classe 100 (Charges éclair et couvert)
+> {An Insurmountable Skullfort} rend la mêlée et relance ta régénération à chaque frag chargé. {arme:Bastion} multiplie le coup suivant : les gros tombent en une séquence.
+- Une rafale complète de {arme:Bastion}, puis {Thunderclap} chargé dans les trois secondes.
+- {Knockout} s'active sur un bouclier brisé ou une cible blessée : enchaîne les coups simples.
+- Chaque frag de mêlée te soigne et donne Amplificateur.
+- Trois mods de coups et d'orbes ({mod:Heavy Handed}, {mod:Hands-On}) remplissent le Super.
+! {Thunderclap} se charge pendant deux secondes : tu es protégé pendant l'attaque, pas après.
+= melee: {arme:Bastion} 300 ; {Knockout} 160 ; @
+
+# 386 | Impitoyable derrière la Barricade
+act: grand-maitre nuit-noire boss
+niv: avance grand-maitre
+p: Nuit noire Grand-maître, 50 points sous l'activité
+foc: arme
+st: Armes 200 ({Merciless} et ses munitions) ; Grenade 125 (deux grenades à impulsion) ; Super 125 ({Thundercrash} pour les boss)
+> {Merciless} tire de plus en plus vite sur une cible solide. {Armamentarium} la recharge à chaque grenade, {Storm's Keep} y ajoute des Charges éclair.
+- Lance la {Pulse Grenade} : l'arme est rechargée et les Pistes ioniques tombent.
+- Tue un petit ennemi, puis recharge {Merciless} : ses dégâts montent de moitié pendant cinq secondes.
+- Reste derrière la Barricade pour décharger la Charge éclair avec tes tirs.
+- {Thundercrash} finit le Champion ou lance la phase de dégâts.
+! Il faut un frag juste avant de recharger : garde toujours un mineur en vie près du boss.
+= arme: {Merciless} 50 ; @
+
+# 24 | Soins et Charges éclair sans fin
+act: grand-maitre nuit-noire raid
+niv: avance grand-maitre
+p: Nuit noire Grand-maître, 50 points sous l'activité
+foc: arme
+st: Armes 200 ({One Thousand Voices} et {Main Ingredient}) ; Grenade 100 (Pistes ioniques) ; Classe 100 (soigner toute l'équipe à chaque Barricade)
+> {Crest of Alpha Lupi} transforme chaque Barricade en gros soin d'équipe. {Storm's Keep} y ajoute des Charges éclair, {Touch of Thunder} des Pistes ioniques.
+- Barricade d'abord : soin, bouclier rendu, quatre Charges éclair.
+- {Pulse Grenade} sur le groupe : une Piste ionique par seconde.
+- Tire {One Thousand Voices} à travers la Barricade sur les cibles solides.
+- Repose une Barricade dès qu'un allié est en danger : le soin touche jusqu'à douze mètres.
+! Le {Thruster} soigne beaucoup moins : garde la {Rally Barricade}.
+= arme: @
+
+# 441 | Un coup de tonnerre par boss
+act: donjon solo boss
+niv: normal maitrise
+p: Dogme fragmenté terminé en solo sans mourir, avec un seul équipement
+foc: super
+st: Armes 200 ({Anarchy} pendant que tu restes à couvert) ; Super 125 ({Thundercrash} à chaque phase) ; Mêlée 70 (orbes)
+> {Cuirass of the Falling Star} augmente de moitié les dégâts du {Thundercrash} et te protège à l'atterrissage. {Anarchy} continue le travail ensuite.
+- Pose tes pièges d'{Anarchy} sur le boss, puis lance le Super.
+- La résistance aux dégâts après l'impact (50 %) te laisse cinq secondes pour t'abriter.
+- Repose des pièges, tire {High Tyrant}, attends la phase suivante.
+- Trois mods {mod:Heavy Handed} créent les orbes qui rendent le Super.
+! Un {Thundercrash} raté ne se rattrape pas : prends de la hauteur et vise le centre.
+= super: {Cuirass of the Falling Star} 55 ; @
+= arme: @
+
+# 14 | La mitraillette des Corrompus
+act: grand-maitre nuit-noire quotidien
+niv: normal grand-maitre
+p: Nuit noire Grand-maître, 50 points sous l'activité
+foc: arme
+st: Armes 200 ({Barrow-Dyad} et {2p:Iron Battalion Set}) ; Super 70 ({Thundercrash}) ; Classe 70 (couvert et Charges éclair)
+> {Peacekeepers} peut doubler les dégâts de ton pistolet-mitrailleur si tu touches sans arrêt. {Barrow-Dyad} y ajoute des traqueurs qui cherchent leurs cibles.
+- Tire en continu : vingt balles réussies pour le bonus maximal, qui dure une seconde.
+- Recharge une fois le Fléau plein : l'arme libère ses traqueurs.
+- Avance avec {Knockout} : les ennemis blessés tombent d'un coup de poing qui te soigne.
+- Change d'arme pour recharger : les pistolets-mitrailleurs se rechargent rangés.
+! Le bonus tombe dès que tu cesses de toucher, et il est réduit d'un tiers contre les boss.
+= arme: {Peacekeepers} 100 ; {2p:Iron Battalion Set} 12 ; @
+
+# 37 | Charge d'épaule en Ultime
+act: nuit-noire grand-maitre
+niv: maitrise ultime
+p: Nuit noire Ultime (Le Terminus des idées)
+foc: melee
+st: Mêlée 200 (dégâts de la charge) ; Super 70 ({Thundercrash} de secours) ; Armes 70 ({Thunderlord} et munitions lourdes)
+> {Peregrine Greaves} multiplie la charge d'épaule en l'air contre les Champions et rend toute la mêlée. Tu traverses la salle de Champion en Champion.
+- Cours, saute, puis lance {Seismic Strike} en l'air sur le Champion ou le mini-boss.
+- La mêlée est rendue sur ce type de cible : vise aussitôt la suivante.
+- La charge aveugle : les Champions implacables sont étourdis.
+- {Thunderlord} couvre les cibles trop hautes ou trop loin.
+! La charge ne touche que ce qui est à portée de saut. Repère ton point de chute avant de partir.
+= melee: {Peregrine Greaves} 550 ; {Knockout} 160 ; @
+
+# 244 | Suspendre toute la salle
+act: nuit-noire quotidien grand-maitre
+niv: normal grand-maitre
+p: Présenté par l'auteur en contenu courant et difficile
+foc: classe
+st: Classe 200 (une Barricade de plus, c'est trois fouets de plus) ; Super 100 ({Bladefury} frappe mieux les cibles suspendues) ; Armes 100 ({Wish-Keeper})
+> {Abeyant Leap} ajoute deux fouets à chaque Barricade : tout ce qui est devant toi est suspendu. {Wish-Keeper} double la mise avec son piège.
+- Pose la Barricade face au groupe : trois fouets suspendent et tu gagnes Maille tissée.
+- Tue les cibles suspendues : l'énergie de classe revient ({~Mind}, {Drengr's Lash}).
+- Tire la flèche spéciale de {Wish-Keeper} dans un couloir : six ennemis pris au piège.
+- La Suspension étourdit les Champions implacables.
+! Les boss résistent à la Suspension et les mini-boss en sortent plus vite : garde {Precipial} pour eux.
+= arme: {Wish-Keeper} 50 ; @
+
+# 500 | Fléchettes et glaive
+act: grand-maitre nuit-noire solo
+niv: expert grand-maitre
+p: Nuit noire Grand-maître (Le Trafiquant d'armes), 50 points sous l'activité
+foc: melee
+st: Mêlée 200 (glaive, {Frenzied Blade} et {Flechette Storm}) ; Grenade 100 ({Grapple} pour entrer et sortir) ; Armes 70 (munitions du glaive)
+> {Wormgod Caress} et {Banner of War} montent ensemble : chaque frag de mêlée prolonge l'une et renforce l'autre, et l'étendard te soigne.
+- Tue au glaive pour lancer l'étendard et les premiers cumuls.
+- {Flechette Storm} : tu es protégé pendant l'attaque et les traits effilochent.
+- Sectionne avec {Frenzied Blade} : les ennemis touchés frappent moins fort.
+- Un orbe donne Maille tissée ({~Warding}) ; un frag à l'arme crée alors un Enchevêtrement.
+! L'étendard et la Caresse demandent des frags constants. Entre deux vagues, tout retombe.
+= melee: {Wormgod Caress} 400 ; {Banner of War} 100 ; @
+
+# 92 | Tempête de fléchettes au donjon
+act: donjon solo
+niv: normal maitrise
+p: Dogme fragmenté terminé en solo sans mourir
+foc: melee
+st: Mêlée 150 ({Flechette Storm} et glaive) ; Armes 150 (munitions et dégâts) ; Grenade 70 ({Grapple})
+> {Praxic Vestment} et le {Grapple} : personne ne se déplace plus vite. Tu frappes, tu repars, l'étendard te soigne.
+- Décolle pour Épuiser les ennemis proches, percute la cible, puis continue au glaive.
+- Lance {Flechette Storm} en l'air pour effilocher le groupe.
+- Ramasse les Enchevêtrements : {4p:Yearning Echo} en fait des bombes contre les cibles solides.
+- {Banner of War} soigne tant que tu tues.
+! Beaucoup de mouvement, donc beaucoup de risques : apprends l'arène avant d'accélérer.
+= melee: {Banner of War} 100 ; @
+= Explosion d'un Enchevêtrement: {4p:Yearning Echo} 350
+
+# 226 | Coups de grâce en chaîne
+act: quotidien nuit-noire
+niv: normal expert
+p: Présenté par l'auteur en contenu courant
+foc: melee
+st: Mêlée 200 (mêlée chargée et étendard) ; Armes 100 ({Wolfsbane}) ; Super 100 ({Bladefury} profite de l'étendard)
+> {Severance Enclosure} transforme chaque coup de grâce et chaque frag de mêlée chargée en explosion. {Banner of War} te soigne pendant ce temps.
+- Affaiblis un ennemi solide, achève-le d'un coup de grâce : explosion, puis explosions en chaîne.
+- {mod:Proximity Ward} te protège pendant l'animation, et {~Finality} libère des Brindilles.
+- Enchaîne à l'épée : {Wolfsbane} profite de l'étendard et te donne de la résistance.
+- Détruis un Enchevêtrement pour gagner Maille tissée ({Into the Fray}).
+! Un coup de grâce t'immobilise. En Expert et au-dessus, nettoie d'abord les tireurs.
+= arme: {Wolfsbane} 25 ; {Banner of War} 20 ; @

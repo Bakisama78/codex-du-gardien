@@ -14,7 +14,12 @@
     "champions": "node scripts/champions-data.mjs",
     "artefact": "node scripts/artifact-data.mjs",
     "monde": "node scripts/world-data.mjs",
-    "mods": "node scripts/mods-data.mjs"
+    "mods": "node scripts/mods-data.mjs",
+    "bonus": "node --max-old-space-size=8192 scripts/bonus-data.mjs",
+    "builds": "node --max-old-space-size=8192 scripts/builds-data.mjs",
+    "activites": "node scripts/activities-data.mjs",
+    "parcours": "node scripts/parcours-data.mjs",
+    "lieux": "node scripts/places-data.mjs"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.1",

@@ -1,0 +1,116 @@
+# Guide du raid La Chute de Cropta.
+intro La Bouche de l'Enfer, sur la Lune, jusqu'au trône de Cropta. Tout tourne autour d'une coupe pleine de Lumière que l'on se passe de main en main.
+prep La Coupe de Lumière se remplit toute seule. Quand elle est pleine, tu as dix secondes pour la donner : sinon tu meurs.
+prep Donner une Coupe pleine te rend « illuminé ». Ce bonus reste jusqu'à ce que tu t'en serves : lampe, pont, épée ou barrière.
+prep Après, tu ne peux plus prendre la Coupe pendant environ 45 secondes. Fixez donc un ordre de 1 à 6 et gardez-le.
+prep Illuminé, tu ne peux pas reprendre la Coupe. Si le suivant n'est pas prêt, passez-la avant qu'elle soit pleine : ça ne compte pas.
+source Vaexil, guide vérifié en août 2026 | https://vaexil.tv/destiny2/guides/raids/crotas-end
+source Grindout, guide 2026 | https://grindout.com/destiny-2/guides/crotas-end-raid
+source Destiny Toolkit, coffres | https://destinytoolkit.com/crotas-end-secret-chests/
+source Total Apex, guide 2026 | https://totalapexentertainment.com/destiny-2-ce-guide/
+source Destinypedia | https://www.destinypedia.com/Crota%27s_End
+video gAvFiz1mdZg | en
+
+## bonus | Les statues en feu | Deepsight chest
+but Relever trois statues au départ pour gagner un coffre en plus après Cropta.
+- Avant de construire le pont du départ, regarde trois paires de statues : falaise en haut à gauche, balcon en haut à droite, corniche en bas à droite.
+- Dans chaque paire, une seule brûle. Note de quel côté : par exemple « droite, gauche, droite ».
+- Statue 1 : au Pont, côté départ, dans les petites pièces en bas des marches de la bannière.
+- Statue 2 : au Pont, côté arrivée, au bout du bord arrondi à gauche ou à droite des escaliers.
+- Statue 3 : après Ir Yût, avant de lancer Cropta, dans la pièce au-dessus du cristal. Regarde vers l'Âme suprême pour décider gauche ou droite.
+- Active seulement la statue du bon côté. Une erreur annule tout jusqu'à la prochaine partie.
+video 4MmkUNgr7ZM
+
+## chemin | Le premier pont | Hellmouth
+but Construire le pont et sauter dans la Bouche de l'Enfer.
+- Prenez la Coupe, faites-la passer, et servez-vous du bonus sur la plaque du pont.
+- Chaque joueur illuminé accélère la construction. Traversez, puis laissez-vous tomber dans l'Abîme.
+
+## affrontement | L'Abîme | The Abyss
+but Traverser le noir de lampe en lampe jusqu'au pont du fond.
+role Un éclaireur devant, un joueur qui décide quand partir, tout le monde dans l'ordre de la Coupe.
+- Le Poids des Ténèbres s'accumule sur toi : à dix, tu ne sautes plus et tu ne cours plus. Près d'une lampe allumée, il s'en va.
+- Allume une lampe avec le bonus : elle remet le compte à rebours de l'équipe à soixante secondes, puis elle vire à l'orange et explose. Partez avant.
+- Cherchez aussi le support où poser la Coupe, à côté d'une lampe. Il est obligatoire à chaque section : il allume les lampes suivantes.
+- Au bout, un joueur illuminé active la plaque du pont. Tenez la position, tuez les Ogres, puis traversez.
+mort Attention aux trous et aux balanciers dans le noir. L'éclaireur annonce « détour à gauche » ou « à droite ».
+defi Conservation de l'énergie | Pas plus d'une lampe allumée par Coupe posée. Une lampe de départ est offerte, et les lampes non utilisées se gardent pour plus tard.
+
+## coffre | La cinquième porte de l'Abîme | Premier coffre
+ou Dans l'Abîme, contre le mur extérieur de gauche.
+- En arrivant dans l'Abîme, prends complètement à gauche jusqu'au mur.
+- Longe-le et compte les portes de la Ruche : le coffre est derrière la cinquième.
+- Autre repère : à la lampe juste avant la première grande montée, il y a une grosse fosse. Prends à gauche au lieu de monter.
+note Un guide dit que le coffre change de porte à chaque partie, un autre qu'il ne bouge jamais. S'il n'est pas à la cinquième, cherche la petite lumière blanche au-dessus d'une porte.
+video vWosTKeXeF0
+
+## affrontement | Le pont du Trône de l'Âme suprême | Oversoul Throne Bridge
+but Faire traverser toute l'équipe, puis tuer cinq Maîtres des clés avec des épées de la Ruche.
+role Trois joueurs de plaque : Milieu, Totem gauche, Totem droit. Trois coureurs.
+- Un joueur illuminé lance la construction sur la plaque du milieu. Dès qu'elle est occupée, les deux Totems doivent l'être aussi.
+- Faites tourner la Coupe jusqu'à ce que les cinq autres soient illuminés.
+- Tuez le Porteur de l'Épée : un joueur illuminé prend son épée. Le porteur de la Coupe et lui traversent ensemble.
+- En face, la Coupe se pose sur son support. L'épée tue le Maître des clés, puis se range dans un des cinq supports.
+- Un nouveau Porteur de l'Épée arrive au départ : même chose, joueur après joueur.
+- Quand trois joueurs sont en face, ils prennent les trois plaques là-bas. Les autres peuvent lâcher les leurs.
+- Tous de l'autre côté : cinq joueurs s'illuminent, prennent les cinq épées et tuent chacun un Maître des clés.
+mort Seuls les porteurs de la Coupe ou d'une épée traversent sans mourir.
+defi Équilibre précaire | La plaque du milieu doit être vide au moment où le coureur pose le pied sur le pont. Descends, il court pendant que le pont s'efface.
+schema cropta-pont
+
+## chemin | Les barrières vertes | Thrallway
+but Monter vers Ir Yût en gardant la Coupe.
+- Préparez deux joueurs illuminés et un porteur de Coupe.
+- Le premier traverse la barrière verte et tue la Vigie : la barrière tombe.
+- Le deuxième fait pareil avec la barrière suivante.
+- Le porteur pose la Coupe près de l'ouverture au sol de la dernière salle. Regroupez-vous avant de descendre.
+
+## coffre | La porte qui se referme | Deuxième coffre
+ou Dans la dernière salle, avant de descendre vers Ir Yût.
+- La mort de la deuxième Vigie commence à fermer la porte du fond.
+- Avant de la tuer, le porteur de la Coupe doit déjà être en route, juste derrière le deuxième coureur.
+- Dès qu'elle meurt, il court poser la Coupe près de l'ouverture au sol. La porte du fond se rouvre : le coffre est derrière.
+- Ouvrez-le tous avant de sauter.
+astuce Trop tard ? Il faut refaire le passage depuis le Pont. Le coffre est facultatif, la Coupe posée ne l'est pas.
+video H3p41IjOC7c
+
+## affrontement | Ir Yût | Ir Yût, the Deathsinger
+but Tuer toutes les Prêtresses en même temps, puis faire assez de dégâts à Ir Yût avant la fin de son chant.
+role Trois coureurs au premier tour, deux éclaireurs, un joueur libre.
+- Tuez les Chevaliers des deux côtés, puis les deux Vigies près de la salle du cristal : la Coupe devient accessible.
+- Les éclaireurs regardent les sept salles à barrière verte et annoncent celles où il y a une Prêtresse. Les autres cachent des Vigies.
+- Sept salles, face à l'Âme suprême : tour gauche en bas, tour gauche en haut, trois au balcon, tour droite en haut, tour droite en bas.
+- Illuminez un joueur par Prêtresse : trois au premier tour, quatre au deuxième, cinq au troisième.
+- Chacun entre dans sa salle (il y reste enfermé), blesse la Prêtresse et dit « prêt ». Tuez-les au même signal.
+dps Un compte à rebours de 45 secondes démarre à la première mort. Ir Yût est vulnérable : faites descendre sa vie sous le repère avant zéro.
+mort Trois tours au maximum.
+defi Réceptacles égaux | Personne ne reprend la Coupe avant que les cinq autres l'aient eue. Même une seconde compte : passez-la vite, toujours dans le même ordre.
+schema cropta-salles
+
+## effigie | Sous l'Âme suprême | Raider's Effigy
+ou Après Ir Yût et avant de lancer Cropta : sur la plateforme ronde surélevée, au milieu, juste sous l'Âme suprême.
+video OsF0y7Ao9DA | en
+
+## affrontement | Cropta, Fils d'Oryx | Crota, Son of Oryx
+but Casser son bouclier avec des épées, le frapper, puis détruire l'Âme suprême à temps.
+role Deux joueurs aux épées, un joueur pour l'Âme suprême, un responsable de la Coupe, deux contre les ennemis.
+- Touchez tous le cristal pour commencer. La Coupe est dans la fosse du milieu.
+- Ici, elle ne se passe que dans une flaque de lumière : les deux joueurs doivent être dedans. La flaque change de place à chaque passage.
+- Illuminez les deux joueurs aux épées et celui de l'Âme suprême. Posez ensuite la Coupe sous la salle du cristal.
+- Tuez les quatre gros Chevaliers des tours, puis les Ogres : un Porteur de l'Épée arrive. Attendez que le bon joueur soit à côté pour le tuer.
+- Attirez Cropta au centre. Au signal, les deux épées frappent ensemble jusqu'à ce que son bouclier casse.
+dps Tirez tous pendant que l'Âme suprême se charge : trente secondes. Vers la fin, le joueur désigné la détruit d'un tir, ce qui arrête aussi les dégâts.
+dps Environ trois tours, puis la fin : son bouclier tombe tout seul. L'Âme suprême se charge en vingt secondes, détruisez-la, puis il reste dix secondes pour le tuer.
+mort Garde ton bonus si tu es le joueur de l'Âme suprême : si tu le dépenses, tout le monde meurt.
+defi Tous pour un | Le bouclier doit passer de plein à vide en trois secondes environ. Trois épées en même temps, c'est le plus sûr.
+schema cropta-flaques
+
+## bonus | Gouffre nécrotique et son catalyseur | Necrochasm
+but Obtenir le fusil exotique du raid, puis son amélioration.
+- Terminez le raid et prenez la quête auprès de l'épée de Cropta, à la fin.
+- Éliminez cent ennemis de la Ruche avec l'arme donnée, puis récoltez vingt Essences de l'Âme suprême.
+- Battez encore Cropta et récupérez Gouffre nécrotique.
+- Catalyseur, épreuve 1 : après le Pont, au bout du virage à droite des escaliers, plaque verte derrière le grand pilier. Tuez tous les Maîtres des clés avec les épées en 90 secondes.
+- Catalyseur, épreuve 2 : après Ir Yût, pièce du bas dans la tour de droite. Même chose, dans la même partie.
+- Il faut aussi 35 Essences en tout. Celles de l'arme comptent.
+astuce Pour les Essences garanties, faites le raid en entier depuis l'Abîme, sans point de contrôle.

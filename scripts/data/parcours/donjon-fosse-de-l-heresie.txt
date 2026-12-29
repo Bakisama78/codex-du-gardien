@@ -1,0 +1,104 @@
+# Guide du donjon Fosse de l'hérésie.
+intro Sous la Lune, un gouffre de la Ruche. On y utilise des épées de la Ruche, et chaque ennemi spécial ne craint qu'une seule façon de frapper.
+prep Retiens ces trois gestes, ils servent au début et à la fin : Chevalier, coups légers. Prêtresse, attaque chargée à distance. Vigie, garde levée pour lui renvoyer ses tirs.
+prep Prends de quoi nettoyer beaucoup d'Esclaves et une arme solide contre les gros Chevaliers.
+source Vaexil, guide vérifié en août 2026 | https://vaexil.tv/destiny2/guides/dungeons/pit-of-heresy
+source Next Stage, en français | https://www.next-stage.fr/2019/10/destiny-2-guide-donjon-fosse-de-l-heresie.html
+source Total Apex, guide 2026 | https://totalapexentertainment.com/destiny-2-poh-guide/
+source Destinypedia | https://www.destinypedia.com/Pit_of_Heresy
+video LkohXSY6Org | en
+
+## affrontement | La Nécropole | Necropolis
+but Trouver trois tours marquées d'une rune et tuer leur gardien avec une épée de la Ruche.
+- Descends jusqu'à la tour du milieu et nettoie l'entrée : trois runes sont suspendues à l'intérieur. Retiens-les.
+- Cherche les trois tours qui portent ces runes au-dessus de leur porte.
+- Tue un Porteur de l'Épée (un grand Chevalier) et prends son épée.
+- Chevalier protégé : coups légers, au corps à corps.
+- Prêtresse : attaque chargée, à distance.
+- Vigie : reste face à elle en garde, ses tirs lui reviennent dessus.
+- Chaque gardien mort casse une chaîne. À la troisième, un rayon vert montre la sortie.
+astuce À trois, prenez une tour chacun. Tuer les Ogres des ponts fait venir de nouveaux Porteurs de l'Épée.
+schema fosse-epee
+video zfTJxK5_QUo
+
+## chemin | Le mur aux portes | Wall of Doors
+but Rejoindre les tunnels.
+- Suis le rayon vert jusqu'à un mur immense, couvert de portes. Ce sont des pièges : elles te poussent dans le vide.
+- Ignore-les. Le vrai passage est une fente étroite, tout en bas, sous le pont.
+- Descends par les gros piliers du fond et les rebords.
+
+## affrontement | Les tunnels du désespoir | Tunnels of Despair
+but Apporter trois orbes à trois portes, sans se faire attraper par les Ogres.
+- Les Ogres des grands couloirs sont invincibles et tuent en quelques coups. Les petites grottes sur les côtés sont à toi : tire sur la membrane rouge pour entrer.
+- Dans une grotte, nettoie les Esclaves et tue le Chevalier : il laisse une orbe.
+- Avant de la prendre, repère la porte la plus proche et regarde où est l'Ogre.
+- Quand il tourne le dos, cours, dépose l'orbe et retourne te cacher.
+- Trois orbes, trois portes. Ensuite, les Ogres s'en vont.
+mort Ne recule jamais sans regarder : la falaise est juste derrière.
+astuce Attends quelques secondes après la troisième orbe : il arrive qu'un Ogre reste et te tue.
+video ChM9XzRkwYE
+
+## coffre | Le trou derrière les rochers | Premier coffre
+ou Dans les tunnels du désespoir, dans la grotte du milieu.
+- Passe par les petites grottes, pas par les couloirs des Ogres.
+- Dans celle du milieu, grimpe par-dessus le tas de rochers qui semble boucher le fond.
+- Juste derrière, il y a un trou dans le sol. Laisse-toi tomber et suis le tunnel.
+astuce C'est plus tranquille une fois les Ogres partis.
+video GxsHJ3nt35c
+
+## affrontement | La Chambre des supplices | Chamber of Suffering
+but Déposer six orbes pendant que quelqu'un garde la plaque du centre.
+role Un joueur sur la plaque, un à gauche, un à droite.
+- Montez sur la plaque pour lancer. Si elle reste vide trop longtemps, le totem explose et tue tout le monde.
+- Un joueur va chercher une orbe sur un Chevalier, au fond à gauche ou à droite, et la dépose près de la sortie.
+- Chaque dépôt casse une serrure et remet à zéro la malédiction, qui te rend de plus en plus fragile.
+- Nettoyez la nouvelle vague avant de repartir. Méfiez-vous des Esclaves maudits et des Chevaliers au balcon.
+- Six dépôts et la sortie s'ouvre.
+solo Un voyage à la fois : nettoie, blesse un Chevalier de loin, reviens sur la plaque, puis va chercher son orbe.
+video _kMsoPexBfI
+
+## chemin | La grande chute | The Harrow drop
+but Descendre vers le labyrinthe aux pièges.
+- Le sol s'ouvre sur un très long puits. Évite les obstacles qui bougent et arrête-toi sur les rebords.
+- Pendant la chute, une plateforme montre trois runes : retiens-les, elles servent juste après.
+
+## coffre | La gueule du ver | Deuxième coffre
+ou En haut de la grande chute, juste après la Chambre des supplices.
+- Ne saute pas tout de suite.
+- Grimpe les rebords autour et derrière le trou.
+- Monte jusqu'au grand squelette de ver pris dans le mur. Le coffre est dans sa gueule ouverte.
+video GxsHJ3nt35c
+
+## effigie | Près des trois runes | Raider's Effigy
+ou Après la grande chute, sur le premier palier du labyrinthe, là où l'on lit les trois runes. Prends-la avant de t'enfoncer dans les pièges.
+video xVffqKD12cY
+
+## affrontement | Le labyrinthe aux pièges | The Harrow
+but Tuer trois Prêtresses dans les tours qui portent les bonnes runes.
+- Avance de plateforme en plateforme. Pointes, murs qui écrasent, flammes : regarde un cycle entier avant de passer.
+- Cherche les tours qui portent une des trois runes.
+- Entre, tue les Acolytes puis la Prêtresse. Un sceau se casse.
+- Trois Prêtresses et la sortie s'ouvre vers le boss. Rien ne presse, il n'y a pas de compte à rebours.
+video lPUj1KZRnHs
+
+## affrontement | Le Berceau de la damnation : Zulmak | Zulmak, Instrument of Torment
+but Battre les trois gardiens à l'épée, déposer leurs orbes au centre, puis frapper Zulmak dans le cercle.
+- Tue un Porteur de l'Épée au centre et prends son épée.
+- Va à une des trois tours et tue son gardien avec le bon geste : léger, chargé ou garde.
+- Ramasse l'orbe et dépose-la au centre, devant la tour correspondante. Attention, Zulmak te pousse dans le vide.
+- Recommence pour les deux autres. Le troisième dépôt lance tout de suite les dégâts : soyez prêts.
+dps Restez dans le cercle vert : hors du cercle, les tirs ne comptent pas.
+mort Zulmak met un genou à terre et plante son épée : sortez vite du cercle, l'explosion tue.
+solo Compte plusieurs tours, c'est normal. Avant le troisième dépôt, fais le plein de munitions.
+schema fosse-epee
+video VTg6SZeu7xw
+
+## bonus | Xénophage, la mitrailleuse exotique | Xenophage
+but Suivre la quête Le Voyage, qui commence sur la Lune et finit dans ce donjon.
+- Sur la Lune, au vieux poste d'Eris face à la Pyramide, active quatre statues. Depuis la porte : proche droite, loin gauche, loin droite, proche gauche.
+- À l'Ancre de Lumière, prends la flamme du bâtiment déchu et allume six pupitres.
+- Dans chacun des quatre Secteurs oubliés K1, résous la grille de runes derrière le boss.
+- Dans le donjon, au mur aux portes, entre dans celle tout en haut à gauche, sans rune au-dessus, et active la rune.
+- Dans les tunnels, longe la falaise à gauche et descends sur le rebord : une plaque fait apparaître des plateformes. Prends la flamme au bout.
+- Porte-la tout à droite des tunnels et allume les deux brasiers de la porte rouge.
+- Derrière, bats Volmar : pose la flamme du centre dans le coin de l'élément affiché, puis tire avec ce même élément.
