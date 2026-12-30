@@ -12,7 +12,7 @@ import { ChampionBadge } from './ChampionBadge';
 import { ElementBadge } from './ElementBadge';
 
 const NEUTRE = '#C3CAD6';
-const NOMS: Record<string, string> = { duo: 'Rien que ces deux-là', type: "Type d'arme", munitions: 'Munitions', element: 'Élément' };
+export const NOMS: Record<string, string> = { duo: 'Rien que ces deux-là', type: "Type d'arme", munitions: 'Munitions', element: 'Élément' };
 const couleurDe = (theme: string) => DOCTRINE_COLORS[THEMES[theme]?.element ?? ''] ?? NEUTRE;
 
 /** Les raisons d'un duo : d'un côté ce que fait l'arme, de l'autre ce que fait l'armure. */

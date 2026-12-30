@@ -44,6 +44,7 @@ const router = createBrowserRouter([
       // Anciennes adresses, gardées pour les favoris.
       { path: '/ou-trouver', element: <Navigate to="/destinations" replace /> },
       { path: '/conquetes', element: <Navigate to="/butin?vue=conquetes" replace /> },
+      { path: '/test-armure', element: <Navigate to="/envie?armure=main-de-caliban" replace /> },
       { path: '*', element: <NotFoundPage /> },
     ],
   },

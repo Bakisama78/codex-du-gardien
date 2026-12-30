@@ -2,10 +2,10 @@ import { useMemo, useState } from 'react';
 import { classLabel, pieceLabel } from '../lib/data';
 import type { ExoticArmor } from '../lib/exotics';
 import { liensArmure } from '../lib/liens';
-import { armesParDoctrine, armesPour } from '../lib/recos';
+import { armesPour, type Affinite } from '../lib/recos';
 import { usePossedes } from '../hooks/usePossedes';
 import { ArmesExotiques } from './ArmesExotiques';
-import { CarteAffinite, DonneEtSert, SetsListe } from './Affinites';
+import { DonneEtSert, SetsListe } from './Affinites';
 import { legendaryWeapons } from '../lib/legendaries';
 import { usePageTitle } from '../hooks/usePageTitle';
 import { ArmorImage } from './ArmorImage';
@@ -24,11 +24,9 @@ import { CreatorBuilds } from './CreatorBuilds';
 import { Partie, Sommaire } from './Sommaire';
 import { StatsPlan } from './StatsPlan';
 
-/** Build proposé autour d'une armure exotique : arme exotique, armes légendaires, artefact, sets, doctrine.
- *  `essai` : la version de /test-armure, avec les armes exotiques en haut et classées par doctrine. */
-export function ArmorBuild({ armor, essai = false }: { armor: ExoticArmor; essai?: boolean }) {
+/** Build proposé autour d'une armure exotique : l'arme exotique d'abord, puisque tout le reste en dépend. */
+export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
   usePageTitle(armor.nom);
-  const reco = useMemo(() => armesPour(armor), [armor]);
   const [pick, setPick] = useState<string | null>(null);
   const cls = armor.classe;
   const possedes = usePossedes();
@@ -36,11 +34,11 @@ export function ArmorBuild({ armor, essai = false }: { armor: ExoticArmor; essai
   const [farm, setFarm] = useState<FarmKey>('tout');
   const choiceKey = armor.slug;
   const forced = choice.key === choiceKey ? choice.el : null;
-  const parDoctrine = useMemo(() => armesParDoctrine(armor, forced ?? undefined), [armor, forced]);
-  const proposees = essai ? [...parDoctrine.doctrine, ...parDoctrine.ailleurs] : reco.cartes;
+  const armes = useMemo(() => armesPour(armor, forced ?? undefined), [armor, forced]);
+  const proposees = [...armes.doctrine, ...armes.ailleurs];
   // Coffre connu : on part de la meilleure arme que le joueur a vraiment.
-  const parDefaut = (essai && (parDoctrine.doctrine.find((x) => possedes.a(x.arme.slug)) ?? proposees.find((x) => possedes.a(x.arme.slug)))) || proposees[0];
-  const choix = proposees.find((x) => x.arme.slug === pick) ?? parDefaut;
+  const aLui = (x: Affinite) => possedes.a(x.arme.slug);
+  const choix = proposees.find((x) => x.arme.slug === pick) ?? armes.doctrine.find(aLui) ?? proposees.find(aLui) ?? proposees[0] ?? null;
   const arme = choix?.arme ?? null;
   const objet = armor.piece === 'objet-de-classe';
   const reclame = [...new Set(liensArmure(armor.slug).flatMap(([s, k]) => (s === 'v' ? k.split('|').flatMap((x) => (x.startsWith('t:') ? [x.slice(2).split('+')[0]] : [])) : [])))];
@@ -75,14 +73,12 @@ export function ArmorBuild({ armor, essai = false }: { armor: ExoticArmor; essai
         </div>
       </div>
 
-      {essai && <Sommaire parties={[['armes', 'Arme exotique'], ['en-bref', 'En bref'], ['doctrine', 'Doctrine'], ['artefact', 'Artefact'], ['champions', 'Champions'], ['stats', 'Stats'], ['mods', 'Mods'], ['activite', 'Selon l\'activité'], ['createurs', 'Créateurs'], ['legendaires', 'Armes légendaires'], ['sets', 'Sets']]} />}
-      {essai && choix && <ArmesExotiques armor={armor} armes={parDoctrine} choix={choix} choisie={choix.arme.slug === pick} onChoisir={setPick} possedes={possedes} />}
+      <Sommaire parties={[['armes', 'Arme exotique'], ['en-bref', 'En bref'], ['doctrine', 'Doctrine'], ['artefact', 'Artefact'], ['champions', 'Champions'], ['stats', 'Stats'], ['mods', 'Mods'], ['activite', 'Selon l\'activité'], ['createurs', 'Créateurs'], ['legendaires', 'Armes légendaires'], ['sets', 'Sets']]} />
+      <ArmesExotiques armor={armor} armes={armes} choix={choix} choisie={!!choix && choix.arme.slug === pick} onChoisir={setPick} possedes={possedes} />
 
       <ExoticBuffs kind="armure" item={armor} id="armure-bonus" />
 
       <h2 className="text-3xl font-bold">Build conseillé pour {classLabel(cls)}</h2>
-
-      {!essai && <Sommaire parties={[['en-bref', 'En bref'], ['doctrine', 'Doctrine'], ['artefact', 'Artefact'], ['champions', 'Champions'], ['stats', 'Stats'], ['mods', 'Mods'], ['activite', 'Selon l\'activité'], ['createurs', 'Créateurs'], ['armes', 'Armes exotiques'], ['legendaires', 'Armes légendaires'], ['sets', 'Sets']]} />}
 
       <Partie id="en-bref"><div className="panel flex flex-col gap-4 border-gold/40 p-5">
         <h3 className="text-2xl font-bold">La combinaison en bref</h3>
@@ -107,23 +103,6 @@ export function ArmorBuild({ armor, essai = false }: { armor: ExoticArmor; essai
       <Partie id="activite"><ActivityPrep loadout={loadout} id="armure-activite" /></Partie>
 
       {buildsUsing('armure', armor.slug).length > 0 && <Partie id="createurs"><CreatorBuilds kind="armure" slug={armor.slug} nom={armor.nom} id="armure-createurs" /></Partie>}
-
-      {/* Armes exotiques */}
-      {!essai && <section id="armes" tabIndex={-1} className="partie outline-none" aria-labelledby="armure-armes">
-        <h3 id="armure-armes" className="mb-3 text-2xl font-bold">Armes exotiques qui vont avec</h3>
-        {reco.cartes.length > 0 && (
-          <ul className="grid gap-3 md:grid-cols-2">
-            {reco.cartes.map((a) => <CarteAffinite key={a.arme.slug} aff={a} montre="arme" choisi={a.arme === arme} onChoisir={() => setPick(a.arme.slug)} />)}
-          </ul>
-        )}
-        {reco.cartes.length === 0 && <p className="panel p-4 text-sm text-ink-3">Aucune arme exotique n'a de lien propre avec cette armure : prends celle que tu préfères.</p>}
-        {(reco.familles.length > 0 || reco.partout) && (
-          <ul className="mt-3 flex flex-col gap-1 text-sm text-ink-2">
-            {reco.familles.map((f) => <li key={f}>Les autres armes en profitent aussi : {f}.</li>)}
-            {reco.partout && <li>Avec n'importe quelle arme : {reco.partout}.</li>}
-          </ul>
-        )}
-      </section>}
 
       {/* Armes légendaires */}
       <section id="legendaires" tabIndex={-1} className="partie outline-none" aria-labelledby="armure-legendaires">
