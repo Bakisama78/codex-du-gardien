@@ -1,69 +1,16 @@
 import { Link } from 'react-router';
 import { THEMES } from '../data/liens/themes';
 import type { Lien } from '../data/liens/types';
-import { altText, classLabel, coverPiece, pieceLabel, type ClassKey } from '../lib/data';
+import { altText, classLabel, coverPiece, type ClassKey } from '../lib/data';
 import { DOCTRINE_COLORS } from '../lib/doctrines';
-import { dire, nomCle, type Raison } from '../lib/liens';
-import type { Affinite, SetNote } from '../lib/recos';
+import { dire, nomCle } from '../lib/liens';
+import type { SetNote } from '../lib/recos';
 import { ArmorImage } from './ArmorImage';
 import { FamilyBadge, MetaBadge } from './Badges';
-import { ExoticHighlights } from './BuffList';
-import { ChampionBadge } from './ChampionBadge';
-import { ElementBadge } from './ElementBadge';
 
 const NEUTRE = '#C3CAD6';
 export const NOMS: Record<string, string> = { duo: 'Rien que ces deux-là', type: "Type d'arme", munitions: 'Munitions', element: 'Élément' };
 const couleurDe = (theme: string) => DOCTRINE_COLORS[THEMES[theme]?.element ?? ''] ?? NEUTRE;
-
-/** Les raisons d'un duo : d'un côté ce que fait l'arme, de l'autre ce que fait l'armure. */
-function Raisons({ raisons, arme, armure }: { raisons: Raison[]; arme: string; armure: string }) {
-  return (
-    <ul className="flex flex-col gap-2">
-      {raisons.map((r) => (
-        <li key={r.theme + r.b[0]} className="border-l-2 pl-2.5 text-sm" style={{ borderColor: couleurDe(r.theme) }}>
-          <p className="font-semibold" style={{ color: couleurDe(r.theme) }}>{NOMS[r.theme] ?? THEMES[r.theme]?.nom ?? r.theme}</p>
-          {r.theme === 'duo'
-            ? <p className="text-ink-2 first-letter:uppercase">{r.a[0]}.</p>
-            : <>
-                {r.a.map((t) => <p key={t} className="text-ink-2"><span className="text-ink-3">{arme} :</span> {t}</p>)}
-                {r.b.map((t) => <p key={t} className="text-ink-2"><span className="text-ink-3">{r.de ?? armure} :</span> {t}</p>)}
-              </>}
-        </li>
-      ))}
-    </ul>
-  );
-}
-
-/** Une arme ou une armure exotique proposée, avec ce qui la lie à l'autre. */
-export function CarteAffinite({ aff, montre, choisi, onChoisir }: { aff: Affinite; /** La pièce affichée ; l'autre est celle de la page. */ montre: 'arme' | 'armure'; choisi: boolean; onChoisir: () => void }) {
-  const x = montre === 'arme' ? aff.arme : aff.armure;
-  return (
-    <li className={`panel flex flex-col gap-3 p-4 ${choisi ? 'border-gold/60 bg-surface-2' : ''}`}>
-      <div className="flex gap-3">
-        <ArmorImage src={x.icon} alt="" ratio="aspect-square" className="w-14 shrink-0 self-start rounded-md" />
-        <div className="min-w-0">
-          <p className="font-display text-xl leading-tight font-bold">{x.nom}</p>
-          <p className="mt-0.5 flex flex-wrap items-center gap-1.5 text-xs text-ink-3">
-            {montre === 'arme' ? <>{aff.arme.type} <ElementBadge element={aff.arme.element} /> <ChampionBadge slug={aff.arme.slug} /></> : pieceLabel(aff.armure.piece)}
-          </p>
-          {aff.esprits && aff.esprits.length > 0 && <p className="mt-1 text-sm text-ink-2">Cherche {aff.esprits.map((e) => e.esprit.nom).join(' et ')}. Seulement en Prismatique.</p>}
-        </div>
-      </div>
-      <Raisons raisons={aff.raisons} arme={aff.arme.nom} armure={aff.armure.nom} />
-      {aff.reserve && <p className="text-sm text-[#FFB86B]">À savoir : {aff.reserve}.</p>}
-      {aff.builds.length > 0 && (
-        <p className="text-sm text-ink-3">
-          Joués ensemble dans {aff.builds.slice(0, 2).map((b, i) => <span key={b.slug}>{i > 0 && ' et '}<Link to={`/builds/${b.slug}`} className="text-ink-2 underline underline-offset-2 hover:text-gold">{b.titre}</Link></span>)}{aff.builds.length > 2 ? ` et ${aff.builds.length - 2} autre${aff.builds.length > 3 ? 's' : ''}` : ''}{aff.raisons.length ? '.' : ' : chacun fait son travail de son côté.'}
-        </p>
-      )}
-      <ExoticHighlights kind={montre} item={x} n={2} />
-      <div className="mt-auto flex flex-wrap gap-4 text-sm">
-        <button type="button" className="font-semibold text-gold underline-offset-2 hover:underline" aria-pressed={choisi} onClick={onChoisir}>{choisi ? 'Dans le build' : 'Mettre dans le build'}</button>
-        <Link to={`/envie?${montre}=${x.slug}`} className="text-ink-3 underline underline-offset-2 hover:text-gold">{montre === 'arme' ? "Fiche de l'arme" : "Fiche de l'armure"}</Link>
-      </div>
-    </li>
-  );
-}
 
 /** Ce qu'un exotique apporte et ce qu'il réclame, en quelques mots. */
 export function DonneEtSert({ liens }: { liens: readonly Lien[] }) {

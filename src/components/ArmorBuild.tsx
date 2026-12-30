@@ -4,7 +4,7 @@ import type { ExoticArmor } from '../lib/exotics';
 import { liensArmure } from '../lib/liens';
 import { armesPour, type Affinite } from '../lib/recos';
 import { usePossedes } from '../hooks/usePossedes';
-import { ArmesExotiques } from './ArmesExotiques';
+import { ArmesExotiques } from './ChoixExotique';
 import { DonneEtSert, SetsListe } from './Affinites';
 import { legendaryWeapons } from '../lib/legendaries';
 import { usePageTitle } from '../hooks/usePageTitle';

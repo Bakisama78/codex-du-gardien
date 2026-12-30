@@ -1,10 +1,11 @@
 import { useMemo, useState } from 'react';
-import { Link } from 'react-router';
 import { classLabel, pieceLabel, type ClassKey } from '../lib/data';
-import { ARMOR_BY_SLUG, type ExoticArmor, type ExoticWeapon } from '../lib/exotics';
+import { ARMOR_BY_SLUG, type ExoticWeapon } from '../lib/exotics';
 import { liensArme } from '../lib/liens';
 import { armuresPour, premiereArmure } from '../lib/recos';
-import { CarteAffinite, DonneEtSert, sansArmure, SetsListe } from './Affinites';
+import { ArmuresExotiques } from './ChoixExotique';
+import { usePossedes } from '../hooks/usePossedes';
+import { DonneEtSert, sansArmure, SetsListe } from './Affinites';
 import { ElementBadge } from './ElementBadge';
 import { WeaponObtain } from './WeaponObtain';
 import { ArtifactPicks } from './ArtifactPicks';
@@ -35,8 +36,9 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
   const cls = picked ?? defaultClass;
   const armures = useMemo(() => armuresPour(weapon, cls), [weapon, cls]);
   const [pick, setPick] = useState<string | null>(null);
+  const possedes = usePossedes();
   const choisie = pick ? ARMOR_BY_SLUG.get(pick) : undefined;
-  const armure = choisie?.classe === cls ? choisie : premiereArmure(armures);
+  const armure = choisie?.classe === cls ? choisie : armures.cartes.find((x) => possedes.a(x.armure.slug))?.armure ?? premiereArmure(armures);
   const lien = armures.cartes.find((x) => x.armure === armure) ?? armures.famille.find((x) => x.armure === armure);
   // Doctrine choisie par le joueur (sinon, la conseillée) : vaut pour cette arme et cette classe.
   const [choice, setChoice] = useState<{ key: string; el: string | null }>({ key: '', el: null });
@@ -77,14 +79,14 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
 
       {pasAPas && <PasAPas key={weapon.slug} guide={pasAPas} slug={weapon.slug} nom={weapon.nom} />}
 
+      <Sommaire parties={[['armures', 'Armure exotique'], ['en-bref', 'En bref'], ['doctrine', 'Doctrine'], ['artefact', 'Artefact'], ['champions', 'Champions'], ['stats', 'Stats'], ['mods', 'Mods'], ['activite', 'Selon l\'activité'], ['createurs', 'Créateurs'], ['sets', 'Sets']]} />
+      <ArmuresExotiques arme={weapon} classe={cls} armures={armures} armure={armure} choisie={!!armure && choisie === armure} onChoisir={setPick} possedes={possedes}>
+        <ClassToggle value={cls} onChange={(c) => { setCls(c); setPick(null); }} label="Classe du build" />
+      </ArmuresExotiques>
+
       <ExoticBuffs kind="arme" item={weapon} id="arme-bonus" />
 
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <h2 className="text-3xl font-bold">Build conseillé</h2>
-        <ClassToggle value={cls} onChange={(c) => { setCls(c); setPick(null); }} label="Classe du build" />
-      </div>
-
-      <Sommaire parties={[['en-bref', 'En bref'], ['doctrine', 'Doctrine'], ['artefact', 'Artefact'], ['champions', 'Champions'], ['stats', 'Stats'], ['mods', 'Mods'], ['activite', 'Selon l\'activité'], ['createurs', 'Créateurs'], ['armures', 'Armures exotiques'], ['sets', 'Sets']]} />
+      <h2 className="text-3xl font-bold">Build conseillé pour {classLabel(cls)}</h2>
 
       {/* Combinaison */}
       {combo && (
@@ -116,18 +118,6 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
 
       {buildsUsing('arme', weapon.slug).length > 0 && <Partie id="createurs"><CreatorBuilds kind="arme" slug={weapon.slug} nom={weapon.nom} id="arme-createurs" /></Partie>}
 
-      <section id="armures" tabIndex={-1} className="partie outline-none" aria-labelledby="exo-armures">
-        <h3 id="exo-armures" className="mb-3 text-2xl font-bold">Armures exotiques de {classLabel(cls)} qui vont avec</h3>
-        {armures.cartes.length > 0 && (
-          <ul className="grid gap-3 md:grid-cols-2">
-            {armures.cartes.map((a) => <CarteAffinite key={a.armure.slug} aff={a} montre="armure" choisi={a.armure === armure} onChoisir={() => setPick(a.armure.slug)} />)}
-          </ul>
-        )}
-        {armures.cartes.length === 0 && <p className="panel p-4 text-sm text-ink-3">{sansArmure(cls)} Celles d'après l'aident comme elles aident les autres armes.</p>}
-        {armures.famille.length > 0 && <Autres titre="Elles renforcent aussi toute la famille de cette arme" lignes={armures.famille.map((a) => ({ armure: a.armure, phrase: a.raisons[0].b[0] }))} choisie={armure} onChoisir={setPick} />}
-        {armures.partout.length > 0 && <Autres titre="Elles vont avec n'importe quelle arme" lignes={armures.partout} choisie={armure} onChoisir={setPick} />}
-      </section>
-
       {/* Sets */}
       <section id="sets" tabIndex={-1} className="partie outline-none" aria-labelledby="exo-sets">
         <h3 id="exo-sets" className="mb-3 text-2xl font-bold">Sets d'armure en synergie</h3>
@@ -138,24 +128,6 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
         Deux pièces sont associées quand l'une donne ce dont l'autre se sert, d'après les effets mesurés dans le jeu, ou quand des créateurs les jouent ensemble. Ce n'est pas un classement des meilleures armes.
       </p>
     </section>
-  );
-}
-
-/** Armures sans lien propre à l'arme : une ligne chacune. */
-function Autres({ titre, lignes, choisie, onChoisir }: { titre: string; lignes: { armure: ExoticArmor; phrase: string }[]; choisie: ExoticArmor | null; onChoisir: (slug: string) => void }) {
-  return (
-    <div className="mt-4">
-      <h4 className="mb-1 text-lg font-bold">{titre}</h4>
-      <ul className="divide-y divide-line">
-        {lignes.map(({ armure, phrase }) => (
-          <li key={armure.slug} className="flex items-center gap-3 py-2 text-sm">
-            {armure.icon && <img src={armure.icon} alt="" className="h-9 w-9 shrink-0 rounded" loading="lazy" />}
-            <p className="min-w-0 flex-1 text-ink-2"><Link to={`/envie?armure=${armure.slug}`} className="font-semibold text-ink hover:text-gold">{armure.nom}</Link> : {phrase}</p>
-            <button type="button" aria-pressed={choisie === armure} onClick={() => onChoisir(armure.slug)} className="shrink-0 font-semibold text-gold underline-offset-2 hover:underline">{choisie === armure ? 'Dans le build' : 'Choisir'}<span className="sr-only"> {armure.nom}</span></button>
-          </li>
-        ))}
-      </ul>
-    </div>
   );
 }
 
