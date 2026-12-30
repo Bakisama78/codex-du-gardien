@@ -31,6 +31,7 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
   const cls = armor.classe;
   const possedes = usePossedes();
   const [choice, setChoice] = useState<{ key: string; el: string | null }>({ key: '', el: null });
+  const [artefactVoulu, setArtefactVoulu] = useState<string | null>(null);
   const [farm, setFarm] = useState<FarmKey>('tout');
   const choiceKey = armor.slug;
   const forced = choice.key === choiceKey ? choice.el : null;
@@ -44,8 +45,8 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
   const reclame = [...new Set(liensArmure(armor.slug).flatMap(([s, k]) => (s === 'v' ? k.split('|').flatMap((x) => (x.startsWith('t:') ? [x.slice(2).split('+')[0]] : [])) : [])))];
   const types = reclame.length ? reclame : arme ? [arme.type] : [];
   const typeKey = types.join();
-  const syn = useMemo(() => buildSynergy({ classe: cls, armure: armor, arme, esprits: choix?.esprits?.flatMap((e) => e.esprit.liens), force: forced, farm, types }), [cls, armor, arme, choix, forced, farm, typeKey]); // eslint-disable-line react-hooks/exhaustive-deps
-  const { plan, advice, champions, recommended, mods, stats, sets } = syn;
+  const syn = useMemo(() => buildSynergy({ classe: cls, armure: armor, arme, esprits: choix?.esprits?.flatMap((e) => e.esprit.liens), force: forced, artefact: artefactVoulu, farm, types }), [cls, armor, arme, choix, forced, artefactVoulu, farm, typeKey]); // eslint-disable-line react-hooks/exhaustive-deps
+  const { plan, advice, artefact, champions, recommended, mods, stats, sets } = syn;
   const combo = sets.combo;
   const doctrine = plan?.doctrine.element ?? null;
   const loadout = useMemo(() => loadoutOf(syn), [syn]);
@@ -92,7 +93,7 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
 
       <Partie id="doctrine"><DoctrinePlan classe={cls} plan={plan} armure={armor.nom} recommended={recommended} chosen={forced} onChoose={(el) => setChoice({ key: choiceKey, el })} id="armure-doctrine" /></Partie>
 
-      {!!advice[0]?.score && <Partie id="artefact"><ArtifactPicks advice={advice} doctrineName={plan?.doctrine.nom} /></Partie>}
+      {artefact && <Partie id="artefact"><ArtifactPicks advice={advice} artefact={artefact} onChoisir={setArtefactVoulu} doctrineName={plan?.doctrine.nom} /></Partie>}
 
       <Partie id="champions"><ChampionPlan plan={champions} id="armure-champions" farm={farm} onFarm={setFarm} /></Partie>
 

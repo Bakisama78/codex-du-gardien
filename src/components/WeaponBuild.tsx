@@ -40,11 +40,12 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
   const lien = armures.cartes.find((x) => x.armure === armure) ?? armures.famille.find((x) => x.armure === armure);
   // Doctrine choisie par le joueur (sinon, la conseillée) : vaut pour cette arme et cette classe.
   const [choice, setChoice] = useState<{ key: string; el: string | null }>({ key: '', el: null });
+  const [artefactVoulu, setArtefactVoulu] = useState<string | null>(null);
   const [farm, setFarm] = useState<FarmKey>('tout');
   const choiceKey = `${weapon.slug}:${cls}`;
   const forced = choice.key === choiceKey ? choice.el : null;
-  const syn = useMemo(() => buildSynergy({ classe: cls, armure, arme: weapon, esprits: lien?.esprits?.flatMap((e) => e.esprit.liens), force: forced, farm }), [cls, armure, weapon, lien, forced, farm]);
-  const { plan, advice, champions, recommended, mods, stats, sets } = syn;
+  const syn = useMemo(() => buildSynergy({ classe: cls, armure, arme: weapon, esprits: lien?.esprits?.flatMap((e) => e.esprit.liens), force: forced, artefact: artefactVoulu, farm }), [cls, armure, weapon, lien, forced, artefactVoulu, farm]);
+  const { plan, advice, artefact, champions, recommended, mods, stats, sets } = syn;
   const combo = sets.combo;
   const loadout = useMemo(() => loadoutOf(syn), [syn]);
   const pasAPas = pasAPasPour(weapon.slug);
@@ -103,7 +104,7 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
 
       <Partie id="doctrine"><DoctrinePlan classe={cls} plan={plan} armure={armure?.nom} recommended={recommended} chosen={forced} onChoose={(el) => setChoice({ key: choiceKey, el })} id="arme-doctrine" /></Partie>
 
-      {!!advice[0]?.score && <Partie id="artefact"><ArtifactPicks advice={advice} doctrineName={plan?.doctrine.nom} /></Partie>}
+      {artefact && <Partie id="artefact"><ArtifactPicks advice={advice} artefact={artefact} onChoisir={setArtefactVoulu} doctrineName={plan?.doctrine.nom} /></Partie>}
 
       <Partie id="champions"><ChampionPlan plan={champions} id="arme-champions" farm={farm} onFarm={setFarm} /></Partie>
 

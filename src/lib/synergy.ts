@@ -1,5 +1,5 @@
 import type { Loadout } from './activity';
-import { artifactAdviceFor, loadoutFor, type ArtifactAdvice } from './artifact';
+import { artefactRetenu, artifactAdviceFor, loadoutFor, type ArtifactAdvice } from './artifact';
 import { championPlan, type ChampionPlan, type FarmKey } from './championPlan';
 import { CHAMPIONS, type ChampionKey } from './champions';
 import type { ClassKey } from './base';
@@ -46,7 +46,7 @@ export function loadoutOf(s: Synergy): Loadout {
 }
 
 export interface Synergy {
-  plan: DoctrinePlan | null; advice: ArtifactAdvice[]; champions: ChampionPlan; recommended: string | null; mods: ModPlan; stats: StatPlan;
+  plan: DoctrinePlan | null; advice: ArtifactAdvice[]; /** Celui que le build équipe. */ artefact: ArtifactAdvice | null; champions: ChampionPlan; recommended: string | null; mods: ModPlan; stats: StatPlan;
   sets: SetsPour;
   /** Ce que donnent et utilisent les pièces du build, pour noter une pièce de plus. */
   contexte: Piece[];
@@ -91,6 +91,8 @@ export function buildSynergy(o: {
   esprits?: readonly Lien[];
   /** Doctrine choisie par le joueur : prise telle quelle. */
   force?: string | null;
+  /** Artefact choisi par le joueur : ses attributs comptent dans les fragments et les mods. */
+  artefact?: string | null;
   /** Ce que le joueur demande en plus (style du guide). */
   envie?: Lien[];
   types?: string[];
@@ -113,7 +115,7 @@ export function buildSynergy(o: {
   const conseil = rang[0] ?? null;
   const voulue = o.force ? DOCTRINES.find((d) => d.classe === o.classe && d.element === o.force) ?? null : null;
   const doctrine = (voulue ?? conseil?.doctrine ?? null) as Doctrine | null;
-  if (!doctrine) return { plan: null, advice: [], champions: championPlan({ exotic: arme, element: null, types: o.types, farm: o.farm }), recommended: null, mods: modPlan({ doctrine: null, effets: new Set(), focus, goals: ['armes'], weapons: [] }), stats: statPlan({ classe: o.classe, focus, order: priority?.s ?? ['armes'] }), sets: { liste: [], combo: null }, contexte: base };
+  if (!doctrine) return { plan: null, advice: [], artefact: null, champions: championPlan({ exotic: arme, element: null, types: o.types, farm: o.farm }), recommended: null, mods: modPlan({ doctrine: null, effets: new Set(), focus, goals: ['armes'], weapons: [] }), stats: statPlan({ classe: o.classe, focus, order: priority?.s ?? ['armes'] }), sets: { liste: [], combo: null }, contexte: base };
   const marche = !armure || armureMarche(armure, doctrine);
   const premier = composerDoctrine({ doctrine, toutes: DOCTRINES, armure: armure?.slug ?? null, contexte: base, habitudes: HABITUDES[doctrine.slug] });
 
@@ -125,7 +127,8 @@ export function buildSynergy(o: {
   const pouvoirs = (m: Montage<DoctrineItem>, part: number) => pouvoirsDe(m).map((c) => pieceDe(c.item, part));
   const types = [...new Set([...(arme ? [arme.type] : []), ...(o.types ?? []), ...legendaires.map((l) => l.arme!.type)])];
   const advice = artifactAdviceFor([...base, ...legendaires, ...pouvoirs(premier, 0.6)], types);
-  const attributs: Piece[] = advice[0]?.score ? loadoutFor(advice[0]).flat().map((s) => ({ nom: s.mod.nom, liens: LIENS_ARTEFACTS[s.mod.nomEn] ?? [], part: 0.25 })) : [];
+  const artefact = artefactRetenu(advice, o.artefact);
+  const attributs: Piece[] = artefact ? loadoutFor(artefact).flat().map((s) => ({ nom: s.mod.nom, liens: LIENS_ARTEFACTS[s.mod.nomEn] ?? [], part: 0.25 })) : [];
 
   // 4. Fragments définitifs.
   const final = composerDoctrine({ doctrine, toutes: DOCTRINES, armure: armure?.slug ?? null, contexte: [...base, ...legendaires, ...attributs], habitudes: HABITUDES[doctrine.slug] });
@@ -143,7 +146,7 @@ export function buildSynergy(o: {
     effets: new Set([...contexte, ...attributs].flatMap((p) => p.liens.flatMap((l) => l[1].split('|')))),
     goals: stats.buts.map((b) => b.stat), weapons: buildWeapons(champions),
   });
-  return { plan, advice, champions, recommended: conseil?.doctrine.element ?? null, mods, stats, sets: setsPour(contexte), contexte };
+  return { plan, advice, artefact, champions, recommended: conseil?.doctrine.element ?? null, mods, stats, sets: setsPour(contexte), contexte };
 }
 
 function raisonDoctrine(element: string, c: { prefere: boolean; joues: number }, possibles: number, armure: ExoticArmor | null, arme: ExoticWeapon | null): string {

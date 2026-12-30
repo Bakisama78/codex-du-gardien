@@ -5,6 +5,7 @@ import { ARMORS, ELEMENT_COLORS, ELEMENTS, WEAPON_SLOTS, sortieLabel, WEAPON_TYP
 import { elementArmure } from '../lib/recos';
 import { ACTIVITIES, DOCTRINES, envieDe, quizPriority, quizResult, quizSets, STYLES, type ActivityKey, type Doctrine, type Pick, type QuizAnswers, type StyleKey } from '../lib/quiz';
 import { loadoutFor } from '../lib/artifact';
+import { ChoixArtefact } from '../components/ChoixArtefact';
 import { useGuardian, useOwnedExotics } from '../hooks/useStore';
 import type { ActivityChoice } from '../hooks/useActivity';
 import { useLocalStorage } from '../hooks/useLocalStorage';
@@ -221,6 +222,7 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
   const style = STYLES.find((s) => s.key === ans.style)!;
   const act = ACTIVITIES.find((a) => a.key === ans.activite)!;
   // Provenance des armes légendaires : par défaut selon l'activité choisie.
+  const [artefactVoulu, setArtefactVoulu] = useState<string | null>(null);
   const [farm, setFarm] = useState<FarmKey>(ans.activite === 'raid' ? 'fin' : ans.activite === 'pve' ? 'tout' : 'facile');
   const farmCats = FARM_FILTERS.find((f) => f.key === farm)?.cats ?? null;
   const exoType = r.armeExo?.item.type;
@@ -230,8 +232,8 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
   // Doctrine et artefact choisis ensemble (cohérents l'un avec l'autre).
   // Le style choisi donne la première stat ; l'armure exotique complète si les créateurs la jouent dans ce style.
   const priority = quizPriority(ans.style, r.armure ? priorityOf('armure', r.armure.item.slug) : null);
-  const syn = buildSynergy({ classe: cls, armure: r.armure?.item ?? null, arme: r.armeExo?.item ?? null, esprits: r.esprits?.flatMap((e) => e.esprit.liens), force: ans.doctrine, envie: envieDe(ans), types: ans.arme ? [ans.arme] : [], farm, priority });
-  const artefact = syn.advice[0]?.score ? syn.advice[0] : null;
+  const syn = buildSynergy({ classe: cls, armure: r.armure?.item ?? null, arme: r.armeExo?.item ?? null, esprits: r.esprits?.flatMap((e) => e.esprit.liens), force: ans.doctrine, artefact: artefactVoulu, envie: envieDe(ans), types: ans.arme ? [ans.arme] : [], farm, priority });
+  const { artefact } = syn;
   const sets = quizSets(ans, syn.contexte);
 
   return (
@@ -293,6 +295,7 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
       {artefact && (
         <section id="artefact" tabIndex={-1} aria-labelledby="res-art" className="partie panel flex flex-col gap-3 p-5 outline-none">
           <h2 id="res-art" className="text-3xl font-bold">Ton artefact</h2>
+          <ChoixArtefact advice={syn.advice} choisi={artefact.artifact.slug} premier={syn.advice[0].artifact.slug} repere="Conseillé" onChoisir={setArtefactVoulu} />
           <div className="flex items-center gap-3">
             {artefact.artifact.icon && <img src={artefact.artifact.icon} alt="" className="h-12 w-12 rounded border border-line" />}
             <div>
@@ -301,7 +304,7 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
             </div>
           </div>
           <p className="text-ink-2">Attributs à activer : {loadoutFor(artefact).flat().map((s) => s.mod.nom).join(', ')}.</p>
-          {syn.plan && <p className="text-sm text-[#5FD3A6]">Choisi pour aller avec ta doctrine {syn.plan.doctrine.nom}, ses aspects et ses fragments.</p>}
+          {syn.plan && <p className="text-sm text-[#5FD3A6]">{artefact === syn.advice[0] ? 'Choisi' : 'Ses attributs sont triés'} pour aller avec ta doctrine {syn.plan.doctrine.nom}, ses aspects et ses fragments.</p>}
           <Link to={`/artefact?a=${artefact.artifact.slug}${r.element ? `&element=${encodeURIComponent(r.element)}` : ''}`} className="self-start font-semibold text-gold underline-offset-2 hover:underline">Voir la grille de l'artefact</Link>
         </section>
       )}

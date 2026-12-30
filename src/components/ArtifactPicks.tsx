@@ -1,25 +1,28 @@
 import { Link } from 'react-router';
 import { loadoutFor, type ArtifactAdvice } from '../lib/artifact';
 import { ArtifactBuffs } from './BuffList';
+import { ChoixArtefact } from './ChoixArtefact';
 
-/** Artefact conseillé pour une arme (selon son élément et son type) et ses meilleurs attributs. */
-export function ArtifactPicks({ advice, doctrineName }: { advice: ArtifactAdvice[]; doctrineName?: string }) {
-  const [best, second] = advice;
-  if (!best || !best.score) return null;
+/** L'artefact du build et ses 7 attributs. Le joueur peut en prendre un autre : tout se recalcule sur place. */
+export function ArtifactPicks({ advice, artefact: best, onChoisir, doctrineName }: { advice: ArtifactAdvice[]; artefact: ArtifactAdvice | null; onChoisir: (slug: string) => void; doctrineName?: string }) {
+  if (!best) return null;
+  const premier = advice[0].artifact.slug;
+  const conseille = best.artifact.slug === premier;
   return (
     <section aria-labelledby="artefact-conseil" className="panel flex flex-col gap-2 p-5 text-sm">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <h3 id="artefact-conseil" className="text-2xl font-bold">Artefact conseillé</h3>
+        <h3 id="artefact-conseil" className="text-2xl font-bold">{conseille ? 'Artefact conseillé' : 'Ton artefact'}</h3>
         <Link to={`/artefact?a=${best.artifact.slug}`} className="text-xs text-ink-3 underline underline-offset-2 hover:text-gold">Voir l'artefact</Link>
       </div>
-      <div className="flex items-center gap-3">
+      <ChoixArtefact advice={advice} choisi={best.artifact.slug} premier={premier} repere="Conseillé" onChoisir={onChoisir} />
+      <div className="mt-2 flex items-center gap-3">
         {best.artifact.icon && <img src={best.artifact.icon} alt="" className="h-12 w-12 shrink-0 rounded border border-line" />}
         <div>
           <p className="font-display text-lg leading-tight font-bold">{best.artifact.nom}</p>
           <p className="text-xs text-ink-3">{best.artifact.origine} · {best.artifact.elements.join(', ')} · {best.artifact.armes.join(', ')}</p>
         </div>
       </div>
-      {doctrineName && <p className="text-xs text-[#5FD3A6]">Choisi pour aller avec la doctrine {doctrineName} et ses aspects et fragments.</p>}
+      {doctrineName && <p className="text-xs text-[#5FD3A6]">{conseille ? `Choisi pour aller avec la doctrine ${doctrineName} et ses aspects et fragments.` : `Voici ses 7 attributs les plus utiles avec la doctrine ${doctrineName}.`}</p>}
       <p className="text-xs text-ink-3">Sélection de 7 attributs, placés comme en jeu : emplacements 1-2 ★, 3-5 ★ ou ★★, 6-7 tous paliers.</p>
       <ol className="flex flex-col gap-3">
         {loadoutFor(best).map((slots, n) => slots.length > 0 && (
@@ -41,11 +44,6 @@ export function ArtifactPicks({ advice, doctrineName }: { advice: ArtifactAdvice
           </li>
         ))}
       </ol>
-      {second && second.score > 0 && (
-        <p className="text-xs text-ink-3">
-          Autre bon choix : <Link to={`/artefact?a=${second.artifact.slug}`} className="underline underline-offset-2 hover:text-gold">{second.artifact.nom}</Link>.
-        </p>
-      )}
     </section>
   );
 }

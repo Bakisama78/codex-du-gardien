@@ -1,4 +1,4 @@
-import { useMemo, type ReactNode } from 'react';
+import { useMemo, useState, type ReactNode } from 'react';
 import { Link, useParams } from 'react-router';
 import { ActivityPrep } from '../components/ActivityPrep';
 import { ArtifactBuffs, ExoticHighlights, ModBuffs, SetBuffs } from '../components/BuffList';
@@ -12,6 +12,7 @@ import { Partie, Sommaire } from '../components/Sommaire';
 import { StatsPlan } from '../components/StatsPlan';
 import { ElementBadge } from '../components/ElementBadge';
 import { ARTIFACTS, artifactAdviceFor, loadoutFor } from '../lib/artifact';
+import { ChoixArtefact } from '../components/ChoixArtefact';
 import { buildActivity, levelRange } from '../lib/buildRefs';
 import { reviser, survie } from '../lib/revue';
 import { buildBySlug, BUILDS, dimUrl, ficheDuBuild, loadoutOfBuild, objectOf, videoUrl, weaponsOf, type CreatorBuild } from '../lib/builds';
@@ -135,7 +136,7 @@ function Build({ b }: { b: CreatorBuild }) {
 
       <Champions b={b} />
       <Mods b={b} />
-      <Artifact b={b} loadout={loadout} />
+      <Artifact key={b.slug} b={b} loadout={loadout} />
 
       {b.sets.length > 0 && (
         <Section id="sets" title="Sets d'armure">
@@ -268,27 +269,33 @@ function Mods({ b }: { b: CreatorBuild }) {
 
 /** Artefact de l'auteur, ou celui que le Codex conseille ; attributs choisis pour les armes et la doctrine du build. */
 function Artifact({ b, loadout }: { b: CreatorBuild; loadout: ReturnType<typeof loadoutOfBuild> }) {
-  const { artifact, loads, own } = useMemo(() => {
+  const [voulu, setVoulu] = useState<string | null>(null);
+  const { advice, premier, artifact, loads, own } = useMemo(() => {
     const doc = loadout.doctrine;
     const armure = ARMORS.find((a) => a.hash === b.armure);
     const pouvoirs = doc ? [...doc.supers, ...doc.grenades, ...doc.melees, ...doc.capaciteClasse, ...doc.aspects, ...doc.fragments].filter((i) => loadout.equipes.includes(i.nomEn)) : [];
     const armes = loadout.armes.map((a) => ({ a, slug: a.exotique ? WEAPONS.find((w) => w.nom === a.nom)?.slug ?? '' : '' })).map(({ a, slug }) => ({ nom: a.nom, liens: liensArme(slug), arme: { slug, type: a.type, element: a.element, munition: a.munition }, part: a.exotique ? 0.7 : 0.4 }));
     const advice = artifactAdviceFor([...(armure ? [{ nom: armure.nom, liens: liensActifs(liensArmure(armure.slug), armes.map((a) => a.arme)) }] : []), ...armes, ...pouvoirs.map((p) => pieceDe(p, 0.6))], loadout.armes.map((a) => a.type));
     const mine = b.artefact ? advice.find((a) => a.artifact.slug === b.artefact) : undefined;
-    const pick = mine ?? advice[0];
-    return { artifact: pick?.artifact ?? ARTIFACTS.find((a) => a.slug === b.artefact), loads: pick ? loadoutFor(pick, b.attributs) : [], own: !!b.artefact };
-  }, [b, loadout]);
+    const depart = mine ?? advice[0];
+    const pick = advice.find((a) => a.artifact.slug === voulu) ?? depart;
+    // Les attributs de l'auteur ne valent que dans son artefact.
+    return { advice, premier: depart?.artifact.slug ?? '', artifact: pick?.artifact ?? ARTIFACTS.find((a) => a.slug === b.artefact), loads: pick ? loadoutFor(pick, pick === depart ? b.attributs : []) : [], own: !!b.artefact };
+  }, [b, loadout, voulu]);
+  const deCreateur = /^[aeiouy]/i.test(b.createur) ? `d'${b.createur}` : `de ${b.createur}`;
+  const autre = !!artifact && !!premier && artifact.slug !== premier;
   const list = loads.flat();
   if (!artifact) return null;
   const given = new Set(b.attributs.map(fold));
   return (
-    <Section id="artefact" title={`Artefact · ${artifact.nom}`} note={own ? `${b.attributs.length ? `Équipé par ${b.createur}. Ses attributs passent d'abord, le Codex complète.` : `Choisi par ${b.createur}. Les attributs sont ceux que le Codex retient pour ce build.`}` : `${b.createur} ne précise pas son artefact : celui-ci est conseillé par le Codex pour ces armes et cette doctrine.`}>
+    <Section id="artefact" title={`Artefact · ${artifact.nom}`} note={autre ? `Ton choix, à la place ${own ? `de celui ${deCreateur}` : 'du conseillé'} : voici ses 7 attributs les plus utiles pour ce build.` : own ? `${b.attributs.length ? `Équipé par ${b.createur}. Ses attributs passent d'abord, le Codex complète.` : `Choisi par ${b.createur}. Les attributs sont ceux que le Codex retient pour ce build.`}` : `${b.createur} ne précise pas son artefact : celui-ci est conseillé par le Codex pour ces armes et cette doctrine.`}>
       <div className="panel p-4">
+        <div className="mb-4"><ChoixArtefact advice={advice} choisi={artifact.slug} premier={premier} repere={own ? `Celui ${deCreateur}` : 'Conseillé'} onChoisir={setVoulu} /></div>
         <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
           {list.map((s) => (
             <li key={s.mod.nomEn ?? s.mod.nom} className="flex gap-2.5">
               {s.mod.icon && <img src={s.mod.icon} alt="" className="h-10 w-10 shrink-0 rounded" loading="lazy" />}
-              <div className="min-w-0"><p className="text-sm leading-tight font-semibold">{s.mod.nom}{given.has(fold(s.mod.nomEn ?? '')) ? <span className="text-xs font-normal text-gold"> · choisi par l'auteur</span> : ''}</p><p className="text-xs text-ink-2">{s.mod.description}</p><ArtifactBuffs nomEn={s.mod.nomEn} /></div>
+              <div className="min-w-0"><p className="text-sm leading-tight font-semibold">{s.mod.nom}{!autre && given.has(fold(s.mod.nomEn ?? '')) ? <span className="text-xs font-normal text-gold"> · choisi par l'auteur</span> : ''}</p><p className="text-xs text-ink-2">{s.mod.description}</p><ArtifactBuffs nomEn={s.mod.nomEn} /></div>
             </li>
           ))}
         </ul>

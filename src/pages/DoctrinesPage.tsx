@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { useSearchParams } from 'react-router';
 import { fold, isClassKey, type ClassKey } from '../lib/base';
 import { DOCTRINE_COLORS, DOCTRINE_ELEMENTS, doctrineOf, KIND_LABELS, type DoctrineItem } from '../lib/doctrines';
@@ -6,7 +7,7 @@ import { PageHeader } from '../components/PageHeader';
 import { ClassToggle } from '../components/ClassToggle';
 import { Icon } from '../components/Icon';
 import { ArtifactPicks } from '../components/ArtifactPicks';
-import { artifactAdviceFor, contexteElement } from '../lib/artifact';
+import { artefactRetenu, artifactAdviceFor, contexteElement } from '../lib/artifact';
 import { pieceDe } from '../lib/montage';
 import { Statuts } from '../components/Statuts';
 import { PowerBuffs } from '../components/BuffList';
@@ -29,7 +30,9 @@ export function DoctrinesPage() {
   const color = DOCTRINE_COLORS[element];
   // Artefact qui renforce cette doctrine : élément, attributs « doctrine … » et effets de ses aspects et fragments.
   const advice = doctrine ? artifactAdviceFor([...contexteElement(element), ...[...doctrine.aspects, ...doctrine.fragments].map((i) => pieceDe(i, 0.4))], []) : [];
-  const artefact = !q && advice[0]?.score > 0;
+  // Un choix vaut pour la doctrine où il a été fait.
+  const [voulu, setVoulu] = useState({ doctrine: '', artefact: '' });
+  const artefact = q ? null : artefactRetenu(advice, voulu.doctrine === doctrine?.slug ? voulu.artefact : null);
   const match = (i: DoctrineItem) => !q || fold(`${i.nom} ${i.nomEn} ${i.description}`).includes(fold(q));
 
   return (
@@ -106,7 +109,7 @@ export function DoctrinesPage() {
               </section>
             );
           })}
-          {artefact && <div id="doc-artefact" className="scroll-mt-20"><ArtifactPicks advice={advice} doctrineName={doctrine.nom} /></div>}
+          {artefact && <div id="doc-artefact" className="scroll-mt-20"><ArtifactPicks advice={advice} artefact={artefact} onChoisir={(slug) => setVoulu({ doctrine: doctrine.slug, artefact: slug })} doctrineName={doctrine.nom} /></div>}
           {q && KIND_LABELS.every(({ key }) => !doctrine[key].some(match)) && <p className="text-ink-3">Rien ne correspond à « {q} » dans cette doctrine.</p>}
         </div>
       )}

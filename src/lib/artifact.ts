@@ -99,6 +99,10 @@ export function placeInSlots<T extends { tier: number }>(items: T[]): (T | null)
   return slots;
 }
 
+/** L'artefact choisi par le joueur s'il apporte quelque chose à ce build, sinon le mieux noté. */
+export const artefactRetenu = (advice: ArtifactAdvice[], slug?: string | null): ArtifactAdvice | null =>
+  advice.find((a) => a.artifact.slug === slug && a.score > 0) ?? (advice[0]?.score ? advice[0] : null);
+
 export interface LoadoutSlot { mod: ArtifactMod; raisons: string[] }
 
 /**
