@@ -3,7 +3,7 @@ import type { Lien } from '../data/liens/types';
 import { SETS, type ArmorSet, type ClassKey } from './data';
 import { DOCTRINES, type Doctrine } from './doctrines';
 import { ARMORS, WEAPONS, type ExoticArmor, type ExoticWeapon } from './exotics';
-import { bonusPartout, coupleArmeArmure, espritsPour, liensArmure, noter, SEUIL, type Couple, type CoupleEsprit, type Piece, type Raison } from './liens';
+import { armeDeDoctrine, bonusPartout, coupleArmeArmure, espritsPour, liensArmure, noter, SEUIL, type Couple, type CoupleEsprit, type Piece, type Raison } from './liens';
 import { besoinDans } from './montage';
 import { BUILD_REFS, type BuildRef } from './stats';
 import { LIENS_SETS } from '../data/liens/sets';
@@ -79,6 +79,25 @@ export function armesPour(armure: ExoticArmor): ArmesPour {
   const tous = parScore(WEAPONS.map((w) => affinite(w, armure)));
   const familles = [...new Set(liensArmure(armure.slug).filter(([s, k]) => s === 'v' && /^[emt]:/.test(k)).map((l) => l[2]))];
   return { cartes: tous.filter((x) => !x.general).slice(0, 8), familles, partout: bonusPartout(armure.slug)?.phrase ?? null };
+}
+
+export interface ArmesParDoctrine {
+  /** L'élément du build. Null : la doctrine est libre ou Prismatique, donc aucun tri par élément. */
+  element: string | null;
+  /** Les armes de cet élément ; toutes les armes quand la doctrine est libre. */
+  doctrine: Affinite[];
+  /** Les armes d'un autre élément qui font vraiment tourner le build. */
+  ailleurs: Affinite[];
+}
+/** Les armes d'une armure, celles de sa doctrine d'abord. `element` : la doctrine choisie par le joueur, sinon celle de l'armure. */
+export function armesParDoctrine(armure: ExoticArmor, element: string | null = elementArmure(armure)): ArmesParDoctrine {
+  const tous = parScore(WEAPONS.map((w) => affinite(w, armure))).filter((x) => !x.general);
+  const el = element === 'Prismatique' ? null : element;
+  if (!el) return { element: null, doctrine: tous.slice(0, 8), ailleurs: [] };
+  const dedans = (x: Affinite) => armeDeDoctrine(x.arme, el);
+  const doctrine = tous.filter(dedans).slice(0, 8);
+  // Pour sortir de la doctrine, il faut un vrai lien : être jouées dans le même build ne suffit pas.
+  return { element: el, doctrine, ailleurs: tous.filter((x) => !dedans(x) && x.raisons.length > 0 && (x.score >= 6 || !doctrine.length)).slice(0, 3) };
 }
 
 /** La doctrine à laquelle une armure est liée, ou null quand elle va avec toutes. */

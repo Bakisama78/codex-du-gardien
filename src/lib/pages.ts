@@ -33,6 +33,8 @@ export const PAGES = {
   '/artefact': () => avec(import('../pages/ArtifactPage').then((m) => ({ Component: m.ArtifactPage })), chargerBonus()),
   '/bonus': () => avec(import('../pages/BonusPage').then((m) => ({ Component: m.BonusPage })), chargerBonus()),
   '/envie': () => avec(import('../pages/IntentPage').then((m) => ({ Component: m.IntentPage })), chargerBonus(), chargerActivites()),
+  // Essai en cours : la future fiche d'une armure exotique. Aucun lien du site n'y mène.
+  '/test-armure': () => avec(import('../pages/TestArmorPage').then((m) => ({ Component: m.TestArmorPage })), chargerBonus(), chargerActivites()),
 };
 
 const deja = new Set<string>();

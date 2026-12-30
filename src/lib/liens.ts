@@ -56,7 +56,10 @@ function rapport(donne: string, sert: string) {
 }
 
 /** Les éléments d'une arme. « * » veut dire : celui que tu veux. */
-const elementsDe = (w: FicheArme) => ELEMENTS_EN_PLUS[w.slug] ?? (w.element ? [w.element] : [])
+export const elementsDe = (w: FicheArme) => ELEMENTS_EN_PLUS[w.slug] ?? (w.element ? [w.element] : [])
+
+/** L'arme peut-elle tirer dans cet élément ? C'est ce qui la rattache à une doctrine. */
+export const armeDeDoctrine = (w: FicheArme, element: string) => elementsDe(w).some((e) => e === element || e === '*')
 
 /** Une armure réclame un genre d'arme : cette arme en est-elle ? Rend le poids du trait, ou 0. */
 function traitDe(cle: string, w: FicheArme, donne: readonly Lien[]): number {
@@ -156,6 +159,8 @@ export function noter(liens: readonly Lien[], contexte: readonly Piece[]): Coupl
 }
 
 const FAMILLES: Record<string, string> = { Solaire: 'solaires', Abyssal: 'abyssales', 'Cryo-électrique': 'cryo-électriques', Stase: 'stasiques', Filobscur: 'filobscures', Cinétique: 'cinétiques', '*': "de l'élément de ton Super", Principale: 'à munitions principales', Spéciale: 'à munitions spéciales', Lourde: 'à munitions lourdes' }
+/** « solaires », « filobscures »… : l'élément d'une doctrine, accordé avec « armes ». */
+export const famillePlurielle = (element: string) => FAMILLES[element] ?? element
 /** Une clé en français : « Radiance », « armes solaires », « Glaive ». */
 export const nomCle = (k: string): string => {
   if (k === '*') return 'toutes les armes'

@@ -84,7 +84,10 @@ export const LIENS_ARMES: Liens = {
     ['d', 'precision', "chaque tir de précision charge son Pistolet d'or de 16,7 %", 3],
   ],
   'chorale-solitaire': [['d', 'serie', "les frags rapprochés font exploser les cibles", 1]],
-  'coeur-de-glace': [['d', 'ionique', "une Piste ionique toutes les 2 s à pleine énergie", 3]],
+  'coeur-de-glace': [
+    ['d', 'ionique', "une Piste ionique toutes les 2 s à pleine énergie", 3],
+    ['v', 'ampli', "avec le catalyseur, son chargeur se remplit tout seul sous Amplificateur", 1],
+  ],
   'courbe-verglacee': [
     ['d', 'cristal', "jusqu'à 5 grands cristaux de stase tirés d'un coup", 3],
     ['d', 'gel', "ses flèches de grêle gèlent la cible", 3],
@@ -130,6 +133,8 @@ export const LIENS_ARMES: Liens = {
   divinite: [
     ['d', 'affaibli', "la cible subit +15 % de dégâts et tout tir dans la cage compte en précision", 3],
     ['d', 'precision', "sa cage transforme chaque tir en tir de précision"],
+    ['d', 'secousse', "avec le catalyseur, un tir prolongé inflige Secousse", 1],
+    ['v', 'ampli', "avec le catalyseur, Secousse arrive plus vite sous Amplificateur", 1],
   ],
   'diviseur-dondes': [
     ['v', 'orbe', "un orbe de puissance, 10 s de tir à pleine puissance", 3],
@@ -250,7 +255,7 @@ export const LIENS_ARMES: Liens = {
   impitoyable: [['v', 'recharge', "+50 % de dégâts en rechargeant dans les 5 s après un frag"]],
   'impulsion-lorentz': [['d', 'precision', "ses frags de précision font imploser le groupe"]],
   'infection-parfaite': [['d', 'precision', "chaque frag de précision libère ses nanites", 3]],
-  jotunn: [],
+  jotunn: [['d', 'brulure', "avec le catalyseur, chaque frag applique des Blessures solaires autour de la cible", 1]],
   'khvostov-7g-0x': [
     ['v', 'orbe', "un orbe de puissance, jusqu'à 7 ricochets de plus", 3],
     ['d', 'orbe', "ramasse les orbes de loin, en tirant dessus", 1],
@@ -390,7 +395,7 @@ export const LIENS_ARMES: Liens = {
     ['d', 'malheur', MALHEUR, 3],
     ['v', 'soin|restauration|sante', "sa dernière balle te coûte 7 PV à chaque tir", 3],
     ['d', 'precision', "10 têtes chargent son projectile de Fléau"],
-    ['d', 'corruption', "son projectile de Fléau aveugle et corrompt", 1],
+    ['d', 'corruption|cecite', "son projectile de Fléau aveugle et corrompt", 1],
   ],
   'osteo-striga': [
     ['d', 'malheur', MALHEUR, 3],
@@ -404,7 +409,10 @@ export const LIENS_ARMES: Liens = {
     ['d', 'precision', "elle vit des tirs de précision", 3],
   ],
   'outil-multifonction-mida': [],
-  'ovation-tourbillonnante': [['d', 'missile', "un lance-roquettes", 3]],
+  'ovation-tourbillonnante': [
+    ['d', 'missile', "un lance-roquettes", 3],
+    ['d', 'brulure', "avec le catalyseur, l'explosion laisse un champ de Blessures solaires", 1],
+  ],
   parasite: [
     ['d', 'serie', "chaque frag la charge, jusqu'à +200 % au bout de vingt", 1],
   ],
@@ -452,11 +460,13 @@ export const LIENS_ARMES: Liens = {
   'ruines-du-diable': [
     ['v', 'follet', "un Feu follet charge son laser", 3],
     ['d', 'follet', "chaque frag fait apparaître un Feu follet", 3],
+    ['d', 'embrasement', "tuer au laser déclenche un Embrasement", 3],
     ['d', 'brulure', "20 Blessures solaires par impact de laser", 3],
+    ['v', 'follet|ionique|breche|eclat|enchevetrement', "avec le catalyseur, chaque objet élémentaire ramassé augmente ses dégâts", 1],
     ['v', 'suspendu', "tuer une cible suspendue déclenche un Embrasement"],
   ],
   'sceptre-dager': [
-    ['d', 'ralenti', "chaque frag ralentit de 100, assez pour geler le groupe", 3],
+    ['d', 'ralenti|gel', "chaque frag ralentit de 100, assez pour geler le groupe", 3],
     ['v', 'super', "avec le catalyseur, consomme ton Super pour +80 % de dégâts"],
     ['d', 'serie', "un frag en entraîne un autre"],
   ],
@@ -491,6 +501,7 @@ export const LIENS_ARMES: Liens = {
   symetrie: [
     ['d', 'eclair', "2 à 3 Charges éclair par traqueur qui touche", 3],
     ['v', 'eclair', "ses traqueurs peuvent dépenser la Charge éclair", 1],
+    ['v', 'ampli', "avec le catalyseur, se recharge et se manie plus vite sous Amplificateur", 1],
     ['d', 'precision', "les tirs de précision chargent ses traqueurs"],
   ],
   tarrabah: [

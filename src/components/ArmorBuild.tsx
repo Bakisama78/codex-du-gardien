@@ -2,7 +2,9 @@ import { useMemo, useState } from 'react';
 import { classLabel, pieceLabel } from '../lib/data';
 import type { ExoticArmor } from '../lib/exotics';
 import { liensArmure } from '../lib/liens';
-import { armesPour } from '../lib/recos';
+import { armesParDoctrine, armesPour } from '../lib/recos';
+import { usePossedes } from '../hooks/usePossedes';
+import { ArmesExotiques } from './ArmesExotiques';
 import { CarteAffinite, DonneEtSert, SetsListe } from './Affinites';
 import { legendaryWeapons } from '../lib/legendaries';
 import { usePageTitle } from '../hooks/usePageTitle';
@@ -22,21 +24,27 @@ import { CreatorBuilds } from './CreatorBuilds';
 import { Partie, Sommaire } from './Sommaire';
 import { StatsPlan } from './StatsPlan';
 
-/** Build proposé autour d'une armure exotique : arme exotique, armes légendaires, artefact, sets, doctrine. */
-export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
+/** Build proposé autour d'une armure exotique : arme exotique, armes légendaires, artefact, sets, doctrine.
+ *  `essai` : la version de /test-armure, avec les armes exotiques en haut et classées par doctrine. */
+export function ArmorBuild({ armor, essai = false }: { armor: ExoticArmor; essai?: boolean }) {
   usePageTitle(armor.nom);
   const reco = useMemo(() => armesPour(armor), [armor]);
   const [pick, setPick] = useState<string | null>(null);
-  const choix = reco.cartes.find((x) => x.arme.slug === pick) ?? reco.cartes[0];
-  const arme = choix?.arme ?? null;
-  const objet = armor.piece === 'objet-de-classe';
-  const reclame = [...new Set(liensArmure(armor.slug).flatMap(([s, k]) => (s === 'v' ? k.split('|').flatMap((x) => (x.startsWith('t:') ? [x.slice(2).split('+')[0]] : [])) : [])))];
-  const types = reclame.length ? reclame : arme ? [arme.type] : [];
   const cls = armor.classe;
+  const possedes = usePossedes();
   const [choice, setChoice] = useState<{ key: string; el: string | null }>({ key: '', el: null });
   const [farm, setFarm] = useState<FarmKey>('tout');
   const choiceKey = armor.slug;
   const forced = choice.key === choiceKey ? choice.el : null;
+  const parDoctrine = useMemo(() => armesParDoctrine(armor, forced ?? undefined), [armor, forced]);
+  const proposees = essai ? [...parDoctrine.doctrine, ...parDoctrine.ailleurs] : reco.cartes;
+  // Coffre connu : on part de la meilleure arme que le joueur a vraiment.
+  const parDefaut = (essai && (parDoctrine.doctrine.find((x) => possedes.a(x.arme.slug)) ?? proposees.find((x) => possedes.a(x.arme.slug)))) || proposees[0];
+  const choix = proposees.find((x) => x.arme.slug === pick) ?? parDefaut;
+  const arme = choix?.arme ?? null;
+  const objet = armor.piece === 'objet-de-classe';
+  const reclame = [...new Set(liensArmure(armor.slug).flatMap(([s, k]) => (s === 'v' ? k.split('|').flatMap((x) => (x.startsWith('t:') ? [x.slice(2).split('+')[0]] : [])) : [])))];
+  const types = reclame.length ? reclame : arme ? [arme.type] : [];
   const typeKey = types.join();
   const syn = useMemo(() => buildSynergy({ classe: cls, armure: armor, arme, esprits: choix?.esprits?.flatMap((e) => e.esprit.liens), force: forced, farm, types }), [cls, armor, arme, choix, forced, farm, typeKey]); // eslint-disable-line react-hooks/exhaustive-deps
   const { plan, advice, champions, recommended, mods, stats, sets } = syn;
@@ -67,11 +75,14 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
         </div>
       </div>
 
+      {essai && <Sommaire parties={[['armes', 'Arme exotique'], ['en-bref', 'En bref'], ['doctrine', 'Doctrine'], ['artefact', 'Artefact'], ['champions', 'Champions'], ['stats', 'Stats'], ['mods', 'Mods'], ['activite', 'Selon l\'activité'], ['createurs', 'Créateurs'], ['legendaires', 'Armes légendaires'], ['sets', 'Sets']]} />}
+      {essai && choix && <ArmesExotiques armor={armor} armes={parDoctrine} choix={choix} choisie={choix.arme.slug === pick} onChoisir={setPick} possedes={possedes} />}
+
       <ExoticBuffs kind="armure" item={armor} id="armure-bonus" />
 
       <h2 className="text-3xl font-bold">Build conseillé pour {classLabel(cls)}</h2>
 
-      <Sommaire parties={[['en-bref', 'En bref'], ['doctrine', 'Doctrine'], ['artefact', 'Artefact'], ['champions', 'Champions'], ['stats', 'Stats'], ['mods', 'Mods'], ['activite', 'Selon l\'activité'], ['createurs', 'Créateurs'], ['armes', 'Armes exotiques'], ['legendaires', 'Armes légendaires'], ['sets', 'Sets']]} />
+      {!essai && <Sommaire parties={[['en-bref', 'En bref'], ['doctrine', 'Doctrine'], ['artefact', 'Artefact'], ['champions', 'Champions'], ['stats', 'Stats'], ['mods', 'Mods'], ['activite', 'Selon l\'activité'], ['createurs', 'Créateurs'], ['armes', 'Armes exotiques'], ['legendaires', 'Armes légendaires'], ['sets', 'Sets']]} />}
 
       <Partie id="en-bref"><div className="panel flex flex-col gap-4 border-gold/40 p-5">
         <h3 className="text-2xl font-bold">La combinaison en bref</h3>
@@ -98,7 +109,7 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
       {buildsUsing('armure', armor.slug).length > 0 && <Partie id="createurs"><CreatorBuilds kind="armure" slug={armor.slug} nom={armor.nom} id="armure-createurs" /></Partie>}
 
       {/* Armes exotiques */}
-      <section id="armes" tabIndex={-1} className="partie outline-none" aria-labelledby="armure-armes">
+      {!essai && <section id="armes" tabIndex={-1} className="partie outline-none" aria-labelledby="armure-armes">
         <h3 id="armure-armes" className="mb-3 text-2xl font-bold">Armes exotiques qui vont avec</h3>
         {reco.cartes.length > 0 && (
           <ul className="grid gap-3 md:grid-cols-2">
@@ -112,7 +123,7 @@ export function ArmorBuild({ armor }: { armor: ExoticArmor }) {
             {reco.partout && <li>Avec n'importe quelle arme : {reco.partout}.</li>}
           </ul>
         )}
-      </section>
+      </section>}
 
       {/* Armes légendaires */}
       <section id="legendaires" tabIndex={-1} className="partie outline-none" aria-labelledby="armure-legendaires">
