@@ -14,10 +14,14 @@ const weapons = Array.isArray(raw.armes) ? raw.armes : Object.values(raw.armes ?
 const ORIGINS = {
   'Infection parfaite': 'Mission exotique « Dernière heure » (Zero Hour), dans les Opérations de prestige : énigmes, salle des coffres et catalyseur.',
   'Murmure du Ver': 'Mission exotique « Le Murmure », dans les Opérations de prestige : parcours chronométré et catalyseur.',
+  'Khvostov 7G-0X': 'Exploration du Cœur pâle : 15 fragments pour la version légendaire, puis 17 particules pour l\'exotique.',
   "Ligne d'univers zéro": "Quête à énigmes sur Mars (fragments de mémoire de l'IA Rasputin) et catalyseur.",
 };
 // Guides écrits repérés à la main (titre, adresse).
 const EXTRA_LINKS = {
+  'Khvostov 7G-0X': [
+    { label: 'Shacknews : chaque endroit en photo', url: 'https://www.shacknews.com/article/140289/unlock-khvostov-7g-0x-destiny-2' },
+  ],
   'Infection parfaite': [
     { label: 'Shacknews : guide de la mission Dernière heure (Zero Hour)', url: 'https://www.shacknews.com/article/111630/outbreak-perfected-zero-hour-destiny-2' },
     { label: 'Pro Game Guides : améliorations et catalyseurs', url: 'https://progameguides.com/destiny/how-to-get-all-zero-hour-upgrades-and-catalysts-in-destiny-2/' },
@@ -42,7 +46,7 @@ function reason(w) {
 
 async function exists(url) {
   try {
-    const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (arsenal-d2 guides)' }, redirect: 'follow' });
+    const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; link-check)' }, redirect: 'follow' });
     if (!r.ok) return false;
     const html = await r.text();
     return !/There is currently no text in this page|may refer to:/i.test(html);

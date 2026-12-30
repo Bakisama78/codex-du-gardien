@@ -1,5 +1,5 @@
 {
- "verifie": "2026-12-10",
+ "verifie": "2026-12-30",
  "armes": {
   "aconit": {
    "raison": "Catalyseur : S'obtient dans la mission exotique « Héliostat ».",
@@ -347,6 +347,26 @@
     {
      "label": "Vidéos en français (YouTube)",
      "url": "https://www.youtube.com/results?search_query=destiny%202%20Infection%20parfaite%20qu%C3%AAte%20catalyseur%20guide",
+     "kind": "video"
+    }
+   ]
+  },
+  "khvostov-7g-0x": {
+   "raison": "Exploration du Cœur pâle : 15 fragments pour la version légendaire, puis 17 particules pour l'exotique.",
+   "liens": [
+    {
+     "label": "Destinypedia : Khvostov 7G-0X (étapes détaillées, anglais)",
+     "url": "https://www.destinypedia.com/Khvostov_7G-0X",
+     "kind": "wiki"
+    },
+    {
+     "label": "Shacknews : chaque endroit en photo",
+     "url": "https://www.shacknews.com/article/140289/unlock-khvostov-7g-0x-destiny-2",
+     "kind": "article"
+    },
+    {
+     "label": "Vidéos en français (YouTube)",
+     "url": "https://www.youtube.com/results?search_query=destiny%202%20Khvostov%207G-0X%20qu%C3%AAte%20guide",
      "kind": "video"
     }
    ]

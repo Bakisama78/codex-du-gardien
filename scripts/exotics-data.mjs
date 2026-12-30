@@ -76,7 +76,9 @@ export async function buildExotics({ ROOT, itemsFr, itemsEn, collectibles, sandb
     if (n && /^Catalyseur /.test(n) && !catalystRecords.has(coreName(n))) catalystRecords.set(coreName(n), r);
   }
   const catalystFor = (name) => {
-    const k = coreName(name);
+    // « Catalyseur de Khvostov » pour le Khvostov 7G-0X : le jeu laisse tomber le numéro de modèle.
+    const entier = coreName(name), court = entier.replace(/\s+\S*\d\S*$/, '');
+    const k = catalystRecords.has(entier) || !catalystRecords.has(court) ? entier : court;
     // Nom identique (« Catalyseur de Gjallarhorn »), sinon triomphe qui cite l'arme (« Catalyseur des Murmures » -> Murmure du Ver).
     const rec = catalystRecords.get(k) ?? [...catalystRecords.values()].find((r) => fold(r.displayProperties.description ?? '').includes(fold(name)));
     const item = catalystItems.get(k) ?? (rec ? catalystItems.get(coreName(rec.displayProperties.name)) : undefined);

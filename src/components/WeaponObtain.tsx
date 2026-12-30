@@ -1,5 +1,6 @@
 import { OBTAIN, obtainKey, sortieLabel, type ExoticWeapon } from '../lib/exotics';
 import { guideFor, GUIDES_VERIFIED } from '../lib/guides';
+import { pasAPasPour } from '../data/guidesPasAPas';
 import { championsOf } from '../lib/champions';
 import { ChampionBadge } from './ChampionBadge';
 
@@ -45,6 +46,7 @@ export function WeaponObtain({ weapon, compact = false }: { weapon: ExoticWeapon
           <dt className="label text-gold">Guides</dt>
           <dd className="mt-0.5 flex flex-col gap-1.5">
             <span className="text-xs text-ink-2">{guide.raison}</span>
+            {pasAPasPour(weapon.slug) && <a href="#obtenir" className="font-semibold text-gold underline-offset-4 hover:underline">Suivre le guide pas à pas</a>}
             <ul className="flex flex-col gap-1">
               {guide.liens.map((l) => (
                 <li key={l.url}>

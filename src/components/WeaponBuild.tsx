@@ -24,6 +24,8 @@ import { ExoticBuffs } from './BuffList';
 import { CreatorBuilds } from './CreatorBuilds';
 import { Partie, Sommaire } from './Sommaire';
 import { StatsPlan } from './StatsPlan';
+import { PasAPas } from './PasAPas';
+import { pasAPasPour } from '../data/guidesPasAPas';
 
 /** Build proposé autour d'une arme exotique : armures exotiques par classe, sets, combinaison et sous-classe. */
 export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
@@ -45,6 +47,7 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
   const { plan, advice, champions, recommended, mods, stats, sets } = syn;
   const combo = sets.combo;
   const loadout = useMemo(() => loadoutOf(syn), [syn]);
+  const pasAPas = pasAPasPour(weapon.slug);
 
   return (
     <section aria-labelledby="arme-titre" className="flex flex-col gap-6">
@@ -70,6 +73,8 @@ export function WeaponBuild({ weapon }: { weapon: ExoticWeapon }) {
           </div>
         </div>
       </div>
+
+      {pasAPas && <PasAPas key={weapon.slug} guide={pasAPas} slug={weapon.slug} nom={weapon.nom} />}
 
       <ExoticBuffs kind="arme" item={weapon} id="arme-bonus" />
 

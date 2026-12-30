@@ -2503,7 +2503,17 @@
     }
    ],
    "source": "Exploration du Cœur pâle",
-   "catalyseur": null,
+   "catalyseur": {
+    "nom": "Catalyseur de Khvostov",
+    "effets": [
+     {
+      "nom": "Orbes d'attrition",
+      "description": "Infliger des dégâts continus crée un orbe de puissance."
+     }
+    ],
+    "obtention": "Obtenu dans les Opérations de l'Avant-garde, le Gambit et l'Épreuve.",
+    "deblocage": "Éliminez des cibles à l'aide de l'arme du catalyseur."
+   },
    "sortie": {
     "saison": 24,
     "saisonNom": "Épisode : Échos",
