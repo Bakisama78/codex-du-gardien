@@ -48,6 +48,8 @@ export function QuizPage() {
   useEffect(() => { headingRef.current?.focus(); }, [step, done]);
 
   const set = (patch: Partial<Draft>, next = true) => { setDraft({ ...draft, ...patch }); if (next) setStep((s) => Math.min(s + 1, STEPS.length - 1)); };
+  const { owned } = useOwnedExotics();
+  const nCoches = cochesDe(owned, draft.classe).length;
   const answered = [draft.classe, draft.doctrine, draft.activite, draft.style, draft.arme !== undefined, true];
   const complete = answered.every(Boolean);
 
@@ -69,7 +71,7 @@ export function QuizPage() {
         {STEPS.map((s, i) => (
           <li key={s}>
             <button type="button" onClick={() => setStep(i)} aria-current={i === step ? 'step' : undefined}
-              className={`rounded-full border px-3 py-1 text-xs font-semibold ${i === step ? 'border-gold text-gold' : answered[i] && i < STEPS.length - 1 ? 'border-[#5FD3A6]/60 text-[#5FD3A6]' : 'border-line text-ink-3'}`}>
+              className={`rounded-full border px-3 py-1 text-xs font-semibold ${i === step ? 'border-gold text-gold' : answered[i] && (i < STEPS.length - 1 || nCoches > 0) ? 'border-[#5FD3A6]/60 text-[#5FD3A6]' : 'border-line text-ink-3'}`}>
               {i + 1}. {s}
             </button>
           </li>
@@ -78,7 +80,7 @@ export function QuizPage() {
 
       <section className="panel flex flex-col gap-4 p-5" aria-labelledby="question">
         <h2 id="question" ref={headingRef} tabIndex={-1} className="text-2xl font-bold outline-none">
-          {['Quelle est ta classe ?', 'Quelle doctrine (sous-classe) joues-tu ?', 'Où veux-tu jouer surtout ?', 'Quel style te plaît ?', "Quel type d'arme préfères-tu ?", 'Quels exotiques as-tu déjà ?'][step]}
+          {['Quelle est ta classe ?', 'Quelle doctrine (sous-classe) joues-tu ?', 'Où veux-tu jouer surtout ?', 'Quel style te plaît ?', "Quel type d'arme préfères-tu ?", 'Quels exotiques veux-tu jouer ?'][step]}
         </h2>
 
         {step === 0 && (
@@ -115,6 +117,9 @@ export function QuizPage() {
     </div>
   );
 }
+
+/** Les exotiques cochés qui servent à cette classe : ses armures, et toutes les armes. */
+const cochesDe = (owned: string[], classe: ClassKey | null): (ExoticArmor | ExoticWeapon)[] => [...ARMORS.filter((a) => a.classe === classe), ...WEAPONS].filter((x) => owned.includes(x.slug));
 
 function Choices({ options, value, onPick, small = false }: { options: { key: string; label: string; hint?: string; color?: string }[]; value: string | null; onPick: (k: string) => void; small?: boolean }) {
   return (
@@ -159,9 +164,17 @@ function OwnedPicker({ classe }: { classe: ClassKey }) {
       : [{ key: 'piece', label: 'Pièce', options: PIECES.map((p) => ({ v: p.key as string, label: p.label })) }]),
   ];
   const mine = list.filter((x) => owned.includes(x.slug)).length;
+  const coches = cochesDe(owned, classe);
   return (
     <div className="flex flex-col gap-3">
-      <p className="text-sm text-ink-2">Facultatif : coche ceux que tu as déjà (regarde tes Collections en jeu). Le build les utilisera en priorité, et te dira lesquels aller chercher. Tu peux passer cette étape.</p>
+      <p className="text-sm text-ink-2">Coche une armure, une arme, ou les deux : le build sera construit autour. Si tu en coches plusieurs, il prend le meilleur duo et tu pourras en changer ensuite. Tu peux aussi passer cette étape.</p>
+      {coches.length > 0 && (
+        <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label="Exotiques cochés">
+          {coches.length <= 10 ? coches.map((x) => (
+            <button key={x.slug} type="button" className="chip" onClick={() => toggle(x.slug)} aria-label={`Décocher ${x.nom}`}>{x.nom} <span aria-hidden="true">✕</span></button>
+          )) : <span className="text-sm text-ink-2">{coches.length} exotiques cochés en tout</span>}
+        </div>
+      )}
       <div className="flex flex-wrap items-center gap-2">
         {(['armures', 'armes'] as const).map((k) => (
           <button key={k} type="button" className="chip" aria-pressed={kind === k} onClick={() => { setKind(k); setSel({}); }}>{k === 'armures' ? `Armures (${classLabel(classe)})` : 'Armes'}</button>
@@ -216,7 +229,9 @@ function OwnedPicker({ classe }: { classe: ClassKey }) {
 
 function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headingRef: React.RefObject<HTMLHeadingElement | null>; onEdit: (step: number) => void }) {
   const { owned } = useOwnedExotics();
-  const ans: QuizAnswers = { classe: draft.classe!, doctrine: draft.doctrine!, activite: draft.activite!, style: draft.style!, arme: draft.arme ?? null, possedes: owned };
+  const [choix, setChoix] = useState<QuizAnswers['choix']>({});
+  const nCoches = cochesDe(owned, draft.classe).length;
+  const ans: QuizAnswers = { classe: draft.classe!, doctrine: draft.doctrine!, activite: draft.activite!, style: draft.style!, arme: draft.arme ?? null, possedes: owned, choix };
   const r = useMemo(() => quizResult(ans), [JSON.stringify(ans)]); // eslint-disable-line react-hooks/exhaustive-deps
   const cls = ans.classe;
   const style = STYLES.find((s) => s.key === ans.style)!;
@@ -234,6 +249,9 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
   const priority = quizPriority(ans.style, r.armure ? priorityOf('armure', r.armure.item.slug) : null);
   const syn = buildSynergy({ classe: cls, armure: r.armure?.item ?? null, arme: r.armeExo?.item ?? null, esprits: r.esprits?.flatMap((e) => e.esprit.liens), force: ans.doctrine, artefact: artefactVoulu, envie: envieDe(ans), types: ans.arme ? [ans.arme] : [], farm, priority });
   const { artefact } = syn;
+  // D'autres idées seulement là où le joueur n'a rien coché.
+  const autresArmures = r.armuresCochees.length ? [] : r.autresArmures;
+  const autresArmes = r.armesCochees.length ? [] : r.autresArmes;
   const sets = quizSets(ans, syn.contexte);
 
   return (
@@ -242,7 +260,7 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
         <h1 ref={headingRef} tabIndex={-1} className="text-5xl leading-none font-bold outline-none sm:text-6xl">Ton build : {classLabel(cls)} {ans.doctrine}</h1>
         <p className="flex flex-wrap gap-2 text-sm text-ink-2">
           {[
-            { t: act.label, s: 2 }, { t: style.label, s: 3 }, { t: ans.arme ?? "Type d'arme : peu importe", s: 4 }, { t: `${owned.length} exotique${owned.length > 1 ? 's' : ''} coché${owned.length > 1 ? 's' : ''}`, s: 5 },
+            { t: act.label, s: 2 }, { t: style.label, s: 3 }, { t: ans.arme ?? "Type d'arme : peu importe", s: 4 }, { t: `${nCoches} exotique${nCoches > 1 ? 's' : ''} coché${nCoches > 1 ? 's' : ''}`, s: 5 },
           ].map((x) => (
             <button key={x.s} type="button" className="chip" onClick={() => onEdit(x.s)} title="Modifier cette réponse">{x.t} <Icon name="edit" size={12} /></button>
           ))}
@@ -256,16 +274,22 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
       <section id="exotiques" tabIndex={-1} aria-labelledby="res-exo" className="partie flex flex-col gap-3 outline-none">
         <h2 id="res-exo" className="text-3xl font-bold">Tes exotiques</h2>
         <div className="grid gap-3 md:grid-cols-2">
-          <ExoCard title="Armure exotique" pick={r.armure} kind="armure" />
-          <ExoCard title="Arme exotique" pick={r.armeExo} kind="arme" />
+          <div className="flex flex-col gap-2">
+            <ExoCard title="Armure exotique" pick={r.armure} kind="armure" alerte={r.armureHorsDoctrine ? `Elle ne marche pas en doctrine ${ans.doctrine} : change de doctrine, ou coche une autre armure.` : undefined} />
+            <AutreCochee label="Jouer une autre armure cochée" list={r.armuresCochees} actuel={r.armure?.item.slug} onChoisir={(armure) => setChoix({ arme: r.armeExo?.possede ? r.armeExo.item.slug : undefined, armure })} />
+          </div>
+          <div className="flex flex-col gap-2">
+            <ExoCard title="Arme exotique" pick={r.armeExo} kind="arme" />
+            <AutreCochee label="Jouer une autre arme cochée" list={r.armesCochees} actuel={r.armeExo?.item.slug} onChoisir={(arme) => setChoix({ armure: r.armure?.possede ? r.armure.item.slug : undefined, arme })} />
+          </div>
         </div>
-        {owned.length === 0 && (r.autresArmures.length > 0 || r.autresArmes.length > 0) && (
+        {(autresArmures.length > 0 || autresArmes.length > 0) && (
           <>
             <h3 className="mt-2 text-xl font-bold">D'autres choix possibles</h3>
-            <p className="-mt-2 text-sm text-ink-3">Tu n'as coché aucun exotique : voici d'autres options qui vont avec tes réponses. Prends celles que tu as déjà, ou coche-les à l'étape 6 pour que le build les utilise.</p>
+            <p className="-mt-2 text-sm text-ink-3">Tu n'as coché {!r.armuresCochees.length && !r.armesCochees.length ? 'aucun exotique' : r.armuresCochees.length ? 'aucune arme' : 'aucune armure'} : voici d'autres options qui vont avec tes réponses. Coche celle que tu veux à l'étape 6, et le build se fera autour.</p>
             <div className="grid gap-3 md:grid-cols-2">
-              <div className="flex flex-col gap-3">{r.autresArmures.map((p) => <ExoCard key={p.item.slug} title="Autre armure exotique" pick={p} kind="armure" />)}</div>
-              <div className="flex flex-col gap-3">{r.autresArmes.map((p) => <ExoCard key={p.item.slug} title="Autre arme exotique" pick={p} kind="arme" />)}</div>
+              <div className="flex flex-col gap-3">{autresArmures.map((p) => <ExoCard key={p.item.slug} title="Autre armure exotique" pick={p} kind="armure" />)}</div>
+              <div className="flex flex-col gap-3">{autresArmes.map((p) => <ExoCard key={p.item.slug} title="Autre arme exotique" pick={p} kind="arme" />)}</div>
             </div>
           </>
         )}
@@ -339,20 +363,35 @@ function Results({ draft, headingRef, onEdit }: { draft: Required<Draft>; headin
   );
 }
 
-function ExoCard<T extends ExoticArmor | ExoticWeapon>({ title, pick, kind }: { title: string; pick: Pick<T> | null; kind: 'arme' | 'armure' }) {
+/** Quand le joueur a coché plusieurs exotiques : jouer celui qu'il veut. */
+function AutreCochee<T extends ExoticArmor | ExoticWeapon>({ label, list, actuel, onChoisir }: { label: string; list: Pick<T>[]; actuel?: string; onChoisir: (slug: string) => void }) {
+  if (list.length < 2) return null;
+  return (
+    <label className="flex flex-col gap-1">
+      <span className="label">{label}</span>
+      <select className="input h-11" value={actuel} onChange={(e) => onChoisir(e.target.value)}>
+        {list.map((p) => <option key={p.item.slug} value={p.item.slug}>{p.item.nom}</option>)}
+      </select>
+    </label>
+  );
+}
+
+function ExoCard<T extends ExoticArmor | ExoticWeapon>({ title, pick, kind, alerte }: { title: string; pick: Pick<T> | null; kind: 'arme' | 'armure'; alerte?: string }) {
   if (!pick) return <div className="panel p-4 text-sm text-ink-3">{title} : aucune ne correspond vraiment à tes réponses, prends celle que tu préfères.</div>;
   const x = pick.item;
   const sub = 'piece' in x ? `${pieceLabel(x.piece)}` : `${x.type}${x.element ? ` · ${x.element}` : ''}`;
   return (
     <Link to={`/envie?${kind}=${x.slug}`} className="group panel flex gap-3 p-3 transition-colors hover:border-ink-3/40">
-      <ArmorImage src={x.icon} alt="" ratio="aspect-square" className="w-20 shrink-0 rounded-md" />
-      <div className="min-w-0">
+      <ArmorImage src={x.icon} alt="" ratio="aspect-square" className="w-20 shrink-0 self-start rounded-md" />
+      <div className="min-w-0 flex-1">
         <p className="label">{title}</p>
         <p className="font-display text-xl leading-tight font-bold group-hover:text-gold">{x.nom}</p>
         <p className="text-xs text-ink-3">{sub}</p>
-        <p className={`mt-1 text-xs font-semibold ${pick.possede ? 'text-[#5FD3A6]' : 'text-gold'}`}>{pick.possede ? 'Tu l’as déjà' : 'À obtenir'}</p>
+        <p className={`mt-1 text-xs font-semibold ${pick.possede ? 'text-[#5FD3A6]' : 'text-gold'}`}>{pick.possede ? 'Tu l’as cochée' : 'À obtenir'}</p>
         {!pick.possede && <p className="text-xs text-ink-2">Où : {x.source ?? 'source non indiquée'}{sortieLabel(x.sortie) ? ` · ${sortieLabel(x.sortie)}` : ''}</p>}
-        {pick.reasons.length > 0 && <p className="mt-1 text-xs text-[#5FD3A6]">Pourquoi : {pick.reasons.join(' ; ')}.</p>}
+        {alerte ? <p className="mt-1 text-xs font-semibold text-[#FFB86B]">{alerte}</p>
+          : pick.reasons.length > 0 ? <p className="mt-1 text-xs text-[#5FD3A6]">Pourquoi : {pick.reasons.join(' ; ')}.</p>
+          : pick.possede && <p className="mt-1 text-xs text-ink-2">C'est ton choix : le reste du build s'adapte à elle.</p>}
         <ExoticHighlights kind={kind} item={x} />
         <span className="mt-1 inline-flex items-center gap-1 text-xs font-semibold text-gold">Voir son build <Icon name="arrowRight" size={12} /></span>
       </div>

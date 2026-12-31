@@ -60,6 +60,8 @@ export interface QuizAnswers {
   arme: string | null;
   /** Slugs des exotiques que le joueur possède. */
   possedes: string[];
+  /** Parmi les exotiques cochés, ceux que le joueur a choisis pour ce build. */
+  choix?: { arme?: string; armure?: string };
 }
 
 export interface Pick<T> { item: T; score: number; reasons: string[]; possede: boolean }
@@ -71,6 +73,11 @@ export interface QuizResult {
   /** Autres exotiques qui vont avec les réponses (3 de chaque), hors ceux déjà proposés. */
   autresArmures: Pick<ExoticArmor>[];
   autresArmes: Pick<ExoticWeapon>[];
+  /** Tout ce que le joueur a coché pour cette classe, le plus utile d'abord. */
+  armuresCochees: Pick<ExoticArmor>[];
+  armesCochees: Pick<ExoticWeapon>[];
+  /** L'armure cochée réclame une autre doctrine que celle choisie. */
+  armureHorsDoctrine: boolean;
   /** Objet de classe : les esprits à chercher avec cette arme. */
   esprits?: CoupleEsprit[];
   legendaires: Legendary[];
@@ -88,16 +95,28 @@ const demande = (ans: QuizAnswers): Piece => ({
 /** Un exotique que des créateurs jouent passe devant un autre aussi utile. */
 const jouee = (kind: 'arme' | 'armure', slug: string) => Math.min(6, BUILD_REFS.filter((b) => b.exos.includes(`${kind}:${slug}`)).length) * 0.6;
 
+const marche = (a: ExoticArmor, ans: QuizAnswers) => {
+  const doctrine = TOUTES.find((d) => d.classe === ans.classe && d.element === ans.doctrine);
+  return !doctrine || armureMarche(a, doctrine);
+};
 function scoreArmor(a: ExoticArmor, ans: QuizAnswers): Pick<ExoticArmor> {
   const possede = ans.possedes.includes(a.slug);
-  const doctrine = TOUTES.find((d) => d.classe === ans.classe && d.element === ans.doctrine);
-  // Une armure qui réclame une autre doctrine ne sert à rien ici, même si le joueur l'a.
-  if (doctrine && !armureMarche(a, doctrine)) return { item: a, score: 0, reasons: [], possede };
+  // Une armure qui réclame une autre doctrine ne sert à rien ici.
+  if (!marche(a, ans)) return { item: a, score: 0, reasons: [], possede };
   const el = elementArmure(a);
   const { score, raisons } = noter(liensArmure(a.slug), [demande(ans)]);
   const accord = el === ans.doctrine ? 6 : el && ans.doctrine !== 'Prismatique' ? -5 : 0;
   const reasons = [...raisons.slice(0, 2).map((r) => r.b[0]), ...(el === ans.doctrine ? [`faite pour la doctrine ${ans.doctrine}`] : [])];
   return { item: a, score: score ? score + accord + jouee('armure', a.slug) : 0, reasons, possede };
+}
+
+/** L'armure jugée avec l'arme que le joueur veut jouer : leur entente pèse plus que le style. */
+function avecArme(p: Pick<ExoticArmor>, arme: ExoticWeapon | null, ans: QuizAnswers): Pick<ExoticArmor> {
+  const duo = arme && marche(p.item, ans) ? affinite(arme, p.item) : null;
+  if (!duo) return p;
+  const r = duo.raisons[0];
+  const raison = r ? `avec ${arme!.nom}, ${r.b[0] ?? r.a[0]}` : duo.builds.length ? `jouée avec ${arme!.nom} par des créateurs` : null;
+  return { ...p, score: p.score + Math.min(duo.score, 16) * 1.5, reasons: [...(raison ? [raison] : []), ...p.reasons.filter((x) => !raison?.endsWith(x))].slice(0, 3) };
 }
 
 function scoreWeapon(w: ExoticWeapon, ans: QuizAnswers, armor: ExoticArmor | null): Pick<ExoticWeapon> {
@@ -123,20 +142,46 @@ function scoreWeapon(w: ExoticWeapon, ans: QuizAnswers, armor: ExoticArmor | nul
 
 const ranked = <T,>(list: Pick<T>[]) => list.filter((p) => p.score > 0).sort((a, b) => b.score - a.score);
 const best = <T,>(list: Pick<T>[]) => ranked(list)[0] ?? null;
+const cochees = <T,>(list: Pick<T>[]) => list.filter((p) => p.possede).sort((a, b) => b.score - a.score);
 const others = <T extends { slug: string }>(list: Pick<T>[], skip: (Pick<T> | null)[], n = 3) =>
   ranked(list).filter((p) => !skip.some((x) => x?.item.slug === p.item.slug)).slice(0, n);
 
+/**
+ * L'armure et l'arme du build. Ce que le joueur a coché est toujours joué, même sans lien avec ses autres réponses :
+ * la note ne sert qu'à départager plusieurs exotiques cochés, et à choisir la pièce qu'il n'a pas cochée.
+ */
+function choisirDuo(armors: Pick<ExoticArmor>[], ans: QuizAnswers): { armure: ExoticArmor | null; arme: ExoticWeapon | null } {
+  const garder = <T extends { slug: string }>(l: T[], voulu?: string) => { const x = l.filter((i) => i.slug === voulu); return x.length ? x : l; };
+  const armuresA = garder(armors.filter((p) => p.possede).map((p) => ({ slug: p.item.slug, p })), ans.choix?.armure).map((x) => x.p);
+  const armesA = garder(WEAPONS.filter((w) => ans.possedes.includes(w.slug)), ans.choix?.arme);
+  // Une armure cochée qui marche dans la doctrine passe devant une autre qui n'y marche pas.
+  const utiles = armuresA.filter((p) => marche(p.item, ans));
+  const armures = armuresA.length ? (utiles.length ? utiles : armuresA) : null;
+  if (!armesA.length) {
+    const armure = (armures ? [...armures].sort((a, b) => b.score - a.score)[0] : best(armors))?.item ?? null;
+    return { armure, arme: best(WEAPONS.map((w) => scoreWeapon(w, ans, armure)))?.item ?? null };
+  }
+  let top: { armure: ExoticArmor | null; arme: ExoticWeapon; n: number } | null = null;
+  const seules = armesA.map((arme) => ({ arme, n: scoreWeapon(arme, ans, null).score }));
+  for (const p of armures ?? armors.filter((x) => marche(x.item, ans))) for (const w of seules) {
+    const n = avecArme(p, w.arme, ans).score + w.n;
+    if (!top || n > top.n) top = { armure: p.item, arme: w.arme, n };
+  }
+  return top ?? { armure: null, arme: armesA[0] };
+}
+
 export function quizResult(ans: QuizAnswers): QuizResult {
-  const armors = ARMORS.filter((a) => a.classe === ans.classe).map((a) => scoreArmor(a, ans));
-  const ownedArmor = best(armors.filter((p) => p.possede));
+  const notes = ARMORS.filter((a) => a.classe === ans.classe).map((a) => scoreArmor(a, ans));
+  const duo = choisirDuo(notes, ans);
+  const armeCochee = duo.arme && ans.possedes.includes(duo.arme.slug) ? duo.arme : null;
+  const armors = notes.map((p) => avecArme(p, armeCochee, ans));
   const topArmor = best(armors);
-  const armure = ownedArmor ?? topArmor;
+  const armure = armors.find((p) => p.item === duo.armure) ?? null;
   const armureAObtenir = topArmor && armure && topArmor.item.slug !== armure.item.slug && !topArmor.possede ? topArmor : null;
 
   const weapons = WEAPONS.map((w) => scoreWeapon(w, ans, armure?.item ?? null));
-  const ownedWeapon = best(weapons.filter((p) => p.possede));
   const topWeapon = best(weapons);
-  const armeExo = ownedWeapon ?? topWeapon;
+  const armeExo = weapons.find((p) => p.item === duo.arme) ?? null;
   const armeExoAObtenir = topWeapon && armeExo && topWeapon.item.slug !== armeExo.item.slug && !topWeapon.possede ? topWeapon : null;
 
   const activity = ACTIVITIES.find((a) => a.key === ans.activite)!;
@@ -152,7 +197,7 @@ export function quizResult(ans: QuizAnswers): QuizResult {
   const autresArmures = others(armors, [armure, armureAObtenir]);
   const autresArmes = others(weapons, [armeExo, armeExoAObtenir]);
 
-  return { armure, armureAObtenir, armeExo, armeExoAObtenir, autresArmures, autresArmes, esprits: armure && armeExo ? affinite(armeExo.item, armure.item)?.esprits : undefined, legendaires, legendairesType, element };
+  return { armure, armureAObtenir, armeExo, armeExoAObtenir, autresArmures, autresArmes, armuresCochees: cochees(armors), armesCochees: cochees(weapons), armureHorsDoctrine: !!armure && !marche(armure.item, ans), esprits: armure && armeExo ? affinite(armeExo.item, armure.item)?.esprits : undefined, legendaires, legendairesType, element };
 }
 
 /** Les sets qui servent ce build, ceux de l'activité choisie d'abord. */
